@@ -1,0 +1,24 @@
+# Arabic to Akoma Ntoso Converter - Requirements
+# Install with: pip install -r requirements.txt --break-system-packages
+
+# Core Google Cloud and Vertex AI dependencies
+google-cloud-aiplatform>=1.38.0
+vertexai>=1.46.0
+
+# LangChain for Gemini integration
+langchain>=0.1.0
+langchain-google-vertexai>=0.0.5
+langchain-core>=0.1.0
+
+# Standard library enhancements (optional but recommended)
+python-dateutil>=2.8.2  # For date parsing
+lxml>=4.9.3             # Better XML processing than built-in ElementTree
+
+# Logging and monitoring (optional)
+coloredlogs>=15.0.1     # Colored console output
+tqdm>=4.65.0            # Progress bars for batch processing
+
+# Development and testing (optional)
+pytest>=7.4.0           # Testing framework
+black>=23.7.0           # Code formatting
+pylint>=2.17.4          # Code linting
