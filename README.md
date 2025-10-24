@@ -10,7 +10,48 @@ A sophisticated Python pipeline for converting Arabic legal documents to Akoma N
 - **Batch Processing**: Convert multiple documents simultaneously
 - **XML Validation**: Built-in validation against AKN standards
 - **Post-Processing**: Enhanced XML with table of contents, cross-references, and semantic markup
-- **Robust Error Handling**: Retry logic and comprehensive error reporting
+- **Comprehensive Debug Logging**: Every prompt and response saved for troubleshooting
+- **Robust Error Handling**: Retry logic and detailed error reporting
+
+## 🔍 NEW: Enhanced Debug Logging
+
+The converter now saves comprehensive debug information for every conversion session:
+
+- **Every Prompt**: Complete prompts sent to Gemini API
+- **Every Response**: Both raw and cleaned responses from the API
+- **Error Details**: Full error logs with context and traceback
+- **Session Analytics**: Processing statistics and failure analysis
+- **Original Content**: Source text and chunk boundaries preserved
+
+### Debug Directory Structure
+
+```
+akn_debug_logs/
+└── 20241214_153045/           # Session timestamp
+    ├── SUMMARY.txt             # Human-readable summary
+    ├── session_log.json        # Detailed session data
+    ├── original_text.txt       # Original input file
+    ├── document_metadata.json  # Extracted metadata
+    ├── chunks_info.json        # Chunking details
+    ├── final_output.xml        # Final merged XML
+    ├── prompts/                # All prompts sent
+    │   ├── chunk_000_prompt.txt
+    │   ├── chunk_001_prompt.txt
+    │   └── ...
+    ├── responses/              # All API responses
+    │   ├── chunk_000_raw.txt
+    │   ├── chunk_000_cleaned.xml
+    │   ├── chunk_000_final.xml
+    │   └── ...
+    ├── errors/                 # Error logs
+    │   ├── chunk_003_api_error.txt
+    │   ├── chunk_005_parse_error.txt
+    │   └── ...
+    └── chunk_contents/         # Original chunk text
+        ├── chunk_000_content.txt
+        ├── chunk_001_content.txt
+        └── ...
+```
 
 ## 📋 Prerequisites
 
@@ -72,6 +113,84 @@ Before converting, test your Gemini API connection:
 python convert.py test
 ```
 
+## 🔍 Debugging Failed Conversions
+
+### Analyze Debug Logs
+
+When chunks fail to process (showing as error sections in XML), analyze the debug logs:
+
+```bash
+# Analyze the latest session
+python convert.py analyze-debug 20241214_153045
+
+# Or use the standalone analyzer for more options
+python debug_analyzer.py 20241214_153045
+```
+
+### Debug Analyzer Features
+
+The `debug_analyzer.py` tool provides comprehensive analysis:
+
+```bash
+# List all debug sessions
+python debug_analyzer.py --list
+
+# Generate detailed report
+python debug_analyzer.py 20241214_153045 --report
+
+# Save report to file
+python debug_analyzer.py 20241214_153045 --report-file analysis.txt
+
+# Get details for specific chunk
+python debug_analyzer.py 20241214_153045 --chunk 5
+
+# Extract failed chunks for manual processing
+python debug_analyzer.py 20241214_153045 --extract-failed
+```
+
+### Understanding Debug Output
+
+When you see error sections in your XML like:
+
+```xml
+<section eId="error_chunk_0">
+  <heading>خطأ في معالجة القطعة 0</heading>
+  <content>
+    <p>[Error processing chunk 0]</p>
+    <note>Check debug logs at: akn_debug_logs/*/errors/chunk_000_*.txt</note>
+  </content>
+</section>
+```
+
+Follow these steps:
+
+1. **Check the session summary**: `akn_debug_logs/[session_id]/SUMMARY.txt`
+2. **Review the specific error**: `akn_debug_logs/[session_id]/errors/chunk_000_*.txt`
+3. **Examine the prompt**: `akn_debug_logs/[session_id]/prompts/chunk_000_prompt.txt`
+4. **Check the raw response**: `akn_debug_logs/[session_id]/responses/chunk_000_raw.txt`
+
+### Common Issues and Solutions
+
+| Issue | Debug Location | Solution |
+|-------|---------------|----------|
+| API Error | `errors/chunk_XXX_api_error.txt` | Check API credentials, quota |
+| XML Parse Error | `errors/chunk_XXX_parse_error.txt` | Review response format, adjust prompts |
+| Empty Response | Check `responses/chunk_XXX_raw.txt` | Verify API connectivity, retry |
+| Timeout | Session log shows long response times | Reduce chunk size, increase timeout |
+
+### Reprocessing Failed Chunks
+
+To manually reprocess failed chunks:
+
+1. Extract failed content:
+```bash
+python debug_analyzer.py [session_id] --extract-failed
+```
+
+2. Review extracted files in `failed_chunks_content/`
+
+3. Adjust chunk size or prompts and retry conversion
+
 ## 📁 File Structure
 
 ```
@@ -80,8 +199,11 @@ arabic-to-akn-converter/
 ├── arabic_to_akn_converter.py  # Main converter module
 ├── akn_utilities.py            # Enhanced utilities and validators
 ├── convert.py                  # Simple command-line interface
+├── debug_analyzer.py           # Debug log analysis tool
 ├── family_law.txt             # Example Arabic legal text
-└── README.md                  # This file
+├── README.md                  # This file
+└── akn_debug_logs/            # Debug logs directory (created on first run)
+    └── [session_id]/          # Per-session debug data
 ```
 
 ## 🔍 Advanced Usage
