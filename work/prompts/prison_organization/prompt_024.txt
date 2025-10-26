@@ -1,0 +1,44 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:العاشر
+- Chunk Type: mixed
+- Chunk Index: 24
+
+**Text to Convert:**
+الباب العاشر
+أحكام مختلفة وختامية
+المادة 171 : يمارس مديرو وضباط إدارة السجون صلاحيات ضباط الشرطة القضائية بالنسبة للجرائم التي ترتكب داخل المؤسسة العقابية أو خارجها بمناسبة تطبيق أحد الأنظمة العقابية المنصوص عليها في هذا القانون.
+المادة 172 : دون الإخلال بأحكام قانون القضاء العسكري، تلغى جميع الأحكام المخالفة لهذا القانون، ولا سيما الأمر رقم 72-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972 والمتضمن قانون تنظيم السجون وإعادة تربية المساجين.
+المادة 173 : بصفة انتقالية، وفي انتظار صدور النصوص التطبيقية لهذا القانون، تبقى النصوص التنظيمية المتخذة تطبيقا للأمر رقم 22-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972 سارية المفعول.
+المادة 174 : ينشر هذا القانون في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.
+حرر بالجزائر في 27 ذي الحجة عام 1425 الموافق 6 فبراير سنة 2005.
+
+
+عبد العزيز بوتفليقة
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

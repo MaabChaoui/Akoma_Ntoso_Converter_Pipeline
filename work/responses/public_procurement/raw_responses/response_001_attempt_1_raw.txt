@@ -1,0 +1,75 @@
+# Prompt 1 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:28:39.939790
+# Response Time: 46.81 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:heading>أحكام تطبق على الصفقات العمومية</ns0:heading>
+  <ns0:section eId="chp_1_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>أحكام تمهيدية</ns0:heading>
+    <ns0:subsection eId="sec_1_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>تعاريف ومجال التطبيق</ns0:heading>
+      <ns0:article eId="art_2">
+        <ns0:num>2</ns0:num>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_2__def_1">الصفقات العمومية عقود مكتوبة في مفهوم التشريع المعمول به تبرم بمقابل مع متعاملين اقتصاديين وفق الشروط المنصوص عليها في <ns0:ref href="#">هذا المرسوم</ns0:ref>، لتلبية حاجات المصلحة المتعاقدة في مجال الأشغال واللوازم والخدمات والدراسات.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_3">
+        <ns0:num>3</ns0:num>
+        <ns0:paragraph>
+          <ns0:p>تبرم الصفقات العمومية قبل أي شروع في تنفيذ الخدمات.</ns0:p>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_4">
+        <ns0:num>4</ns0:num>
+        <ns0:paragraph>
+          <ns0:p>لا تصح الصفقات ولا تكون نهائية إلا إذا وافقت عليها السلطة المختصة المذكورة أدناه، حسب الحالة:</ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:paragraph>
+              <ns0:p>- مسؤول الهيئة العمومية،</ns0:p>
+            </ns0:paragraph>
+          </ns0:item>
+          <ns0:item>
+            <ns0:paragraph>
+              <ns0:p>- الوزير،</ns0:p>
+            </ns0:paragraph>
+          </ns0:item>
+          <ns0:item>
+            <ns0:paragraph>
+              <ns0:p>- الوالي،</ns0:p>
+            </ns0:paragraph>
+          </ns0:item>
+          <ns0:item>
+            <ns0:paragraph>
+              <ns0:p>- رئيس المجلس الشعبي البلدي،</ns0:p>
+            </ns0:paragraph>
+          </ns0:item>
+          <ns0:item>
+            <ns0:paragraph>
+              <ns0:p>- المدير العام أو مدير المؤسسة العمومية.</ns0:p>
+            </ns0:paragraph>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+          <ns0:p>يمكن كل سلطة من هذه السلطات أن تفوض صلاحياتها في هذا المجال إلى المسؤولين المكلفين، بأي حال، بإبرام وتنفيذ الصفقات العمومية طبقا للأحكام التشريعية والتنظيمية المعمول بها.</ns0:p>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_5">
+        <ns0:num>5</ns0:num>
+        <ns0:paragraph>
+          <ns0:p>لضمان نجاعة الطلبات العمومية والاستعمال الحسن للمال العام، يجب أن تراعى في الصفقات العمومية مبادئ حرية الوصول للطلبات العمومية والمساواة في معاملة المرشحين وشفافية الإجراءات، ضمن احترام أحكام <ns0:ref href="#">هذا المرسوم</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>
+```

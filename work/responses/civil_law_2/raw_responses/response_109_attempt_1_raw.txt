@@ -1,0 +1,76 @@
+# Prompt 109 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:29:32.269454
+# Response Time: 34.87 seconds
+# ============================================================
+
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment eId="chunk_109">
+    <ns0:article eId="art_943">
+      <ns0:num>943</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_943__obligation_1">يجب على قلم الكتاب إعلان المدين بالأمر الصادر بالاختصاص في نفس اليوم الذي يصدر فيه هذا الأمر.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_944">
+      <ns0:num>944</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_944__right_1">يجوز للمدين أن يتظلم من الأمر الصادر بالتخصيص أمام القاضي الذي أصدره، والقائم بفصل الأمور المستعجلة.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_944__obligation_1">ويجب التأشير على هامش القيد بكل أمر أو حكم قضى بإلغاء الأمر الصادر بالتخصيص.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_945">
+      <ns0:num>945</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_945__right_1">إذا رفض رئيس المحكمة طلب التخصيص المقدم من الدائن سواء كان الرفض في بادئ الأمر أو بعد تظلم المدين، جاز للدائن أن يتظلم من أمر الرفض إلى المجلس القضائي.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:section eId="sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>آثار حق التخصيص وانقاصه وانقضاؤه</ns0:heading>
+      <ns0:article eId="art_946">
+        <ns0:num>946</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:right eId="art_946__right_1">يجوز لكل ذي مصلحة أن يطالب إنقاص التخصيص إلى الحد المناسب، إذا كانت الأعيان التي رتب عليها هذا الحق تزيد قيمتها على ما يكفي لضمان الدين.</ns0:right>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ويكون إنقاص التخصيص إما بقصره على جزء من العقار أو العقارات التي رتب عليها ، أو بنقله إلى عقار آخر تكون قيمته كافية لضمان الدين. <ns0:obligation eId="art_946__obligation_1">وإما المصاريف اللازمة لإجراء الانقاص تكون على من طلب الانقاص ولو تم بموافقة الدائن.</ns0:obligation></ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_947">
+        <ns0:num>947</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:right eId="art_947__right_1">تكون للدائن الذي حصل على حق التخصيص نفس الحقوق التي للدائن الذي حصل على رهن رسمي.</ns0:right> ويسري على التخصيص ما يسري على الرهن الرسمي من أحكام وخاصة ما يتعلق بالقيد وتجديده وشطبه وعدم تجزئة الحق وأثره ،وانقضائه، وذلك كله مع عدم الإخلال بما ورد من أحكام خاصة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:section>
+  </ns0:fragment>
+</ns0:akomaNtoso>
+```

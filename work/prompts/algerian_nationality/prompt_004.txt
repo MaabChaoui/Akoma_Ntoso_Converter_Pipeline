@@ -1,0 +1,42 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: section:السابع
+- Chunk Type: mixed
+- Chunk Index: 4
+
+**Text to Convert:**
+الفصل السابع
+أحكام خاصة
+المادة 41 : يلغى القانون رقم 63-96 المؤرخ في 27 مارس سنة 1963 والمتضمن قانون الجنسية الجزائرية.
+المادة 42 : ينشر هذا الأمر في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.
+وحرر بالجزائر في 17 شوال 1390 الموافق 15 ديسمبر سنة 1970.
+
+
+هواري بومدين‬
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

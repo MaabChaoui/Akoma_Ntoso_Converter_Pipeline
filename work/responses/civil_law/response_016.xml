@@ -1,0 +1,14 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:article eId="art_127">
+    <ns0:num>127</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا أثبت الشخص أن الضرر قد نشأ عن سبب لا يد له فيه كحادث مفاجئ، أو قوة قاهرة، أو خطأ صدر من المضرور أو خطأ من الغير <ns0:obligation eId="art_127__obligation_1">كان غير ملزم بتعويض هذا الضرر</ns0:obligation>، ما لم يوجد نص قانوني أو اتفاق يخالف ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_128">
+    <ns0:num>128</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>من أحدث ضررا وهو في حالة دفاع شرعي عن نفسه، أو عن ماله، أو عن نفس الغير، أو عن ماله، كان غير مسؤول، على أن لا يجاوز في دفاعه القدر الضروري، وعند الاقتضاء <ns0:obligation

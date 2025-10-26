@@ -1,0 +1,93 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_891">
+    <ns0:num>891</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجوز أن يترتب الرهن ضمانا لدين معلق على شرط أو دين مستقبل أو دين احتمالي كما يجوز أن يترتب ضمانا لاعتماد مفتوح أو لفتح حساب جار <ns0:obligation eId="art_891__obligation_1">على أن يتحدد في عقد الرهن مبلغ الدين المضمون أو الحد الاقصى الذي ينتهي إليه هذا الدين</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_892">
+    <ns0:num>892</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>كل جزء من العقار أو العقارات المرهونة ضامن لكل دين وكل جزء من الدين مضمون بالعقار أو العقارات المرهونة كلها، ما لم ينص القانون أو يقضي الاتفاق بغير ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_893">
+    <ns0:num>893</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا ينفصل الرهن عن الدين المضمون، بل يكون تابعا له في صحته وفي انقضائه، ما لم ينص القانون على غير ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وإذا كان الراهن غير المدين <ns0:right eId="art_893__right_1">كان له إلى جانب تمسكه بأوجه الدفع الخاصة به أن يتمسك بما للمدين التمسك به من أوجه الدفع المتعلقة بالدين</ns0:right>، ويبقى له هذا الحق ولو تنازل عنه المدين.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:chapter eId="chp_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>آثار الرهن</ns0:heading>
+    <ns0:section eId="chp_2_sec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>أثر الرهن بين المتعاقدين</ns0:heading>
+      <ns0:subdivision eId="chp_2_sec_1_subdiv_1">
+        <ns0:num>1 -</ns0:num>
+        <ns0:heading>بالنسبة إلى الراهن</ns0:heading>
+        <ns0:article eId="art_894">
+          <ns0:num>894</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p><ns0:right eId="art_894__right_1">يجوز للراهن أن يتصرف في العقار المرهون</ns0:right>، على أن أي تصرف يصدر منه لا يؤثر في حق الدائن المرتهن.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_895">
+          <ns0:num>895</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p><ns0:right eId="art_895__right_1">أن للراهن الحق في إدارة العقار المرهون وفي قبض ثماره إلى وقت التحاقها بالعقار</ns0:right>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_896">
+          <ns0:num>896</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>الإيجار الصادر من الراهن لا ينفذ في حق الدائن المرتهن إلا إذا كان ثابت التاريخ قبل تسجيل تنبيه نزع الملكية، أما إذا لم يكن الإيجار ثابت التاريخ على هذا الوجه، أو كان قد عقد بعد تسجيل التنبيه ولم تعجل فيه الأجرة، فلا يكون نافذا إلا إذا أمكن اعتباره داخلا في أعمال الادارة الحسنة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وإذا كان الإيجار السابق على تسجيل التنبيه تزيد مدته على تسع (9) سنوات، فلا يكون نافذا في حق الدائن المرتهن الا لمدة تسع (9) سنوات، ما لم يكن قد سجل قبل قيد الرهن.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_897">
+          <ns0:num>897</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا تكون المخالصة بالأجرة مقدما لمدة لا تزيد على ثلاث (3) سنوات ولا الحوالة بها كذلك نافذة في حق الدائن المرتهن إلا إذا كان تاريخها ثابتا وسابقا لتسجيل تنبيه نزع الملكية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وإذا كانت المخالصة أو الحوالة لمدة تزيد على ثلاث (3) سنوات فانها لا تكون نافذة في حق الدائن المرتهن الا إذا سجلت قبل قيد الرهن والا خفضت المدة إلى ثلاث (3) سنوات مع مراعاة المقتضى الوارد في الفقرة السابقة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_898">
+          <ns0:num>898</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p><ns0:obligation eId="art_898__obligation_1">يلتزم الراهن بضمان سلامة الرهن</ns0:obligation>، <ns0:right eId="art_898__right_1">وللدائن المرتهن أن يعترض على كل عمل أو تقصير من شأنه انقاص ضمانه انقاصا كبيرا</ns0:right> ، <ns0:right eId="art_898__right_2">وله في حالة الاستعجال أن يتخذ ما يلزم من الوسائل التحفظية اللازمة وأن يرجع على الراهن بما ينفق في ذلك</ns0:right>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subdivision>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:fragment>

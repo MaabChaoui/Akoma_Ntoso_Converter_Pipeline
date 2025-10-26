@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الأول > subsection:الرابع
+- Chunk Type: mixed
+- Chunk Index: 79
+
+**Text to Convert:**
+المادة 704 : لمالك الحائط المشترك أن يستعمله بحسب الغرض الذي أعد له وأن يضع فوقه عوارض ليسند عليها السقف دون أن يحمل الحائط فوق طاقته.
+فإذا لم يعد الحائط المشترك صالحا للغرض الذي خصص له فإن نفقة ترميمه، وإعادة بنائه تكون على الشركاء كل بنسبة حصته فيه.
+المادة 705 : للمالك إذا كانت له مصلحة جدية في تعلية الحائط المشترك أن يعليه بشرط أن لا يلحق بشريكه ضررا بليغا، وعليه أن يتحمل وحده نفقة التعلية وصيانة الجزء المعلى وأن يقوم بالأعمال اللازمة لجعل الحائط قادرا على حمل زيادة العبء الناشئ عن التعلية دون أن يفقد شيئا من متانته.
+فإذا لم يكن الحائط المشترك صالحا لتحمل التعلية فعلى من يرغب فيها من الشركاء أن يعيد بناء الحائط كله على نفقته بحيث يقع ما زاد من سمكه في ناحيته هو بقدر الاستطاعة، ويظل الحائط المجدد في غير الجزء المعلى مشتركا دون أن يكون للجار الذي أحدث التعلية حق في التعويض.
+المادة 706 : يمكن للجار الذي لم يسهم في نفقات التعلية أن يصبح شريكا في الجزء المعلي إذا هو دفع نصف ما انفق عليه وقيمة نصف الأرض التي تقوم عليها زيادة السمك إن كانت هناك زيادة.
+المادة 707 : يعد الحائط الذي يكون في وقت إنشائه فاصلا بين بنائين مشتركا حتى مفرقهما ما لم يقم الدليل على عكس ذلك.
+المادة 708 : ليس لجار أن يجبر جاره على تحويط ملكه ولا على التنازل عن جزء من حائط أو من الأرض التي يقوم عليها الحائط الا في الحالة المذكورة في المادة 697.
+غير أنه ليس لمالك الحائط أن يهدمه مختارا دون عذر قانوني إن كان هذا يضر الجار الذي يستتر ملكه بالحائط.
+المادة 709 : لا يجوز للجار أن يكون له على جاره له مطل مواجه على مسافة تقل عن مترين، وتقاس المسافة من ظهر الحائط الذي يوجد له المطل أو من الحافة الخارجية للشرفة، أو من النتؤ.
+وإذا كسب أحد بالتقادم الحق في مطل مواجه لملك الجار على مسافة تقل عن مترين، فلا يجوز لهذا الجار أن يبني على مسافة تقل عن مترين تقاس بالطريقة السابق بيانها أعلاه، وذلك على طول البناء الذي فتح فيه المطل.
+‫المادة 710 : لا يجوز أن يكون لجار على جاره مطل منحرف على مسافة تقل عن ستين (60) سنتيمترا من حرف المطل على أن هذا التحريم يبطل إذا كان هذا المطل المنحرف على العقار المجاور هو في الوقت ذاته مطل مواجه للطريق العام.
+المادة 711 : لا تشترك أية مسافة لفتح المناور، التي تقام من ارتفاع مترين من أرض الغرفة التي يراد إنارتها.
+ولا يقصد بها الا مرور الهواء ونفاذ النور، دون أن يمكن الاطلاع منها على العقار المجاور.
+المادة 712 : يجب أن تنشأ المصانع، والآبار، والآلات البخارية وجميع المؤسسات المضرة بالجيران على المسافات المبينة في اللوائح وبالشروط التي تفرضها.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

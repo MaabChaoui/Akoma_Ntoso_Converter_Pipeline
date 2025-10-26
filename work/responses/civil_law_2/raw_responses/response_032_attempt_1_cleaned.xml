@@ -1,0 +1,82 @@
+<ns0:fragment>
+  <ns0:article eId="art_268">
+    <ns0:num>268</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>الوفاء لشخص غير الدائن، أو نائبه <ns0:obligation eId="art_268__obligation_1">لا يبرئ ذمة المدين</ns0:obligation> الا إذا أقر الدائن هذا الوفاء، أو عادت عليه منفعة منه، وبقدر هذه المنفعة، أو تم الوفاء بحسن نية للشخص كان الدين في حيازته.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_269">
+    <ns0:num>269</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا رفض الدائن دون مبرر قبول الوفاء المعروض عليه عرضا صحيحا أو رفض القيام بالاعمال التي لا يتم الوفاء الا بها، أو أعلن انه لن يقبل الوفاء، اعتبر انه قد تم اعذاره من الوقت الذي يسجل المدين عليه هذا الرفض باعلان رسمي.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_270">
+    <ns0:num>270</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا تم اعذار الدائن فإنه <ns0:obligation eId="art_270__obligation_1">يتحمل تبعة هلاك الشيء، أو تلفه</ns0:obligation> ويصبح <ns0:right eId="art_270__right_1">للمدين الحق في ايداع الشيء على نفقة الدائن، والمطالبة بتعويض، ما أصابه من ضرر</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_271">
+    <ns0:num>271</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان محل الوفاء شيئا معينا بالذات <ns0:right eId="art_271__right_1">جاز للمدين أن يحصل على ترخيص من القضاء في ايداعه</ns0:right>، فإذا كان هذا الشيء عقارا أو ما هو معد للبقاء حيث وجد <ns0:right eId="art_271__right_2">جاز للمدين أن يطلب وضعه تحت الحراسة</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_272">
+    <ns0:num>272</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_272__right_1">يجوز للمدين بعد استئذان القضاء أن يبيع بالمزاد العلني الأشياء التي يسرع إليها التلف، أو التي تكلف نفقات باهظة في ايداعها أو حراستها وايداع ثمن البيع بالخزينة العمومية</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا كان للاشياء سعر معروف في السوق فلا تباع بالمزاد العلني الا إذا تعذر بيعها بالتراضي وبالسعر المتداول عرفا.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_273">
+    <ns0:num>273</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_273__right_1">يجوز القيام بالإيداع أو بكل إجراء مماثل</ns0:right> :</ns0:p>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item eId="art_273__item_1">
+          <ns0:p>- إذا كان المدين يجهل شخصية أو موطن الدائن،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_273__item_2">
+          <ns0:p>- أو كان الدائن عديم الأهلية، أو ناقصها ، ولم يكن له نائب يقبل عنه الوفاء،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_273__item_3">
+          <ns0:p>- أو كان الدين محل نزاع بين عدة أشخاص،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_273__item_4">
+          <ns0:p>- أو كانت هناك أسباب أخرى جدية تبرر هذا الاجراء.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_274">
+    <ns0:num>274</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:def eId="art_274__def_1">يقوم العرض الحقيقي بالنسبة إلى المدين مقام الوفاء</ns0:def>، إذا تلاه ايداع وفقا لاحكام <ns0:ref href="#civil_procedure_law">قانون الاجراءات المدنية</ns0:ref>، أو تلاه أي إجراء مماثل يشترط قبول الدائن أو صحته بحكم له قوة الشيء المقضى به.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_275">
+    <ns0:num>275</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا عرض المدين على الدائن وأتبع هذا العرض بايداع أو باجراء مماثل <ns0:right eId="art_275__right_1">جاز له الرجوع في عرضه</ns0:right> ما دام الدائن لم يقبله أو لم يصدر حكم نهائي بصحته، وفي هذه الحالة <ns0:obligation eId="art_275__obligation_1">لا تبرأ ذمة الشركاء في الدين ولا ذمة الضامنين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ولكن إذا رجع المدين في عرضه بعد قبوله من الدائن أو بعد صحته بعد الحكم، وقبل الدائن منه هذا الرجوع، لم يكن لهذا الدائن أن يتمسك بما يكفل حظه من تأمينات وتبرأ ذمة الشركاء في الدين، وذمة الضامنين.</

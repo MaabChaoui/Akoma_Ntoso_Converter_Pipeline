@@ -1,0 +1,162 @@
+# Prompt 92 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:04:18.146115
+# Response Time: 55.83 seconds
+# ============================================================
+
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:doc name="law">
+    <ns0:meta>
+      <ns0:identification source="#un">
+        <ns0:FRBRWork>
+          <ns0:FRBRthis value="/akn/dz/law/unspecified/ar!main"/>
+          <ns0:FRBRuri value="/akn/dz/law/unspecified/ar"/>
+          <ns0:FRBRdate date="2024-04-22" name="Generation"/>
+          <ns0:FRBRauthor href="#author" as="#author"/>
+          <ns0:FRBRcountry value="dz"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRthis value="/akn/dz/law/unspecified/ar!main"/>
+          <ns0:FRBRuri value="/akn/dz/law/unspecified/ar"/>
+          <ns0:FRBRdate date="2024-04-22" name="Generation"/>
+          <ns0:FRBRauthor href="#author" as="#author"/>
+          <ns0:FRBRlanguage language="ar"/>
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRthis value="/akn/dz/law/unspecified/ar!main.xml"/>
+          <ns0:FRBRuri value="/akn/dz/law/unspecified/ar.xml"/>
+          <ns0:FRBRdate date="2024-04-22" name="Generation"/>
+          <ns0:FRBRauthor href="#author" as="#author"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+    </ns0:meta>
+    <ns0:mainBody>
+      <ns0:book eId="book_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:chapter eId="chp_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:section eId="sec_2">
+            <ns0:num>الثاني</ns0:num>
+            <ns0:subsection eId="subsec_6">
+              <ns0:num>السادس</ns0:num>
+              <ns0:article eId="art_821">
+                <ns0:num>821</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>
+                      <ns0:right eId="art_821__para_1__right_1">يجوز لمن حاز عقارا واستمر حائزا له مدة سنة كاملة وخشي لأسباب معقولة التعرض له من جراء أعمال جديدة تهدد حيازته أن يرفع الأمر إلى القاضي طالبا وقف هذه الأعمال بشرط أن لا تكون قد تمت ولم ينقض عام واحد على البدء في العمل الذي يكون من شأنه أن يحدث الضرر.</ns0:right>
+                    </ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>وللقاضي أن يمنع استمرار الأعمال أو أن يأذن في استمرارها وفي كلتا الحالتين يجوز للقاضي أن يأمر بتقديم كفالة مناسبة تكون في حالة صدور الحكم بالوقف ضمانا لإصلاح الضرر الناشئ من هذا الوقف إذا تبين بحكم نهائي أن الاعتراض على استمرار الأعمال كان على غير أساس وتكون في حالة الحكم باستمرار الأعمال ضمانا لازالة هذه الأعمال كلها أو بعضها للتعويض عن الضرر الذي يصيب الحائز إذا حصل على حكم نهائي في مصلحته.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_822">
+                <ns0:num>822</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>إذا تنازع أشخاص متعددون في حيازة حق واحد اعتبر بصفة مؤقتة أن حائزه هو من كانت له الحيازة المادية الا إذا كان قد اكتسب هذه الحيازة عن طريق التدليس.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_823">
+                <ns0:num>823</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>الحائز لحق يفرض أنه صاحب لهذا الحق حتى يتبين خلاف ذلك.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_824">
+                <ns0:num>824</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>يفرض حسن النية لمن يحوز حقا وهو يجهل انه يتعدى على حق الغير الا إذا كان هذا الجهل ناشئا عن خطأ جسيم.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>وإذا كان الحائز شخصا معنويا فالعبرة بنية من يمثله.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>ويفترض حسن النية دائما حتى يقوم الدليل على العكس.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_825">
+                <ns0:num>825</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>لا تزول صفة حسن النية من الحائز الا من الوقت الذي يعلم فيه أن حيازته اعتداء على حق الغير.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>ويزول حسن النية من وقت إعلان الحائز بعيوب حيازته بعريضة افتتاح الدعوى، ويعد سيئ النية من اغتصب حيازة الغير بالاكراه.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_826">
+                <ns0:num>826</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تبقى الحيازة محتفظة على الصفة التي كانت عليها وقت كسبها ما لم يقم الدليل على خلاف ذلك.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:subdivision eId="subdiv_3">
+                <ns0:num>3 -</ns0:num>
+                <ns0:heading>آثار الحيازة والتقادم المكسب</ns0:heading>
+                <ns0:article eId="art_827">
+                  <ns0:num>827</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>
+                        <ns0:right eId="art_827__para_1__right_1">من حاز منقولا أو عقارا أو حقا عينيا منقولا كان أو عقارا دون أن يكون مالكا له أو خاصا به صار له ذلك ملكا إذا استمرت حيازته له مدة خمسة عشرة (15) سنة بدون انقطاع.</ns0:right>
+                      </ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_828">
+                  <ns0:num>828</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>إذا وقعت الحيازة على عقار أو على حق عيني عقاري وكانت مقترنة بحسن النية ومستندة في الوقت نفسه إلى سند صحيح فإن مدة التقادم المكسب تكون عشر(10) سنوات.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph>
+                      <ns0:p>ولا يشترط توافر حسن النية الا وقت تلقي الحق.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph>
+                      <ns0:p>
+                        <ns0:def eId="art_828__para_3__def_1">والسند الصحيح هو تصرف يصدر عن شخص لا يكون مالكا للشيء أو صاحبا للحق المراد كسبه بالتقادم.</ns0:def>
+                      </ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph>
+                      <ns0:p>
+                        <ns0:obligation eId="art_828__para_4__obligation_1">ويجب إشهار السند.</ns0:obligation>
+                      </ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_829">
+                  <ns0:num>829</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>لا تكسب بالتقادم في جميع الأحوال الحقوق الميراثية الا إذا دامت الحيازة ثلاثا وثلاثين (33) سنة.</ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_830">
+                  <ns0:num>830</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>إذا ثبت قيام الحيازة في وقت سابق معين وكانت قائمة في الحال فإن ذلك يكون قرينة على قيامها في المدة ما بين الزمنين ما لم يقم دليل على خلاف ذلك.</ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+              </ns0:subdivision>
+            </ns0:subsection>
+          </ns0:section>
+        </ns0:chapter>
+      </ns0:book>
+    </ns0:mainBody>
+  </ns0:doc>
+</ns0:akomaNtoso>
+```

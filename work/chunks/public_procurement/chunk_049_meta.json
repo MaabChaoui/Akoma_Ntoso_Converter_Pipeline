@@ -1,0 +1,19 @@
+{
+  "index": 49,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الرابع",
+    "subsection:الحادي"
+  ],
+  "articles": [
+    "153",
+    "154",
+    "154"
+  ],
+  "start_line": 844,
+  "end_line": 858,
+  "size": 1671,
+  "file": "chunk_049.txt"
+}

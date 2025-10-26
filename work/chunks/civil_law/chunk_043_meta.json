@@ -1,0 +1,14 @@
+{
+  "index": 43,
+  "type": "book",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السادس",
+    "section:الخامس"
+  ],
+  "articles": [],
+  "start_line": 788,
+  "end_line": 790,
+  "size": 220,
+  "file": "chunk_043.txt"
+}

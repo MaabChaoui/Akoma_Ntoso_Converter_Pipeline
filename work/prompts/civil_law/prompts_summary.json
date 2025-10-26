@@ -1,0 +1,680 @@
+{
+  "timestamp": "2025-10-25T01:47:46.489263",
+  "chunks_dir": "/home/maab/Documents/pfe/gemini/work/chunks/civil_law",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/prompts/civil_law",
+  "total_prompts": 111,
+  "document_metadata": {
+    "doc_type": "قانون",
+    "title": "قانون المدني",
+    "date": "20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975",
+    "number": "75-8"
+  },
+  "prompts": [
+    {
+      "chunk_index": 0,
+      "chunk_type": "mixed",
+      "prompt_length": 1935,
+      "timestamp": "2025-10-25T01:47:46.471008"
+    },
+    {
+      "chunk_index": 2,
+      "chunk_type": "mixed",
+      "prompt_length": 3748,
+      "timestamp": "2025-10-25T01:47:46.471281"
+    },
+    {
+      "chunk_index": 3,
+      "chunk_type": "mixed",
+      "prompt_length": 3921,
+      "timestamp": "2025-10-25T01:47:46.471490"
+    },
+    {
+      "chunk_index": 4,
+      "chunk_type": "mixed",
+      "prompt_length": 4481,
+      "timestamp": "2025-10-25T01:47:46.471672"
+    },
+    {
+      "chunk_index": 6,
+      "chunk_type": "mixed",
+      "prompt_length": 3965,
+      "timestamp": "2025-10-25T01:47:46.471852"
+    },
+    {
+      "chunk_index": 7,
+      "chunk_type": "mixed",
+      "prompt_length": 3456,
+      "timestamp": "2025-10-25T01:47:46.472026"
+    },
+    {
+      "chunk_index": 9,
+      "chunk_type": "mixed",
+      "prompt_length": 4100,
+      "timestamp": "2025-10-25T01:47:46.472193"
+    },
+    {
+      "chunk_index": 10,
+      "chunk_type": "mixed",
+      "prompt_length": 3907,
+      "timestamp": "2025-10-25T01:47:46.472378"
+    },
+    {
+      "chunk_index": 11,
+      "chunk_type": "mixed",
+      "prompt_length": 4132,
+      "timestamp": "2025-10-25T01:47:46.472539"
+    },
+    {
+      "chunk_index": 12,
+      "chunk_type": "mixed",
+      "prompt_length": 3833,
+      "timestamp": "2025-10-25T01:47:46.472692"
+    },
+    {
+      "chunk_index": 13,
+      "chunk_type": "mixed",
+      "prompt_length": 3950,
+      "timestamp": "2025-10-25T01:47:46.472846"
+    },
+    {
+      "chunk_index": 14,
+      "chunk_type": "mixed",
+      "prompt_length": 3783,
+      "timestamp": "2025-10-25T01:47:46.472998"
+    },
+    {
+      "chunk_index": 15,
+      "chunk_type": "mixed",
+      "prompt_length": 4016,
+      "timestamp": "2025-10-25T01:47:46.473153"
+    },
+    {
+      "chunk_index": 16,
+      "chunk_type": "mixed",
+      "prompt_length": 4101,
+      "timestamp": "2025-10-25T01:47:46.473326"
+    },
+    {
+      "chunk_index": 17,
+      "chunk_type": "mixed",
+      "prompt_length": 4045,
+      "timestamp": "2025-10-25T01:47:46.473498"
+    },
+    {
+      "chunk_index": 18,
+      "chunk_type": "mixed",
+      "prompt_length": 4228,
+      "timestamp": "2025-10-25T01:47:46.473659"
+    },
+    {
+      "chunk_index": 20,
+      "chunk_type": "mixed",
+      "prompt_length": 4104,
+      "timestamp": "2025-10-25T01:47:46.473813"
+    },
+    {
+      "chunk_index": 21,
+      "chunk_type": "mixed",
+      "prompt_length": 4021,
+      "timestamp": "2025-10-25T01:47:46.473970"
+    },
+    {
+      "chunk_index": 22,
+      "chunk_type": "mixed",
+      "prompt_length": 3493,
+      "timestamp": "2025-10-25T01:47:46.474120"
+    },
+    {
+      "chunk_index": 23,
+      "chunk_type": "mixed",
+      "prompt_length": 4536,
+      "timestamp": "2025-10-25T01:47:46.474290"
+    },
+    {
+      "chunk_index": 25,
+      "chunk_type": "mixed",
+      "prompt_length": 3742,
+      "timestamp": "2025-10-25T01:47:46.474463"
+    },
+    {
+      "chunk_index": 26,
+      "chunk_type": "mixed",
+      "prompt_length": 4019,
+      "timestamp": "2025-10-25T01:47:46.474682"
+    },
+    {
+      "chunk_index": 27,
+      "chunk_type": "mixed",
+      "prompt_length": 4120,
+      "timestamp": "2025-10-25T01:47:46.474843"
+    },
+    {
+      "chunk_index": 28,
+      "chunk_type": "mixed",
+      "prompt_length": 2820,
+      "timestamp": "2025-10-25T01:47:46.474989"
+    },
+    {
+      "chunk_index": 29,
+      "chunk_type": "mixed",
+      "prompt_length": 3840,
+      "timestamp": "2025-10-25T01:47:46.475139"
+    },
+    {
+      "chunk_index": 30,
+      "chunk_type": "mixed",
+      "prompt_length": 2495,
+      "timestamp": "2025-10-25T01:47:46.475297"
+    },
+    {
+      "chunk_index": 31,
+      "chunk_type": "mixed",
+      "prompt_length": 3982,
+      "timestamp": "2025-10-25T01:47:46.475464"
+    },
+    {
+      "chunk_index": 32,
+      "chunk_type": "mixed",
+      "prompt_length": 4113,
+      "timestamp": "2025-10-25T01:47:46.475625"
+    },
+    {
+      "chunk_index": 33,
+      "chunk_type": "mixed",
+      "prompt_length": 3679,
+      "timestamp": "2025-10-25T01:47:46.475779"
+    },
+    {
+      "chunk_index": 34,
+      "chunk_type": "mixed",
+      "prompt_length": 4044,
+      "timestamp": "2025-10-25T01:47:46.475936"
+    },
+    {
+      "chunk_index": 35,
+      "chunk_type": "mixed",
+      "prompt_length": 3885,
+      "timestamp": "2025-10-25T01:47:46.476088"
+    },
+    {
+      "chunk_index": 36,
+      "chunk_type": "mixed",
+      "prompt_length": 3971,
+      "timestamp": "2025-10-25T01:47:46.476245"
+    },
+    {
+      "chunk_index": 37,
+      "chunk_type": "mixed",
+      "prompt_length": 4273,
+      "timestamp": "2025-10-25T01:47:46.476406"
+    },
+    {
+      "chunk_index": 39,
+      "chunk_type": "mixed",
+      "prompt_length": 3934,
+      "timestamp": "2025-10-25T01:47:46.476576"
+    },
+    {
+      "chunk_index": 40,
+      "chunk_type": "mixed",
+      "prompt_length": 4108,
+      "timestamp": "2025-10-25T01:47:46.476747"
+    },
+    {
+      "chunk_index": 41,
+      "chunk_type": "mixed",
+      "prompt_length": 3966,
+      "timestamp": "2025-10-25T01:47:46.476956"
+    },
+    {
+      "chunk_index": 42,
+      "chunk_type": "mixed",
+      "prompt_length": 4160,
+      "timestamp": "2025-10-25T01:47:46.477140"
+    },
+    {
+      "chunk_index": 44,
+      "chunk_type": "unknown",
+      "prompt_length": 4090,
+      "timestamp": "2025-10-25T01:47:46.477305"
+    },
+    {
+      "chunk_index": 45,
+      "chunk_type": "mixed",
+      "prompt_length": 3957,
+      "timestamp": "2025-10-25T01:47:46.477473"
+    },
+    {
+      "chunk_index": 46,
+      "chunk_type": "mixed",
+      "prompt_length": 3878,
+      "timestamp": "2025-10-25T01:47:46.477633"
+    },
+    {
+      "chunk_index": 47,
+      "chunk_type": "mixed",
+      "prompt_length": 4078,
+      "timestamp": "2025-10-25T01:47:46.477785"
+    },
+    {
+      "chunk_index": 48,
+      "chunk_type": "mixed",
+      "prompt_length": 4165,
+      "timestamp": "2025-10-25T01:47:46.477938"
+    },
+    {
+      "chunk_index": 49,
+      "chunk_type": "mixed",
+      "prompt_length": 4159,
+      "timestamp": "2025-10-25T01:47:46.478086"
+    },
+    {
+      "chunk_index": 50,
+      "chunk_type": "mixed",
+      "prompt_length": 3921,
+      "timestamp": "2025-10-25T01:47:46.478247"
+    },
+    {
+      "chunk_index": 51,
+      "chunk_type": "mixed",
+      "prompt_length": 4121,
+      "timestamp": "2025-10-25T01:47:46.478559"
+    },
+    {
+      "chunk_index": 52,
+      "chunk_type": "mixed",
+      "prompt_length": 3973,
+      "timestamp": "2025-10-25T01:47:46.478769"
+    },
+    {
+      "chunk_index": 53,
+      "chunk_type": "mixed",
+      "prompt_length": 3953,
+      "timestamp": "2025-10-25T01:47:46.478930"
+    },
+    {
+      "chunk_index": 54,
+      "chunk_type": "mixed",
+      "prompt_length": 4144,
+      "timestamp": "2025-10-25T01:47:46.479099"
+    },
+    {
+      "chunk_index": 55,
+      "chunk_type": "mixed",
+      "prompt_length": 4008,
+      "timestamp": "2025-10-25T01:47:46.479267"
+    },
+    {
+      "chunk_index": 56,
+      "chunk_type": "mixed",
+      "prompt_length": 3772,
+      "timestamp": "2025-10-25T01:47:46.479434"
+    },
+    {
+      "chunk_index": 57,
+      "chunk_type": "mixed",
+      "prompt_length": 3758,
+      "timestamp": "2025-10-25T01:47:46.479601"
+    },
+    {
+      "chunk_index": 58,
+      "chunk_type": "mixed",
+      "prompt_length": 3680,
+      "timestamp": "2025-10-25T01:47:46.479755"
+    },
+    {
+      "chunk_index": 59,
+      "chunk_type": "mixed",
+      "prompt_length": 4070,
+      "timestamp": "2025-10-25T01:47:46.479908"
+    },
+    {
+      "chunk_index": 60,
+      "chunk_type": "mixed",
+      "prompt_length": 4028,
+      "timestamp": "2025-10-25T01:47:46.480061"
+    },
+    {
+      "chunk_index": 61,
+      "chunk_type": "mixed",
+      "prompt_length": 2326,
+      "timestamp": "2025-10-25T01:47:46.480196"
+    },
+    {
+      "chunk_index": 62,
+      "chunk_type": "mixed",
+      "prompt_length": 4131,
+      "timestamp": "2025-10-25T01:47:46.480363"
+    },
+    {
+      "chunk_index": 63,
+      "chunk_type": "mixed",
+      "prompt_length": 4088,
+      "timestamp": "2025-10-25T01:47:46.480517"
+    },
+    {
+      "chunk_index": 64,
+      "chunk_type": "mixed",
+      "prompt_length": 3982,
+      "timestamp": "2025-10-25T01:47:46.480665"
+    },
+    {
+      "chunk_index": 65,
+      "chunk_type": "mixed",
+      "prompt_length": 3961,
+      "timestamp": "2025-10-25T01:47:46.480808"
+    },
+    {
+      "chunk_index": 66,
+      "chunk_type": "mixed",
+      "prompt_length": 4029,
+      "timestamp": "2025-10-25T01:47:46.480950"
+    },
+    {
+      "chunk_index": 67,
+      "chunk_type": "mixed",
+      "prompt_length": 3821,
+      "timestamp": "2025-10-25T01:47:46.481093"
+    },
+    {
+      "chunk_index": 68,
+      "chunk_type": "mixed",
+      "prompt_length": 4224,
+      "timestamp": "2025-10-25T01:47:46.481245"
+    },
+    {
+      "chunk_index": 69,
+      "chunk_type": "mixed",
+      "prompt_length": 2128,
+      "timestamp": "2025-10-25T01:47:46.481380"
+    },
+    {
+      "chunk_index": 70,
+      "chunk_type": "mixed",
+      "prompt_length": 3889,
+      "timestamp": "2025-10-25T01:47:46.481523"
+    },
+    {
+      "chunk_index": 71,
+      "chunk_type": "mixed",
+      "prompt_length": 2543,
+      "timestamp": "2025-10-25T01:47:46.481662"
+    },
+    {
+      "chunk_index": 72,
+      "chunk_type": "mixed",
+      "prompt_length": 4027,
+      "timestamp": "2025-10-25T01:47:46.481808"
+    },
+    {
+      "chunk_index": 73,
+      "chunk_type": "mixed",
+      "prompt_length": 3625,
+      "timestamp": "2025-10-25T01:47:46.481960"
+    },
+    {
+      "chunk_index": 74,
+      "chunk_type": "mixed",
+      "prompt_length": 2559,
+      "timestamp": "2025-10-25T01:47:46.482162"
+    },
+    {
+      "chunk_index": 75,
+      "chunk_type": "book",
+      "prompt_length": 1648,
+      "timestamp": "2025-10-25T01:47:46.482303"
+    },
+    {
+      "chunk_index": 76,
+      "chunk_type": "mixed",
+      "prompt_length": 3968,
+      "timestamp": "2025-10-25T01:47:46.482457"
+    },
+    {
+      "chunk_index": 77,
+      "chunk_type": "mixed",
+      "prompt_length": 3941,
+      "timestamp": "2025-10-25T01:47:46.482606"
+    },
+    {
+      "chunk_index": 78,
+      "chunk_type": "mixed",
+      "prompt_length": 4118,
+      "timestamp": "2025-10-25T01:47:46.482780"
+    },
+    {
+      "chunk_index": 79,
+      "chunk_type": "mixed",
+      "prompt_length": 3888,
+      "timestamp": "2025-10-25T01:47:46.483048"
+    },
+    {
+      "chunk_index": 80,
+      "chunk_type": "mixed",
+      "prompt_length": 3964,
+      "timestamp": "2025-10-25T01:47:46.483303"
+    },
+    {
+      "chunk_index": 81,
+      "chunk_type": "mixed",
+      "prompt_length": 3786,
+      "timestamp": "2025-10-25T01:47:46.483472"
+    },
+    {
+      "chunk_index": 82,
+      "chunk_type": "mixed",
+      "prompt_length": 3993,
+      "timestamp": "2025-10-25T01:47:46.483628"
+    },
+    {
+      "chunk_index": 83,
+      "chunk_type": "mixed",
+      "prompt_length": 3851,
+      "timestamp": "2025-10-25T01:47:46.483782"
+    },
+    {
+      "chunk_index": 84,
+      "chunk_type": "mixed",
+      "prompt_length": 3992,
+      "timestamp": "2025-10-25T01:47:46.483934"
+    },
+    {
+      "chunk_index": 85,
+      "chunk_type": "mixed",
+      "prompt_length": 3975,
+      "timestamp": "2025-10-25T01:47:46.484083"
+    },
+    {
+      "chunk_index": 86,
+      "chunk_type": "mixed",
+      "prompt_length": 3942,
+      "timestamp": "2025-10-25T01:47:46.484233"
+    },
+    {
+      "chunk_index": 87,
+      "chunk_type": "mixed",
+      "prompt_length": 4109,
+      "timestamp": "2025-10-25T01:47:46.484402"
+    },
+    {
+      "chunk_index": 88,
+      "chunk_type": "mixed",
+      "prompt_length": 4015,
+      "timestamp": "2025-10-25T01:47:46.484571"
+    },
+    {
+      "chunk_index": 89,
+      "chunk_type": "mixed",
+      "prompt_length": 4036,
+      "timestamp": "2025-10-25T01:47:46.484729"
+    },
+    {
+      "chunk_index": 90,
+      "chunk_type": "mixed",
+      "prompt_length": 4106,
+      "timestamp": "2025-10-25T01:47:46.484890"
+    },
+    {
+      "chunk_index": 91,
+      "chunk_type": "mixed",
+      "prompt_length": 4091,
+      "timestamp": "2025-10-25T01:47:46.485042"
+    },
+    {
+      "chunk_index": 92,
+      "chunk_type": "mixed",
+      "prompt_length": 3840,
+      "timestamp": "2025-10-25T01:47:46.485273"
+    },
+    {
+      "chunk_index": 93,
+      "chunk_type": "mixed",
+      "prompt_length": 4040,
+      "timestamp": "2025-10-25T01:47:46.485534"
+    },
+    {
+      "chunk_index": 94,
+      "chunk_type": "mixed",
+      "prompt_length": 2369,
+      "timestamp": "2025-10-25T01:47:46.485698"
+    },
+    {
+      "chunk_index": 95,
+      "chunk_type": "mixed",
+      "prompt_length": 4107,
+      "timestamp": "2025-10-25T01:47:46.485855"
+    },
+    {
+      "chunk_index": 96,
+      "chunk_type": "mixed",
+      "prompt_length": 4002,
+      "timestamp": "2025-10-25T01:47:46.486013"
+    },
+    {
+      "chunk_index": 97,
+      "chunk_type": "mixed",
+      "prompt_length": 3761,
+      "timestamp": "2025-10-25T01:47:46.486248"
+    },
+    {
+      "chunk_index": 98,
+      "chunk_type": "mixed",
+      "prompt_length": 2445,
+      "timestamp": "2025-10-25T01:47:46.486399"
+    },
+    {
+      "chunk_index": 99,
+      "chunk_type": "book",
+      "prompt_length": 1648,
+      "timestamp": "2025-10-25T01:47:46.486534"
+    },
+    {
+      "chunk_index": 100,
+      "chunk_type": "mixed",
+      "prompt_length": 3954,
+      "timestamp": "2025-10-25T01:47:46.486695"
+    },
+    {
+      "chunk_index": 101,
+      "chunk_type": "mixed",
+      "prompt_length": 3669,
+      "timestamp": "2025-10-25T01:47:46.486850"
+    },
+    {
+      "chunk_index": 102,
+      "chunk_type": "mixed",
+      "prompt_length": 4074,
+      "timestamp": "2025-10-25T01:47:46.487001"
+    },
+    {
+      "chunk_index": 103,
+      "chunk_type": "mixed",
+      "prompt_length": 4124,
+      "timestamp": "2025-10-25T01:47:46.487149"
+    },
+    {
+      "chunk_index": 104,
+      "chunk_type": "mixed",
+      "prompt_length": 3907,
+      "timestamp": "2025-10-25T01:47:46.487319"
+    },
+    {
+      "chunk_index": 105,
+      "chunk_type": "mixed",
+      "prompt_length": 3848,
+      "timestamp": "2025-10-25T01:47:46.487466"
+    },
+    {
+      "chunk_index": 106,
+      "chunk_type": "mixed",
+      "prompt_length": 3035,
+      "timestamp": "2025-10-25T01:47:46.487612"
+    },
+    {
+      "chunk_index": 107,
+      "chunk_type": "mixed",
+      "prompt_length": 2382,
+      "timestamp": "2025-10-25T01:47:46.487752"
+    },
+    {
+      "chunk_index": 108,
+      "chunk_type": "article",
+      "prompt_length": 2560,
+      "timestamp": "2025-10-25T01:47:46.487888"
+    },
+    {
+      "chunk_index": 109,
+      "chunk_type": "mixed",
+      "prompt_length": 2731,
+      "timestamp": "2025-10-25T01:47:46.488022"
+    },
+    {
+      "chunk_index": 110,
+      "chunk_type": "mixed",
+      "prompt_length": 3864,
+      "timestamp": "2025-10-25T01:47:46.488163"
+    },
+    {
+      "chunk_index": 111,
+      "chunk_type": "mixed",
+      "prompt_length": 3700,
+      "timestamp": "2025-10-25T01:47:46.488313"
+    },
+    {
+      "chunk_index": 112,
+      "chunk_type": "mixed",
+      "prompt_length": 4235,
+      "timestamp": "2025-10-25T01:47:46.488495"
+    },
+    {
+      "chunk_index": 113,
+      "chunk_type": "mixed",
+      "prompt_length": 3059,
+      "timestamp": "2025-10-25T01:47:46.488641"
+    },
+    {
+      "chunk_index": 114,
+      "chunk_type": "mixed",
+      "prompt_length": 3880,
+      "timestamp": "2025-10-25T01:47:46.488781"
+    },
+    {
+      "chunk_index": 115,
+      "chunk_type": "mixed",
+      "prompt_length": 3112,
+      "timestamp": "2025-10-25T01:47:46.488915"
+    },
+    {
+      "chunk_index": 116,
+      "chunk_type": "mixed",
+      "prompt_length": 4368,
+      "timestamp": "2025-10-25T01:47:46.489061"
+    },
+    {
+      "chunk_index": 117,
+      "chunk_type": "mixed",
+      "prompt_length": 2829,
+      "timestamp": "2025-10-25T01:47:46.489192"
+    }
+  ]
+}

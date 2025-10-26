@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:إعلان > chapter:الثالث > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 110
+
+**Text to Convert:**
+الباب الثالث
+الرهن الحيازي
+الفصل الأول
+أركان الرهن الحيازي
+المادة 948 : الرهن الحيازي عقد يلتزم به شخص ضمانا لدين عليه أو على غيره، أن يسلم إلى الدائن أو إلى أجنبي يعينه المتعاقدان شيئا يرتب عليه للدائن حقا عينيا يخوله حبس الشيء إلى أن يستوفي الدين، وأن يتقدم الدائنين العاديين والدائنين التالين له في المرتبة في أن يتقاضى حقه من ثمن هذا الشيء في أي يد يكون.
+المادة 949 : لا يكون محلا للرهن الحيازي إلا ما يمكن بيعه استقلالا بالمزاد العلني من منقول وعقار.
+المادة 950 : تسري على الرهن الحيازي أحكام المواد 891 و 893 و 904 المتعلقة بالرهن الرسمي.
+‫1 - التزامات الراهن
+الفصل الثاني
+آثار الرهن الحيازي
+القسم الأول
+فيما بين المتعاقدين
+المادة 951 : ينبغي على الراهن تسليم الشيء المرهون إلى الدائن أو إلى الشخص الذي عينه المتعاقدان لتسليمه.
+ويسري على الالتزام بتسليم الشيء المرهون أحكام الالتزام بتسليم الشيء المبيع.
+المادة 952 : إذا رجع المرهون إلى حيازة الراهن انقضى الرهن إلا إذا أثبت الدائن المرتهن أن الرجوع كان بسبب لا يقصد به انقضاء الرهن كل هذا دون إخلال بحقوق الغير.
+المادة 953 : يضمن الراهن سلامة الرهن ونفاذه، وليس له أن يأتي عملا ينقص من قيمة الشيء المرهون أو يحول دون استعمال الدائن لحقوقه المستمدة من العقد. والدائن المرتهن في حالة الاستعجال أن يتخذ على نفقة الراهن كل الوسائل التي تلزم للمحافظة على الشيء المرهون.
+المادة 954 : يضمن الراهن هلاك الشيء المرهون أو تلفه إذا كان الهلاك أو التلف راجعا لخطئه أو ناشئا عن قوة قاهرة.
+ويسري على الرهن الحيازي أحكام المادتين 899 و 900 المتعلقة بهلاك الشيء المرهون رهنا رسميا أو تلفه، بانتقال حق الدائن من الشيء المرهون إلى ما حل محله من حقوق.
+2 - التزامات الدائن المرتهن
+المادة 955 : إذا تسلم الدائن المرتهن الشيء المرهون فعليه أن يبذل في حفظه و وصيانته من العناية ما يبذله الشخص المعتاد وهو مسؤول عن هلاك الشيء أو تلفه ما لم يثبت أن ذلك يرجع لسبب لا يد له فيه.
+المادة 956 : ليس للدائن أن ينتفع بالشيء المرهون دون مقابل.
+وعليه أن يستثمره استثمارا كاملا ما لم يتفق على غير ذلك.
+‫وما حصل عليه الدائن من صافي الريع وما استفاده من استعمال الشيء يخصم من المبلغ المضمون بالرهن ولو لم يكن قد حل أجله، على أن يكون الخصم أولا من قيمة ما انفقه في المحافظة والاصلاحات على الشيء ثم من المصاريف ثم من أجل الدين.
+المادة 957 : إذا لم يعين الطرفان أجلا لحلول الدين المضمون فلا يجوز للدائن أن يطالب باستيفاء حقه إلا عن طريق استنزاله من قيمة الثمار، دون إخلال بحق المدين في الوفاء بالدين في أي وقت أراد.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

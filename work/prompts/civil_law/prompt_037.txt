@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الخامس > section:الثالث > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 37
+
+**Text to Convert:**
+المادة 313 : يبدأ سريان التقادم في الحقوق المذكورة في المادتين 309 و 311 من الوقت الذي يتم فيه الدائنون تقديم خدماتهم ولو استمروا في أداء خدمات أخرى.
+وإذا حرر سند بحق من هذه الحقوق فلا يتقادم الحق الا بانقضاء خمسة (15) عشرة سنة.
+المادة 314 : تحسب مدة التقادم بالايام لا بالساعات، ولا يحسب اليوم الأول وتكمل المدة بانقضاء آخر يوم ‫منها.
+المادة 315 : لا يبدأ سريان التقادم فيما لم يرد فيه نص خاص الا من اليوم الذي يصبح فيه الدين مستحق الأداء.
+وخصوصا لا يسري التقادم بالنسبة إلى دين معلق على شرط واقف الا من اليوم الذي يتحقق فيه الشرط وبالنسبة إلى ضمان الاستحقاق الا من الوقت الذي يثبت فيه الاستحقاق، وبالنسبة إلى الدين المؤجل الا من الوقت الذي ينقضي فيه الأجل.
+وإذا كان تحديد ميعاد الوفاء متوقفا على إرادة الدائن سرى التقادم من الوقت الذي يتمكن فيه الدائن من إعلان إرادته.
+المادة 316 : لا يسري التقادم كلما وجد مانع مبررا شرعا يمنع الدائن من المطالبة بحقه كما لا يسري فيما بين الأصيل والنائب.
+ولا يسري التقادم الذي تنقضي مدته عن خمس (5) سنوات في حق عديمي الأهلية والغائبين والمحكوم عليهم بعقوبات جنائية إذا لم يكن لهم نائب قانوني.
+ولا يسري التقادم الذي تزيد مدته على خمس (5) سنوات في حق الأشخاص المذكورين في الفقرة السابقة ولو كان لهم نائب قانوني طيلة مدة عدم أهليتهم.
+المادة 317 : ينقطع التقادم بالمطالبة القضائية ولو رفعت الدعوى إلى محكمة غير مختصة بالتنبيه أو بالحجز، وبالطلب الذي يتقدم به الدائن لقبول حقه في تفليسة المدين أو في توزيع أو بأي عمل يقوم به الدائن أثناء مرافعة لاثبات حقه.
+المادة 318 : ينقطع التقادم إذا أقر المدين بحق الدائن اقرارا صريحا أو ضمنيا ويعتبر اقرارا ضمنيا أن يترك المدين تحت يد الدائن مالا له مرهونا رهنا حيازيا تأمينا لوفاء الدين.
+المادة 319 : إذا انقطع التقادم بدأ تقادم جديد يسري من وقت انتهاء الاثر المترتب على سبب الانقطاع وتكون مدته هي مدة التقادم الأول.
+غير أنه إذا حكم بالدين وحاز الحكم قوة الشيء المقضي به أو إذا كان الدين يتقادم بسنة وانقطع تقادمه بإقرار المدين، كانت مدة التقادم الجديد خمسة عشرة (15) سنة الا أن يكون الدين المحكوم به متضمنا لالتزامات دورية متجددة لا تستحق الاداء الا بعد صدور الحكم.
+المادة 320 : يترتب على التقادم انقضاء الالتزام، ولكن يتخلف في ذمة المدين التزام طبيعي وإذا سقط الحق بالتقادم تسقط معه ملحقاته ولو لم تكتمل مدة التقادم الخاصة بهذه الملحقات.
+‫المادة 321 : لا يجوز للمحكمة أن تقتضي تلقائيا بالتقادم بل يجب أن يكون ذلك بناء على طلب المدين أو من أحد دائنيه، أو أي شخص له مصلحة فيه ولو لم يتمسك المدين به.
+ويجوز التمسك بالتقادم في أية حالة من حالات الدعوى ولو امام المحكمة الاستئنافية.
+المادة 322 : لا يجوز التنازل عن التقادم قبل ثبوت الحق فيه، كما لا يجوز الاتفاق على أن يتم التقادم في مدة تختلف عن المدة التي عينها القانون.
+وإنما يجوز لكل شخص يملك التصرف في حقوقه أن يتنازل ولو ضمنا عن التقادم بعد ثبوت الحق فيه غير أن هذا التنازل لا ينفذ في حق الدائنين إذا صدر اضرارا بهم.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

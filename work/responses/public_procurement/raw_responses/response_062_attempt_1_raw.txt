@@ -1,0 +1,28 @@
+# Prompt 62 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:10:21.686659
+# Response Time: 42.41 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>الأحكام المطبقة على تفويضات المرفق العام</ns0:heading>
+  <ns0:article eId="art_207">
+    <ns0:num>207</ns0:num>
+    <ns0:content>
+      <ns0:paragraph eId="art_207__para_1">
+        <ns0:p>
+          <ns0:right eId="art_207__para_1__right_1">يمكن الشخص المعنوي الخاضع للقانون العام المسؤول عن مرفق عام ، أن يقوم ب<ns0:def eId="art_207__para_1__right_1__def_1">تفويض تسييره إلى مفوض له</ns0:def>، وذلك ما لم يوجد حكم تشريعي مخالف</ns0:right>. <ns0:obligation eId="art_207__para_1__obligation_1">ويتم التكفل بأجر المفوض له بصفة أساسية، من استغلال المرفق العام</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_207__para_2">
+        <ns0:p>
+          <ns0:obligation eId="art_207__para_2__obligation_1">وتقوم السلطة المفوضة التي تتصرف لحساب شخص معنوي خاضع للقانون العام بتفويض تسيير المرفق العام بموجب اتفاقية.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_207__para_3">
+        <ns0:p>وبهذه الصفة، <ns0:right eId="art_207__para_3__right_1">يمكن السلطة المفوضة أن تعهد للمفوض له إنجاز منشآت أو اقتناء ممتلكات ضرورية لسير عمل المرفق العام</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:chapter>
+```

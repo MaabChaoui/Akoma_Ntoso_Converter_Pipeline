@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 1
+
+**Text to Convert:**
+الباب الأول
+أحكام تطبق على الصفقات العمومية
+الفصل الأول
+أحكام تمهيدية
+القسم الأول
+تعاريف ومجال التطبيق
+المادة 2 : الصفقات العمومية عقود مكتوبة في مفهوم التشريع المعمول به تبرم بمقابل مع متعاملين اقتصاديين وفق الشروط المنصوص عليها في هذا المرسوم، لتلبية حاجات المصلحة المتعاقدة في مجال الأشغال واللوازم والخدمات والدراسات.
+المادة 3 : تبرم الصفقات العمومية قبل أي شروع في تنفيذ الخدمات.
+المادة 4 : لا تصح الصفقات ولا تكون نهائية إلا إذا وافقت عليها السلطة المختصة المذكورة أدناه، حسب الحالة:
+- مسؤول الهيئة العمومية،
+- الوزير،
+- الوالي،
+- رئيس المجلس الشعبي البلدي،
+- المدير العام أو مدير المؤسسة العمومية.
+يمكن كل سلطة من هذه السلطات أن تفوض صلاحياتها في هذا المجال إلى المسؤولين المكلفين، بأي حال، بإبرام وتنفيذ الصفقات العمومية طبقا للأحكام التشريعية والتنظيمية المعمول بها.
+المادة 5 : لضمان نجاعة الطلبات العمومية والاستعمال الحسن للمال العام، يجب أن تراعى في الصفقات العمومية مبادئ حرية الوصول للطلبات العمومية والمساواة في معاملة المرشحين وشفافية الإجراءات، ضمن احترام أحكام هذا المرسوم.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

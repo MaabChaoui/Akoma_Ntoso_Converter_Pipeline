@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:body>
+      <ns0:book eId="book_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:chapter eId="chp_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:section eId="sec_2">
+            <ns0:num>الثاني</ns0:num>
+            <ns0:article eId="art_17bis">
+              <ns0:num>17 مكرر</ns0:num>
+              <ns0:heading>
+                <ns0:status>جديدة</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>يسري على الأموال المعنوية قانون محل وجودها وقت تحقق السبب الذي ترتب عليه كسب الحيازة أو الملكية أو الحقوق العينية الأخرى أو فقدها.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:list>
+                <ns0:item>

@@ -1,0 +1,25 @@
+{
+  "prompt_index": 52,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 5356,
+  "timestamp": "2025-10-25T15:56:32.588818",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:54:05.506235",
+      "status": "xml_parse_error",
+      "api_response_time": 60.655275,
+      "error": "XML parsing error: unbound prefix: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:55:07.164076",
+      "status": "success",
+      "api_response_time": 85.423309,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

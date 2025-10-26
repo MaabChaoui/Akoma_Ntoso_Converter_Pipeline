@@ -1,0 +1,51 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:السادس
+- Chunk Type: article
+- Chunk Index: 27
+
+**Text to Convert:**
+المادة 81 : يمكن المرشحين والمتعهدين أن يقدموا ترشيحاتهم وعروضهم في إطار تجمع مؤقت لمؤسسات، شريطة احترام القواعد المتعلقة بالمنافسة.
+يمكن المرشحين والمتعهدين، في إطار تجمع مؤقت لمؤسسات، أن يتقدموا في شكل تجمع مؤقت لمؤسسات متضامنة أو تجمع مؤقت لمؤسسات متشاركة. غير أنه إذا اقتضت طبيعة الصفقة العمومية ذلك، يمكن المصلحة المتعاقدة أن تلزم المرشحين والمتعهدين في دفتر الشروط، أن يتأسسوا في تجمعات مؤقتة لمؤسسات متضامنة.
+ويجب، في هذه الحالة، أن تتضمن الصفقة العمومية أو الصفقات العمومية، بندا يلتزم فيه المتعاملون المتعاقدون الذين يتصرفون مجتمعين، بإنجاز المشروع بالتضامن أو بالشراكة.
+يكون التجمع المؤقت لمؤسسات متضامنة، عندما يلتزم كل عضو من أعضاء التجمع بتنفيذ الصفقة كاملة.
+ويكون التجمع المؤقت لمؤسسات مشاركة ، عندما يلتزم كل عضو من أعضاء التجمع بتنفيذ الخدمات التي وضعت على عاتقه.
+يكون وكيل التجمع المؤقت لمؤسسات مشاركة متضامنا وجوبا لتنفيذ الصفقة مع كل عضو من أعضاء التجمع بشأن التزاماتهم التعاقدية إزاء المصلحة المتعاقدة.
+يعين أعضاء التجمع المؤقت لمؤسسات صاحب الأغلبية، إلا في حالة الاستثناء المعلل كما ينبغي في التصريح بالاكتئاب، كوكيل يمثل جميع الأعضاء إزاء المصلحة المتعاقدة وينسق إنجاز خدمات أعضاء التجمع.
+يتم الدفع في إطار التجمع المؤقت لمؤسسات متضامنة في حساب مشترك مفتوح باسم التجمع . وتعد الكفالات باسم الوكيل. وإذا كان التجمع مختلطا ، يتكون من شركات خاضعة للقانون الجزائري وشركات أجنبية، فإنه يمكن، استثناء دون المساس بطبيعة التجمع ، أن تعد الكفالات باسم كل عضو.
+يتم الدفع في إطار التجمع المؤقت لمؤسسات مشاركة في حسابات كل عضو من التجمع، إلا إذا اتفق على خلاف ذلك في اتفاقية التجمع. وتعد الكفالات باسم كل عضو من التجمع، إلا إذا اتفق على خلاف ذلك في اتفاقية التجمع.
+توضح كيفيات تطبيق هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.
+
+Focus on detailed article structure including all paragraphs, lists, and sub-items.

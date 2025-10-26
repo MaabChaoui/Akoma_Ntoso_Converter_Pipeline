@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثالث > section:الثالث > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 27
+
+**Text to Convert:**
+المادة 221 : كل ما يستوفيه أحد الدائنين المتضامنين من الدين يصير ملكا لجميع الدائنين وتقسم بينهم حسب وتكون القسمة : بينهم بالتساوي ما لم يوجد اتفاق أو نص قانوني يقضي بغير ذلك.
+المادة 222 : إذا كان التضامن بين المدينين فإن وفاء أحدهم للدين مبرئ ذمة الباقين.
+المادة 223 : يجوز للدائن مطالبة المدينين المتضامنين مجتمعين أو منفردين على أن يراعى في ذلك ما يلحق رابطة كل مدين من وصف.
+ولا يجوز للمدين إذا طالبه أحد الدائنين بالوفاء أن يعارض بأوجه الدفع الخاصة بغيره من المدينين ولكن يجوز له أن يعارض بأوجه الدفع الخاصة به وبالتي يشترك فيها جميع المدينين.
+المادة 224 : يترتب على تجديد الدين بين الدائن وأحد المدينين المتضامنين تبرئة ذمة باقي المدينين إلا إذا احتفظ الدائن بحقه قبلهم.
+المادة 225 : لا يجوز للمدين المتضامن التمسك بالمقاصة التي تقع بين الدائن ومدين متضامن آخر الا بقدر حصة هذا المدين.
+المادة 226 : إذا اتحدت الذمة بين شخص الدائن وأحد مدينيه المتضامنين، فإن الدين لا ينقضي بالنسبة إلى باقي المدينين الا بقدر حصة المدين.
+المادة 227 : إذا ابرأ الدائن أحد مدينيه المتضامنين فلا تبرأ ذمة الباقين الا إذا صرح الدائن بذلك.
+فإن لم يصدر منه هذا التصريح لا يجوز له مطالبة باقي المدينين المتضامنين الا بما يبقى من الدين بعد خصم حصة المدين الذي ابرأه الا أن يكون قد احتفظ بحقه في الرجوع عليهم بكل الدين وفي هذه الحالة يكون لهم الحق في الرجوع على المدين الذي أبرئت ذمته بحصته في الدين.
+المادة 228 : إذا ابرأ الدائن أحد المدينين المتضامنين من التضامن بقي حقه في الرجوع على الباقين بكل الدين ما لم يكن هناك اتفاق على غير ذلك.
+‫المادة 229 : في جميع الأحوال التي يحصل فيها الابراء سواء من الدين، أو من التضامن يرجع فيها باقي المدينين على المدين المبرأ بنصيبه في حصة المعسر منهم وفقا للمادة 235 غير أن الدائن إذا اخلى المدين المبرأ من كل مسؤولية الدين يتحمل نصيب هذا المدين في حصة المعسر.
+المادة 230 : إذا انقضى الدين بالتقادم بالنسبة إلى أحد المدينين المتضامنين فلا يستفيد من ذلك باقي المدينين الا بقدر حصة هذا المدين.
+إذا انقطعت مدة التقادم أو وقف سريانه بالنسبة لأحد المدينين المتضامنين، فلا يجوز للدائن أن يتمسك بذلك قبل باقي المدينين.
+المادة 231 : لا يكون المدين المتضامن مسؤولا في تنفيذ الالتزام الا عن فعله.
+إذا أعذر الدائن أحد المدينين المتضامنين، أو قاضاه فلا يكون لذلك أثر بالنسبة إلى باقي المدينين، اما إذا أعذر أحد المدينين المتضامنين الدائن فيستفيد باقي المدينين من هذا الاعذار.
+المادة 232 : لا يسري اقرار أحد المدينين المتضامنين بالدين في حق الباقين.
+وإذا نكل أحد المدينين المتضامنين عن اليمين الموجهة إليه، أو إذا وجه هذه اليمين إلى الدائن وأداها هذا الأخير فلا يضار بذلك باقي المدينين.
+وإذا اقتصر الدائن على توجيه اليمين إلى أحد المدينين المتضامنين وحلفها المدين فيستفيد منها الباقون.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

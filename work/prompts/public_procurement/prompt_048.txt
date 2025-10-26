@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:العاشر
+- Chunk Type: mixed
+- Chunk Index: 48
+
+**Text to Convert:**
+القسم التاسع
+الاستلام
+المادة 148 : عند انتهاء الخدمات، موضوع الصفقة، يجب على المتعامل المتعاقد إعلام المصلحة المتعاقدة كتابيا بتاريخ انتهائها.
+ويتم عندئذ، القيام بالعمليات القبلية للاستلام التي يحدد أجلها في دفتر الشروط والصفقة. وتدون نتائج هذه العملية في محضر. وبناء على هذا المحضر، تقرر المصلحة المتعاقدة إما استلام الصفقة وإما عدم استلامها.
+إذا قررت المصلحة المتعاقدة عدم استلام الصفقة، فعليها إصدار قرار عدم الاستلام وتبليغه للمتعامل المتعاقد.
+وإذا قررت المصلحة المتعاقدة استلام الصفقة بدون تحفظات فعليها إعلام المتعامل المتعاقد معها بذلك وتحديد تاريخه. 
+ويتم عندئذ استلام الصفقة.
+وإذا قررت المصلحة المتعاقدة استلام الصفقة بتحفظات، فإن محضر الاستلام يجب أن يتضمن جميع التحفظات مرفقا بأجل لرفعها ويبلغ للمتعامل المتعاقد. ويعلم هذا الأخير كتابيا المصلحة المتعاقدة بالتاريخ الذي سيتم فيه رفع التحفظات.
+وتقوم المصلحة المتعاقدة بالتأكد من رفع التحفظات وتعلم المتعامل المتعاقد معها بذلك. وتعد المصلحة المتعاقدة مقرر رفع التحفظات أو إبقائها وتبلغه للمتعامل المتعاقد معها.
+في حالة الصفقات العمومية التي تتضمن مدة ضمان، فإنه يتم إجراء استلام الصفقة على مرحلتين، استلام مؤقت واستلام نهائي.
+عندما يتم النص في الصفقة العمومية على أجل جزئي منفصل عن الأجل الكلي، فإنه يمكن اللجوء إلى استلام مؤقت جزئي للخدمات الموافقة لذلك الأجل. وفي هذه الحالة، يبدأ سريان أجل الضمان اعتبارا من تاريخ أول استلام جزئي. غير أنه، لا ترد كفالة أو اقتطاع الضمان إلا بعد انتهاء أجل ضمان جميع الخدمات.
+القسم العاشر
+الفسخ
+المادة 149 : إذا لم ينفذ المتعاقد التزاماته، توجه له المصلحة المتعاقدة إعذارا ليفي بالتزاماته التعاقدية في أجل محدد.
+وإذا لم يتدارك المتعاقد تقصيره في الأجل الذي حدده الإعذار المنصوص عليه أعلاه، فإن المصلحة المتعاقدة يمكنها أن تقوم بفسخ الصفقة العمومية من جانب واحد. ويمكنها كذلك القيام بفسخ جزئي للصفقة.
+يحدد الوزير المكلف بالمالية، بموجب قرار البيانات الواجب إدراجها في الإعذار ، وكذلك آجال نشره في شكل إعلانات قانونية.
+المادة 150 : يمكن المصلحة المتعاقدة القيام بفسخ الصفقة العمومية من جانب واحد، عندما يكون مبررا بسبب المصلحة العامة، حتى بدون خطأ من المتعامل المتعاقد.
+المادة 151 : زيادة على الفسخ من جانب واحد، المذكور في المادتين 149 و 150 أعلاه، يمكن القيام بالفسخ التعاقدي للصفقة العمومية، عندما يكون مبررا بظروف خارجة عن إرادة المتعامل المتعاقد، حسب الشروط المنصوص عليها صراحة لهذا الغرض.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

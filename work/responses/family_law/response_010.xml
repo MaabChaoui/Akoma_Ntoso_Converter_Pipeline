@@ -1,0 +1,311 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الكتاب الثالث</ns0:heading>
+    <ns0:heading>الميراث</ns0:heading>
+    <ns0:chapter eId="book_3_chp_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>الفصل الأول</ns0:heading>
+      <ns0:heading>أحكام عامة</ns0:heading>
+      <ns0:article eId="book_3_chp_1_art_127">
+        <ns0:num>127</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يستحق الإرث بموت المورث حقيقة أو باعتباره ميتا بحكم القاضي.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_128">
+        <ns0:num>128</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يشترط لاستحقاق الإرث أن يكون الوارث حيا أو حملا وقت افتتاح التركة، مع ثبوت سبب
+              الإرث وعدم وجود مانع من الإرث.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_129">
+        <ns0:num>129</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا توفى اثنان أو أكثر ولم يعلم أيهم هلك أولا فلا استحقاق لأحدهم في تركة الآخر
+              سواء
+              كان موتهم في حادث واحد أم لا.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_130">
+        <ns0:num>130</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يوجب النكاح التوارث بين الزوجين ولو لم يقع بناء.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_131">
+        <ns0:num>131</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا ثبت بطلان النكاح فلا توارث بين الزوجين.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_132">
+        <ns0:num>132</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا توفي أحد الزوجين قبل صدور الحكم بالطلاق أو كانت الوفاة في عدة الطلاق، استحق
+              الحي منهما الإرث.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_133">
+        <ns0:num>133</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا كان الوارث مفقودا ولم يحكم بموته يعتبر حيا وفقا لأحكام <ns0:ref
+                eId="book_3_chp_1_art_133__ref_1" href="#art_113">المادة 113</ns0:ref> من هذا
+              القانون.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_134">
+        <ns0:num>134</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا يرث الحمل إلا إذا ولد حيا ، ويعتبر حيا إذا استهل صارخا أو بدت منه علامة ظاهرة
+              بالحياة.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_135">
+        <ns0:num>135</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يمنع من الميراث الأشخاص الآتية أوصافهم :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_1_art_135__list_1">
+            <ns0:item eId="book_3_chp_1_art_135__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>قاتل المورث عمدا أو عدوانا سواء كان القاتل فاعلا أصليا أو شريكا،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_1_art_135__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>شاهد الزور الذي أدت شهادته إلى الحكم بالإعدام وتنفيذه،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_1_art_135__list_1__item_3">
+              <ns0:num>3-</ns0:num>
+              <ns0:p>العالم بالقتل أو تدبيره إذا لم يخبر السلطات المعنية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_136">
+        <ns0:num>136</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>الممنوع من الإرث للأسباب المذكورة أعلاه لا يحجب غيره.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_137">
+        <ns0:num>137</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يرث القاتل خطأ من المال دون الدية أو التعويض.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_1_art_138">
+        <ns0:num>138</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يمنع من الإرث اللعان والردة.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:chapter>
+    <ns0:chapter eId="book_3_chp_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>الفصل الثاني</ns0:heading>
+      <ns0:heading>أصناف الورثة</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_139">
+        <ns0:num>139</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>ينقسم الورثة إلى:</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_2_art_139__list_1">
+            <ns0:item eId="book_3_chp_2_art_139__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>أصحاب فروض،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_139__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>عصبة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_139__list_1__item_3">
+              <ns0:num>3-</ns0:num>
+              <ns0:p>ذوي الأرحام.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_2_art_140">
+        <ns0:num>140</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:def eId="book_3_chp_2_art_140__def_1">ذوو الفروض هم الذين حددت أسهمهم في التركة
+                شرعا.</ns0:def>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_2_art_141">
+        <ns0:num>141</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يرث من الرجال الأب والجد للأب، وإن علا، والزوج، والأخ للأم، والأخ الشقيق، في
+              المسألة العمرية.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_2_art_142">
+        <ns0:num>142</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يرث من النساء البنت وبنت الابن، وإن نزل، والأم والزوجة، والجدة من الجهتين وإن
+              علت،
+              والأخت الشقيقة، والأخت لأب، والأخت لأم.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="book_3_chp_2_art_143">
+        <ns0:num>143</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>الفروض المحددة ستة وهي :</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>النصف، والربع، والثمن، والثلثان، والثلث، والسدس.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>أصحاب النصف</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_144">
+        <ns0:num>144</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>أصحاب النصف خمسة وهم :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_2_art_144__list_1">
+            <ns0:item eId="book_3_chp_2_art_144__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>الزوج ويستحق النصف من تركة زوجته بشرط عدم وجود الفرع الوارث لها،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_144__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>البنت بشرط إنفرادها عن ولد الصلب ذكرا كان أو أنثى،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_144__list_1__item_3">
+              <ns0:num>3-</ns0:num>
+              <ns0:p>بنت الابن بشرط إنفرادها عن ولد الصلب ذكرا كان أو أنثى وولد الابن في درجتها،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_144__list_1__item_4">
+              <ns0:num>4-</ns0:num>
+              <ns0:p>الأخت الشقيقة بشرط إنفرادها، وعدم وجود الشقيق والأب، وولد الصلب، وولد الابن
+                ذكرا
+                أو أنثى، وعدم وجود الجد الذي يعصبها،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_144__list_1__item_5">
+              <ns0:num>5-</ns0:num>
+              <ns0:p>الأخت لأب بشرط انفرادها وعدم وجود الأخ والأخت لأب، وعدم وجود من ذكر في الشقيقة.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>أصحاب الربع</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_145">
+        <ns0:num>145</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>أصحاب الربع اثنان وهما :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_2_art_145__list_1">
+            <ns0:item eId="book_3_chp_2_art_145__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>الزوج عند وجود الفرع الوارث لزوجته،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_145__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>الزوجة أو الزوجات بشرط عدم وجود الفرع الوارث للزوج.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>أصحاب الثمن</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_146">
+        <ns0:num>146</ns0:num>
+        <ns0:heading>وارث الثمن</ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>الزوجة أو الزوجات عند وجود الفرع الوارث للزوج.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>أصحاب الثلثين</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_147">
+        <ns0:num>147</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>أصحاب الثلثين أربعة وهن :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_2_art_147__list_1">
+            <ns0:item eId="book_3_chp_2_art_147__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>بنتان فأكثر بشرط عدم وجود الابن،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_147__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>بنتا الابن فأكثر بشرط عدم وجود ولد الصلب، وابن الابن في درجتهما،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_147__list_1__item_3">
+              <ns0:num>3-</ns0:num>
+              <ns0:p>الشقيقتان فأكثر بشرط عدم وجود الشقيق الذكر، أو الأب أو ولد الصلب،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_147__list_1__item_4">
+              <ns0:num>4-</ns0:num>
+              <ns0:p>الأختان لأب فأكثر بشرط عدم وجود الأخ لأب، ومن ذكر في الشقيقتين.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>أصحاب الثلث</ns0:heading>
+      <ns0:article eId="book_3_chp_2_art_148">
+        <ns0:num>148</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>أصحاب الثلث ثلاثة وهم :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="book_3_chp_2_art_148__list_1">
+            <ns0:item eId="book_3_chp_2_art_148__list_1__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>الأم بشرط عدم وجود الفرع الوارث أو عدد من الإخوة سواء كانوا أشقاء أو لأب أو لأم
+                ولو لم يرثوا،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_148__list_1__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>الإخوة لأم بشرط انفرادهم عن الأب، والجد للأب، وولد الصلب وولد الابن ذكرا كان أو
+                أنثى،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="book_3_chp_2_art_148__list_1__item_3">
+              <ns0:num>3-</ns0:num>
+              <ns0:p>الجد إن كان مع إخوة وكان الثلث أحضي له.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

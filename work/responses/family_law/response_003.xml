@@ -1,0 +1,223 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_15">
+    <ns0:num>15</ns0:num>
+    <ns0:heading>
+      <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>يحدد الصداق في العقد، سواء كان معجلا أو مؤجلا.</ns0:paragraph>
+      <ns0:paragraph>في حالة عدم تحديد قيمة الصداق، تستحق الزوجة صداق المثل.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_16">
+    <ns0:num>16</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>تستحق الزوجة الصداق كاملا بالدخول، أو بوفاة الزوج، وتستحق نصفه عند الطلاق قبل الدخول.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_17">
+    <ns0:num>17</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>في حالة النزاع في الصداق بين الزوجين أو ورثتهما وليس لأحدهما بينة وكان قبل الدخول، فالقول للزوجة أو ورثتها مع اليمين وإذا كان بعد البناء فالقول للزوج أو ورثته مع اليمين.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="book_1__chp_1__sec_4__subsec_3">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>في عقد الزواج وإثباته</ns0:heading>
+    <ns0:article eId="art_18">
+      <ns0:num>18</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يتم عقد الزواج أمام الموثق أو أمام موظف مؤهل قانونا مع مراعاة ما ورد في <ns0:ref href="#art_9">المادتين 9</ns0:ref> و<ns0:ref href="#art_9_bis">9 مكرر من هذا القانون</ns0:ref>.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_19">
+      <ns0:num>19</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>للزوجين أن يشترطا في عقد الزواج أو في عقد رسمي لاحق كل الشروط التي يريانها ضرورية، ولا سيما شرط عدم تعدد الزوجات وعمل المرأة، ما لم تتنافى هذه الشروط مع أحكام هذا القانون.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_20">
+      <ns0:num>20</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_21">
+      <ns0:num>21</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تطبق أحكام قانون الحالة المدنية في إجراءات تسجيل عقد الزواج.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_22">
+      <ns0:num>22</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يثبت الزواج بمستخرج من سجل الحالة المدنية، وفي حالة عدم تسجيله يثبت بحكم قضائي.</ns0:paragraph>
+        <ns0:paragraph>يجب تسجيل حكم تثبيت الزواج في الحالة المدنية بسعي من النيابة العامة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="book_1__chp_2">
+    <ns0:num>الفصل الثاني</ns0:num>
+    <ns0:heading>موانع الزواج</ns0:heading>
+    <ns0:article eId="art_23">
+      <ns0:num>23</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يجب أن يكون كل من الزوجين خلوا من الموانع الشرعية المؤبدة والمؤقتة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_24">
+      <ns0:num>24</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>موانع النكاح المؤبدة هي :</ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- القرابة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- المصاهرة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- الرضاع.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_25">
+      <ns0:num>25</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>المحرمات بالقرابة هي :</ns0:paragraph>
+        <ns0:paragraph>الأمهات والبنات، والأخوات والعمات والخالات وبنات الأخ ، وبنات الأخت.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_26">
+      <ns0:num>26</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>المحرمات بالمصاهرة هي :</ns0:paragraph>
+        <ns0:list>
+          <ns0:item eId="art_26__item_1">
+            <ns0:num>1 -</ns0:num>
+            <ns0:p>أصول الزوجة بمجرد العقد عليها،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_26__item_2">
+            <ns0:num>2 -</ns0:num>
+            <ns0:p>فروعها إن حصل الدخول بها،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_26__item_3">
+            <ns0:num>3 -</ns0:num>
+            <ns0:p>أرامل أو مطلقات أصول الزوج وإن علوا،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_26__item_4">
+            <ns0:num>4 -</ns0:num>
+            <ns0:p>أرامل أو مطلقات فروع الزوج وإن نزلوا.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_27">
+      <ns0:num>27</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يحرم من الرضاع ما يحرم من النسب.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_28">
+      <ns0:num>28</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يعد الطفل الرضيع وحده دون إخوته وأخواته ولدا للمرضعة وزوجها وأخا لجميع أولادها، ويسري التحريم عليه وعلى فروعه.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_29">
+      <ns0:num>29</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>لا يحرم الرضاع إلا ما حصل قبل الفطام أو في الحولين سواء كان اللبن قليلا أو كثيرا.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_30">
+      <ns0:num>30</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يحرم من النساء مؤقتا :</ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- المحصنة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- المعتدة من طلاق أو وفاة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>المطلقة ثلاثا،</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>كما يحرم مؤقتا</ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- الجمع بين الأختين أو بين المرأة وعمتها أو خالتها، سواء كانت شقيقة أو لأب أو لأم أو من رضاع،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- زواج المسلمة مع غير المسلم.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_31">
+      <ns0:num>31</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يخضع زواج الجزائريين والجزائريات بالأجانب من الجنسين إلى أحكام تنظيمية.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="book_1__chp_3">
+    <ns0:num>الفصل الثالث</ns0:num>
+    <ns0:heading>النكاح الفاسد والباطل</ns0:heading>
+    <ns0:article eId="art_32">
+      <ns0:num>32</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يبطل الزواج، إذا اشتمل على مانع أو شرط يتنافى ومقتضيات العقد.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_33">
+      <ns0:num>33</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يبطل الزواج إذا اختل ركن الرضا.</ns0:paragraph>
+        <ns0:paragraph>إذا تم الزواج بدون شاهدين أو صداق أو ولي في حالة وجوبه، يفسخ قبل الدخول ولا صداق فيه، ويثبت بعد الدخول بصداق المثل.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_34">
+      <ns0:num>34</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>كل زواج بإحدى المحرمات يفسخ قبل الدخول وبعده ويترتب عليه ثبوت النسب، ووجوب الاستبراء.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_35">
+      <ns0:num>35</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>إذا اقترن عقد الزواج بشرط ينافيه كان ذلك الشرط باطلا والعقد صحيحا.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="book_1__chp_4">
+    <ns0:num>الفصل الرابع</ns0:num>
+    <ns0:heading>حقوق وواجبات الزوجين</ns0:heading>
+  </ns0:section>
+</ns0:fragment>

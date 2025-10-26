@@ -1,0 +1,115 @@
+# Prompt 73 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:34:48.631333
+# Response Time: 38.46 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="book_2/chp_11/sec_2/subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>في آثار الكفالة</ns0:heading>
+  <ns0:article eId="art_659">
+    <ns0:num>659</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تجوز كفالة الكفيل، وفي هذه الحالة لا يحوز المستندات اللازمة لاستعمال <ns0:right eId="art_659__para_1__right_1">حقه في الرجوع</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا كان الدين مضمونا بمنقول مرهون أو محبوس <ns0:obligation eId="art_659__para_2__obligation_1">وجب على الدائن أن يتخلى عنه للكفيل</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما إذا كان الدين مضمونا بتأمين عقاري، فإن <ns0:obligation eId="art_659__para_3__obligation_1">الدائن يلتزم بالاجراءات اللازمة لنقل هذا التأمين</ns0:obligation>، و<ns0:obligation eId="art_659__para_3__obligation_2">يتحمل الكفيل مصروفات هذا النقل على أن يرجع بها على المدين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_660">
+    <ns0:num>660</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يجوز للدائن أن يرجع على الكفيل وحده الا بعد رجوعه على المدين.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ولا يجوز له أن ينفذ على أموال الكفيل الا بعد أن يجرد المدين من أمواله، و<ns0:obligation eId="art_660__para_2__obligation_1">يجب على الكفيل في هذه الحالة أن يتمسك بهذا الحق</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_661">
+    <ns0:num>661</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا طلب الكفيل التجريد، <ns0:obligation eId="art_661__para_1__obligation_1">وجب عليه أن يقوم على نفقته بارشاد الدائن إلى أموال المدين تفي بالدين كله</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ولا يؤخذ بعين الاعتبار الأموال التي يدل عليها الكفيل إذا كانت هذه الأموال تقع خارج الأراضي الجزائرية، أو كانت متنازعا فيها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_662">
+    <ns0:num>662</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يكون <ns0:obligation eId="art_662__para_1__obligation_1">الدائن في كل الأحوال التي يدل فيها الكفيل على أموال المدين، مسؤولا تجاه الكفيل عن إعسار المدين الذي يترتب عن عدم اتخاذه الاجراءات اللازمة في الوقت المناسب</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_663">
+    <ns0:num>663</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان هناك تأمين عيني خصص قانونا أو اتفاقا لضمان الدين وقدمت كفالة بعد هذا التأمين أو معه ولم يكن الكفيل متضامنا مع المدين، فلا يجوز التنفيذ على أموال الكفيل الا بعد التنفيذ على الأموال التي خصصت لهذا التأمين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_664">
+    <ns0:num>664</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا تعدد الكفلاء لدين ،واحد ، وبعقد ،واحد ، وكانوا غير متضامنين فيما بينهم قسم الدين عليهم، ولا يجوز للدائن أن يطالب كل كفيل الا بقدر نصيبه في الكفالة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما إذا كان الكفلاء قد التزموا بعقود متوالية، فإن كل واحد منهم يكون مسؤولا عن الدين كله، الا إذا كان قد احتفظ لنفسه ب<ns0:right eId="art_664__para_2__right_1">حق التقسيم</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_665">
+    <ns0:num>665</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يجوز للكفيل المتضامن مع المدين أن يطلب التجريد.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_666">
+    <ns0:num>666</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_666__para_1__right_1">يجوز للكفيل المتضامن أن يتمسك بما يتمسك به الكفيل غير المتضامن من دفوع متعلقة بالدين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_667">
+    <ns0:num>667</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يكون <ns0:def eId="art_667__para_1__def_1">الكفلاء في الكفالة القضائية أو القانونية دائما متضامنين</ns0:def>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_668">
+    <ns0:num>668</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان الكفلاء متضامنين فيما بينهم ووفي أحدهم الدين عند حلوله <ns0:right eId="art_668__para_1__right_1">يجوز له أن يرجع على كل من الباقين بحصته في الدين وبنصيبه في حصة المعسر منهم</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_669">
+    <ns0:num>669</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تجوز كفالة الكفيل، وفي هذه الحالة لا يجوز للدائن أن يرجع على كفيل قبل رجوعه على الكفيل الا إذا كان كفيل الكفيل متضامنا مع الكفيل.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>
+```

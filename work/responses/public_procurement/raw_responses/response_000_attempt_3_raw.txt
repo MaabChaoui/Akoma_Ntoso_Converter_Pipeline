@@ -1,0 +1,68 @@
+# Prompt 0 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T14:27:53.123466
+# Response Time: 47.40 seconds
+# ============================================================
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ns0:doc name="law">
+    <ns0:meta>
+      <ns0:identification source="#redactor">
+        <ns0:FRBRWork>
+          <ns0:FRBRthis value="/dz/act/2015-09-16/15-247/ar@/!main"/>
+          <ns0:FRBRuri value="/dz/act/2015-09-16/15-247/ar@/"/>
+          <ns0:FRBRdate date="2015-09-16" name="publication"/>
+          <ns0:FRBRauthor href="#rchp" as="#author"/>
+          <ns0:FRBRcountry value="dz"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRthis value="/dz/act/2015-09-16/15-247/ar@/!main.xml"/>
+          <ns0:FRBRuri value="/dz/act/2015-09-16/15-247/ar@.xml"/>
+          <ns0:FRBRdate date="2024-04-15" name="generation"/>
+          <ns0:FRBRauthor href="#redactor" as="#editor"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+      <ns0:references source="#this">
+        <ns0:TLCOrganization eId="rchp" href="/ontology/organization/akn/rchp" showAs="رئاسة الجمهورية"/>
+      </ns0:references>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:p>
+        <ns0:docTitle>الجمهورية الجزائرية الديمقراطية الشعبية</ns0:docTitle>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docTitle>رئاسة الجمهورية</ns0:docTitle>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docTitle>الأمانة العامة للحكومة</ns0:docTitle>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docDate>مارس 2016</ns0:docDate>
+      </ns0:p>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:docTitle>قانون الصفقات العمومية وتفويضات المرفق العام</ns0:docTitle>
+      <ns0:docNumber>مرسوم رئاسي رقم -15 247 مؤرخ في 2 ذي الحجة عام 1436 الموافق 16 سبتمبر سنة 2015</ns0:docNumber>
+      <ns0:docTitle>يتضمن تنظيم الصفقات العمومية وتفويضات المرفق العام.</ns0:docTitle>
+      <ns0:formula name="enactingFormula">
+        <ns0:p>إن رئيس الجمهورية،</ns0:p>
+        <ns0:p>- بناء على تقرير وزير المالية،</ns0:p>
+        <ns0:p>يرسم ما يأتي :</ns0:p>
+      </ns0:formula>
+    </ns0:preamble>
+    <ns0:body>
+      <ns0:article eId="art_1">
+        <ns0:num>الأولى</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_1__obligation_1">يتم تطبيق سياسة إعداد وإبرام وتنفيذ ومراقبة الصفقات العمومية وتفويضات المرفق العام التي تبرمها على التوالي المصالح المتعاقدة والسلطات المفوضة طبقا للقوانين والتنظيمات المعمول بها وأحكام <ns0:ref href="#">هذا المرسوم</ns0:ref>.</ns0:obligation>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:body>
+  </ns0:doc>
+</ns0:akomaNtoso>
+```

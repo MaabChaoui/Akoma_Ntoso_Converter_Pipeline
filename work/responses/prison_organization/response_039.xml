@@ -1,0 +1,85 @@
+<book eId="book_6" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <num>السادس</num>
+  <heading>التضامن</heading>
+  <chapter eId="book_6__chp_1">
+    <num>الأول</num>
+    <heading>التضامن المالي</heading>
+    <article eId="book_6__chp_1__art_176">
+      <num>176</num>
+      <paragraph>
+        <content>
+          <p>تتوفر الولايات قصد تجسيد التضامن المالي بينها وضمان المداخيل الجبائية، على صندوقين :</p>
+        </content>
+      </paragraph>
+      <list>
+        <item>
+          <p>- <def eId="book_6__chp_1__art_176__def_1">صندوق تضامن الجماعات المحلية</def>،</p>
+        </item>
+        <item>
+          <p>- <def eId="book_6__chp_1__art_176__def_2">صندوق ضمان الجماعات المحلية</def>.</p>
+        </item>
+      </list>
+      <paragraph>
+        <content>
+          <p>تحدد شروط تنظيم هذين الصندوقين وتسييرهما عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="book_6__chp_1__art_177">
+      <num>177</num>
+      <paragraph>
+        <content>
+          <p>يدفع صندوق تضامن الجماعات المحلية المذكور في <ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ref>، للولايات :</p>
+        </content>
+      </paragraph>
+      <list>
+        <item>
+          <p>- تخصيص سنوي للمعادلة، موجه لقسم تسيير ميزانية الولاية،</p>
+        </item>
+        <item>
+          <p>- إعانات تجهيز موجهة لقسم التجهيز والاستثمار في ميزانية الولاية،</p>
+        </item>
+        <item>
+          <p>- إعانات استثنائية للولايات التي تواجه على الخصوص وضعية مالية صعبة، أو التي تواجه أحداثا كارثية أو غير متوقعة،</p>
+        </item>
+        <item>
+          <p>- إعانات تشجيع خاصة بالبحث والتكوين والاتصال،</p>
+        </item>
+        <item>
+          <p>- إعانات موجهة إلى تنمية المناطق الواجب ترقيتها.</p>
+        </item>
+      </list>
+      <paragraph>
+        <content>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="book_6__chp_1__art_178">
+      <num>178</num>
+      <paragraph>
+        <content>
+          <p>يخصص صندوق ضمان الجماعات المحلية المذكور في <ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ref> لتعويض نواقص القيمة على تقديرات الإيرادات الجبائية في مجال الجباية المحلية المقيدة في ميزانية الولاية.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>تتكون إيرادات صندوق ضمان الجماعات المحلية من مساهمات الولايات وتحدد نسبة هذه المساهمة عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>يدفع الرصيد الدائن لصندوق ضمان الجماعات المحلية المستخلص من كل سنة مالية إلى صندوق ضمان الجماعات المحلية.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="book_6__chp_1__art_179">
+      <num>179</num>
+      <paragraph>
+        <content>
+          <p>تحدد موارد الصندوقين المذكورين في <ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ref> بموجب القانون.</p>
+        </content>
+      </paragraph>
+    </article>
+  </chapter>
+</book>

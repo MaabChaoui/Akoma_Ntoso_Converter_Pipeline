@@ -1,0 +1,64 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_587">
+    <ns0:num>587</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:inline name="right">يجوز للموكل في أي وقت أن ينهي الوكالة أو يقيدها ولو وجد اتفاق يخالف ذلك</ns0:inline>
+        <ns0:inline name="obligation">فإذا كانت الوكالة بأجر فإن الموكل يكون ملزما بتعويض الوكيل عن الضرر الذي لحقه من جراء عزله في وقت غير مناسب بغير عذر مقبول.</ns0:inline>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_588">
+    <ns0:num>588</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:inline name="right">يجوز للوكيل أن يتنازل في أي وقت عن الوكالة ولو وجد اتفاق يخالف ذلك، ويتم التنازل بإعلانه للموكل</ns0:inline>
+        <ns0:inline name="obligation">فإذا كانت الوكالة بأجر فإن الوكيل يكون ملزما بتعويض الموكل عن الضرر الذي لحقه من جراء التنازل في وقت غير مناسب أو بعذر غير مقبول.</ns0:inline>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:inline name="obligation">غير أنه لا يجوز للوكيل أن يتنازل عن الوكالة متى كانت صادرة لصالح أجنبي بهذا التنازل وان يمهله وقتا كافيا ليتخذ ما يلزم لصيانة مصالحه.</ns0:inline>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_589">
+    <ns0:num>589</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:inline name="obligation">يجب على الوكيل أن يصل بالأعمال التي بدأها بحيث لا تتعرض للتلف وذلك على أي وجه وتنتهي به الوكالة.</ns0:inline>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:inline name="obligation">وفي حالة انتهاء الوكالة بموت الوكيل يجب على ورثته، إذا توفرت فيهم الأهلية وكانوا على علم بالوكالة، أن يبادروا إلى إخطار الموكل بموت مورثه وان يتخذوا من التدابير ما تقتضيه الحال لصالح الموكل.</ns0:inline>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الوديعة</ns0:heading>
+    <ns0:article eId="art_590">
+      <ns0:num>590</ns0:num>
+      <ns0:content>
+        <ns0:def>
+          <ns0:paragraph>الوديعة عقد يسلم بمقتضاه المودع شيئا منقولا إلى المودع لديه على أن يحافظ عليه لمدة وعلى أن يرده عينا.</ns0:paragraph>
+        </ns0:def>
+      </ns0:content>
+    </ns0:article>
+    <ns0:subsection eId="sec_3_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>التزامات المودع لديه</ns0:heading>
+      <ns0:article eId="art_591">
+        <ns0:num>591</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:inline name="obligation">على المودع لديه أن يتسلم الوديعة.</ns0:inline>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:inline name="obligation">وليس له أن يستعملها دون أن يأذن له المودع في ذلك صراحة أو ضمنيا.</ns0:inline>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_592">
+        <ns0:num>592</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:inline name="obligation">إذا كانت الوديعة بغير أجر وجب على المودع لديه أن يبذل من العناية في حفظ الشيء ما يبذله في حفظ ماله.</ns0:inline>
+          </

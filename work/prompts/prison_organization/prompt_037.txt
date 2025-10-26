@@ -1,0 +1,41 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: subsection:الأول > chapter:الخامس > section:الثالث
+- Chunk Type: mixed
+- Chunk Index: 37
+
+**Text to Convert:**
+المادة 167: إذا لم تضبط ميزانية الولاية نهائيا لسبب ما ، قبل بداية السنة المالية، فإنه يستمر العمل بالنفقات والإيرادات العادية المقيدة في السنة المالية الأخيرة إلى غاية المصادقة على الميزانية الجديدة.
+غير أنه لا يجوز الالتزام بالنفقات وصرفها إلا في حدود الجزء الثاني عشر (12/1) المؤقت لكل شهر من مبلغ اعتمادات السنة المالية السابقة.
+المادة 168 : عندما لا يصوت على مشروع الميزانية بسبب اختلال داخل المجلس الشعبي الولائي، فإن الوالي يقوم استثناء باستدعاء المجلس الشعبي الولائي في دورة غير عادية للمصادقة عليه.
+غير أن هذه الدورة لا تعقد إلا إذا تجاوزت الفترة القانونية للمصادقة على مشروع الميزانية وبعد تطبيق أحكام المادة 167 أعلاه.
+وفي حالة عدم توصل هذه الدورة إلى المصادقة على مشروع الميزانية، يبلغ الوالي الوزير المكلف بالداخلية الذي يتخذ التدابير الملائمة لضبطها.
+المادة 169 : عندما يظهر تنفيذ ميزانية الولاية عجزا فإنه يجب على المجلس الشعبي الولائي اتخاذ جميع التدابير اللازمة لامتصاص هذا العجز وضمان التوازن الصارم للميزانية الإضافية للسنة المالية الموالية.
+إذا لم يتخذ المجلس الشعبي الولائي التدابير التصحيحية الضرورية ، يتولى اتخاذها الوزير المكلف بالداخلية والوزير المكلف بالمالية اللذين يمكنهما الإذن بامتصاص العجز على مدى سنتين أو عدة سنوات مالية.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

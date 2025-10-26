@@ -1,0 +1,143 @@
+# Prompt 29 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T14:23:48.663727
+# Response Time: 45.68 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>انتقال الالتزام</ns0:heading>
+  <ns0:section eId="chp_4_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>حوالة الحق</ns0:heading>
+    <ns0:article eId="art_239">
+      <ns0:num>239</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_239__p__right_1">يجوز للدائن أن يحول حقه إلى شخص آخر</ns0:right> الا إذا منع ذلك نص القانون، أو اتفاق المتعاقدين، أو طبيعة الالتزام وتتم الحوالة دون حاجة إلى رضا المدين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_240">
+      <ns0:num>240</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا تجوز حوالة الحق الا إذا كان الحق قابلا للحجز.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_241">
+      <ns0:num>241</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يحتج بالحوالة قبل المدين، أو قبل الغير الا إذا رضي بها المدين، أو أخبر بها بعقد غيـر قضائي، غير أن قبول المدين لا يجعلها نافذة قبل الغير الا إذا كان هذا القبول ثابت التاريخ.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_242">
+      <ns0:num>242</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_242__p__right_1">يجوز للدائن المحال له قبل إعلان الحوالة أو قبولها أن يتخذ كل الاجراءات التحفظية ليحافظ بها على الحق المنتقل إليه</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_243">
+      <ns0:num>243</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:def eId="art_243__p__def_1">تشمل حوالة الحق ضماناته كالكفالة، والامتياز والرهون، ورهن الحيازة، كما تشمل ما حل من أقساط</ns0:def>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_244">
+      <ns0:num>244</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا كانت الحوالة بعوض <ns0:obligation eId="art_244__p_1__obligation_1">فلا يضمن المحيل الا وجود الحق المحال به وقت الحوالة</ns0:obligation>، ما لم يكن هناك اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما إذا كانت الحوالة بغير عوض <ns0:obligation eId="art_244__p_2__obligation_1">فلا يكون المحيل ضامنا لوجود الحق</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_245">
+      <ns0:num>245</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:obligation eId="art_245__p_1__obligation_1">لا يضمن المحيل يسار المدين</ns0:obligation> الا إذا وجد اتفاق خاص بهذا الضمان.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا ضمن المحيل يسار المدين فلا ينصرف هذا الضمان الآلي يسار المدين وقت الحوالة ما لم يتفق على غير</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_246">
+      <ns0:num>246</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا رجع المحال له بالضمان على المحيل طبقا ل<ns0:ref href="#art_244">لمادتين 244</ns0:ref> و <ns0:ref href="#art_245">245</ns0:ref> <ns0:obligation eId="art_246__p__obligation_1">فلا يلزم المحيل الا برد ما قبضه بالاضافة إلى المصاريف</ns0:obligation> ولو وجد اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_247">
+      <ns0:num>247</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:obligation eId="art_247__p__obligation_1">يسأل المحيل عن أفعاله الشخصية</ns0:obligation> ولو كانت الحوالة مجانية أو بغير ضمان.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_248">
+      <ns0:num>248</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_248__p__right_1">يتمسك المدين قبل المحال له بالدفوع التي يعترض بها قبل المحيل وقت نفاذ الحوالة في حقه</ns0:right> كما <ns0:right eId="art_248__p__right_2">يجوز له أن يتمسك بالدفوع المستمدة من عقد الحوالة</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_249">
+      <ns0:num>249</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>في حالة وقوع خلاف بين عدة حوالات تخص حقا واحدا فضلت الحوالة التي تصبح قبل غيرها نافذة في حق الغير.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_250">
+      <ns0:num>250</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا حجز ما تحت يد المحال عليه قبل نفاذ الحوالة في حق الغير كانت الحوالة بالنسبة إلى الحاجز بمثابة حجز آخر.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وفي هذه الحالة، إذا وقع حجز آخر بعد أن أصبحت الحوالة نافذة في حق الغير، فإن الدين يقسم بين الحاجز المتقدم والمحال له والحاجز المتأخر قسمة غرماء، على أن يؤخذ من حصة الحاجز المتأخر المبلغ الضروري لتكملة قيمة الحوالة لصالح المحال له.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_4_sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>حوالة الدين</ns0:heading>
+    <ns0:article eId="art_251">
+      <ns0:num>251</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:def eId="art_251__p__def_1">تتم حوالة الدين باتفاق بين المدين وشخص آخر يتحمل عنه الدين</ns0:def>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_252">
+      <ns0:num>252</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا تكون الحوالة نافذة في حق الدائن الا إذا أقرها.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا قام المحال عليه أو المدين الأصلي باعلان الحوالة إلى الدائن وعين له أجلا معقولا ليقر الحوالة ثم انقضى الأجل دون صدور الاقرار، اعتبر سكوت الدائن رفضا للحوالة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:chapter>
+```

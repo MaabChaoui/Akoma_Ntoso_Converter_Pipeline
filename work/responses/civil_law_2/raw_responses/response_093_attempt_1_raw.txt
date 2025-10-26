@@ -1,0 +1,148 @@
+# Prompt 93 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:05:07.511998
+# Response Time: 49.35 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="sec_2-subsec_6" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>السادس</ns0:num>
+  <ns0:heading>التقادم المكسب</ns0:heading>
+  <ns0:article eId="art_831">
+    <ns0:num>831</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_831-p_1-obligation_1">ليس لأحد أن يكسب بالتقادم على خلاف سنده</ns0:obligation> على أنه <ns0:obligation eId="art_831-p_1-obligation_2">لا يستطيع أحد أن يغير بنفسه لنفسه سبب حيازته ولا الأصل الذي تقوم عليه</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غیر أنه <ns0:right eId="art_831-p_2-right_1">يستطيع أن يكسب بالتقادم إذا تغيرت صفة حيازته إما بفعل الغير أو بفعل منه يعتبر معارضة لحق المالك</ns0:right> ولكن في هذه الحالة لا تسري مدة التقادم إلا من تاريخ هذا التغيير.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_832">
+    <ns0:num>832</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تسري قواعد التقادم المسقط على التقادم المكسب فيما يتعلق بحساب المدة ووقف التقادم وانقطاعه والتمسك به أمام القضاء والتنازل عنه والاتفاق على تعديل المدة وذلك بالقدر الذي لا تتعارض فيه هذه القواعد مع طبيعة التقادم المكسب ومع مراعاة الأحكام التالية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_833">
+    <ns0:num>833</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يوقف التقادم المكسب أيا كانت مدته إذا وجد سبب لوقفه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_834">
+    <ns0:num>834</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ينقطع التقادم المكسب إذا تخلى الحائز عن حيازته أو فقدها ولو بفعل الغير.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غیر أن التقادم لا ينقطع بفقد الحيازة إذا استردها الحائز خلال سنة أو رفع دعوى باستردادها في هذا الميعاد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:division eId="sec_2-subsec_6-div_4">
+    <ns0:num>4</ns0:num>
+    <ns0:heading>تملك المنقول بالحيازة</ns0:heading>
+    <ns0:article eId="art_835">
+      <ns0:num>835</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_835-p_1-right_1">من حاز بسند صحيح منقولا أو حقا عينيا على المنقول أو سندا لحامله فإنه يصبح مالكا له إذا كان حسن النية وقت حيازته</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان حسن النية والسند الصحيح قد توافر لدى الحائز في اعتباره الشيء خاليا من التكاليف والقيود العينية فإنه <ns0:right eId="art_835-p_2-right_1">يكسب ملكية الشيء خالية من هذه التكاليف والقيود العينية</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>والحيازة في ذاتها قرينة على وجود السند الصحيح وحسن النية ما لم يقم دليل على خلاف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_836">
+      <ns0:num>836</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_836-p_1-right_1">يجوز لمالك المنقول أو السند الحامله إذا فقده أو سرق منه أن يسترده ممن يكون حائزا له بحسن النية</ns0:right> وذلك في أجل ثلاث (3) سنوات من وقت الضياع أو السرقة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان الشيء الضائع أو المسروق قد وجد في حيازة من اشتراه بحسن النية في السوق بالمزاد العلني أو اشتراه ممن يتجر في مثله فإن <ns0:right eId="art_836-p_2-right_1">له أن يطالب ممن يسترد الشيء أن يرد الثمن الذي دفعه</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:division>
+  <ns0:division eId="sec_2-subsec_6-div_5">
+    <ns0:num>5</ns0:num>
+    <ns0:heading>تملك الثمار بالحيازة</ns0:heading>
+    <ns0:article eId="art_837">
+      <ns0:num>837</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_837-p_1-right_1">يكسب الحائز ما يقبضه من الثمار ما دام حسن النية</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:def eId="art_837-p_2-def_1">وتعتبر الثمار الطبيعية أو الصناعية مقبوضة من يوم فصلها</ns0:def>. أما <ns0:def eId="art_837-p_2-def_2">الثمار المدنية فتعتبر مقبوضة يوما فيوما</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_838">
+      <ns0:num>838</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_838-p_1-obligation_1">يكون الحائز سيئ النية مسؤولا عن جميع الثمار التي قبضها أو قصر في قبضها من الوقت الذي أصبح فيه سيئ النية</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أنه <ns0:right eId="art_838-p_2-right_1">يجوز له أن يسترد ما أنفقه في انتاجها</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:division>
+  <ns0:division eId="sec_2-subsec_6-div_6">
+    <ns0:num>6</ns0:num>
+    <ns0:heading>استرداد المصروفات</ns0:heading>
+    <ns0:article eId="art_839">
+      <ns0:num>839</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_839-p_1-obligation_1">على المالك الذي يرد إليه ملكه أن يدفع إلى الحائز جميع ما أنفقه من المصروفات اللازمة</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وفيما يرجع إلى المصروفات النافعة تطبق <ns0:ref href="#art_784">المادتان 784</ns0:ref> و <ns0:ref href="#art_785">785</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا كانت المصروفات كمالية <ns0:obligation eId="art_839-p_3-obligation_1">فليس للحائز أن يطالب بشيء منها</ns0:obligation> غير أنه <ns0:right eId="art_839-p_3-right_1">يجوز له أن يزيل ما أحدثه من المنشآت بشرط أن يرد الشيء بحالته الأولى</ns0:right> الا إذا اختار المالك أن يستبقيها مقابل دفع قيمتها في حالة الهدم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_840">
+      <ns0:num>840</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_840-p_1-right_1">يجوز لمن تلقى الحيازة من مالك أو حائز سابق وأثبت أنه دفع إليه ما أنفق من المصاريف أن يطالب بها من يسترد الشيء</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:division>
+</ns0:subsection>
+```

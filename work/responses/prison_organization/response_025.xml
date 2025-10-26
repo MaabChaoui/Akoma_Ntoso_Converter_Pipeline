@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+  <doc name="law" lang="ar">
+    <meta>
+      <identification source="#sl-converter">
+        <FRBRWork>
+          <FRBRthis value="/dz/law/unspecified/main"/>
+          <FRBRuri value="/dz/law/unspecified"/>
+          <FRBRdate date="2024-05-24" name="generation"/>
+          <FRBRauthor href="#parliament" as="#author"/>
+          <FRBRcountry value="dz"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/dz/law/unspecified/ara@/main"/>
+          <FRBRuri value="/dz/law/unspecified/ara@"/>
+          <FRBRdate date="2024-05-24" name="generation"/>
+          <FRBRauthor href="#parliament" as="#author"/>
+          <FRBRlanguage language="ara"/>
+        FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/dz/law/unspecified/ara@/main.xml"/>
+          <FRBRuri value="/dz/law/unspecified/ara@.akn"/>
+          <FRBRdate date="2024-05-24" name="generation"/>
+          <FRBRauthor href="#sl-converter" as="#generator"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#this">
+        <TLCOrganization eId="parliament" href="/ontology/organization/akn/parliament" showAs="Parliament"/>
+        <TLCOrganization eId="sl-converter" href="/ontology/organization/akn/sl-converter" showAs="SL Converter"/>
+      </references>
+    </meta>
+    <mainBody>
+      <book eId="book_1">
+        <num>الباب الأول</num>
+        <heading>تنظيم الولاية</heading>
+        <chapter eId="book_1__chp_1">
+          <num>الفصل الأول</num>
+          <heading>أحكام عامة</heading>
+          <article eId="book_1__chp_1__art_1">
+            <num>المادة الأولى</num>
+            <paragraph>
+              <content>
+                <p><def eId="book_1__chp_1__art_1__para_1__content__p_1__def_1" refersTo="#wilaya">الولاية هي الجماعة الإقليمية للدولة.</def></p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتتمتع بالشخصية المعنوية والذمة المالية المستقلة.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وهي أيضا الدائرة الإدارية غير الممركزة للدولة وتشكل بهذه الصفة فضاء لتنفيذ السياسات العمومية التضامنية والتشاورية بين الجماعات الإقليمية والدولة.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتساهم مع الدولة في إدارة وتهيئة الإقليم والتنمية الاقتصادية والاجتماعية والثقافية وحماية البيئة وكذا حماية وترقية وتحسين الإطار المعيشي للمواطنين.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتتدخل في كل مجالات الاختصاص المخولة لها بموجب <ref href="/dz/law/unspecified">القانون</ref>.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>شعارها هو بالشعب وللشعب.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتحدث بموجب <ref href="/dz/law/unspecified">القانون</ref>.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="book_1__chp_1__art_2">
+            <num>المادة 2</num>
+            <paragraph>
+              <content>
+                <p>للولاية هيئتان هما :</p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- المجلس الشعبي الولائي،</p>
+              </item>
+              <item>
+                <p>- الوالي.</p>
+              </item>
+            </list>
+          </article>
+          <article eId="book_1__chp_1__art_3">
+            <num>المادة 3</num>
+            <paragraph>
+              <content>
+                <p>تتوفر الولاية بصفتها الجماعة الإقليمية اللامركزية على ميزانية خاصة بها لتمويل الأعمال والبرامج المصادق عليها من المجلس الشعبي الولائي ولا سيما تلك المتعلقة بما يأتي :</p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- التنمية المحلية ومساعدة البلديات

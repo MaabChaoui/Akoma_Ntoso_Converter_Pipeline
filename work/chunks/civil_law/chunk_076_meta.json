@@ -1,0 +1,26 @@
+{
+  "index": 76,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثالث",
+    "chapter:الأول",
+    "section:الأول",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "674",
+    "675",
+    "676",
+    "677",
+    "678",
+    "679",
+    "680",
+    "681",
+    "681 مكرر 1",
+    "681 مكرر 2"
+  ],
+  "start_line": 1434,
+  "end_line": 1459,
+  "size": 2301,
+  "file": "chunk_076.txt"
+}

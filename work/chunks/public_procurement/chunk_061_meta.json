@@ -1,0 +1,18 @@
+{
+  "index": 61,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:السادس",
+    "subsection:الثاني"
+  ],
+  "articles": [
+    "205",
+    "206"
+  ],
+  "start_line": 1075,
+  "end_line": 1085,
+  "size": 1220,
+  "file": "chunk_061.txt"
+}

@@ -1,0 +1,84 @@
+<ns0:chapter eId="chp_بموجب" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:paragraph eId="chp_بموجب__para_1">
+        <ns0:content>
+            <ns0:p>تحدد كيفيات تطبيق أحكام هذا الباب بموجب مرسوم تنفيذي.</ns0:p>
+        </ns0:content>
+    </ns0:paragraph>
+    <ns0:article eId="art_208">
+        <ns0:num>208</ns0:num>
+        <ns0:content>
+            <ns0:paragraph eId="art_208__para_1">
+                <ns0:p>تصبح كل استثمارات وممتلكات المرفق العام، عند نهاية عقد تفويض المرفق العام، ملكا للشخص المعنوي الخاضع للقانون العام، المعني.</ns0:p>
+            </ns0:paragraph>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_209">
+        <ns0:num>209</ns0:num>
+        <ns0:content>
+            <ns0:paragraph eId="art_209__para_1">
+                <ns0:p>تخضع اتفاقيات تفويض المرفق العام لإبرامها إلى المبادئ المنصوص عليها في <ns0:ref href="/akn/dz/act/xxxx-xx-xx/xxxx/!main#art_5">المادة 5 من هذا المرسوم</ns0:ref>.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph eId="art_209__para_2">
+                <ns0:p>وزيادة على ذلك، يخضع المرفق العام عند تنفيذ اتفاقية تفويضه على الخصوص، إلى مبادئ <ns0:obligation eId="art_209__obligation_1">الاستمرارية</ns0:obligation> و<ns0:obligation eId="art_209__obligation_2">المساواة</ns0:obligation> و<ns0:obligation eId="art_209__obligation_3">قابلية التكيف</ns0:obligation>.</ns0:p>
+            </ns0:paragraph>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_210">
+        <ns0:num>210</ns0:num>
+        <ns0:content>
+            <ns0:paragraph eId="art_210__para_1">
+                <ns0:p>يمكن أن يأخذ تفويض المرفق العام، حسب مستوى التفويض، والخطر الذي يتحمله المفوض له ورقابة السلطة المفوضة ، شكل <ns0:def eId="art_210__def_1">الامتياز</ns0:def> أو <ns0:def eId="art_210__def_2">الإيجار</ns0:def> أو <ns0:def eId="art_210__def_3">الوكالة المحفزة</ns0:def> أو <ns0:def eId="art_210__def_4">التسيير</ns0:def>، كما هي محددة أدناه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph eId="art_210__para_2">
+                <ns0:p>كما يمكن أن يأخذ تفويض المرفق العام أشكالا أخرى غير تلك المبنية فيما يأتي وفق الشروط والكيفيات المحددة عن طريق التنظيم.</ns0:p>
+            </ns0:paragraph>
+            <ns0:list eId="art_210__list_1">
+                <ns0:item eId="art_210__list_1__item_1">
+                    <ns0:heading>- الامتياز</ns0:heading>
+                    <ns0:paragraph eId="art_210__list_1__item_1__para_1">
+                        <ns0:p>تعهد السلطة المفوضة للمفوض له إما إنجاز منشآت أو اقتناء ممتلكات ضرورية لإقامة المرفق العام واستغلاله، وإما تعهد له فقط باستغلال المرفق العام.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_1__para_2">
+                        <ns0:p>يستغل المفوض له المرفق العام باسمه وعلى مسؤوليته تحت مراقبة السلطة المفوضة، ويتقاضى عن ذلك أتاوى من مستخدمي المرفق العام.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_1__para_3">
+                        <ns0:p>يمول المفوض له الإنجاز واقتناء الممتلكات واستغلال المرفق العام بنفسه.</ns0:p>
+                    </ns0:paragraph>
+                </ns0:item>
+                <ns0:item eId="art_210__list_1__item_2">
+                    <ns0:heading>- الإيجار</ns0:heading>
+                    <ns0:paragraph eId="art_210__list_1__item_2__para_1">
+                        <ns0:p>تعهد السلطة المفوضة للمفوض له بتسيير مرفق عام وصيانته مقابل إتاوة سنوية يدفعها لها. ويتصرف المفوض له حينئذ لحسابه وعلى مسؤوليته.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_2__para_2">
+                        <ns0:p>تمول السلطة المفوضة بنفسها إقامة المرفق العام. ويدفع أجر المفوض له من خلال تحصيل الأتاوى من مستعملي المرفق العام.</ns0:p>
+                    </ns0:paragraph>
+                </ns0:item>
+                <ns0:item eId="art_210__list_1__item_3">
+                    <ns0:heading>- الوكالة المحفزة</ns0:heading>
+                    <ns0:paragraph eId="art_210__list_1__item_3__para_1">
+                        <ns0:p>تعهد السلطة المفوضة للمفوض له بتسيير أو بتسيير وصيانة المرفق العام. ويقوم المفوض له باستغلال المرفق العام لحساب السلطة المفوضة التي تمول بنفسها إقامة المرفق العام وتحتفظ بإدارته.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_3__para_2">
+                        <ns0:p>ويدفع أجر المفوض له مباشرة من السلطة المفوضة بواسطة منحة تحدد بنسبة مائوية من رقم الأعمال، تضاف إليها منحة إنتاجية وحصة من الأرباح، عند الاقتضاء.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_3__para_3">
+                        <ns0:p>تحدد السلطة المفوضة، بالاشتراك مع المفوض له التعريفات التي يدفعها مستعملو المرفق العام. ويحصل المفوض له التعريفات لحساب السلطة المفوضة المعنية.</ns0:p>
+                    </ns0:paragraph>
+                </ns0:item>
+                <ns0:item eId="art_210__list_1__item_4">
+                    <ns0:heading>- التسيير</ns0:heading>
+                    <ns0:paragraph eId="art_210__list_1__item_4__para_1">
+                        <ns0:p>تعهد السلطة المفوضة للمفوض له بتسيير أو بتسيير وصيانة المرفق العام. ويستغل المفوض له المرفق العام لحساب السلطة المفوضة التي تمول بنفسها المرفق العام وتحتفظ بإدارته.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_4__para_2">
+                        <ns0:p>ويدفع أجر المفوض له مباشرة من السلطة المفوضة بواسطة منحة تحدد بنسبة مائوية من رقم الأعمال، تضاف إليها منحة إنتاجية.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph eId="art_210__list_1__item_4__para_3">
+                        <ns0:p>تحدد السلطة المفوضة التعريفات التي يدفعها مستعملو المرفق العام وتحتفظ بالأرباح. وفي حالة العجز، فإن السلطة المفوضة تعوض ذلك للمسير الذي يتقاضى أجرا جزافيا. ويحصل المفوض له التعريفات لحساب السلطة المفوضة المعنية.</ns0:p>
+                    </ns0:paragraph>
+                </ns0:item>
+            </ns0:list>
+        </ns0:content>
+    </ns0:article>
+</ns0:chapter>

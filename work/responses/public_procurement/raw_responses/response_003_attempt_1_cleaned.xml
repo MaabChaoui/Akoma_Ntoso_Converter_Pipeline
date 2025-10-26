@@ -1,0 +1,79 @@
+<ns0:subsection eId="sec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>الإجراءات الخاصة</ns0:heading>
+  <ns0:subsubsection eId="sec_2_subsec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>إجراءات في حالة الاستعجال الملح</ns0:heading>
+    <ns0:article eId="art_12">
+      <ns0:num>12</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في حالة الاستعجال الملح المعلل بخطر داهم يتعرض له ملك أو استثمار قد تجسد في الميدان أو وجود خطر يهدد استثمارا أو ملكا للمصلحة المتعاقدة، أو الأمن العمومي ولا يسعه التكيف مع أجال إجراءات إبرام الصفقات العمومية، بشرط أنه لم يكن في وسع المصلحة المتعاقدة توقع الظروف المسببة لحالات الاستعجال، وأن لا تكون نتيجة مناورات للمماطلة من طرفها، <ns0:right eId="art_12__para_1__right_1">يمكن مسؤول الهيئة العمومية أو الوزير أو الوالي أو رئيس المجلس الشعبي البلدي المعني أن يرخص بموجب مقرر معلل، بالشروع في بداية تنفيذ الخدمات قبل إبرام الصفقة العمومية</ns0:right>. <ns0:obligation eId="art_12__para_1__obligation_1">ويجب أن تقتصر هذه الخدمات على ما هو ضروري فقط لمواجهة الظروف المذكورة أعلاه</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_12__para_2__obligation_1">وترسل نسخة من المقرر المذكور في الفقرة السابقة المعد حسب الشروط المنصوص عليها في التشريع والتنظيم المعمول بهما، إلى مجلس المحاسبة وإلى الوزير المكلف بالمالية (سلطة ضبط الصفقات العمومية وتفويضات المرفق العام والمفتشية العامة للمالية)</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>عندما لا يسمح الاستعجال الملح بإعداد الصفقة قبل الشروع في بداية تنفيذ الخدمات، يثبت اتفاق الطرفين عن طريق تبادل الرسائل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_12__para_4">
+        <ns0:content>
+          <ns0:p>ومهما يكن من أمر، <ns0:obligation eId="art_12__para_4__obligation_1">فلا بد من إبرام صفقة عمومية على سبيل التسوية، خلافا لأحكام <ns0:ref href="#art_3">المادة 3 أعلاه</ns0:ref>، خلال ستة (6) أشهر، ابتداء من تاريخ التوقيع على المقرر المذكور أعلاه، إذا كانت العملية تفوق المبالغ المذكورة في <ns0:ref href="#art_13__para_1">الفقرة الأولى من المادة 13 أدناه</ns0:ref>، وعرضها على الهيئة المختصة بالرقابة الخارجية للصفقات العمومية</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsubsection>
+  <ns0:subsubsection eId="sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>الإجراءات المكيفة</ns0:heading>
+    <ns0:article eId="art_13">
+      <ns0:num>13</ns0:num>
+      <ns0:paragraph eId="art_13__para_1">
+        <ns0:content>
+          <ns0:p>كل صفقة عمومية يساوي فيها المبلغ التقديري لحاجات المصلحة المتعاقدة اثني عشر مليون دينار 12.000.000 دج أو يقل عنه للأشغال أو اللوازم، وستة ملايين دينار 6.000.000 دج للدراسات أو الخدمات، لا تقتضي وجوبا إبرام صفقة عمومية وفق الإجراءات الشكلية المنصوص عليها في هذا الباب.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وبهذه الصفة، <ns0:obligation eId="art_13__para_2__obligation_1">تعد المصلحة المتعاقدة إجراءات داخلية لإبرام هذه الطلبات</ns0:obligation>. وعندما تختار المصلحة المتعاقدة أحد الإجراءات الشكلية، المنصوص عليها في هذا المرسوم، <ns0:obligation eId="art_13__para_2__obligation_2">فإنه يجب عليها مواصلة إبرام الطلب بنفس هذا الإجراء</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تحدد كيفيات تطبيق أحكام هذا القسم الفرعي، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_14">
+      <ns0:num>14</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_14__para_1__obligation_1">يجب أن تكون الحاجات المذكورة أعلاه محل إشهار ملائم واستشارة متعاملين اقتصاديين مؤهلين، كتابيا، لانتقاء أحسن عرض من حيث المزايا الاقتصادية</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_14__para_2__obligation_1">وتنظم المصلحة المتعاقدة إجراء الاستشارة حسب طبيعة الحاجات الواجب تلبيتها مع الأخذ بعين الاعتبار عدد المتعاملين الاقتصاديين الذين بإمكانهم الاستجابة لها، مع مراعاة أحكام <ns0:ref href="#art_5">المادة 5 من هذا المرسوم</ns0:ref></ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يعلن عن عدم جدوى الاستشارة حسب الشروط المنصوص عليها في <ns0:ref href="#art_52__para_7">الفقرة 7 من المادة 52 من هذا المرسوم</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_15">
+      <ns0:num>15</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_15__para_1__right_1">تعفى الصفقات العمومية المبرمة حسب الشروط المنصوص عليها في <ns0:ref href="#art_49">المادة 49 من هذا المرسوم</ns0:ref>، من الاستشارة</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsubsection>
+</ns0:subsection>

@@ -1,0 +1,118 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:paragraph eId="para_11_1">
+    <ns0:content>
+      <ns0:p>وتعيّن لجنة تحكيم طبقا لأحكام <ns0:ref href="#">المادة 48 أدناه</ns0:ref>، لإبداء رأيها حول اختيار المشروع.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:paragraph eId="para_11_2">
+    <ns0:content>
+      <ns0:p>وتحتوي الخدمات موضوع الدراسات على الأقل، مشروعا تمهيديا موجزا فيما يخص منشأة بناء ومشروعا تمهيديا مفصلا فيما يخص منشأة بنية تحتية.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:paragraph eId="para_11_3">
+    <ns0:content>
+      <ns0:p>يمكن للمصلحة المتعاقدة أن تلجأ لصفقة "دراسة وإنجاز واستغلال أو صيانة" أو إلى صفقة "إنجاز واستغلال أو صيانة"، عندما تبرّر أسباب تقنية أو اقتصادية ذلك. في هذه الحالة، <ns0:obligation eId="para_11_3__obligation_1">يجب أن ينص دفتر الشروط على متطلبات نجاعة يتعين بلوغها ويمكن حسابها ، تكون موضوع معيار تقييم تقني مرفق بمعيار التكلفة الإجمالية وتبرم الصفقة بسعر إجمالي وجزافي</ns0:obligation>.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:paragraph eId="para_11_4">
+    <ns0:content>
+      <ns0:p>تحدد قائمة المشاريع التي يمكن أن تكون موضوع صفقة إجمالية، بموجب مقرر لمسؤول الهيئة العمومية أو الوزير المعني، بعد أخد رأي لجنة الصفقات للهيئة العمومية أو اللجنة القطاعية للصفقات، حسب الحالة.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:paragraph eId="para_11_5">
+    <ns0:content>
+      <ns0:p>توضح كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:article eId="art_36">
+    <ns0:num>36</ns0:num>
+    <ns0:paragraph eId="art_36__para_1">
+      <ns0:content>
+        <ns0:p>يمكن المصالح المتعاقدة أن تنسق إبرام صفقاتها عبر تشكيل مجموعات طلبات فيما بينها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_36__para_2">
+      <ns0:content>
+        <ns0:p>ويمكن المصالح المتعاقدة التي تنسق إبرام صفقاتها أن تكلف واحدة منها ، بصفتها مصلحة متعاقدة منسقة، بالتوقيع على الصفقة وتبليغها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_36__para_3">
+      <ns0:content>
+        <ns0:p>كل مصلحة متعاقدة مسؤولة عن حسن تنفيذ الجزء من الصفقة الذي يعنيها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_36__para_4">
+      <ns0:content>
+        <ns0:p>ويوقع الأعضاء اتفاقية تشكيل مجموعات الطلبات التي تحدد كيفيات سيرها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_36__para_5">
+      <ns0:content>
+        <ns0:p>توضح كيفيات تطبيق أحكام هذه المادة بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="sec_2_subsec_3">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>المتعاملون المتعاقدون</ns0:heading>
+    <ns0:article eId="art_37">
+      <ns0:num>37</ns0:num>
+      <ns0:paragraph eId="art_37__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_37__para_1__def_1">يمكن المتعامل المتعاقد أن يكون شخصا أو عدة أشخاص طبيعيين أو معنويين يلتزمون بمقتضى الصفقة إما فرادى وإما في إطار تجمع مؤقت لمؤسسات كما هو محدد في <ns0:ref href="#">المادة 81 أدناه</ns0:ref>.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_38">
+      <ns0:num>38</ns0:num>
+      <ns0:paragraph eId="art_38__para_1">
+        <ns0:content>
+          <ns0:p>يمكن المصلحة المتعاقدة من أجل تحقيق أهدافها أن تلجأ بغية تنفيذ خدماتها إلى إبرام صفقات تعقد مع المؤسسات الخاضعة للقانون الجزائري و / أو المؤسسات الأجنبية، طبقا لأحكام هذا المرسوم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>إبرام الصفقات العمومية</ns0:heading>
+    <ns0:subsection eId="sec_3_subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>كيفيات إبرام الصفقات العمومية</ns0:heading>
+      <ns0:article eId="art_39">
+        <ns0:num>39</ns0:num>
+        <ns0:paragraph eId="art_39__para_1">
+          <ns0:content>
+            <ns0:p>تبرم الصفقات العمومية وفقا لإجراء طلب العروض الذي يشكل القاعدة العامة، أو وفق إجراء التراضي.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_40">
+        <ns0:num>40</ns0:num>
+        <ns0:paragraph eId="art_40__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_40__para_1__def_1">طلب العروض هو إجراء يستهدف الحصول على عروض من عدة متعهدين متنافسين مع تخصيص الصفقة دون مفاوضات للمتعهد الذي يقدم أحسن عرض من حيث المزايا الاقتصادية استنادا إلى معايير اختيار موضوعية، تعد قبل إطلاق الإجراء.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_40__para_2">
+          <ns0:content>
+            <ns0:p>ويعلن عدم جدوى إجراء طلب العروض عندما لا يتم استلام أي عرض، أو عندما لا يتم الإعلان، بعد تقييم العروض، عن مطابقة أي عرض لموضوع الصفقة ولمحتوى دفتر الشروط، أو عندما لا يمكن ضمان تمويل الحاجات.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_41">
+        <ns0:num>41</ns0:num>
+        <ns0:paragraph eId="art_41__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_41__para_1__def_1">التراضي هو إجراء تخصيص صفقة لمتعامل متعاقد واحد دون الدعوة الشكلية إلى المنافسة. ويمكن أن يكتسي التراضي شكل التراضي البسيط أو شكل التراضي بعد الاستشارة. وتنظم هذه الاستشارة بكل الوسائل المكتوبة الملائمة.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:fragment>

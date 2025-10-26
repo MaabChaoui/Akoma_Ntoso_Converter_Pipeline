@@ -1,0 +1,164 @@
+# Prompt 4 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T13:40:30.808130
+# Response Time: 69.68 seconds
+# ============================================================
+
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../schemas/akomantoso30.xsd">
+  <ns0:doc name="law">
+    <ns0:mainBody>
+      <ns0:book eId="book_1">
+        <ns0:num>الكتاب الأول</ns0:num>
+        <ns0:chapter eId="chp_1">
+          <ns0:num>الباب الأول</ns0:num>
+          <ns0:section eId="sec_2">
+            <ns0:num>الفصل الثاني</ns0:num>
+            <ns0:article eId="art_17-bis">
+              <ns0:num>المادة 17 مكرر</ns0:num>
+              <ns0:heading>
+                <ns0:status>new</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>يسري على الأموال المعنوية قانون محل وجودها وقت تحقق السبب الذي ترتب عليه كسب الحيازة أو الملكية أو الحقوق العينية الأخرى أو فقدها.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:def eId="art_17-bis__def_1">يعد محل وجود الملكية الأدبية والفنية مكان النشر الأول للمصنف أو إنجازه.</ns0:def>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:def eId="art_17-bis__def_2">ويعد محل وجود براءة الاختراع البلد الذي منحها.</ns0:def>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:def eId="art_17-bis__def_3">ويعد محل وجود الرسم والنموذج الصناعيين البلد الذي سجلا أو أودعا فيه.</ns0:def>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:def eId="art_17-bis__def_4">ويعد محل وجود العلامة التجارية منشأة الاستغلال.</ns0:def>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:def eId="art_17-bis__def_5">ويعد محل وجود الاسم التجاري بلد المقر الرئيسي للمحل التجاري.</ns0:def>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_18">
+              <ns0:num>المادة 18</ns0:num>
+              <ns0:heading>
+                <ns0:status>modified</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>يسري على الالتزامات التعاقدية القانون المختار من المتعاقدين إذا كانت له صلة حقيقية بالمتعاقدين أو بالعقد.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>وفي حالة عدم إمكان ذلك، يطبق قانون الموطن المشترك أو الجنسية المشتركة.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>وفي حالة إمكان ذلك، يطبق قانون محل إبرام العقد.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>غير أنه يسري على العقود المتعلقة بالعقار قانون موقعة.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_19">
+              <ns0:num>المادة 19</ns0:num>
+              <ns0:heading>
+                <ns0:status>modified</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>تخضع التصرفات القانونية في جانبها الشكلي لقانون المكان الذي تمت فيه.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>ويجوز أيضا أن تخضع لقانون الموطن المشترك للمتقاعدين أو لقانونهما الوطني المشترك أو للقانون الذي يسري على أحكامها الموضوعية.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_20">
+              <ns0:num>المادة 20</ns0:num>
+              <ns0:paragraph eId="art_20__para_1">
+                <ns0:content>
+                  <ns0:p>يسري على الالتزامات غير التعاقدية، قانون البلد الذي وقع فيه الفعل المنشئ للالتزام.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph eId="art_20__para_2">
+                <ns0:content>
+                  <ns0:p>غير أنه فيما يتعلق بالالتزامات الناشئة عن الفعل الضار ، لا تسري أحكام <ns0:ref href="#art_20__para_1">الفقرة السابقة</ns0:ref> على الوقائع التي تحدث في الخارج وتكون مشروعة في الجزائر وإن كانت تعد غير مشروعة في البلد الذي وقعت فيه.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_21">
+              <ns0:num>المادة 21</ns0:num>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>لا تسري أحكام <ns0:ref href="#range_art_17-bis_art_20">المواد السابقة</ns0:ref> الا حيث لا يوجد نص على خلاف ذلك، في قانون خاص، أو معاهدة دولية نافذة في الجزائر.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_21-bis">
+              <ns0:num>المادة 21 مكرر</ns0:num>
+              <ns0:heading>
+                <ns0:status>new</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>يسري على قواعد الاختصاص والاجراءات قانون الدولة التي ترفع فيها الدعوى أو تباشر فيها الاجراءات.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_22">
+              <ns0:num>المادة 22</ns0:num>
+              <ns0:heading>
+                <ns0:status>modified</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>في حالة تعدد الجنسيات يطبق القاضي الجنسية الحقيقية.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>غير أن القانون الجزائري هو الذي يطبق إذا كانت للشخص في وقت واحد، بالنسبة إلى الجزائر الجنسية الجزائرية، وبالنسبة إلى دولة أو عدة دول أجنبية جنسية تلك الدول.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>وفي حالة انعدام الجنسية يطبق القاضي قانون المواطن أو قانون محل الإقامة.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:article>
+            <ns0:article eId="art_23">
+              <ns0:num>المادة 23</ns0:num>
+              <ns0:heading>
+                <ns0:status>modified</ns0:status>
+              </ns0:heading>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>متى ظهر من الأحكام الواردة في <ns0:ref href="#range_art_17-bis_art_22">المواد المتقدمة</ns0:ref> أن القانون الواجب التطبيق هو قانون دولة معينة تتعدد فيها التشريعات، فإن القانون الداخلي لتلك الدولة

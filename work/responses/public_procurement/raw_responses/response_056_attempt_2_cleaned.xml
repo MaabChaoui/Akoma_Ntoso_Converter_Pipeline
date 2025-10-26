@@ -1,0 +1,75 @@
+<ns0:subsection eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:fragment eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56">
+        <ns0:list>
+            <ns0:item>
+                <ns0:p>مليون دينار (12.000.000) (دج وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+                <ns0:p>- دفتر شروط أو صفقة دراسات أو خدمات للإدارة المركزية، يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، ستة ملايين دينار (6.000.000 دج) ، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+                <ns0:p>- صفقة تحتوي على البند المنصوص عليه في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref> يمكن أن يرفع تطبيقه المبلغ الأصلي إلى مقدار المبالغ المحددة أعلاه، أو أكثر من ذلك،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+                <ns0:p>- ملحق يرفع المبلغ الأصلي للصفقة إلى المستويات المحددة أعلاه، أو أكثر من ذلك في حدود المستويات المبينة في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>.</ns0:p>
+            </ns0:item>
+        </ns0:list>
+    </ns0:fragment>
+    <ns0:article eId="art_185">
+        <ns0:num>185</ns0:num>
+        <ns0:content>
+            <ns0:p>تتشكل <ns0:def eId="art_185__def_1">اللجنة القطاعية للصفقات</ns0:def> كما يأتي :</ns0:p>
+            <ns0:list>
+                <ns0:item>
+                    <ns0:p>- الوزير المعني أو ممثله، رئيسا،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- ممثل الوزير المعني، نائب رئيس،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- ممثل المصلحة المتعاقدة،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- ممثلان (2) عن القطاع المعني،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- ممثلان (2) عن وزير المالية (المديرية العامة للميزانية والمديرية العامة للمحاسبة)،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- ممثل عن الوزير المكلف بالتجارة.</ns0:p>
+                </ns0:item>
+            </ns0:list>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_186">
+        <ns0:num>186</ns0:num>
+        <ns0:content>
+            <ns0:p><ns0:obligation eId="art_186__obligation_1">يرأس اللجنة القطاعية للصفقات في حالة غياب رئيسها أو حدوث مانع له، نائب الرئيس المذكور في <ns0:ref href="#art_185">المادة 185 أعلاه</ns0:ref></ns0:obligation>.</ns0:p>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_187">
+        <ns0:num>187</ns0:num>
+        <ns0:content>
+            <ns0:p><ns0:obligation eId="art_187__obligation_1">يعين الوزير المعني، بموجب قرار أعضاء اللجنة القطاعية للصفقات ومستخلفيهم بأسمائهم، بناء على اقتراح الوزير الذي يخضعون لسلطته</ns0:obligation>. ويختارون لذلك نظرا لكفاءتهم.</ns0:p>
+            <ns0:p>وباستثناء الرئيس ونائب الرئيس <ns0:obligation eId="art_187__obligation_2">يعين أعضاء اللجنة القطاعية للصفقات ومستخلفوهم من قبل إداراتهم بأسمائهم بهذه الصفة لمدة ثلاث (3) سنوات قابلة للتجديد</ns0:obligation>.</ns0:p>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_188">
+        <ns0:num>188</ns0:num>
+        <ns0:content>
+            <ns0:p><ns0:obligation eId="art_188__obligation_1">يحضر الأعضاء الذين يمثلون المصلحة المتعاقدة والمصلحة المستفيدة من الخدمات اجتماعات لجنة الصفقات القطاعية بانتظام وبصوت استشاري</ns0:obligation>. <ns0:obligation eId="art_188__obligation_2">ويكلف ممثل المصلحة المتعاقدة بتقديم جميع المعلومات الضرورية لاستيعاب محتوى الصفقة التي يتولى تقديمها</ns0:obligation>.</ns0:p>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_189">
+        <ns0:num>189</ns0:num>
+        <ns0:content>
+            <ns0:p><ns0:obligation eId="art_189__obligation_1">تتوج الرقابة التي تمارسها اللجنة القطاعية للصفقات بمقرر منح أو رفض التأشيرة في أجل أقصاه خمسة وأربعون (45) يوما، ابتداء من تاريخ إيداع الملف كاملا لدى كتابة هذه اللجنة</ns0:obligation> ويسير أجل دراسة الطعون بموجب أحكام <ns0:ref href="#art_82">المادة 82 من هذا المرسوم</ns0:ref>.</ns0:p>
+        </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_190">
+        <ns0:num>190</ns0:num>
+        <ns0:content>
+            <ns0:p><ns0:obligation eId="art_190__obligation_1">تصادق اللجنة القطاعية للصفقات على النظام الداخلي النموذجي الذي تتم الموافقة عليه بموجب مرسوم تنفيذي</ns0:obligation>.</ns0:p>
+        </ns0:content>
+    </ns0:article>
+</ns0:subsection>

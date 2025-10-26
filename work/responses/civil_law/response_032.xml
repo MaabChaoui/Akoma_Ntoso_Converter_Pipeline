@@ -1,0 +1,125 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_1_subsec_2">
+    <ns0:article eId="art_268">
+      <ns0:num>268</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>الوفاء لشخص غير الدائن، أو نائبه <ns0:obligation eId="art_268__obligation_1">لا يبرئ ذمة المدين</ns0:obligation> الا إذا أقر الدائن هذا الوفاء، أو عادت عليه منفعة منه، وبقدر هذه المنفعة، أو تم الوفاء بحسن نية للشخص كان الدين في حيازته.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_269">
+      <ns0:num>269</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا رفض الدائن دون مبرر قبول الوفاء المعروض عليه عرضا صحيحا أو رفض القيام بالاعمال التي لا يتم الوفاء الا بها، أو أعلن انه لن يقبل الوفاء، اعتبر انه قد تم اعذاره من الوقت الذي يسجل المدين عليه هذا الرفض باعلان رسمي.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_270">
+      <ns0:num>270</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا تم اعذار الدائن فإنه <ns0:obligation eId="art_270__obligation_1">يتحمل تبعة هلاك الشيء، أو تلفه</ns0:obligation> و<ns0:right eId="art_270__right_1">يصبح للمدين الحق في ايداع الشيء على نفقة الدائن، والمطالبة بتعويض، ما أصابه من ضرر</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_271">
+      <ns0:num>271</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان محل الوفاء شيئا معينا بالذات <ns0:right eId="art_271__right_1">جاز للمدين أن يحصل على ترخيص من القضاء في ايداعه</ns0:right>، فإذا كان هذا الشيء عقارا أو ما هو معد للبقاء حيث وجد <ns0:right eId="art_271__right_2">جاز للمدين أن يطلب وضعه تحت الحراسة</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_272">
+      <ns0:num>272</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_272__right_1">يجوز للمدين بعد استئذان القضاء أن يبيع بالمزاد العلني الأشياء التي يسرع إليها التلف، أو التي تكلف نفقات باهظة في ايداعها أو حراستها وايداع ثمن البيع بالخزينة العمومية</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا كان للاشياء سعر معروف في السوق فلا تباع بالمزاد العلني الا إذا تعذر بيعها بالتراضي وبالسعر المتداول عرفا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_273">
+      <ns0:num>273</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز القيام بالإيداع أو بكل إجراء مماثل :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- إذا كان المدين يجهل شخصية أو موطن الدائن،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أو كان الدائن عديم الأهلية، أو ناقصها ، ولم يكن له نائب يقبل عنه الوفاء،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أو كان الدين محل نزاع بين عدة أشخاص،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أو كانت هناك أسباب أخرى جدية تبرر هذا الاجراء.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_274">
+      <ns0:num>274</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:def eId="art_274__def_1">يقوم العرض الحقيقي بالنسبة إلى المدين مقام الوفاء</ns0:def>، إذا تلاه ايداع وفقا لاحكام <ns0:ref href="">قانون الاجراءات المدنية</ns0:ref>، أو تلاه أي إجراء مماثل يشترط قبول الدائن أو صحته بحكم له قوة الشيء المقضى به.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_275">
+      <ns0:num>275</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا عرض المدين على الدائن وأتبع هذا العرض بايداع أو باجراء مماثل <ns0:right eId="art_275__right_1">جاز له الرجوع في عرضه</ns0:right> ما دام الدائن لم يقبله أو لم يصدر حكم نهائي بصحته، وفي هذه الحالة <ns0:obligation eId="art_275__obligation_1">لا تبرأ ذمة الشركاء في الدين ولا ذمة الضامنين</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولكن إذا رجع المدين في عرضه بعد قبوله من الدائن أو بعد صحته بعد الحكم، وقبل الدائن منه هذا الرجوع، لم يكن لهذا الدائن أن يتمسك بما يكفل حظه من تأمينات وتبرأ ذمة الشركاء في الدين، وذمة الضامنين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>محل الوفاء</ns0:heading>
+    <ns0:article eId="art_276">
+      <ns0:num>276</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:def eId="art_276__def_1">الشيء المستحق أصلا هو الذي يكون به الوفاء</ns0:def>، فلا يجبر الدائن على قبول شيء غيره ولو كان هذا الشيء مساويا له في القيمة أو كانت له قيمة أعلى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_277">
+      <ns0:num>277</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_277__obligation_1">لا يجبر المدين الدائن على قبول وفاء جزئى لحقه</ns0:obligation> ما لم يوجد اتفاق أو نص يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا كان الدين متنازعا في جزء منه وقبل الدائن استيفاء الجزء المعترف به <ns0:obligation eId="art_277__obligation_2">فليس للمدين رفض الوفاء بهذا الجزء</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_278">
+      <ns0:num>278</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان المدين ملزما بالوفاء بالمصاريف زيادة على الدائن الأصلي وكان ما أداه لا يفي بالدين مع هذه الملحقات، خصم ما أدى من حساب المصاريف ثم من أصل الدين ما لم يتفق على غير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>

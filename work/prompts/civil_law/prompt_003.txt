@@ -1,0 +1,57 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الأول > chapter:الأول > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 3
+
+**Text to Convert:**
+‫المادة 10 : (معدلة) يسري على الحالة المدنية للأشخاص وأهليتهم قانون الدولة التي ينتمون إليها بجنسيتهم.
+ومع ذلك ففي التصرفات المالية التي تعقد في الجزائر وتنتج آثارها فيها إذا كان أحد الطرفين أجنبيا ناقص الأهلية، وكان نقص أهليته يرجع إلى سبب فيه خفاء لا يسهل تبينه على الطرف الآخر، فإن هذا السبب لا يؤثر في أهليته وفي صحة المعاملة.
+أما الأشخاص الاعتبارية من شركات وجمعيات ومؤسسات وغيرها، يسري على نظامها القانوني قانون الدولة التي يوجد فيها مقرها الاجتماعي الرئيسي والفعلي.
+غير أنه، إذا مارست الأشخاص الاعتبارية الأجنبية نشاطا في الجزائر ، فإنها تخضع للقانون الجزائري.
+المادة 11 : (معدلة) يسري على الشروط الموضوعية الخاصة بصحة الزواج القانون الوطني لكل من الزوجين.
+المادة 12 : (معدلة) يسري قانون الدولة التي ينتمي إليها الزوج وقت انعقاد الزواج على الآثار الشخصية والمالية التي يرتبها عقد الزواج.
+ويسري على انحلال الزواج والانفصال الجسماني القانون الوطني الذي ينتمي إليه الزوج وقت رفع الدعوى.
+المادة 13 : يسري القانون الجزائري وحده في الأحوال المنصوص عليها في المادتين 11 و12 إذا كان أحد الزوجين جزائريا وقت انعقاد الزواج، إلا فيما يخص أهلية الزواج.
+‫المادة 13 مكرر : (جديدة) يسري على النسب والإعتراف به وإنكاره قانون جنسية الأب وقت ميلاد الطفل.
+وفي حالة وفاة الأب قبل ميلاد الطفل يطبق قانون جنسية الأب وقت الوفاة.
+المادة 13 مكرر 1 : (جديدة) يسري على صحة الكفالة قانون جنسية كل من الكفيل والمكفول وقت إجرائها، ويسري على آثارها قانون جنسية الكفيل.
+وتطبق نفس الأحكام على التبني.
+المادة 14 : يطبق القانون الوطني على الالتزام بالنفقة بين الأقارب للمدين بها.
+المادة 15 : (معدلة) يسري على الشروط الموضوعية الخاصة بالولاية والوصاية والقوامة وغيرها من النظم المقررة لحماية القصر وعديمي الأهلية والغائبين قانون الشخص الذي تجب حمايته.
+غير أنه يطبق القانون الجزائري بالنسبة للتدابير المستعجلة إذا كان القصر وعديمو الأهلية والغائبون موجودين في الجزائر وقت اتخاذ هذه التدابير ، أو تعلقت بأموالهم الموجودة في الجزائر.
+المادة 16 : (معدلة) يسري على الميراث والوصية وسائر التصرفات التي تنفذ بعد الموت قانون جنسية الهالك أو الموصي أو من صدر منه التصرف وقت موته.
+ويسري على الهبة والوقف قانون جنسية الواهب أو الواقف وقت إجرائهما.
+المادة 17 : (معدلة) يخضع تكييف المال سواء كان عقارا أو منقولا إلى قانون الدولة التي يوجد فيها.
+يسري على الحيازة والملكية والحقوق العينية الأخرى قانون موقع العقار. ويسري على المنقول المادي قانون الجهة التي يوجد فيها وقت تحقق السبب الذي ترتب عليه كسب الحيازة أو الملكية أو الحقوق العينية الأخرى، أو فقدها.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

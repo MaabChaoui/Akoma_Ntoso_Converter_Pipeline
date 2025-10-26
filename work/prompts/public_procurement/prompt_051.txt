@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 51
+
+**Text to Convert:**
+المادة 157 : تمارس على الصفقات العمومية مختلف أنواع الرقابة المنصوص عليها في هذا المرسوم كيفما كان نوعها وفي حدود معينة، دون المساس بالأحكام القانونية الأخرى التي تطبق عليها.
+المادة 158 : يجب على المصلحة المتعاقدة أن تعد في بداية كل سنة مالية:
+- قائمة بكل الصفقات العمومية المبرمة خلال السنة المالية السابقة، وكذا أسماء المؤسسات أو تجمعات المؤسسات الحائزة عليها،
+- البرنامج التقديري للمشاريع التي يتعين الانطلاق فيها خلال السنة المالية المعنية، الذي يمكن أن يعدل إذا اقتضى الأمر ذلك، أثناء نفس السنة المالية.
+ويجب أن تنشر المعلومات السالفة الذكر إجباريا ، في النشرة الرسمية لصفقات المتعامل العمومي و/ أو في الموقع
+الإلكتروني للمصلحة المتعاقدة. وتعفى من هذا الإجراء الصفقات العمومية التي تكتسي طابعا خـصـوصـيـا لا يمكن نشرها.
+القسم الأول
+مختلف أنواع الرقابة
+القسم الفرعي الأول
+الرقابة الداخلية ولجنة فتح الأظرفة وتقييم العروض
+المادة 159 : تمارس الرقابة الداخلية، في مفهوم هذا المرسوم، وفق النصوص التي تتضمن تنظيم مختلف المصالح المتعاقدة وقوانينها الأساسية، دون المساس بالأحكام القانونية المطبقة على الرقابة الداخلية.
+ويجب أن تبين الكيفيات العملية لهذه الممارسة على الخصوص، محتوى مهمة كل هيئة رقابة والإجراءات اللازمة لتناسق عمليات الرقابة وفعالياتها.
+وعندما تكون المصلحة المتعاقدة خاضعة لسلطة وصية، فإن هذه الأخيرة تضبط تصميما نموذجيا يتضمن تنظيم رقابة الصفقات ومهمتها.
+المادة 160 : تحدث المصلحة المتعاقدة في إطار الرقابة الداخلية لجنة دائمة واحدة أو أكثر مكلفة بفتح الأظرفة وتحليل العروض والبدائل والأسعار الاختيارية عند الاقتضاء، تدعى في صلب النص "لجنة فتح الأظرفة وتقييم العروض". وتتشكل هذه اللجنة من موظفين مؤهلين تابعين للمصلحة المتعاقدة، يختارون لكفاءتهم.
+يمكن المصلحة المتعاقدة، تحت مسؤوليتها، أن تنشئ لجنة تقنية تكلف بإعداد تقرير تحليل العروض، لحاجات لجنة فتح الأظرفة وتقييم العروض.
+المادة 161 : تقوم لجنة فتح الأظرفة وتقييم العروض بعمل إداري وتقني تعرضه على المصلحة المتقاعدة التي تقوم بمنح الصفقة أو الإعلان عن عدم جدوى الإجراء أو إلغائه أو إلغاء المنح المؤقت للصفقة. وتصدر في هذا الشأن رأيا مبررا.
+المادة 162 : يحدد مسؤول المصلحة المتعاقدة بموجب مقرر ، تشكيلة لجنة فتح الأظرفة وتقييم العروض وقواعد تنظيمها وسيرها ونصابها، في إطار الإجراءات القانونية والتنظيمية المعمول بها.
+غير أن اجتماعات لجنة فتح الأظرفة وتقييم العروض في حصة فتح الأظرفة، تصح مهما يكن عدد أعضائها الحاضرين. ويجب أن تسهر المصلحة المتعاقدة على أن يسمح عدد الأعضاء الحاضرين بضمان شفافية الإجراء.
+تسجل لجنة فتح الأظرفة وتقييم العروض أشغالها المتعلقة بفتح الأظرفة وتقييم العروض في سجلين خاصين يرقمهما الأمر بالصرف ويؤشر عليهما بالحروف الأولى.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

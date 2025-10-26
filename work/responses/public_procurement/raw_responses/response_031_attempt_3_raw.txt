@@ -1,0 +1,96 @@
+# Prompt 31 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T15:20:23.701635
+# Response Time: 64.09 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_87">
+    <ns0:num>87</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>عندما يمكن تلبية بعض حاجات المصالح المتعاقدة من قبل <ns0:def eId="art_87__para_1__def_1">المؤسسات المصغرة، كما هي معرفة في التشريع والتنظيم المعمول بهما</ns0:def>، فإنه <ns0:obligation eId="art_87__para_1__obligation_1">يجب على المصالح المتعاقدة إلا في الحالات الاستثنائية المبررة قانونا كما ينبغي، تخصيص هذه الخدمات لها حصريا</ns0:obligation> مع مراعاة أحكام هذا المرسوم.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:obligation eId="art_87__para_2__obligation_1">يجب على المصلحة المتعاقدة تبرير الاستثناء المذكور في الفقرة السابقة، حسب الحالة في التقرير التقديمي لمشروع الصفقة أو الاستشارة</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>يمكن أن تكون الحاجات المذكورة أعلاه، في حدود عشرين في المائة (20) على الأكثر من الطلب العام، حسب الحالة، محل دفتر شروط منفصل أو حصة من دفتر شروط مخصص، بغض النظر عن الأحكام المخالفة <ns0:ref href="#">للمادة 27 من هذا المرسوم</ns0:ref>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>لا يمكن بأي حال من الأحوال أن تتجاوز المبالغ السنوية القصوى مع احتساب كل الرسوم الممنوحة لكل مؤسسة مصغرة في هذا الإطار، المبالغ الآتية :</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list>
+      <ns0:item>
+        <ns0:p>- اثني عشر مليون دينار (12.000.000 دج لخدمات الأشغال (هندسة مدنية وطرقات)،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- سبعة ملايين دينار (7.000.000 دج لخدمات الأشغال (أشغال البناء التقنية وأشغال البناء الثانوية)،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- مليوني دينار (2.000.000 دج) لخدمات الدراسات،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- أربعة ملايين دينار (4.000.000 دج) للخدمات،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- سبعة ملايين دينار (7.000.000 دج لخدمات اللوازم.</ns0:p>
+      </ns0:item>
+    </ns0:list>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>إذا تطلبت الظروف الاقتصادية ذلك، فإنه يمكن تحيين المبالغ المذكورة أعلاه، بصفة دورية، بموجب قرار من الوزير المكلف بالمالية.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:obligation eId="art_87__para_6__obligation_1">يتعين على المصالح المتعاقدة إبلاغ الهيئات المكلفة بترقية إنشاء المؤسسات المصغرة بكل المعلومات التي تخص منح الخدمات المذكورة أعلاه وتنفيذها</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>و<ns0:obligation eId="art_87__para_7__obligation_1">تكلف هذه الهيئات بإبلاغ المصالح المتعاقدة المعنية بكل المعلومات الضرورية لتطبيق أحكام هذه المادة</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>ويتم تبادل المعلومات المذكورة أعلاه، عن طريق الإرسال مع الإشعار بالاستلام.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:obligation eId="art_87__para_9__obligation_1">يجب على المصلحة المتعاقدة أن لا تشترط على المؤسسات المصغرة المنشأة حديثا التي لا يمكنها أن تقدم، على الأقل، حصيلة السنة الأولى من وجودها، إلا وثيقة من البنك أو من الهيئة المالية المعنية تبرر وضعيتها المالية</ns0:obligation>. <ns0:obligation eId="art_87__para_9__obligation_2">كما لا تشترط عليها المصلحة المتعاقدة المؤهلات المهنية المماثلة للصفقة المعنية، بل تأخذ بعين الاعتبار تلك المثبتة بالشهادات</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>توضح كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بقرار من الوزير المكلف بالمالية.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="sec_5_subsec_8">
+    <ns0:num>القسم الثامن</ns0:num>
+    <ns0:heading>مكافحة الفساد</ns0:heading>
+    <ns0:article eId="art_88">
+      <ns0:num>88</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p><ns0:obligation eId="art_88__para_1__obligation_1">تعد سلطة ضبط الصفقات العمومية وتفويضات المرفق العام المنشأة بموجب أحكام <ns0:ref href="#">المادة 213 من هذا المرسوم</ns0:ref>، مدونة أدبيات وأخلاقيات المهنة للأعوان العموميين المتدخلين في مراقبة وإبرام وتنفيذ الصفقات العمومية وتفويضات المرفق العام</ns0:obligation>، يوافق عليها الوزير المكلف بالمالية.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p><ns0:obligation eId="art_88__para_2__obligation_1">يطلع الأعوان العموميون المذكورون أعلاه على المدونة ، ويتعهدون باحترامها بموجب تصريح</ns0:obligation>. <ns0:obligation eId="art_88__para_2__obligation_2">كما يجب عليهم الإمضاء على تصريح بعدم وجود تضارب المصالح</ns0:obligation>. ويرفق نموذجا هذين التصريحين بالمدونة.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>
+```

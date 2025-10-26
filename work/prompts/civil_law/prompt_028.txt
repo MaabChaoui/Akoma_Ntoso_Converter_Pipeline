@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثالث > section:الثالث > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 28
+
+**Text to Convert:**
+المادة 233 : إذا صدر حكم على أحد المدينين المتضامنين فلا تكون لهذا الحكم سلطة على الآخرين.
+أما إذا صدر حكم لصالح أحدهم فيستفيد منه الآخرون، الا إذا كان هذا الحكم مبنيا على فعل خاص بالمدين المعني.
+المادة 234 : إذا وفي أحد المدينين المتضامنين كل الدين، فلا يرجع على أي من الباقين الا بقدر حصته في الدين، ولو كان بدعوى الحلول على الدائن.
+ويقسم الدين بالتساوي بين المدينين ما لم يكن هناك اتفاق أو نص يقضي بغير ذلك.
+المادة 235 : إذا أعسر أحد المدينين المتضامنين تحمل هذا الاعسار من وفي الدين وسائر المدينين الموسرين كل بقدر حصته.
+القسم الثاني
+عدم قابلية التجزئة
+المادة 236 : لا يقبل الالتزام الانقسام :
+- إذا ورد على محل لا يقبل الانقسام بطبيعته،
+- إذا تبين من غرض الطرفين أن تنفيذ الالتزام لا ينقسم، أو إذا انصرفت نيتهم إلى ذلك.
+‫المادة 237 : يلزم كل مدين متضامن بوفاء الدين كاملا إذا كان الالتزام لا يقبل الانقسام.
+ويرجع المدين الذي وفي الدين على باقي المدينين كل بقدر حصته الا إذا تبين من الظروف غير ذلك.
+المادة 238 : إذا تعدد الدائنون، أو ورثة الدائن في الالتزام غير القابل للانقسام جاز لكل واحد من هؤلاء أن يطالب باداء الالتزام كاملا ، فإذا اعترض أحدهم على الوفاء كان المدين ملزما به لهم مجتمعين، أو بايداع الشيء محل الالتزام.
+ويرجع الدائنون على الدائن الذي استوفي الالتزام كل بقدر حصته.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

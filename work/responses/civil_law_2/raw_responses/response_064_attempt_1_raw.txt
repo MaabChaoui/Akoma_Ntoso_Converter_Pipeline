@@ -1,0 +1,36 @@
+# Prompt 64 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:19:43.533950
+# Response Time: 75.28 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_1_subsec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>انقضاء عقد المقاولة</ns0:heading>
+    <ns0:article eId="art_566">
+      <ns0:num>566</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>يمكن لرب العمل أن يتحلل من العقد ويوقف التنفيذ في أي وقت قبل إتمامه. على أن يعوض المقاول عن جميع ما أنفقه من المصروفات، وما أنجزه من الأعمال وما كان يستطيع كسبه لو أنه أتم العمل.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>غير أنه يجوز للمحكمة أن تخفض مبلغ التعويض المستحق عما فات المقاول من كسب إذا كانت الظروف تجعل هذا التخفيض عادلا، ويتعين عليها بوجه خاص أن ينقص منه ما يكون المقاول قد اقتصده من جراء تحلل رب العمل من العقد وما يكون قد كسبه باستخدام وقته في أمر آخر.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_567">
+      <ns0:num>567</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>ينقضي عقد المقاولة باستحالة تنفيذ العمل المعقود عليه.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_568">
+      <ns0:num>568</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا هلك الشيء بسبب حادث مفاجئ قبل تسليمه لرب العمل فليس للمقاول أن

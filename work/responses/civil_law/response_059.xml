@@ -1,0 +1,132 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_501">
+    <ns0:num>501</ns0:num>
+    <ns0:heading>
+      <ns0:authorialNote>
+        <ns0:p>(<ns0:status>معدلة</ns0:status>)</ns0:p>
+      </ns0:authorialNote>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحق للمؤجر ، ضمانا لحقوقه الناشئة عن الإيجار، أن يحبس جميع المنقولات القابلة للحجز الموجودة في العين المؤجرة مادامت مثقلة بامتياز المؤجر ، ولو لم تكن مملوكة للمستأجر .</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يجوز للمؤجر أن يعترض على نقلها، وإذا نقلت رغم اعتراضه أو دون علمه، جاز له استردادها من الحائز ولو كان حسن النية، ولهذا الأخير المطالبة بحقوقه.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ولا يجوز للمؤجر استعمال حقه في الحبس أو في الاسترداد إذا كان نقل هذه المنقولات تقتضيه حرفة المستأجر، أو تقتضيه شؤون الحياة العادية، أو كانت المنقولات التي أبقيت في العين المؤجرة أو التي طلب استردادها تفي ببدل الإيجار.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_502">
+    <ns0:num>502</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة عند انتهاء مدة الإيجار فإذا أبقاها تحت يده دون حق وجب عليه أن يدفع للمؤجر تعويضا باعتبار القيمة الإيجارية للعين وباعتبار ما لحق المؤجر من ضرر.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_503">
+    <ns0:num>503</ns0:num>
+    <ns0:heading>
+      <ns0:authorialNote>
+        <ns0:p>(<ns0:status>معدلة</ns0:status>)</ns0:p>
+      </ns0:authorialNote>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة بالحالة التي كانت عليها وقت تسلمها، ويحرر وجاهيا محضر أو بيان وصفي بذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>إذا تم رد العين المؤجرة دون تحرير محضر أو دون بيان وصفها، يفترض في المؤجر أنه استردها في حالة حسنة ما لم يثبت العكس.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>المستأجر مسؤول عما يلحق العين المؤجرة من هلاك أو تلف ما لم يثبت أنه لا ينسب إليه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_504">
+    <ns0:num>504</ns0:num>
+    <ns0:heading>
+      <ns0:authorialNote>
+        <ns0:p>(<ns0:status>ملغاة</ns0:status>)</ns0:p>
+      </ns0:authorialNote>
+    </ns0:heading>
+  </ns0:article>
+  <ns0:subsection eId="sec_1_subsec_3">
+    <ns0:num>2 -</ns0:num>
+    <ns0:heading>التنازل عن الإيجار والإيجار الفرعي</ns0:heading>
+    <ns0:article eId="art_505">
+      <ns0:num>505</ns0:num>
+      <ns0:heading>
+        <ns0:authorialNote>
+          <ns0:p>(<ns0:status>معدلة</ns0:status>)</ns0:p>
+        </ns0:authorialNote>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يجوز للمستأجر أن يتنازل عن حقه في الإيجار أو يجري إيجارا من الباطن دون موافقة المؤجر كتابيا ما لم يوجد نص قانوني يقضي بخلاف ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_506">
+      <ns0:num>506</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>في حالة التنازل عن الإيجار يبقى المستأجر ضامنا للمتنازل له في تنفيذ التزاماته.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_507">
+      <ns0:num>507</ns0:num>
+      <ns0:heading>
+        <ns0:authorialNote>
+          <ns0:p>(<ns0:status>معدلة</ns0:status>)</ns0:p>
+        </ns0:authorialNote>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يكون المستأجر الفرعي ملتزما مباشرة تجاه المؤجر بالقدر الذي يكون بذمته للمستأجر الأصلي وذلك في الوقت الذي أنذره المؤجر.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ولا يجوز للمستأجر الفرعي أن يحتج تجاه المؤجر بما سبقه من بدل الإيجار إلى المستأجر الأصلي الا إذا تم ذلك قبل الإنذار طبقا للعرف، أو للاتفاق الثابت والمبرم وقت انعقاد الإيجار الفرعي.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_507-bis">
+      <ns0:num>507 مكرر</ns0:num>
+      <ns0:heading>
+        <ns0:authorialNote>
+          <ns0:p>(<ns0:status>جديدة</ns0:status>)</ns0:p>
+        </ns0:authorialNote>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تبقى الإيجارات المبرمة في ظل التشريع السابق خاضعة له مدة عشر (10) سنوات، ابتداء من تاريخ نشر هذا القانون في الجريدة الرسمية.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>غير أن الأشخاص الطبيعيين البالغين ستين (60) سنة كاملة عند نشر هذا القانون والذين لهم الحق في البقاء في الأمكنة المعدة للسكن وفقا للتشريع السابق، يبقون يتمتعون بهذا الحق إلى حين وفاتهم.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>لا يستفيد من هذا الحق الورثة ولا الأشخاص الذين يعيشون معهم.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_507-bis-1">
+      <ns0:num>507 مكرر 1</ns0:num>
+      <ns0:heading>
+        <ns0:authorialNote>
+          <ns0:p>(<ns0:status>جديدة</ns0:status>)</ns0:p>
+        </ns0:authorialNote>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تبقى الإيجارات ذات الاستعمال السكني المبرمة مع المؤسسات العمومية المختصة خاضعة للأحكام الخاصة بها.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_508">
+      <ns0:num>508</ns0:num>
+      <ns0:heading>
+        <ns0:authorialNote>
+          <ns0:p>(<

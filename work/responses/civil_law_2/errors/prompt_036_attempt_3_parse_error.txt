@@ -1,0 +1,59 @@
+# XML Parsing Error - Prompt 36, Attempt 3
+# Error: XML parsing error: mismatched tag: line 25, column 16
+# Timestamp: 2025-10-25T14:36:55.059387
+# ============================================================
+
+## Raw Response:
+```xml
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <subsection eId="sec_X_subsec_4">
+    <num>الرابع</num>
+    <heading>اتحاد الذمة</heading>
+    <article eId="art_304">
+      <num>304</num>
+      <paragraph>
+        <content>
+          <p>
+            <def eId="art_304__para_1__def_1">إذا اجتمع في شخص واحد صفتا الدائن والمدين بالنسبة إلى دين واحد انقضى هذا الدين بالقدر الذي اتحدت فيه الذمة.</def>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>وإذا زال السبب الذي أدى لاتحاد الذمة وكان لزواله أثر رجعي عاد الدين إلى الوجود بملحقاته بالنسبة إلى المعنيين بالأمر ويعتبر اتحاد الذمة كانه لم يكن.</p>
+        </content>
+      </paragraph>
+    </article>
+  </subsection>
+  <section eId="sec_3">
+    <num>الثالث</num>
+    <heading>انقضاء الالتزام دون الوفاء به</heading>
+    <subsection eId="sec_3_subsec_1">
+      <num>الأ
+
+## Cleaned Response:
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <subsection eId="sec_X_subsec_4">
+    <num>الرابع</num>
+    <heading>اتحاد الذمة</heading>
+    <article eId="art_304">
+      <num>304</num>
+      <paragraph>
+        <content>
+          <p>
+            <def eId="art_304__para_1__def_1">إذا اجتمع في شخص واحد صفتا الدائن والمدين بالنسبة إلى دين واحد انقضى هذا الدين بالقدر الذي اتحدت فيه الذمة.</def>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>وإذا زال السبب الذي أدى لاتحاد الذمة وكان لزواله أثر رجعي عاد الدين إلى الوجود بملحقاته بالنسبة إلى المعنيين بالأمر ويعتبر اتحاد الذمة كانه لم يكن.</p>
+        </content>
+      </paragraph>
+    </article>
+  </subsection>
+  <section eId="sec_3">
+    <num>الثالث</num>
+    <heading>انقضاء الالتزام دون الوفاء به</heading>
+    <subsection eId="sec_3_subsec_1">
+      <num>الأ

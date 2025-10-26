@@ -1,0 +1,33 @@
+{
+  "prompt_index": 40,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 6705,
+  "timestamp": "2025-10-25T14:44:10.905405",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:40:59.870040",
+      "status": "xml_parse_error",
+      "api_response_time": 74.786926,
+      "error": "XML parsing error: not well-formed (invalid token): line 69, column 224",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:42:15.659612",
+      "status": "xml_parse_error",
+      "api_response_time": 65.713436,
+      "error": "XML parsing error: mismatched tag: line 86, column 41",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:43:23.378147",
+      "status": "success",
+      "api_response_time": 47.52451,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

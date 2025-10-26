@@ -1,0 +1,29 @@
+{
+  "index": 28,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثاني",
+    "section:الثاني"
+  ],
+  "articles": [
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "41",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "23"
+  ],
+  "start_line": 855,
+  "end_line": 901,
+  "size": 3866,
+  "file": "chunk_028.txt"
+}

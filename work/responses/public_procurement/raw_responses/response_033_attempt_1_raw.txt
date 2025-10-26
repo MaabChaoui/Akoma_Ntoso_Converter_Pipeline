@@ -1,0 +1,183 @@
+# Prompt 33 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:22:13.680680
+# Response Time: 64.29 seconds
+# ============================================================
+
+```xml
+<ns0:section eId="sec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الفصل الرابع</ns0:num>
+  <ns0:heading>تنفيذ الصفقات العمومية وأحكام تعاقدية</ns0:heading>
+  <ns0:subsection eId="sec_4_subsec_1">
+    <ns0:num>القسم الأول</ns0:num>
+    <ns0:heading>البيانات الإلزامية</ns0:heading>
+    <ns0:article eId="art_95">
+      <ns0:num>95</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_95__para_1__obligation_1">يجب أن تشير كل صفقة عمومية إلى التشريع والتنظيم المعمول بهما وإلى هذا المرسوم.</ns0:obligation>
+              <ns0:obligation eId="art_95__para_1__obligation_2"> ويجب أن تتضمن على الخصوص البيانات الآتية :</ns0:obligation>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- التعريف الدقيق بالأطراف المتعاقدة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- هوية الأشخاص المؤهلين قانونا لإمضاء الصفقة وصفتهم،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- <ns0:def eId="art_95__list_1__item_3__def_1">موضوع الصفقة</ns0:def> محددا وموصوفا وصفا دقيقا،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- المبلغ المفصل والموزع بالعملة الصعبة والدينار الجزائري، حسب الحالة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شروط التسديد،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أجل تنفيذ الصفقة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بنك محل الوفاء،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شروط فسخ الصفقة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- تاريخ توقيع الصفقة ومكانه.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_95__para_2__obligation_1">ويجب أن تحتوي الصفقة العمومية، فضلا عن ذلك، على البيانات التكميلية الآتية :</ns0:obligation>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- كيفية إبرام الصفقة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- الإشارة إلى دفاتر البنود الإدارية العامة ودفاتر التعليمات التقنية المشتركة المطبقة على الصفقات التي تشكل جزءا لا يتجزأ منها،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شروط عمل المناولين واعتمادهم، إن وجدوا،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بند التحيين ومراجعة الأسعار،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بند الرهن الحيازي، إن كان مطلوبا</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- نسب العقوبات المالية وكيفيات حسابها ، وشروط تطبيقها أو النص على حالات الإعفاء منها،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- كيفيات تطبيق حالات القوة القاهرة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شروط دخول الصفقة حيز التنفيذ،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- النص في عقود المساعدة التقنية على أنماط مناصب العمل، وقائمة المستخدمين الأجانب ومستوى تأهيلهم، وكذا نسب الأجور والمنافع الأخرى التي تمنح لهم،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شروط استلام الصفقة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- القانون المطبق وشرط تسوية الخلافات،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بنود السرية والكتمان،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بند التأمينات،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بنود العمل التي تضمن احترام قانون العمل،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- البنود المتعلقة بحماية البيئة والتنمية المستدامة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- البنود المتعلقة باستعمال اليد العاملة المحلية، وبالإدماج المهني للأشخاص المحرومين من سوق الشغل والمعوقين.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="sec_4_subsec_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>الأسعار</ns0:heading>
+    <ns0:article eId="art_96">
+      <ns0:num>96</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يدفع أجر المتعامل المتعاقد وفق الكيفيات الآتية :</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- بالسعر الإجمالي والجزافي،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بناء على قائمة سعر الوحدة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بناء على النفقات المراقبة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- بسعر مختلط</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن المصلحة المتعاقدة مراعاة لاحترام الأسعار، تفضيل دفع مستحقات الصفقة وفق صيغة السعر الإجمالي والجزافي .</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_97">
+      <ns0:num>97</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن أن يكون السعر ثابتا أو قابلا للمراجعة. وعندما يكون السعر قابلا للمراجعة يجب أن تحدد الصفقة صيغة أو صيغ ،مراجعته، وكذلك كيفيات تطبيق هذه الصيغة أو الصيغ الخاصة بالمراجعة، ضمن الشروط المحددة في <ns0:ref href="#art_101">المواد 101 إلى 105</ns0:ref> أدناه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن أن يحين السعر حسب الشروط المحددة في <ns0:ref href="#art_98">المواد 98</ns0:ref> و <ns0:ref href="#art_99">99</ns0:ref> و <ns0:ref href="#art_100">100</ns0:ref> و <ns0:ref href="#art_105">105</ns0:ref> من هذا المرسوم.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن أن تحدد أسعار صفقة عمومية، استثناء، بصفة مؤقتة في الحالات الآتية :</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- الصفقات العمومية للإشراف على إنجاز أشغال مبرمة على أساس كلفة الغرض المطلوب،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- الصفقات العمومية المبرمة بالتراضي البسيط في حالة الاستعجال الملح،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- خدمات تكميلية، في إطار صفقات الأشغال.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن المصلحة المتعاقدة، في إطار الصفقات العمومية المعقدة المبرمة على أساس نجاعة يتوجب بلوغها، أن تدرج في الصفقة بندا تحفيزيا يسمح بالحصول من المتعامل المتعاقد على أحسن علاقة جودة/سعر/آجال.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:section>
+```

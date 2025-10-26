@@ -1,0 +1,72 @@
+# Prompt 52 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:55:06.162023
+# Response Time: 60.66 seconds
+# ============================================================
+
+```xml
+<ns0:fragment>
+    <ns0:subsection eId="sec_الخامس_subsec_الثاني">
+        <ns0:num>القسم الفرعي الثاني</ns0:num>
+        <ns0:heading>الرقابة الخارجية</ns0:heading>
+        <ns0:article eId="art_163">
+            <ns0:num>المادة 163 :</ns0:num>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>تتمثل <ns0:def eId="def_1" refersTo="#external_oversight">غاية الرقابة الخارجية، في مفهوم هذا المرسوم وفي إطار العمل الحكومي، في التحقق من مطابقة الصفقات العمومية المعروضة على الهيئات الخارجية المذكورة في <ns0:ref href="#sec_الثاني">القسم الثاني من هذا الفصل</ns0:ref>، للتشريع والتنظيم المعمول بهما</ns0:def>. وترمي الرقابة الخارجية أيضا إلى التحقق من مطابقة التزام المصلحة المتعاقدة للعمل المبرمج بكيفية نظامية.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>وتخضع الملفات التي تدخل في اختصاص لجان الصفقات للرقابة البعدية، طبقا للأحكام التشريعية والتنظيمية المعمول بها.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+        </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="sec_الخامس_subsec_الثالث">
+        <ns0:num>القسم الفرعي الثالث</ns0:num>
+        <ns0:heading>رقابة الوصاية</ns0:heading>
+        <ns0:article eId="art_164">
+            <ns0:num>المادة 164 :</ns0:num>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>تتمثل <ns0:def eId="def_2" refersTo="#guardianship_oversight">غاية رقابة الوصاية التي تمارسها السلطة الوصية في مفهوم هذا المرسوم، في التحقق من مطابقة الصفقات التي تبرمها المصلحة المتعاقدة لأهداف الفعالية والاقتصاد والتأكد من كون العملية التي هي موضوع الصفقة تدخل فعلا في إطار البرامج والأسبقيات المرسومة للقطاع</ns0:def>.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>وتعد المصلحة المتعاقدة، عند الاستلام النهائي للمشروع، تقريرا تقييميا عن ظروف إنجازه وكلفته الإجمالية مقارنة بالهدف المسطر أصلا.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>ويرسل هذا التقرير، حسب طبيعة النفقة الملتزم بها إلى مسؤول الهيئة العمومية أو الوزير أو الوالي أو رئيس المجلس الشعبي البلدي المعني، وكذلك إلى هيئة الرقابة الخارجية المختصة.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>وترسل نسخة من هذا التقرير إلى سلطة ضبط الصفقات العمومية وتفويضات المرفق العام المنشأة بموجب أحكام <ns0:ref href="#art_213">المادة 213 من هذا المرسوم</ns0:ref>.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+        </ns0:article>
+    </ns0:subsection>
+    <ns0:section eId="sec_الثاني">
+        <ns0:num>القسم الثاني</ns0:num>
+        <ns0:heading>هيئات الرقابة الخارجية القبلية للصفقات العمومية</ns0:heading>
+        <ns0:article eId="art_165">
+            <ns0:num>المادة 165 :</ns0:num>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>تحدث لدى كل مصلحة متعاقدة مذكورة في <ns0:ref href="#art_6">المادة 6 من هذا المرسوم</ns0:ref>، لجنة للصفقات تكلف بالرقابة القبلية الخارجية للصفقات العمومية في حدود مستويات الاختصاص المحددة في <ns0:ref href="#art_173">المادتين 173</ns0:ref> و <ns0:ref href="#art_184">184 من هذا المرسوم</ns0:ref>.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_166">
+            <ns0:num>المادة 166 :</ns0:num>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>يعين أعضاء اللجان المنشأة بموجب أحكام <ns0:ref href="#art_171">المواد 171</ns0:ref> و <ns0:ref href="#art_173">173</ns0:ref> و <ns0:ref href="#art_174">174 أدناه</ns0:ref>، بموجب مقرر من رئيس اللجنة.</ns0:p>
+                </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+                <ns0:content>
+                    <ns0:p>ويعين أعضاء اللجان المنشأة، بموجب أحكام <ns0:ref href="#art_172">المادتين 172</ns0:ref> و <ns0:ref href="#art_1

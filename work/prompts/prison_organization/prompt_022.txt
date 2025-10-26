@@ -1,0 +1,45 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:الثامن
+- Chunk Type: mixed
+- Chunk Index: 22
+
+**Text to Convert:**
+الباب الثامن
+الأحكام المشتركة
+المادة 158 : تحدث مدارس متخصصة تضمن تكوين موظفي إدارة السجون وتحسين مستواهم المهني.
+ويحدد تنظيمها وسيرها عن طريق التنظيم.
+المادة 159 : يمكن إعفاء المحبوس من بعض أو من كل الشروط الواجب توفرها للاستفادة من أحد أنظمة إعادة التربية والإدماج الاجتماعي، المنصوص عليها في هذا القانون عندما يقدم للسلطات بيانات أو معلومات كما هو محدد في المادة 135 من هذا القانون.
+المادة 160 : يستفيد المحبوس المعين للقيام بعمل أو بخدمة من أحكام تشريع العمل والحماية الاجتماعية، ما لم يكن ذلك متعارضا مع وضعه كمحبوس.
+المادة 161 : إذا وصل إلى علم وزير العدل، حافظ الأختام، أن مقرر قاضي تطبيق العقوبات المتخذ طبقا للمواد 129 و 130 و 141 من هذا القانون يؤثر على سلبا على الأمن أو النظام العام، فله أن يعرض الأمر على لجنة تكييف العقوبات في أجل أقصاه ثلاثون (30) يوما.
+وفي حالة إلغاء المقرر ، يعاد المحكوم عليه المستفيد إلى نفس المؤسسة العقابية لقضاء باقي عقوبته.
+المادة 162 : يتلقى المحبوس مقابل كل عمل مؤدى، فيما عدا ما يقوم به من أعمال طبقا لأحكام المادة 81 من هذا القانون، منحة مالية تقدر وفق جدول يحدد بموجب قرار مشترك بين وزير العدل حافظ الأختام، والوزير المكلف بالعمل.
+المادة 163 : تمنع الإشارة في الإجازات والشهادات التي تسلم للمحبوسين تطبيقا لأحكام هذا القانون، أنهم تحصلوا عليها خلال فترة حبسهم.
+المادة 164 : لإدارة السجون أن تبرم اتفاقيات مع هيئات عمومية أو خاصة بغرض تحسين تسيير المؤسسات العقابية، وتجسيد أهداف إعادة التربية والإدماج الاجتماعي للمحبوسين.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

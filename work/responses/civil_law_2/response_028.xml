@@ -1,0 +1,80 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_233">
+    <ns0:num>233</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا صدر حكم على أحد المدينين المتضامنين فلا تكون لهذا الحكم سلطة على الآخرين.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما إذا صدر حكم لصالح أحدهم فيستفيد منه الآخرون، الا إذا كان هذا الحكم مبنيا على فعل خاص بالمدين المعني.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_234">
+    <ns0:num>234</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا وفي أحد المدينين المتضامنين كل الدين، فلا يرجع على أي من الباقين الا بقدر حصته في الدين، ولو كان بدعوى الحلول على الدائن.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويقسم الدين بالتساوي بين المدينين ما لم يكن هناك اتفاق أو نص يقضي بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_235">
+    <ns0:num>235</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_235__para_1__obligation_1">إذا أعسر أحد المدينين المتضامنين تحمل هذا الاعسار من وفي الدين وسائر المدينين الموسرين كل بقدر حصته.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="book_2__chp_3__sec_3__subsec_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>عدم قابلية التجزئة</ns0:heading>
+    <ns0:article eId="art_236">
+      <ns0:num>236</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_236__para_1__def_1">لا يقبل الالتزام الانقسام :</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- إذا ورد على محل لا يقبل الانقسام بطبيعته،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- إذا تبين من غرض الطرفين أن تنفيذ الالتزام لا ينقسم، أو إذا انصرفت نيتهم إلى ذلك.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_237">
+      <ns0:num>237</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_237__para_1__obligation_1">يلزم كل مدين متضامن بوفاء الدين كاملا إذا كان الالتزام لا يقبل الانقسام.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويرجع المدين الذي وفي الدين على باقي المدينين كل بقدر حصته الا إذا تبين من الظروف غير ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_238">
+      <ns0:num>238</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا تعدد الدائنون، أو ورثة الدائن في الالتزام غير القابل للانقسام <ns0:right eId="art_238__para_1__right_1">جاز لكل واحد من هؤلاء أن يطالب باداء الالتزام كاملا</ns0:right> ، فإذا اعترض أحدهم على الوفاء <ns0:obligation eId="art_238__para_1__obligation_1">كان المدين ملزما به لهم مجتمعين، أو بايداع الشيء محل الالتزام.</ns0:obligation></ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويرجع الدائنون على الدائن الذي استوفي الالتزام كل بقدر حصته.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>

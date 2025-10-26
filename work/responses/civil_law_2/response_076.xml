@@ -1,0 +1,163 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_3" name="الثالث">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الحقوق العينية الاصلية</ns0:heading>
+    <ns0:chapter eId="book_3__chp_1" name="الأول">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>حق الملكية</ns0:heading>
+      <ns0:section eId="book_3__chp_1__sec_1" name="الأول">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>حق الملكية بوجه عام</ns0:heading>
+        <ns0:subsection eId="book_3__chp_1__sec_1__subsec_1" name="الأول">
+          <ns0:num>الأول</ns0:num>
+          <ns0:heading>نطاقه ووسائل حمايته</ns0:heading>
+          <ns0:article eId="art_674">
+            <ns0:num>674</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:def eId="art_674__para_1__def_1">الملكية هي حق المتمتع والتصرف في الأشياء بشرط أن لا يستعمل استعمالا تحرمه القوانين والأنظمة.</ns0:def></ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_675">
+            <ns0:num>675</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>مالك الشيء يملك كل ما يعد من عناصره الجوهرية بحيث لا يمكن فصله عنه دون أن يفسد أو يتلف أو يتغير.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>وتشمل ملكية الأرض ما فوقها وما تحتها إلى الحد المفيد في التمتع بها علوا وعمقا.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>ويجوز بمقتضى القانون أو الاتفاق أن تكون ملكية سطح الأرض منفصلة عن ملكية ما فوقها أو ما تحتها.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_676">
+            <ns0:num>676</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>لمالك الشيء الحق في كل ثماره ومنتجاته وملحقاته ما لم يوجد نص أو اتفاق يخالف ذلك.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_677">
+            <ns0:num>677</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>لا يجوز حرمان أي أحد من ملكيته الا في الأحوال والشروط المنصوص عليها في القانون. غير أن للإدارة الحق في نزع جميع الملكية العقارية أو بعضها ، أو نزع الحقوق العينية العقارية للمنفعة العامة مقابل تعويض منصف وعادل.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>وإذا وقع خلاف في مبلغ التعويض وجب أن يحدد هذا المبلغ بحكم قضائي الا أن تحديد مبلغ التعويض يجب أن لا يشكل بأي حال مانعا لحيازة الأملاك المنتزعة.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_678">
+            <ns0:num>678</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>لا يجوز إصدار حكم التأميم الا بنص قانوني على أن الشروط وإجراءات نقل الملكية والكيفية التي يتم بها التعويض يحددها القانون.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_679">
+            <ns0:num>679</ns0:num>
+            <ns0:heading>
+              <ns0:status>معدلة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يتم الحصول على الأموال والخدمات لضمان سير المرافق العمومية باتفاق رضائي وفق الحالات والشروط المنصوص عليها في القانون.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إلا أنه يمكن في الحالات الاستثنائية والاستعجالية وضمانا لاستمرارية المرفق العمومي، الحصول على الأموال والخدمات عن طريق الاستيلاء.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>ولا يجوز الاستيلاء بأي حال على المحلات المخصصة فعلا للسكن.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_680">
+            <ns0:num>680</ns0:num>
+            <ns0:heading>
+              <ns0:status>معدلة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يتم الاستيلاء بصفة فردية أو جماعية ويكون كتابيا.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يوقع الأمر من طرف الوالي أو كل سلطة مؤهلة قانونا ويوضح فيه إذا كان الاستيلاء بقصد الحصول على الأموال أو الخدمات، ويبين طبيعة وصفة و/أو مدة الخدمة وعند الاقتضاء مبلغ وطرق دفع التعويض و/أو الأجر.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_681">
+            <ns0:num>681</ns0:num>
+            <ns0:heading>
+              <ns0:status>معدلة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>ينفذ الاستيلاء مباشرة أو من قبل رئيس المجلس الشعبي البلدي.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>ويمكن في الحالات التي تقتضي ذلك، تنفيذه بالقوة بطريقة إدارية دون الاخلال بالعقوبات المدنية والجزائية التي أقرها التشريع المعمول به.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_681-bis-1">
+            <ns0:num>681 مكرر 1</ns0:num>
+            <ns0:heading>
+              <ns0:status>جديدة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>في حالة وجود حيازة من طرف المستفيد من الاستيلاء، يكون هذا الاستيلاء مسبوقا بجرد.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>وبنفس الطريقة يترتب عن استعادة الحيازة من طرف المستفيد إعداد جرد.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_681-bis-2">
+            <ns0:num>681 مكرر 2</ns0:num>
+            <ns0:heading>
+              <ns0:status>جديدة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يحدد تعويض الاستيلاء باتفاق بين الأطراف.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>وفي حالة عدم الاتفاق يحدد مبلغ التعويض عن طريق القضاء مع مراعاة ظروف وغرض الاستيلاء دون أن يتضرر المستفيد.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>كما يمكن منح التعويض في حالة تسبب المستفيد من الاستيلاء في نقص القيمة.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

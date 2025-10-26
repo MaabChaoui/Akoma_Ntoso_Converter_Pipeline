@@ -1,0 +1,51 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الأول > subsection:الرابع
+- Chunk Type: mixed
+- Chunk Index: 82
+
+**Text to Convert:**
+المادة 731 : يضمن المتقاسمون بعضهم لبعض ما قد يقع من تعرض أو استحقاق لسبب سابق على القسمة، ويكون كل منهم ملزما بنسبة حصته أن يعوض المتقاسم المتعرض له أو المنتزع حقه على أن تكون العبرة في تقدير الشيء بقيمته وقت القسمة فإذا كان أحد المتقاسمين معسرا ، وزع القدر الذي يلزمه على مستحق الضمان وجميع المتقاسمين غير المعسرين.
+غير أنه لا محل للضمان إذا كان هناك اتفاق صريح يقضي بالاعفاء منه في الحالة الخاصة التي نشأ عنها، ويمتنع الضمان أيضا إذا كان الاستحقاق راجعا إلى خطأ المتقاسم نفسه.
+المادة 732 : يجوز نقض القسمة الحاصلة بالتراضي إذا أثبت أحد المتقاسمين أنه لحقه منها غبن يزيد على الخمس (1/5)، على أن تكون العبرة في التقدير بقيمة الشيء وقت القسمة.
+ويجب أن ترفع الدعوى خلال السنة التالية للقسمة وللمدعى عليه أن يوقف سيرها ويمنع القسمة من جديد إذا أكمل للمدعى نقدا أو عينا ما نقص من حصته.
+المادة 733 : يتفق الشركاء في قسمة المهايأة على أن يختص كل منهم بجزء مفرز يساوي حصته في المال الشائع متنازلا لشركائه في مقابل ذلك عن الانتفاع بباقي الأجزاء ولا يصح هذا الاتفاق لمدة تزيد على خمس (5) سنوات. فإذا لم تشترط لها مدة أو انتهت المدة المتفق عليها ولم يحصل اتفاق جديد كانت مدتها سنة واحدة تتجدد إذا لم يعلن الشريك إلى شركائه قبل انتهاء السنة الجارية بثلاثة (3) أشهر أنه لا يرغب في التحديد.
+وإذا دامت قسمة المهايأة خمسة عشرة سنة انقلبت إلى قسمة نهائية ما لم يتفق الشركاء على غير ذلك.
+وإذا حاز الشريك على الشيوع جزءا مفرزا من المال الشائع مدة خمسة عشرة (15) سنة، افترض أن حيازته لهذا الجزء تستند إلى قسمة مهايأة.
+المادة 734 : يجوز أن تكون قسمة المهايأة أيضا بأن يتفق الشركاء على أن يتناولوا الانتفاع بجميع المال المشترك، كل منهم لمدة تتناسب مع حصته.
+المادة 735 : تخضع قسمة المهايأة من حيث جواز الاحتجاج بها على الغير ومن حيث أهلية المتقاسمين وحقوقهم والتزاماتهم وطرق الاثبات لأحكام عقد الإيجار ، ما دامت هذه الأحكام لا تتعارض مع طبيعة هذه القسمة.
+المادة 736 : يمكن للشركاء أن يتفقوا أثناء اجراءات القسمة النهائية على أن يقسم المال الشائع مهايأة بينهم، وتظل هذه القسمة نافذة حتى تتم القسمة النهائية.
+فإذا تعذر اتفاق الشركاء على قسمة المهاية، جاز للمحكمة أن تأمر بها إذا طلب منها ذلك أحد الشركاء وبعد الاستعانة، إذا اقتضى الأمر ذلك.
+‫المادة 737 : ليس للشركاء في مال شائع أن يطلبوا قسمته إذا تبين من الغرض الذي أعد له هذا المال، أنه يجب أن يبقى دائما على الشيوع.
+المادة 738 : لأعضاء الأسرة الواحدة الذين تجمعهم وحدة العمل أو المصلحة أن يتفقوا كتابة على إنشاء ملكية للأسرة. وتتكون هذه الملكية إما من تركة ورثوها واتفقوا على جعلها كلها أو بعضها ملكا للأسرة وإما من أي مال آخر لهم.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,25 @@
+{
+  "index": 58,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الثامن",
+    "section:الأول",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "493",
+    "494",
+    "495",
+    "496",
+    "497",
+    "498",
+    "499",
+    "500",
+    "501"
+  ],
+  "start_line": 1080,
+  "end_line": 1094,
+  "size": 2049,
+  "file": "chunk_058.txt"
+}

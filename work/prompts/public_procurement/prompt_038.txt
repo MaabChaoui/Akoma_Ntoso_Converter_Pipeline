@@ -1,0 +1,50 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 38
+
+**Text to Convert:**
+المادة 116 : تتم استعادة التسبيقات الجزافية والتسبيقات على التموين عن طريق اقتطاعات من المبالغ المدفوعة في شكل دفع على الحساب أو تسوية على رصيد الحساب، تقوم بها المصلحة المتعاقدة. ويبدأ استرداد التسبيقات بخصم من المبالغ التي يستحقها صاحب الصفقة العمومية، على أبعد تقدير عندما يبلغ مجموع المبالغ المدفوعة نسبة خمسة وثلاثين في المائة (35) من المبلغ الأصلي للصفقة . ويجب أن ينتهي استرداد التسبيقات عندما يبلغ مجموع المبالغ المدفوعة نسبة ثمانين في المائة (80%) من المبلغ الأصلي للصفقة.
+يمكن أن يكون الاسترداد الجزئي للتسبيقات محل تحرير جزئي يعادله لكفالة استرجاع التسبيقات.
+المادة 117 : يمكن أن يقدم دفع على الحساب لكل صاحب صفقة عمومية، إذا أثبت القيام بعمليات جوهرية في تنفيذ هذه الصفقة.
+غير أنه يجوز لأصحاب صفقات عمومية للأشغال أن يستفيدوا من دفعات على الحساب عند التموين بالمنتجات المسلمة في الورشة والتي لم تكن محل دفع عن طريق التسبيقات على التموين حتى نسبة ثمانين في المائة (80%) من مبلغها المحسوب بتطبيق الأسعار بالوحدة للتموين المعدة خصيصا للصفقة المقصودة على أساس الكميات المعاينة.
+ولا يستفيد المتعامل المتعاقد بأي حال من الأحوال من هذا الدفع على الحساب إلا فيما يخص التموينات المقتناة في الجزائر.
+المادة 118 : يكون الدفع على الحساب شهريا، غير أنه يمكن أن تنص الصفقة على فترة أطول تتلاءم مع طبيعة الخدمات. ويتوقف هذا الدفع على تقديم الوثائق المنصوص عليهم في دفتر الشروط، حسب الحالة.
+المادة 119 : تهدف التسوية على رصيد الحساب المؤقت إذا نصت عليها الصفقة، إلى دفع المبالغ المستحقة للمتعامل المتعاقد بعنوان التنفيذ العادي للخدمات المتعاقد عليها، مع خصم ما يأتي :
+- اقتطاع الضمان المحتمل،
+- الغرامات المالية التي تبقى على عاتق المتعامل، عند الاقتضاء،
+- الدفعات بعنوان التسبيقات والدفع على الحساب على اختلاف أنواعها، التي لم تسترجعها المصلحة المتعاقدة بعد.
+المادة 120 : يترتب على تسوية حساب الرصيد النهائي رد اقتطاعات الضمان ورفع اليد عن الكفالات التي كونها المتعامل المتعاقد، عند الاقتضاء.
+المادة 121 : يجب أن تحدد الصفقة الآجال المخولة للمصلحة المتعاقدة لتقوم بعمليات الإثبات التي تعطي الحق في الدفع. ويبدأ سريان الآجال اعتبارا من تقديم صاحب الصفقة العمومية طلبا بذلك مدعما بالمبررات الضرورية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

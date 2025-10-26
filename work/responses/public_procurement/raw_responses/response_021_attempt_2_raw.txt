@@ -1,0 +1,102 @@
+# Prompt 21 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:01:38.852992
+# Response Time: 65.30 seconds
+# ============================================================
+
+```xml
+<ns0:article eId="art_67" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>67</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:obligation eId="art_67__para_1__obligation_1">
+        <ns0:p>يجب أن تشتمل العروض على ملف الترشح وعرض تقني وعرض مالي.</ns0:p>
+      </ns0:obligation>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>يوضع ملف الترشح والعرض التقني والعرض المالي في أظرفة منفصلة ومقفلة بإحكام، يبين كل منها تسمية المؤسسة ومرجع طلب العروض وموضوعه، وتتضمن عبارة "ملف الترشح" أو "عرض تقني" أو "عرض مالي"، حسب الحالة.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وتوضع هذه الأظرفة في ظرف آخر مقفل بإحكام ومغفل ويحمل عبارة "لا يفتح إلا من طرف لجنة فتح الأظرفة وتقييم العروض - طلب العروض رقم..... - موضوع طلب العروض ".</ns0p>
+    </ns0p></ns0:paragraph>
+    <ns0:list eId="art_67__list_1">
+      <ns0:item eId="art_67__list_1__item_1">
+        <ns0:num>1 -</ns0:num>
+        <ns0:content>
+          <ns0:p>يتضمن ملف الترشح ما يأتي :</ns0:p>
+          <ns0:list eId="art_67__list_1__item_1__list_1">
+            <ns0:item eId="art_67__list_1__item_1__list_1__item_1">
+              <ns0:num>-</ns0:num>
+              <ns0:content>
+                <ns0:p>تصريح بالترشح،</ns0:p>
+                <ns0:paragraph>
+                  <ns0:p>يشهد المتعهد أو المرشح في التصريح بالترشح أنه :</ns0:p>
+                </ns0:paragraph>
+                <ns0:list eId="art_67__list_1__item_1__list_1__item_1__list_1">
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_1">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>غير مقصي أو ممنوع من المشاركة في الصفقات العمومية طبقا لأحكام <ns0:ref href="#art_75">المادتين 75</ns0:ref> و <ns0:ref href="#art_89">89</ns0:ref> من هذا المرسوم،</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_2">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>ليس في حالة تسوية قضائية وأن صحيفة سوابقه القضائية الصادرة منذ أقل من ثلاثة (3) أشهر تحتوي على الإشارة "لا شيء ". وفي خلاف ذلك، فإنه يجب أن يرفق العرض بنسخة من الحكم القضائي وصحيفة السوابق القضائية. وتتعلق صحيفة السوابق القضائية بالمرشح أو المتعهد عندما يتعلق الأمر بشخص طبيعي، والمسيّر أو المدير العام للمؤسسة عندما يتعلق الأمر بشركة،</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_3">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>استوفى واجباته الجبائية وشبه الجبائية وتجاه الهيئة المكلفة بالعطل المدفوعة الأجر والبطالة الناجمة عن الأحوال الجوية لقطاعات البناء والأشغال العمومية والري، عند الاقتضاء، بالنسبة للمؤسسات الخاضعة للقانون الجزائري والمؤسسات الأجنبية التي سبق لها العمل بالجزائر،</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_4">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>مسجل في السجل التجاري أو سجل الصناعة التقليدية والحرف فيما يخص الحرفيين الفنيين أو له البطاقة المهنية للحرفي، فيما يخص موضوع الصفقة،</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_5">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>يستوفي الإيداع القانوني لحساب شركته، فيما يخص الشركات الخاضعة للقانون الجزائري،</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_1__list_1__item_6">
+                    <ns0:num>*</ns0:num>
+                    <ns0:p>حاصل على رقم التعريف الجبائي، بالنسبة للمؤسسات الجزائرية والمؤسسات الأجنبية التي سبق لها العمل بالجزائر،</ns0:p>
+                  </ns0:item>
+                </ns0:list>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_67__list_1__item_1__list_1__item_2">
+              <ns0:num>-</ns0:num>
+              <ns0:p>تصريح بالنزاهة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_67__list_1__item_1__list_1__item_3">
+              <ns0:num>-</ns0:num>
+              <ns0:p>القانون الأساسي للشركات،</ns0:p>
+            </ns0s0:item>
+            <ns0:item eId="art_67__list_1__item_1__list_1__item_4">
+              <ns0:num>-</ns0:num>
+              <ns0:p>الوثائق التي تتعلق بالتفويضات التي تسمح للأشخاص بإلزام المؤسسة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_67__list_1__item_1__list_1__item_5">
+              <ns0:num>-</ns0:num>
+              <ns0:content>
+                <ns0:p>كل وثيقة تسمح بتقييم قدرات المرشحين أو المتعهدين ،أو ، عند الاقتضاء، المناولين :</ns0:p>
+                <ns0:list eId="art_67__list_1__item_1__list_1__item_5__list_1">
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_5__list_1__item_a">
+                    <ns0:num>أ-</ns0:num>
+                    <ns0:p>قدرات مهنية : شهادة التأهيل والتصنيف، اعتماد وشهادة الجودة، عند الاقتضاء.</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_5__list_1__item_b">
+                    <ns0:num>ب-</ns0:num>
+                    <ns0:p>قدرات مالية : وسائل مالية مبررة بالحصائل المالية والمراجع المصرفية.</ns0:p>
+                  </ns0:item>
+                  <ns0:item eId="art_67__list_1__item_1__list_1__item_5__list_1__item_c">
+                    <ns0:num>ج-</ns0:num>
+                    <ns0:p>قدرات تقنية : الوسائل البشرية والمادية والمراجع المهنية.</ns0:p>
+                  </ns0:item>
+                </ns0:list>
+              </ns0:content>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:item>
+      <ns0:item eId="art_67__list_1__item_2">
+        <ns0:num>2 -</ns0:num>
+        <ns0:content>
+          <ns0:p>يتضمن العرض التقني ما يأتي :</ns0:p>
+          <ns0:list eId="art_67__list_1__item_2__list_1">
+            <ns0:item

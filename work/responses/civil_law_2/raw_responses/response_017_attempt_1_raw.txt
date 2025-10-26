@@ -1,0 +1,135 @@
+# Prompt 17 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:00:58.142099
+# Response Time: 55.44 seconds
+# ============================================================
+
+```xml
+<ns0:article eId="art_139" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>139</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_139__obligation_1">حارس الحيوان، ولو لم يكن مالكا له، مسؤول عما يحدثه الحيوان من ضرر.</ns0:obligation> ولو ضل الحيوان أو تسرب، ما لم يثبت الحارس أن وقوع الحادث كان بسبب لا ينسب إليه.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_140" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>140</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>من كان حائزا بأي وجه كان لعقار أو جزء منه، أو منقولات، حدث فيها حريق <ns0:obligation eId="art_140__obligation_1">لا يكون مسؤولا نحو الغير عن الاضرار التي سببها هذا الحريق إلا إذا ثبت أن الحريق ينسب إلى خطئه أو خطأ من هو مسؤول عنهم.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_140__obligation_2">مالك البناء مسؤول عما يحدثه انهدام البناء من ضرر ولو كان انهداما جزئيا،</ns0:obligation> ما لم يثبت أن الحادث لا يرجع سببه إلى إهمال في الصيانة، أو قدم في البناء، أو عيب فيه.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:right eId="art_140__right_1">ويجوز لمن كان مهددا بضرر يصيبه من البناء أن يطالب المالك باتخاذ ما يلزم من التدابير الضرورية للوقاية من الخطر</ns0:right> فإن لم يقم المالك بذلك، جاز الحصول على إذن من المحكمة في اتخاذ هذه التدابير على حسابه.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_140_bis" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>140 مكرر</ns0:num>
+  <ns0:heading>
+    <ns0:status>جديدة</ns0:status>
+  </ns0:heading>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_140_bis__obligation_1">يكون المنتج مسؤول عن الضرر الناتج عن عيب في منتوجه حتى ولو لم تربطه بالمتضرر علاقة تعاقدية.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:def eId="art_140_bis__def_1">يعتبر منتوجا كل مال منقول ولو كان متصلا بعقار ، لاسيما المنتوج الزراعي والمنتوج الصناعي وتربية الحيوانات والصناعة الغذائية والصيد البري والبحري والطاقة الكهربائية.</ns0:def>
+      </ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_140_bis_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>140 مكرر 1</ns0:num>
+  <ns0:heading>
+    <ns0:status>جديدة</ns0:status>
+  </ns0:heading>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>إذا انعدم المسؤول عن الضرر الجسماني ولم تكن للمتضرر يد فيه، <ns0:obligation eId="art_140_bis_1__obligation_1">تتكفل الدولة بالتعويض عن هذا الضرر.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:section eId="sec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>شبه العقود</ns0:heading>
+  <ns0:subsection eId="sec_4__subsec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>الاثراء بلا سبب</ns0:heading>
+    <ns0:article eId="art_141">
+      <ns0:num>141</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>كل من نال عن حسن نية من عمل الغير أو من شيء له منفعة ليس لها ما يبررها <ns0:obligation eId="art_141__obligation_1">يلزم بتعويض من وقع الاثراء على حسابه بقدر ما استفاد من العمل أو الشيء.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_142">
+      <ns0:num>142</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تسقط دعوى التعويض عن الاثراء بلا سبب بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه من لحقته الخسارة بحقه في التعويض، وتسقط الدعوى في جميع الأحوال بانقضاء خمسة عشرة سنة من اليوم الذي ينشأ فيه هذا الحق.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="sec_4__subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>الدفع غير المستحق</ns0:heading>
+    <ns0:article eId="art_143">
+      <ns0:num>143</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>كل من تسلم على سبيل الوفاء ما ليس مستحقا له <ns0:obligation eId="art_143__obligation_1">وجب عليه رده.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>غير أنه لا محل للرد إذا كان من قام بالوفاء يعلم أنه غير ملزم بما دفعه، الا أن يكون ناقص الأهلية، أو يكون قد أكره على هذا الوفاء.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_144">
+      <ns0:num>144</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right eId="art_144__right_1">يصح استرداد غير المستحق إذا كان الوفاء قد تم تنفيذا لالتزام لم يتحقق سببه أو لالتزام زال سببه.</ns0:right>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_145">
+      <ns0:num>145</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يمكن للدائن أن يطالب بحق مؤجل قبل حلول أجله أما إذا تم الوفاء معجلا فلا يجوز استرداد ما دفع حتى ولو كان المدين يجهل الأجل.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وفي هذه الحالة <ns0:right eId="art_145__right_1">يجوز للمدين أن يطالب في حدود الضرر اللاحق به برد مبلغ الاثراء الذي حصل عليه الدائن بسبب هذا الوفاء المعجل.</ns0:right>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_146">
+      <ns0:num>146</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا محل لاسترداد غير المستحق إذا حصل الوفاء من غير المدين وترتب عليه أن الدائن، وهو حسن النية، قد تجرد من سند الدين أو مما حصل عليه من التأمينات أو ترك دعواه تسقط بالتقادم قبل المدين الحقيقي <ns0:obligation eId="art_146__obligation_1">ويلتزم المدين الحقيقي في هذه الحالة بتعويض الغير الذي قام بالوفاء.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:section>
+```

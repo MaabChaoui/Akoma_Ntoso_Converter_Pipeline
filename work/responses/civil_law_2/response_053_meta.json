@@ -1,0 +1,25 @@
+{
+  "prompt_index": 53,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 5099,
+  "timestamp": "2025-10-25T15:01:34.952901",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:59:45.937856",
+      "status": "xml_parse_error",
+      "api_response_time": 63.101142,
+      "error": "XML parsing error: mismatched tag: line 130, column 120",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:00:50.042090",
+      "status": "success",
+      "api_response_time": 44.90866,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

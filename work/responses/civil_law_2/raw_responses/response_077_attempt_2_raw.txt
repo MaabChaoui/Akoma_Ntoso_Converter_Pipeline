@@ -1,0 +1,158 @@
+# Prompt 77 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:39:03.697021
+# Response Time: 62.61 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_681-bis-3">
+    <ns0:num>681 مكرر 3</ns0:num>
+    <ns0:heading>
+      <ns0:status>new</ns0:status>
+    </ns0:heading>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:def eId="art_681-bis-3__para_1__def_1">يعد تعسفيا كل استيلاء تم خارج نطاق الحالات والشروط المحددة قانونا وأحكام <ns0:ref href="#art_679">المادة 679 وما يليها أعلاه</ns0:ref>
+          </ns0:def>، ويمكن أن يترتب عليه، زيادة على العقوبات الأخرى المنصوص عليها في التشريع المعمول به دفع تعويض يصدر عن طريق القضاء.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يتعلق هذا التعويض بإصلاح الضرر المتسبب ومكافأة العمل والرأسمال وكذا بتعويض كل نقص في الربح.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:section eId="sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>تقسيم الأشياء والأموال</ns0:heading>
+    <ns0:article eId="art_682">
+      <ns0:num>682</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_682__para_1__def_1">كل شيء غير خارج عن التعامل بطبيعته أو بحكم القانون يصلح أن يكون محلا للحقوق المالية.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_682__para_2__def_1">والأشياء التي تخرج عن التعامل بطبيعتها هي التي لا يستطيع أحد أن يستأثر بحيازتها</ns0:def>
+            <ns0:def eId="art_682__para_2__def_2">وأما الخارجة بحكم القانون فهي التي يجيز القانون أن تكون محلا للحقوق المالية.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_683">
+      <ns0:num>683</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_683__para_1__def_1">كل شيء مستقر بحيزه وثابت فيه ولا يمكن نقله منه دون تلف فهو عقار</ns0:def>، <ns0:def eId="art_683__para_1__def_2">وكل ما عدا ذلك من شيء فهو منقول.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_683__para_2__def_1">غير أن المنقول الذي يضعه صاحبه في عقار يملكه، رصدا على خدمة هذا العقار أو استغلاله يعتبر عقارا بالتخصيص.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_684">
+      <ns0:num>684</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_684__para_1__def_1">يعتبر مالا عقاريا كل حق عيني يقع على عقار، بما في ذلك حق الملكية، وكذلك كل دعوى تتعلق بحق عيني على عقار.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_685">
+      <ns0:num>685</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_685__para_1__def_1">الأشياء القابلة للاستهلاك هي التي ينحصر استعمالها بحسب ما أعدت له، في استهلاكها أو انفاقها.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_685__para_2__def_1">ويعتبر قابلا للاستهلاك كل شيء يكون جزءا من المحل التجاري وهو معد للبيع.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_686">
+      <ns0:num>686</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_686__para_1__def_1">الأشياء المثلية هي التي يقوم بعضها مقام بعض عند الوفاء والتي تقدر عادة في التعامل بين الناس بالعدد، أو المقياس أو الكيل، أو الوزن.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_687">
+      <ns0:num>687</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنظم قوانين خاصة الحقوق التي ترد على أشياء غير مادية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_688">
+      <ns0:num>688</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_688__para_1__def_1">تعتبر أموالا للدولة العقارات والمنقولات التي تخصص بالفعل أو بمقتضى نص قانوني لمصلحة عامة، أو لادارة، أو لمؤسسة عمومية أو لهيئة لها طابع إداري، أو لمؤسسة اشتراكية، أو لوحدة مسيرة ذاتيا أو لتعاونية داخلة في نطاق الثورة الزراعية.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_689">
+      <ns0:num>689</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_689__para_1__obligation_1">لا يجوز التصرف في أموال الدولة، أو حجزها ، أو تملكها بالتقادم</ns0:obligation> غير أن القوانين التي تخصص هذه الأموال لاحدى المؤسسات المشار إليها في <ns0:ref href="#art_688">المادة 688</ns0:ref> ، تحدد شروط إداراتها، وعند الاقتضاء شروط عدم التصرف فيها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>القيود التي تلحق حق الملكية</ns0:heading>
+    <ns0:article eId="art_690">
+      <ns0:num>690</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_690__para_1__obligation_1">يجب على المالك أن يراعي في استعمال حقه ما تقضي به التشريعات الجاري بها العمل والمتعلقة بالمصلحة العامة، أو المصلحة الخاصة.</ns0:obligation> وعليه أيضا مراعاة الأحكام الآتية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_691">
+      <ns0:num>691</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_691__para_1__obligation_1">يجب على المالك الا يتعسف في استعمال حقه إلى حد يضر بملك الجار.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وليس للجار أن يرجع على جاره في مضار الجوار المألوفة غير أنه <ns0:right eId="art_691__para_2__right_1">يجوز له أن يطلب إزالة هذه المضار إذا تجاوزت الحد المألوف</ns0:right> وعلى القاضي أن يراعي في ذلك العرف وطبيعة العقارات وموقع كل منها بالنسبة إلى الآخرين والغرض الذي خصصت له.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>
+```

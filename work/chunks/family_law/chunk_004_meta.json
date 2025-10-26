@@ -1,0 +1,26 @@
+{
+  "index": 4,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الأول",
+    "chapter:الأول",
+    "section:الخامس"
+  ],
+  "articles": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "45 مكرر",
+    "46"
+  ],
+  "start_line": 114,
+  "end_line": 142,
+  "size": 1746,
+  "file": "chunk_004.txt"
+}

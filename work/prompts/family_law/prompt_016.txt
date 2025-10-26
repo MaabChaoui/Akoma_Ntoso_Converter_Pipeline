@@ -1,0 +1,46 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > section:الأول > section:الرابع
+- Chunk Type: article
+- Chunk Index: 16
+
+**Text to Convert:**
+المادة 7: يجب على الموثق أو ضابط الحالة المدنية التأكد من خلال الاستماع إلى كلا الطرفين في أن واحد من علمهما بنتائج الفحوصات التي خضع لها كل منهما وبالأمراض أو العوامل التي قد تشكل خطراً يتعارض مع الزواج و يؤشر بذلك في عقد الزواج.
+لا يجوز للموثق أو ضابط الحالة المدنية رفض إبرام عقد الزواج لأسباب طبية خلافا لإرادة المعنيين.
+المادة 8 : ينشر هذا المرسوم في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.
+حرر بالجزائر في 13 ربيع الثاني عام 1427 الموافق 11 مايو سنة 2006.
+
+
+أحمد أويحيى
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefix
+
+Return ONLY the XML without any additional explanation or markdown formatting.
+
+Focus on detailed article structure including all paragraphs, lists, and sub-items.

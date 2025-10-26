@@ -1,0 +1,51 @@
+<ns0:chapter eId="chp_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>حق التخصيص</ns0:heading>
+  <ns0:section eId="chp_2_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>انشاء حق التخصيص</ns0:heading>
+    <ns0:article eId="art_937">
+      <ns0:num>937</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز لكل دائن بيده حكم واجب التنفيذ صادر في أصل الدعوى يلزم المدين بشيء معين، أن يحصل على <ns0:right eId="art_937__right_1">حق تخصيص بعقارات مدينة ضمانا لأصل الدين والمصاريف</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ولا يجوز للدائن بعد موت المدين أخذ تخصيص على عقار في التركة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_938">
+      <ns0:num>938</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يجوز الحصول على حق تخصيص بناء على حكم صادر من محكمة أجنبية أو على قرار صادر من محكمتين إلا إذا أصبح حكم القرار واجب التنفيذ.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_939">
+      <ns0:num>939</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز الحصول على حق تخصيص بناء على حكم يثبت صلحا أو اتفاقا تم بين الطرفين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_940">
+      <ns0:num>940</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يجوز أخذ حق التخصيص إلا على عقار أو عقارات معينة مملوكة للمدين وقت قيد هذا الحق وجائز بيعها بالمزاد العلني.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_941">
+      <ns0:num>941</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>على الدائن الذي يريد أخذ تخصيص على عقارات مدينة أن <ns0:obligation eId="art_941__obligation_1">يقدم عريضة بذلك إلى رئيس المحكمة التي تقع في دائرتها العقارات التي يريد التخصيص بها</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:chapter>

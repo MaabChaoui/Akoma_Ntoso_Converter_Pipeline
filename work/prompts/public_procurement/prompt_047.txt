@@ -1,0 +1,51 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:التاسع
+- Chunk Type: mixed
+- Chunk Index: 47
+
+**Text to Convert:**
+المادة 146 : يمكن صندوق ضمان الصفقات العمومية تمويل الصفقات العمومية لتسهيل تنفيذها، لا سيما منها تسديد كشوف أو فواتير، في إطار رصد ديون أصحاب الصفقات العمومية وكذلك :
+1 - في إطار التمويل المسبق لتحسين خزينة صاحب الصفقة العمومية قبل أن تعترف له المصلحة المتعاقدة بحقوقه في التسديد،
+2 - في إطار القرض مقابل الحقوق المكتسبة،
+3 - في إطار الضمان على التسبيقات الاستثنائية الممنوحة مقابل الرهون الحيازية لمختلف الصفقات المبرمة من قبل المصالح المتعاقدة المذكورة في المادة 6 من هذا المرسوم.
+القسم الثامن
+العقوبات المالية
+المادة 147 : يمكن أن ينجر عن عدم تنفيذ الالتزامات التعاقدية من قبل المتعاقد في الآجال المقررة أو تنفيذها غير المطابق، فرض عقوبات مالية دون الإخلال بتطبيق العقوبات المنصوص عليها في التشريع المعمول به.
+تحدد الأحكام التعاقدية للصفقة نسبة العقوبات المالية وكيفيات فرضها أو الإعفاء منها طبقا لدفاتر الشروط المذكورة في المادة 26 من هذا المرسوم باعتبارها عناصر مكونة للصفقات العمومية.
+تقتطع العقوبات المالية التعاقدية المطبقة على المتعاملين المتعاقدين بموجب بنود الصفقة من الدفعات التي تتم حسب الشروط والكيفيات المنصوص عليها في الصفقة.
+يعود القرار بالإعفاء من دفع العقوبات المالية بسبب التأخير إلى مسؤولية المصلحة المتعاقدة. ويطبق هذا الإعفاء عندما لا يكون التأخير قد تسبب فيه المتعامل المتعاقد الذي تسلم له في هذه الحالة أوامر بتوقيف الأشغال أو باستئنافها.
+وفي حالة القوة القاهرة، تعلق الآجال ولا يترتب على التأخير فرض العقوبات المالية بسبب التأخير، ضمن الحدود المسطرة في أوامر توقيف واستئناف الخدمة التي تتخذها نتيجة ذلك المصلحة المتعاقدة.
+وفي كلتا الحالتين، يترتب على الإعفاء من العقوبات المالية، بسبب التأخر، تحرير شهادة إدارية.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,100 @@
+<ns0:fragment eId="chp_9_frag_63" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_559">
+    <ns0:num>المادة 559</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_559__obligation_1">تدفع الأجرة عند تسلم العمل</ns0:obligation> الا إذا اقتضى العرف أو الاتفاق خلاف ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_560">
+    <ns0:num>المادة 560</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا أبرم عقد بمقتضى مقايسة على أساس الوحدة وتبين في أثناء العمل أنه من الضروري لتنفيذ التصميم المتفق عليه مجاوزة المقايسة المقدرة مجاوزة محسوسة <ns0:obligation eId="art_560_p1_obligation_1">وجب على المقاول أن يخطر في الحال رب العمل بذلك مبينا مقدار ما يتوقعه من زيادة في الثمن</ns0:obligation>. فإن لم يفعل سقط حقه في استرداد ما جاوز به قيمة المقايسة من نفقات.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>فإذا اقتضت الضرورة مجاوزة المقايسة لتنفيذ التصميم المتفق عليه مجاوزة جسيمة <ns0:right eId="art_560_p2_right_1">جاز لرب العمل أن يتحلل من العقد ويوقف التنفيذ على أن يكون ذلك دون إبطاء</ns0:right>، <ns0:obligation eId="art_560_p2_obligation_1">مع إيفاء المقاول قيمة ما أنجزه من الأعمال، مقدرة وفقا لشروط العقد، دون أن يعوضه عما كان يستطيع كسبه لو أنه أتم العمل</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_561">
+    <ns0:num>المادة 561</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا أبرم العقد بأجر جزافي على أساس تصميم اتفق عليه مع رب العمل فليس للمقاول أن يطالب بأية زيادة في الأجر ولو حدث في هذا التصميم تعديل أو إضافة الا أن يكون ذلك راجعا إلى خطا من رب العمل أو يكون مأذونا به منه واتفق مع المقاول على أجره.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_561_p2_obligation_1">ويجب أن يحصل هذا الاتفاق كتابة</ns0:obligation>، الا إذا كان العقد الأصلي ذاته قد اتفق عليه مشافهة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>على أنه إذا انهار التوازن الاقتصادي بين التزامات كل من رب العمل والمقاول بسبب حوادث استثنائية عامة لم تكن في الحسبان وقت التعاقد، وتداعى بذلك الأساس الذي قام عليه التقدير المالي لعقد المقاولة، <ns0:right eId="art_561_p3_right_1">جاز للقاضي أن يحكم بزيادة الأجرة أو بفسخ العقد</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_562">
+    <ns0:num>المادة 562</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا لم يحدد الأجر سلفا <ns0:obligation eId="art_562__obligation_1">وجب الرجوع في تحديده إلى قيمة العمل ونفقات المقاول</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_563">
+    <ns0:num>المادة 563</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_563_p1_right_1">يستحق المهندس المعماري أجرا مستقلا عن وضع التصميم وعمل المقايسة وآخر عن إدارة الأعمال</ns0:right>. وتحدد الأجرة وفقا للعقد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه إذا لم يتم العمل بمقتضى التصميم الذي وضعه المهندس <ns0:obligation eId="art_563_p2_obligation_1">وجب تقدير الأجر بحسب الزمن الذي استغرقه وضع التصميم مع مراعاة طبيعة هذا العمل</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:section eId="sec_3">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>المقاولة الفرعية</ns0:heading>
+    <ns0:article eId="art_564">
+      <ns0:num>المادة 564</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_564_p1_right_1">يجوز للمقاول أن يوكل تنفيذ العمل في جملته أو في جزء منه إلى مقاول فرعي إذا لم يمنعه من ذلك شرط في العقد أو لم تكن طبيعة العمل تفرض الاعتماد على كفاءته الشخصية</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_564_p2_obligation_1">ولكن يبقى في هذه الحالة مسؤولا عن المقاول الفرعي تجاه رب العمل</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_565">
+      <ns0:num>المادة 565</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_565_p1_right_1">يكون للمقاولين الفرعيين والعمال الذين يشتغلون لحساب المقاول في تنفيذ العمل، حق مطالبة رب العمل مباشرة بما يجاوز القدر الذي يكون مدينا به للمقاول الأصلي وقت رفع الدعوى</ns0:right>، ويكون لعمال المقاول الفرعي مثل هذا الحق تجاه كل من المقاول الأصلي ورب العمل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_565_p2_right_1">ولهم في حالة توقيع الحجز من أحدهم على ما تحت يد رب العمل أو المقاول الأصلي امتياز على المبالغ المستحقة للمقاول الأصلي أو للمقاول الفرعي وقت توقيع الحجز</ns0:right>. ويكون الامتياز لكل منهم بنسبة حقه، ويجوز أداء هذه المبالغ إليهم مباشرة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_565_p3_right_1">وحقوق المقاولين الفرعيين والعمال المقررة بمقتضى هذه المادة، مقدمة على حقوق الشخص الذي تنازل له المقاول عن دينه تجاه رب العمل</ns0:right>.</

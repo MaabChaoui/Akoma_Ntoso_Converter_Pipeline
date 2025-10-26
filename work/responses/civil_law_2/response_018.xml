@@ -1,0 +1,135 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_147">
+    <ns0:num>147</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان من تسلم غير مستحق حسن النية فلا يلزم أن يرد إلا ما تسلم.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما إذا كان سيئ النية فإنه <ns0:obligation eId="obligation_1">يلزم أيضا برد الأرباح التي جناها، أو التي قصر في جنيها من الشيء الذي تسلمه بغير حق، وذلك من يوم الوفاء، أو من اليوم الذي أصبح فيه سيئ النية</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وعلى أي حال <ns0:obligation eId="obligation_2">يلزم من تسلم غير المستحق برد الثمرات من يوم رفع الدعوى</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_148">
+    <ns0:num>148</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا لم تتوافر أهلية التعاقد فيمن تسلم غير المستحق فلا يكون ملزما إلا بالقدر الذي أثرى به.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_149">
+    <ns0:num>149</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تسقط دعوى استرداد ما دفع بغير حق بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه من دفع غير المستحق بحقه في الاسترداد وتسقط الدعوى في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الفضالة</ns0:heading>
+    <ns0:article eId="art_150">
+      <ns0:num>150</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="def_1">الفضالة هي أن يتولى شخص عن قصد القيام بالشأن لحساب شخص آخر، دون أن يكون ملزما بذلك</ns0:def>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_151">
+      <ns0:num>151</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تتحقق الفضالة ولو كان الفضولي، أثناء توليه شأنا لنفسه، قد تولى شأن غيره لما بين الأمرين من ارتباط لا يمكن معه القيام بأحدهما منفصلا عن الآخر.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_152">
+      <ns0:num>152</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تسري قواعد الوكالة إذا أجاز رب العمل ما قام به الفضولي.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_153">
+      <ns0:num>153</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="obligation_3">يجب على الفضولي أن يمضي في العمل الذي بدأه إلى أن يتمكن رب العمل من مباشرته بنفسه كما يجب عليه أن يخطر بتدخله رب العمل متى استطاع ذلك</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_154">
+      <ns0:num>154</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="obligation_4">يجب على الفضولي أن يبذل في القيام بالعمل عناية الشخص العادي، ويكون مسؤولا عن خطئه</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ومع ذلك فللقاضي أن ينقص مبلغ التعويض المترتب على هذا الخطأ، إذا كانت الظروف تبرر ذلك.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا عهد الفضولي إلى غيره، بكل العمل الذي تكلف به أو ببعضه كان مسؤولا عن تصرفات نائبه، دون إخلال بما لرب العمل من الرجوع مباشرة على هذا النائب.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا تعدد الفضوليون في القيام بعمل واحد كانوا متضامنين في المسؤولية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_155">
+      <ns0:num>155</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="obligation_5">يلزم الفضولي بما يلزم به الوكيل من رد ما تسلمه بسبب الفضالة، وتقديم حساب ما قام به</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_156">
+      <ns0:num>156</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا مات الفضولي التزم ورثته بما يلزم به ورثة الوكيل طبقا لاحكام <ns0:ref href="#art_589__para_2">المادة 589 فقرة 2</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا مات رب العمل بقي الفضولي ملتزما نحو الورثة بما كان ملزما به نحو مورثهم.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_157">
+      <ns0:num>157</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يعتبر الفضولي نائبا عن رب العمل، متى كان قد بذل في إدارته عناية الشخص العادي، ولو لم تتحقق النتيجة المقصودة وفي هذه الحالة يكون <ns0:obligation eId="obligation_6">رب العمل ملزما بتنفيذ التعهدات التي عقدها الفضولي لحسابه، وبتعويضه عن التعهدات التي التزم بها، وبرد النفقات الضرورية أو النافعة التي سوغتها الظروف، وبتعويضه عن الضرر الذي لحقه بسبب قيامه بالعمل</ns0:obligation>، ولا <ns0:right eId="right_1">يستحق الفضولي أجرا على عمله</ns0:right> إلا إذا كان هذا العمل من أعمال مهنته.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_158">
+      <ns0:num>158</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا لم تتوافر في الفضولي أهلية التعاقد فلا يكون مسؤولا عن ادارته الا بالقدر الذي أثرى به، ما لم تكن مسئوليته ناشئة عن عمل غير مشروع.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما رب العمل فتبقى مسئوليته كاملة، ولو لم تتوافر فيه أهلية التعاقد.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_159">
+      <ns0:num>159</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تسقط الدعوى الناشئة عن الفضالة بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه كل طرف بحقه، وتسقط في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>

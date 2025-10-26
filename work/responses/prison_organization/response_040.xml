@@ -1,0 +1,28 @@
+<chapter xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="chapter_7">
+  <num>الباب السابع</num>
+  <heading>أحكام ختامية</heading>
+  <article eId="art_180">
+    <num>المادة 180 :</num>
+    <content>
+      <paragraph>
+        <p>تلغى أحكام <ref href="/dz/law/1990-04-07/90-09/!main">القانون رقم 90-09 المؤرخ في 12 رمضان عام 1410 الموافق 7 أبريل سنة 1990 والمتعلق بالولاية</ref>، المتمم.</p>
+      </paragraph>
+    </content>
+  </article>
+  <article eId="art_181">
+    <num>المادة 181 :</num>
+    <content>
+      <paragraph>
+        <p>ينشر هذا القانون في الجريدة الرسميّة للجمهورية الجزائرية الديمقراطية الشعبية.</p>
+      </paragraph>
+    </content>
+  </article>
+  <conclusions>
+    <formula name="enactingFormula">
+      <p>حرّر بالجزائر في 28 ربيع الأول عام 1433 الموافق 21 فبراير سنة 2012.</p>
+    </formula>
+    <signature>
+      <person refersTo="#abdelazizBouteflika">عبد العزيز بوتفليقة</person>
+    </signature>
+  </conclusions>
+</chapter>

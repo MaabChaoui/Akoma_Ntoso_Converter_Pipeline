@@ -1,0 +1,148 @@
+# XML Parsing Error - Prompt 27, Attempt 3
+# Error: XML parsing error: mismatched tag: line 69, column 195
+# Timestamp: 2025-10-25T14:21:08.218141
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:subsection eId="sec_3_subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:article eId="art_221">
+    <ns0:num>221</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>كل ما يستوفيه أحد الدائنين المتضامنين من الدين <ns0:right eId="art_221__right_1">يصير ملكا لجميع الدائنين وتقسم بينهم حسب وتكون القسمة : بينهم بالتساوي ما لم يوجد اتفاق أو نص قانوني يقضي بغير ذلك</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_222">
+    <ns0:num>222</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان التضامن بين المدينين فإن وفاء أحدهم للدين مبرئ ذمة الباقين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_223">
+    <ns0:num>223</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_223__right_1">يجوز للدائن مطالبة المدينين المتضامنين مجتمعين أو منفردين</ns0:right> على أن يراعى في ذلك ما يلحق رابطة كل مدين من وصف.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_223__obligation_1">ولا يجوز للمدين إذا طالبه أحد الدائنين بالوفاء أن يعارض بأوجه الدفع الخاصة بغيره من المدينين</ns0:obligation> ولكن <ns0:right eId="art_223__right_2">يجوز له أن يعارض بأوجه الدفع الخاصة به وبالتي يشترك فيها جميع المدينين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_224">
+    <ns0:num>224</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يترتب على تجديد الدين بين الدائن وأحد المدينين المتضامنين تبرئة ذمة باقي المدينين إلا إذا احتفظ الدائن بحقه قبلهم.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_225">
+    <ns0:num>225</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_225__obligation_1">لا يجوز للمدين المتضامن التمسك بالمقاصة التي تقع بين الدائن ومدين متضامن آخر الا بقدر حصة هذا المدين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_226">
+    <ns0:num>226</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا اتحدت الذمة بين شخص الدائن وأحد مدينيه المتضامنين، فإن الدين لا ينقضي بالنسبة إلى باقي المدينين الا بقدر حصة المدين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_227">
+    <ns0:num>227</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ابرأ الدائن أحد مدينيه المتضامنين فلا تبرأ ذمة الباقين الا إذا صرح الدائن بذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإن لم يصدر منه هذا التصريح <ns0:obligation eId="art_227__obligation_1">لا يجوز له مطالبة باقي المدينين المتضامنين الا بما يبقى من الدين بعد خصم حصة المدين الذي ابرأه</ns0:obligation> الا أن يكون قد احتفظ بحقه في الرجوع عليهم بكل الدين وفي هذه الحالة <ns0:right eId="art_227__right_1">يكون لهم الحق في الرجوع على المدين الذي أبرئت ذمته بحصته في الدين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_228">
+    <ns0:num>228</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ابرأ الدائن أحد المدينين المتضامنين من التضامن <ns0:right eId="art_228__right_1">بقي حقه في الرجوع على الباقين بكل الدين</ns0:right> ما لم يكن هناك اتفاق على غير ذلك.</ns0:p>
+      
+
+## Cleaned Response:
+<ns0:subsection eId="sec_3_subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:article eId="art_221">
+    <ns0:num>221</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>كل ما يستوفيه أحد الدائنين المتضامنين من الدين <ns0:right eId="art_221__right_1">يصير ملكا لجميع الدائنين وتقسم بينهم حسب وتكون القسمة : بينهم بالتساوي ما لم يوجد اتفاق أو نص قانوني يقضي بغير ذلك</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_222">
+    <ns0:num>222</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان التضامن بين المدينين فإن وفاء أحدهم للدين مبرئ ذمة الباقين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_223">
+    <ns0:num>223</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_223__right_1">يجوز للدائن مطالبة المدينين المتضامنين مجتمعين أو منفردين</ns0:right> على أن يراعى في ذلك ما يلحق رابطة كل مدين من وصف.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_223__obligation_1">ولا يجوز للمدين إذا طالبه أحد الدائنين بالوفاء أن يعارض بأوجه الدفع الخاصة بغيره من المدينين</ns0:obligation> ولكن <ns0:right eId="art_223__right_2">يجوز له أن يعارض بأوجه الدفع الخاصة به وبالتي يشترك فيها جميع المدينين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_224">
+    <ns0:num>224</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يترتب على تجديد الدين بين الدائن وأحد المدينين المتضامنين تبرئة ذمة باقي المدينين إلا إذا احتفظ الدائن بحقه قبلهم.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_225">
+    <ns0:num>225</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_225__obligation_1">لا يجوز للمدين المتضامن التمسك بالمقاصة التي تقع بين الدائن ومدين متضامن آخر الا بقدر حصة هذا المدين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_226">
+    <ns0:num>226</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا اتحدت الذمة بين شخص الدائن وأحد مدينيه المتضامنين، فإن الدين لا ينقضي بالنسبة إلى باقي المدينين الا بقدر حصة المدين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_227">
+    <ns0:num>227</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ابرأ الدائن أحد مدينيه المتضامنين فلا تبرأ ذمة الباقين الا إذا صرح الدائن بذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإن لم يصدر منه هذا التصريح <ns0:obligation eId="art_227__obligation_1">لا يجوز له مطالبة باقي المدينين المتضامنين الا بما يبقى من الدين بعد خصم حصة المدين الذي ابرأه</ns0:obligation> الا أن يكون قد احتفظ بحقه في الرجوع عليهم بكل الدين وفي هذه الحالة <ns0:right eId="art_227__right_1">يكون لهم الحق في الرجوع على المدين الذي أبرئت ذمته بحصته في الدين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_228">
+    <ns0:num>228</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ابرأ الدائن أحد المدينين المتضامنين من التضامن <ns0:right eId="art_228__right_1">بقي حقه في الرجوع على الباقين بكل الدين</ns0:right> ما لم يكن هناك اتفاق على غير ذلك.</ns0:p>

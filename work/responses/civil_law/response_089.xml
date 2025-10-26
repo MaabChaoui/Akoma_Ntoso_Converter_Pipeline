@@ -1,0 +1,133 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD11">
+  <ns0:fragment>
+    <ns0:article eId="art_789">
+      <ns0:num>789</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_789__def_1">المنشآت الصغيرة كالأكشاك والحوانيت والمأوى التي تقام على أرض الغير من دون أن يكون مقصودا بقاؤها على الدوام</ns0:def> تكون ملكا لمن أقامها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_790">
+      <ns0:num>790</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا أقام أجنبي منشآت بمواد مملوكة لغيره فليس لمالك المواد أن يطلب استردادها وإنما <ns0:obligation eId="art_790__obligation_1">يكون له أن يرجع بالتعويض على هذا الاجنبي كما له أن يرجع على مالك الأرض بما لا يزيد على ما هو باق في ذمته من قيمة تلك المنشآت</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_791">
+      <ns0:num>791</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا التصق منقولان لمالكين مختلفين بحيث لا يمكن فصلهما دون تلف قضت المحكمة أن لم يكن هناك اتفاق بين المالكين مسترشدة بقواعد العدالة ومراعية في ذلك الضرر الذي حدث وحالة الطرفين وحسن نية كل منهما.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:section eId="sec_4">
+      <ns0:num>الرابع</ns0:num>
+      <ns0:heading>عقد الملكية</ns0:heading>
+      <ns0:article eId="art_792">
+        <ns0:num>792</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تنقل الملكية وغيرها من الحقوق العينية في العقار بالعقد متى كان الشيء مملوكا للمتصرف طبقا <ns0:ref href="#art_164">للمادة 164</ns0:ref> وذلك مع مراعاة النصوص التالية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_793">
+        <ns0:num>793</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:obligation eId="art_793__obligation_1">لا تنقل الملكية والحقوق العينية الأخرى في العقار سواء كان ذلك بين المتعاقدين أم في حق الغير إلا إذا روعيت الاجراءات التي ينص عليها القانون وبالأخص القوانين التي تدير مصلحة شهر العقار</ns0:obligation>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="sec_5">
+      <ns0:num>الخامس</ns0:num>
+      <ns0:heading>الشفعة</ns0:heading>
+      <ns0:subsection eId="sec_5__subsec_1">
+        <ns0:num>1 -</ns0:num>
+        <ns0:heading>شروط الشفعة</ns0:heading>
+        <ns0:article eId="art_794">
+          <ns0:num>794</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:def eId="art_794__def_1">الشفعة رخصة تجيز الحلول محل المشتري في بيع العقار ضمن الأحوال والشروط المنصوص عليها في المواد التالية</ns0:def>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_795">
+          <ns0:num>795</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p><ns0:right eId="art_795__right_1">يثبت حق الشفعة</ns0:right> وذلك مع مراعاة الأحكام التي ينص عليها الأمر المتعلق بالثورة الزراعية :</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>- لمالك الرقبة إذا بيع الكل أو البعض من حق الانتفاع المناسب للرقبة،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- للشريك في الشيوع إذا بيع جزء من العقار المشاع إلى أجنبي،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- لصاحب حق الانتفاع إذا بيعت الرقبة كلها أو بعضها.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+        <ns0:article eId="art_796">
+          <ns0:num>796</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا تعدد الشفعاء يكون استعمال حق الشفعة حسب الترتيب المنصوص عليه في الفقرات التالية :</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>- إذا كان الشفعاء من طبقة واحدة استحق كل منهم الشفعة بقدر نصيبه،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- وإذا كان المشتري قد توفرت فيه الشروط التي تجعله شفيعا بمقتضى <ns0:ref href="#art_795">المادة 795</ns0:ref> فإنه يفضل على الشفعاء من طبقته أو من طبقة أدنى ولكن يتقدمه الذين هم من طبقة أعلى.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+        <ns0:article eId="art_797">
+          <ns0:num>797</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا اشترى شخص عقارا تجوز الشفعة فيه ثم باعه قبل أن تعلن أي رغبة في الأخذ بالشفعة أو قبل تسجيل هذه الرغبة طبقا <ns0:ref href="#art_801">للمادة 801</ns0:ref> فلا يجوز الأخذ بالشفعة الا من المشتري الثاني وحسب الشروط التي اشترى بها.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_798">
+          <ns0:num>798</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا شفعة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>- إذا حصل البيع بالمزاد العلني وفقا لإجراءات رسمها القانون،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- وإذا وقع البيع بين الأصول والفروع أو بين الزوجين أو بين الأقارب لغاية الدرجة الرابعة، وبين الأصهار لغاية الدرجة الثانية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- إذا كان العقار قد بيع ليكون محل عبادة أو ليلحق بمحل العبادة.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+      </ns0:subsection>
+      <ns0:subsection eId="sec_5__subsec_2">
+        <ns0:num>2 -</ns0:num>
+        <ns0:heading>إجراءات الشفعة</ns0:heading>
+        <ns0:article eId="art_799">
+          <ns0:num>799</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p><ns0:obligation eId="art_799__obligation_1">على من يريد الأخذ بالشفعة أن يعلن رغبته فيها إلى كل من البائع والمشتري في أجل ثلاثين (30) يوما من تاريخ الانذار الذي يوجهه إليه البائع أو المشتري والا سقط حقه</ns0:obligation>، ويزاد على ذلك الأجل مد

@@ -1,0 +1,131 @@
+# Prompt 67 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:29:04.575341
+# Response Time: 52.75 seconds
+# ============================================================
+
+```xml
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_587">
+    <ns0:num>587</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجوز للموكل في أي وقت أن ينهي الوكالة أو يقيدها ولو وجد اتفاق يخالف ذلك فإذا كانت الوكالة بأجر فإن الموكل يكون ملزما بتعويض الوكيل عن الضرر الذي لحقه من جراء عزله في وقت غير مناسب بغير عذر مقبول.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_588">
+    <ns0:num>588</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجوز للوكيل أن يتنازل في أي وقت عن الوكالة ولو وجد اتفاق يخالف ذلك، ويتم التنازل بإعلانه للموكل فإذا كانت الوكالة بأجر فإن الوكيل يكون ملزما بتعويض الموكل عن الضرر الذي لحقه من جراء التنازل في وقت غير مناسب أو بعذر غير مقبول.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه لا يجوز للوكيل أن يتنازل عن الوكالة متى كانت صادرة لصالح أجنبي بهذا التنازل وان يمهله وقتا كافيا ليتخذ ما يلزم لصيانة مصالحه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_589">
+    <ns0:num>589</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجب على الوكيل أن يصل بالأعمال التي بدأها بحيث لا تتعرض للتلف وذلك على أي وجه وتنتهي به الوكالة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وفي حالة انتهاء الوكالة بموت الوكيل يجب على ورثته، إذا توفرت فيهم الأهلية وكانوا على علم بالوكالة، أن يبادروا إلى إخطار الموكل بموت مورثه وان يتخذوا من التدابير ما تقتضيه الحال لصالح الموكل.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:section eId="chp_9_sec_4">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الوديعة</ns0:heading>
+    <ns0:article eId="art_590">
+      <ns0:num>590</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_590__def_1">الوديعة عقد يسلم بمقتضاه المودع شيئا منقولا إلى المودع لديه على أن يحافظ عليه لمدة وعلى أن يرده عينا.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:subsection eId="chp_9_sec_4_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>التزامات المودع لديه</ns0:heading>
+      <ns0:article eId="art_591">
+        <ns0:num>591</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>على المودع لديه أن يتسلم الوديعة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وليس له أن يستعملها دون أن يأذن له المودع في ذلك صراحة أو ضمنيا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_592">
+        <ns0:num>592</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كانت الوديعة بغير أجر وجب على المودع لديه أن يبذل من العناية في حفظ الشيء ما يبذله في حفظ ماله.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وإذا كانت الوديعة بأجر فيجب دوما أن يبذل في حفظها عناية الرجل المعتاد.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_593">
+        <ns0:num>593</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ليس للمودع لديه أن يحل غيره محله في حفظ الوديعة دون إذن صريح من المودع الا أن يكون مضطرا إلى ذلك بسبب ضرورة ملحة وعاجلة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_594">
+        <ns0:num>594</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجب على المودع لديه أن يسلم الشيء إلى المودع بمجرد طلبه الا إذا ظهر من العقد أن الأجل عين لمصلحة المودع لديه. وللمودع لديه أن يلزم المودع بتسليم الشيء في أي وقت، الا إذا ظهر من العقد أن الأجل عين لمصلحة المودع.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_595">
+        <ns0:num>595</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا باع وارث المودع لديه الشيء المودع وهو عن حسن نية فليس عليه الا رد ما قبضه من الثمن لمالكه أو التنازل له عن حقوقه تجاه المشتري واما إذا تصرف فيه فإنه يلتزم بقيمته وقت التبرع.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="chp_9_sec_4_subsec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>التزامات المودع</ns0:heading>
+      <ns0:article eId="art_596">
+        <ns0:num>596</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>الأصل في الوديعة أن تكون بغير أجر فإذا اتفق على أجر وجب على المودع أن يؤديه وقت انتهاء الوديعة ما لم يوجد اتفاق يقضي بغير ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_597">
+        <ns0:num>597</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>على المودع أن يرد إلى المودع لديه ما أنفقه في حفظ الشيء وعليه أن يعوضه عن كل ما لحقه من خسارة بسبب الوديعة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</fragment>
+```

@@ -1,0 +1,115 @@
+# Prompt 22 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:09:46.775673
+# Response Time: 61.58 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_183">
+    <ns0:num>المادة 183</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right>يجوز للمتعاقدين أن يحددا مقدما قيمة التعويض بالنص عليها في العقد، أو في اتفاق لاحق</ns0:right>. وتطبق في هذه الحالة أحكام <ns0:ref href="#art_176">المواد 176</ns0:ref> إلى <ns0:ref href="#art_181">181</ns0:ref>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_184">
+    <ns0:num>المادة 184</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يكون التعويض المحدد في الاتفاق مستحقا إذا اثبت المدين أن الدائن لم يلحقه أي ضرر.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right>ويجوز للقاضي أن يخفض مبلغ التعويض إذا اثبت المدين أن التقدير كان مفرطا أو أن الالتزام الأصلي قد نفذ في جزء منه</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويكون باطلا كل اتفاق يخالف أحكام الفقرتين أعلاه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_185">
+    <ns0:num>المادة 185</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا جاوز الضرر قيمة التعويض المحدد في الاتفاق <ns0:right>فلا يجوز للدائن أن يطالب بأكثر من هذه القيمة إلا إذا أثبت أن المدين قد ارتكب غشا، أو خطأ جسيما</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_186">
+    <ns0:num>المادة 186</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا كان محل الالتزام بين أفراد مبلغا من النقود عين مقداره وقت رفع الدعوى وتأخر المدين في الوفاء به، <ns0:obligation>فيجب عليه أن يعوض للدائن الضرر اللاحق من هذا التأخير</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_187">
+    <ns0:num>المادة 187</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تسبب الدائن بسوء نيته، وهو يطالب بحقه، في إطالة أمد النزاع <ns0:right>فللقاضي أن يخفض مبلغ التعويض المحدد في الاتفاق أو لا يقضي به إطلاقا عن المدة التي طال فيها النزاع بلا مبرر</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:chapter eId="chp_3">
+    <ns0:num>الفصل الثالث</ns0:num>
+    <ns0:heading>ضمان حقوق الدائنين</ns0:heading>
+    <ns0:article eId="art_188">
+      <ns0:num>المادة 188</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def>أموال المدين جميعها ضامنة لوفاء ديونه</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وفي حالة عدم وجود حق أفضلية مكتسب طبقا للقانون فإن جميع الدائنين متساوون تجاه هذا الضمان.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:section eId="sec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>وسائل التنفيذ</ns0:heading>
+      <ns0:article eId="art_189">
+        <ns0:num>المادة 189</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:right>لكل دائن ولو لم يحل أجل دينه أن يستعمل باسم مدينه جميع حقوق هذا المدين، إلا ما كان منها خاصا بشخص أو غير قابل للحجز</ns0:right> ولا يكون استعمال الدائن لحقوق مدينه مقبولا إلا إذا أثبت أن المدين أمسك عن استعمال هذه الحقوق، وأن هذا الامساك من شأنه أن يسبب عسره، أو أن يزيد فيه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ولا يجب على الدائن أن يكلف مدينه بمطالبة حقه <ns0:obligation>غير أنه لا بد أن يدخله في الخصام</ns0:obligation>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_190">
+        <ns0:num>المادة 190</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:def>يعتبر الدائن في استعماله حقوق مدينه نائبا عن هذا المدين</ns0:def>، وكل ما ينتج عن استعمال هذه الحقوق يدخل في أموال المدين ويكون ضمانا لجميع دائنيه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_191">
+        <ns0:num>المادة 191</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:right>لكل دائن حل دينه، وصدر من مدينه تصرف ضار به أن يطلب عدم نفاذ هذا التصرف في حقه</ns0:right>، إذا كان التصرف قد انقص من حقوق المدين أو زاد في التزاماته وترتب عسر المدين أو الزيادة في عسره، وذلك متى توافر أحد الشروط المنصوص عليها في <ns0:ref href="#art_192">المادة التالية</ns0:ref>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:fragment>
+```

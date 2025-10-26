@@ -1,0 +1,66 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السادس > section:الخامس
+- Chunk Type: mixed
+- Chunk Index: 42
+
+**Text to Convert:**
+الفصل الثالث
+القرائن
+المادة 337 : القرينة القانونية تغني من تقررت لمصلحته عن أية طريقة أخرى من طرف الاثبات، على انه يجوز نقض هذه القرينة بالدليل العكسي ما لم يوجد نص يقضي بغير ذلك.
+المادة 338 : الأحكام التي حازت قوة الشيء المقضي به تكون حجة بما فصلت فيه من الحقوق، ولا يجوز قبول أي دليل ينقض هذه القرينة ولكن لا تكون لتلك الأحكام هذه الحجية الا في نزاع قام بين الخصوم انفسهم، دون أن تتغير صفاتهم وتتعلق بحقوق لها نفس المحل والسبب.
+ولا يجوز للمحكمة أن تأخذ بهذه القرينة تلقائيا.
+المادة 339 : لا يرتبط القاضي المدني بالحكم الجنائي الا في الوقائع التي فصل فيها هذا الحكم وكان فصله فيها ضروريا.
+المادة 340 : يترك لتقدير القاضي استنباط كل قرينة لم يقررها القانون ولا يجوز الاثبات بهذه القرائن الا في الأحوال التي يجيز فيها القانون الاثبات بالبينة.
+الفصل الرابع
+الاقرار
+المادة 341 : الاقرار هو اعتراف الخصم أمام القضاء بواقعة قانونية مدعى بها عليه ذلك أثناء السير في الدعوى المتعلقة بها الواقعة.
+المادة 342 : الاقرار حجة قاطعة على المقر.
+ولا يتجزأ الاقرار على صاحبه الا إذا قام على وقائع متعددة وكان وجود واقعة منها لا يستلزم حتما وجود الوقائع الأخرى.
+‫الفصل الخامس
+اليمين
+المادة 343 : يجوز لكل من الخصمين أن يوجه اليمين الحاسمة إلى الخصم الآخر على انه يجوز للقاضي منع توجيه هذه اليمين إذا كان الخصم متعسفا في ذلك.
+ولمن وجهت إليه اليمين أن يردها على خصمه غير انه لا يجوز ردها إذا قامت اليمين على واقعة لا يشترك فيها الخصمان بل يستقل بها شخص من وجهت إليه اليمين.
+المادة 344 : لا يجوز توجيه اليمين الحاسمة في واقعة مخالفة للنظام العام.
+ويجب أن تكون الواقعة التي تقوم عليها اليمين متعلقة بشخص وجهت إليه اليمين فإن كانت غير شخصية له قامت اليمين على مجرد علمه بها.
+ويجوز أن توجه اليمين الحاسمة في أية حالة كانت عليها الدعوى.
+المادة 345 : لا يجوز لمن وجه اليمين أو ردها أن يرجع في ذلك متى قبل خصمه حلف تلك اليمين.
+المادة 346 : لا يجوز للخصم اثبات كذب اليمين بعد تأديتها من الخصم الذي وجهت إليه أو ردت عليه على انه إذا اثبت كذب اليمين بحكم جنائي فإن للخصم الذي أصابه ضرر منها أن يطالب بالتعويض دون إخلال بما قد يكون له من حق في الطعن على الحكم الذي صدر ضده.
+المادة 347 : كل من وجهت إليه اليمين فنكل عنها دون ردها على خصمه وكل من ردت عليه اليمين فنكل عنها، خسر دعواه.
+المادة 348 : للقاضي أن يوجه اليمين تلقائيا إلى أي من الخصمين ليبني على ذلك حكمه في موضوع الدعوى أو في ما يحكم به.
+ويشترط في توجيه هذه اليمين الا يكون في الدعوى دليل كامل، والا تكون الدعوى خالية من أي دليل.
+المادة 349 : لا يجوز للخصم الذي وجه إليه القاضي اليمين المتممة أن يردها على خصمه.
+المادة 350 : لا يجوز للقاضي أن يوجه إلى المدعي اليمين المتممة لتحديد قيمة المدعى به الا إذا استحال تحديد هذه القيمة بطريقة أخرى.
+ويحدد القاضي حتى في هذه الحالة حدا أقصى للقيمة التي يصدق فيه المدعي بيمينه.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

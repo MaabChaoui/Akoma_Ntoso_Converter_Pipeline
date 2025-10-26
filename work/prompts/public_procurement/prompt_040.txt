@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الرابع
+- Chunk Type: mixed
+- Chunk Index: 40
+
+**Text to Convert:**
+المادة 123 : يمكن المصلحة المتعاقدة أن تمنح ، بصفة استثنائية، تسبيقا على دفع الحساب المنصوص عليه في المادة 108 من هذا المرسوم، مع مراعاة الأحكام التشريعية والتنظيمية المعمول بها وحسب الشروط الصريحة الآتية :
+- إذا انقضى الأجل التعاقدي لتسوية طلب الدفع على الحساب الذي قدمه المتعامل المتعاقد،
+- يجب ألا يتجاوز مبلغ التسبيق، بأي حال من الأحوال، نسبة ثمانين في المائة (80%) من مبلغ الدفع على الحساب،
+- لا يجوز أن تتجاوز الاستفادة من هذا التسبيق الإضافي لدى جمعها مع التسبيقات الممنوحة، بأي حال من الأحوال، نسبة سبعين في المائة (70%) من المبلغ الإجمالي للصفقة.
+ويسدد هذا التسبيق خلال الآجال والإجراءات الأكثر سرعة. وتتم تسوية ذلك حسب الكيفيات نفسها.
+القسم الرابع
+الضمانات
+المادة 124: يجب على المصلحة المتعاقدة أن تحرص على إيجاد الضمانات الضرورية التي تتيح أحسن الشروط لاختيار المتعاملين معها و / أو أحسن الشروط لتنفيذ الصفقة.
+تحدد الضمانات المذكورة أعلاه وكذا كيفيات استرجاعها، حسب الحالة، في دفاتر الشروط أو في الأحكام التعاقدية للصفقة، استنادا إلى الأحكام القانونية أو التنظيمية المعمول بها.
+المادة 125 : يجب على المتعهدين، فيما يخص الصفقات العمومية للأشغال واللوازم التي تتجاوز مبالغها الحدود المنصوص عليها في المطتين الأولى والثانية على التوالي من المادة 184 من هذا المرسوم ، تقديم كفالة تعهد تفوق واحدا في المائة (1) من مبلغ العرض. ويجب النص على هذا المطلب في دفتر الشروط للدعوة للمنافسة. وتعد الكفالة بالرجوع لمبلغ العرض.
+تصدر كفالة تعهد المؤسسات الخاضعة للقانون الجزائري من طرف بنك خاضع للقانون الجزائري أو صندوق ضمان الصفقات العمومية وتصدر كفالة تعهد المتعهدين الأجانب من طرف بنك خاضع للقانون الجزائري يشملها ضمان مقابل صادر عن بنك أجنبي من الدرجة الأولى.
+في حالة الإجراءات المحدودة، يجب إدراج كفالة التعهد المذكورة أعلاه إذا اقتضى الأمر في ظرف مقفل يحمل عبارة "كفالة تعهد لا يفتح إلا عند فتح الأظرفة المالية" .
+ترد كفالة المتعهد الذي لم يقبل، والذي لم يقدم طعنا، بعد يوم واحد من تاريخ انقضاء أجل الطعن كما هو محدد في المادة 82 أعلاه.
+ترد كفالة المتعهد الذي لم يقبل، والذي قدم طعنا، عند تبليغ قرار رفض الطعن، من طرف لجنة الصفقات المختصة.
+ترد كفالة الحاصل على صفقة عمومية بعد وضع كفالة حسن التنفيذ.
+وتحرر كفالة التعهد حسب نموذج يحدد بموجب قرار من الوزير المكلف بالمالية .
+المادة 126 : يجب على المتعاملين المتعاقدين ومناوليهم أن يرصدوا الوسائل البشرية والمادية المصرح بها في عروضهم ماعدا الاستثناء المبرر.
+يجب على المصلحة المتعاقدة أن تتأكد من تنفيذ الالتزامات المتعهد بها في هذا الشأن.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

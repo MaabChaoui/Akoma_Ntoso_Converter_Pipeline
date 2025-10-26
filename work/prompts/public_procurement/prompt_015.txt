@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 15
+
+**Text to Convert:**
+المادة 49 : تلجأ المصلحة المتعاقدة إلى التراضي البسيط في الحالات الآتية فقط :
+1 - عندما لا يمكن تنفيذ الخدمات إلا على يد متعامل اقتصادي وحيد يحتل وضعية احتكارية، أو لـحـمـايـة حـقـوق حصرية أو لاعتبارات تقنية أو لاعتبارات ثقافية وفنية وتوضح الخدمات المعنية بالاعتبارات الثقافية والفنية بموجب قرار مشترك بين الوزير المكلف بالثقافة والوزير المكلف بالمالية،
+2 - في حالة الاستعجال الملح المعلل بوجود خطر يهدد استثمارا أو ملكا للمصلحة المتعاقدة أو الأمن العمومي أو بخطر داهم يتعرض له ملك أو استثمار قد تجسد في الميدان، ولا يسعه التكيف مع آجال إجراءات إبرام الصفقات العمومية، بشرط أنه لم يكن في وسع المصلحة المتعاقدة توقع الظروف المسببة لحالة الاستعجال، وأن لا تكون نتيجة مناورات للمماطلة من طرفها،
+3 - في حالة تموين مستعجل مخصص لضمان توفير حاجات السكان الأساسية، بشرط أن الظروف التي استوجبت هذا الاستعجال لم تكن متوقعة من المصلحة المتعاقدة ولم تكن نتيجة مناورات للمماطلة من طرفها،
+4 - عندما يتعلق الأمر بمشروع ذي أولوية وذي أهمية وطنية يكتسي طابعا ،استعجاليا، بشرط أن الظروف التي استوجبت هذا الاستعجال لم تكن متوقعة من المصلحة المتعاقدة، ولم تكن نتيجة مناورات للمماطلة من طرفها. وفي هذه الحالة، يخضع اللجوء إلى هذه الطريقة الاستثنائية لإبرام الصفقات إلى الموافقة المسبقة من مجلس الوزراء، إذا كان مبلغ الصفقة يساوي أو يفوق عشرة ملايير دينار (10.000.000.000 دج)، وإلى الموافقة المسبقة أثناء اجتماع الحكومة إذا كان مبلغ الصفقة يقل عن المبلغ السالف الذكر،
+5 - عندما يتعلق الأمر بترقية الإنتاج و/أو الأداة الوطنية للإنتاج. وفي هذه الحالة، يجب أن يخضع اللجوء إلى هذه الطريقة الاستثنائية في إبرام الصفقات إلى الموافقة المسبقة من مجلس الوزراء إذا كان مبلغ الصفقة يساوي أو يفوق عشرة ملايير دينار (10.000.000.000 دج)، وإلى الموافقة المسبقة أثناء اجتماع الحكومة إذا كان مبلغ الصفقة يقل عن المبلغ السالف الذكر،
+6 - عندما يمنح نص تشريعي أو تنظيمي مؤسسة عمومية ذات طابع صناعي وتجاري حقا حصريا للقيام بمهمة الخدمة العمومية، أو عندما تنجز هذه المؤسسة كل نشاطها مع الهيئات والإدارات العمومية والمؤسسات العمومية ذات الطابع الإداري.
+تحدد كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+المادة 50 : يجب على المصلحة المتعاقدة، في إطار إجراء التراضي البسيط، أن:
+- تحدد حاجاتها، في ظل احترام أحكام المادة 27 أعلاه، إلا في الحالات الاستثنائية المنصوص عليها في هذا المرسوم،
+- تتأكد من قدرات المتعامل الاقتصادي، كما هي محددة في المادة 54 من هذا المرسوم،
+- تختار متعاملا اقتصاديا يقدم عرضا له مزايا من الناحية الاقتصادية، كما هي محددة في المادة 72 من هذا المرسوم،
+- تنظم المفاوضات حسب الشروط المنصوص عليها في الفقرة 6 من المادة 52 أدناه،
+- تؤسس المفاوضات المتعلقة بالعرض المالي على أسعار مرجعية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

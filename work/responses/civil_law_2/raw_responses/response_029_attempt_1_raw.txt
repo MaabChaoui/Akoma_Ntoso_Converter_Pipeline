@@ -1,0 +1,31 @@
+# Prompt 29 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:23:01.979101
+# Response Time: 73.92 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب الرابع</ns0:num>
+  <ns0:heading>انتقال الالتزام</ns0:heading>
+  <ns0:section eId="chp_4_sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>حوالة الحق</ns0:heading>
+    <ns0:article eId="art_239">
+      <ns0:num>239</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:right>يجوز للدائن أن يحول حقه إلى شخص آخر</ns0:right> الا إذا منع ذلك نص القانون، أو اتفاق المتعاقدين، أو طبيعة الالتزام وتتم الحوالة دون حاجة إلى رضا المدين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_240">
+      <ns0:num>240</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا تجوز حوالة الحق الا إذا كان الحق قابلا للحجز.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_241">
+      <ns0:num>241</ns0:num>
+      <ns0:content

@@ -1,0 +1,143 @@
+# XML Parsing Error - Prompt 87, Attempt 1
+# Error: XML parsing error: not well-formed (invalid token): line 67, column 9
+# Timestamp: 2025-10-25T15:54:58.478833
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment eId="frag_87">
+    <ns0:article eId="art_767" status="modified">
+      <ns0:num>767</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يجوز للجمعية العامة مهما كانت أغلبية الأصوات أن تلزم أحد الشركاء في الملكية بتغيير الأجزاء الخاصة فيما أعدت له أو تغيير كيفية الانتفاع بها كما هو مقرر في نظام الملكية المشتركة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_768" status="repealed">
+      <ns0:num>768</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_769" status="modified">
+      <ns0:num>769</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يمكن بناء طوابق أو عمارات بهدف إنشاء محلات جديدة للاستعمال الخاص الا إذا كان قرار الجمعية القاضي بذلك قد اتخذ بإجماع أعضائها الشركاء في الملكية.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويقتضي قرار إعطاء حق بناء طابق لنفس الغرض فوق عمارة مبنية بالاضافة إلى إجماع الشركاء في الملكية، موافقة الشركاء الساكنين بالطابق العلوي للعمارة المذكورة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_770" status="repealed">
+      <ns0:num>770</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_771" status="repealed">
+      <ns0:num>771</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_772" status="modified">
+      <ns0:num>772</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تتقادم بعشرة (10) أعوام الدعاوى الشخصية التي تنشأ عن تطبيق نظام الملكية المشتركة بين الشاغلين وبين أحد الشاغلين والمتصرف.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما الدعاوى التي يكون من شأنها معارضة قرار الجمعية فيجب أن تقدم من طرف الشاغلين المعارضين منهم أو الغائبين في مدة شهرين ابتداءا من يوم إعلانها من طرف المتصرف وإلا سقطت الدعوى.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:section eId="sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>طرق اكتساب الملكية</ns0:heading>
+      <ns0:subsection eId="sec_2_subsec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>الاستيلاء والتركة</ns0:heading>
+        <ns0:article eId="art_773">
+          <ns0:num>773</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:def eId="art_773__def_1">تعتبر ملكا من أملاك الدولة جميع الاموال الشاغرة التي ليس لها مالك، وكذلك أموال الاشخاص الذين يموتون عن غير وارث أو الذين تهمل تركتهم.</ns0:def>
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_774">
+          <ns0:num>774</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تسري أحكام <ns0:ref href="#">قانون الاحوال الشخصية</ns0:ref> على تعيين الورثة وتحديد انصبتهم في الميراث وعلى انتقال أموال التركة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:subsection>
+      <ns
+
+## Cleaned Response:
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment eId="frag_87">
+    <ns0:article eId="art_767" status="modified">
+      <ns0:num>767</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يجوز للجمعية العامة مهما كانت أغلبية الأصوات أن تلزم أحد الشركاء في الملكية بتغيير الأجزاء الخاصة فيما أعدت له أو تغيير كيفية الانتفاع بها كما هو مقرر في نظام الملكية المشتركة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_768" status="repealed">
+      <ns0:num>768</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_769" status="modified">
+      <ns0:num>769</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يمكن بناء طوابق أو عمارات بهدف إنشاء محلات جديدة للاستعمال الخاص الا إذا كان قرار الجمعية القاضي بذلك قد اتخذ بإجماع أعضائها الشركاء في الملكية.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويقتضي قرار إعطاء حق بناء طابق لنفس الغرض فوق عمارة مبنية بالاضافة إلى إجماع الشركاء في الملكية، موافقة الشركاء الساكنين بالطابق العلوي للعمارة المذكورة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_770" status="repealed">
+      <ns0:num>770</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_771" status="repealed">
+      <ns0:num>771</ns0:num>
+    </ns0:article>
+    <ns0:article eId="art_772" status="modified">
+      <ns0:num>772</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تتقادم بعشرة (10) أعوام الدعاوى الشخصية التي تنشأ عن تطبيق نظام الملكية المشتركة بين الشاغلين وبين أحد الشاغلين والمتصرف.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما الدعاوى التي يكون من شأنها معارضة قرار الجمعية فيجب أن تقدم من طرف الشاغلين المعارضين منهم أو الغائبين في مدة شهرين ابتداءا من يوم إعلانها من طرف المتصرف وإلا سقطت الدعوى.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:section eId="sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>طرق اكتساب الملكية</ns0:heading>
+      <ns0:subsection eId="sec_2_subsec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>الاستيلاء والتركة</ns0:heading>
+        <ns0:article eId="art_773">
+          <ns0:num>773</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:def eId="art_773__def_1">تعتبر ملكا من أملاك الدولة جميع الاموال الشاغرة التي ليس لها مالك، وكذلك أموال الاشخاص الذين يموتون عن غير وارث أو الذين تهمل تركتهم.</ns0:def>
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_774">
+          <ns0:num>774</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تسري أحكام <ns0:ref href="#">قانون الاحوال الشخصية</ns0:ref> على تعيين الورثة وتحديد انصبتهم في الميراث وعلى انتقال أموال التركة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:subsection>
+      <ns

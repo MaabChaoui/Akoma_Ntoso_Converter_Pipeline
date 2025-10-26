@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السابع > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 45
+
+**Text to Convert:**
+المادة 362 : تنتقل الملكية في البيع الجزاف إلى المشتري بنفس الطريق التي تنتقل بها ملكية الشيء المعين.
+ويعتبر البيع جزافا ولو كان تعيين الثمن موقوفا على تحديد قدر الشيء المبيع.
+المادة 363 : إذا كان ثمن البيع مؤجلا جاز للبائع أن يشترط أن يكون نقل الملكية إلى المشتري موقوفا على دفع الثمن كله ولو تم تسليم الشيء المبيع.
+فإذا كان الثمن يدفع أقساطا جاز للمتعاقدين أن يتفقا على أن يستبقي البائع جزءا منه على سبيل التعويض في حالة ما إذا وقع فسخ البيع بسبب عدم استيفاء جميع الاقساط. ومع ذلك يجوز للقاضي تبعا للظروف أن يخفض التعويض المتفق عليه وفقا للفقرة الثانية من المادة 184.
+وإذا وفي المشتري جميع الاقساط يعتبر انه تملك الشيء المبيع من يوم البيع.
+تسري أحكام الفقرات الثلاثة السابقة حتى ولو أعطى المتعاقدان للبيع صفة الإيجار.
+المادة 364 : يلتزم البائع بتسليم الشيء المبيع للمشتري في الحالة التي كان عليها وقت البيع.
+المادة 365 : إذا عين في عقد البيع مقدار المبيع كان البائع مسؤولاً عما نقص منه بحسب ما يقضي به العرف غير انه لا يجوز للمشتري أن يطلب فسخ العقد لنقص في البيع الا إذا اثبت أن النقص يبلغ من الاهمية درجة لو كان يعلمها المشتري لما أتم البيع.
+‫وبالعكس إذا تبين أن قدر الشيء المبيع يزيد على ما ذكر بالعقد، وكان الثمن مقدرا بحسب الوحدة وجب على المشتري إذا كان المبيع غير قابل للتقسيم أن يدفع ثمنا زائدا الا إذا كانت الزيادة فاحشة ففي هذه الحالة يجوز له أن يطلب فسخ العقد كل هذا ما لم يوجد اتفاق يخالفه.
+المادة 366 : إذا وجد في قدر المبيع نقص أو زيادة فإن حق المشتري في طلب انقاص الثمن، أو فسخ العقد وحق البائع في طلب تكملة الثمن يسقطان بالتقادم بعد مضي سنة من وقت تسليم المبيع تسليما فعليا.
+المادة 367 : يتم التسليم بوضع المبيع تحت تصرف المشتري بحيث يتمكن من حيازته والانتفاع به دون عائق ولو لم يتسلمه تسلما ماديا ما دام البائع قد أخبره بانه مستعد لتسليمه بذلك ويحصل التسليم على النحو الذي يتفق مع طبيعة الشيء المبيع.
+وقد يتم التسليم بمجرد تراضي الطرفين على البيع إذا كان المبيع موجودا تحت يد المشتري قبل البيع أو كان البائع قد استبقى المبيع في حيازته بعد البيع لسبب آخر لا علاقة له بالملكية.
+المادة 368 : إذا وجب تصدير المبيع إلى المشتري فلا يتم التسليم الا إذا وصل إليه ما لم يوجد اتفاق يخالف ذلك.
+المادة 369 : إذا هلك المبيع قبل تسليمه بسبب لا يد للبائع فيه سقط البيع واسترد المشتري الثمن الا إذا وقع الهلاك بعد اعدار المشتري بتسليم المبيع.
+المادة 370 : إذا نقصت قيمة المبيع قبل التسليم لتلف أصابه جاز للمشتري اما أن يطلب فسخ البيع إذا كان النقص جسيما بحيث لو طرأ قبل العقد لما أتم البيع واما أن يبقي البيع مع انقاص الثمن.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

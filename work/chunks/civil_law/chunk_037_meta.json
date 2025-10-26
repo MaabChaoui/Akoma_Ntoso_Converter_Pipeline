@@ -1,0 +1,25 @@
+{
+  "index": 37,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الخامس",
+    "section:الثالث",
+    "subsection:الثالث"
+  ],
+  "articles": [
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322"
+  ],
+  "start_line": 682,
+  "end_line": 697,
+  "size": 2350,
+  "file": "chunk_037.txt"
+}

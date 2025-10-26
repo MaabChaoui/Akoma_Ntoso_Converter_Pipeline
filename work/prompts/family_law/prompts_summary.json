@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-10-24T22:29:52.113522",
+  "chunks_dir": "/home/maab/Documents/pfe/gemini/work/chunks/family_law",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/prompts/family_law",
+  "total_prompts": 16,
+  "document_metadata": {
+    "doc_type": "قانون",
+    "title": "قانون الأسرة",
+    "date": "9 رمضان عام 1404 الموافق 9 يونيو سنة 1984",
+    "number": "84-11"
+  },
+  "prompts": [
+    {
+      "chunk_index": 0,
+      "chunk_type": "mixed",
+      "prompt_length": 2250,
+      "timestamp": "2025-10-24T22:29:52.103746"
+    },
+    {
+      "chunk_index": 2,
+      "chunk_type": "mixed",
+      "prompt_length": 4500,
+      "timestamp": "2025-10-24T22:29:52.104020"
+    },
+    {
+      "chunk_index": 3,
+      "chunk_type": "mixed",
+      "prompt_length": 4091,
+      "timestamp": "2025-10-24T22:29:52.104206"
+    },
+    {
+      "chunk_index": 4,
+      "chunk_type": "mixed",
+      "prompt_length": 3300,
+      "timestamp": "2025-10-24T22:29:52.104396"
+    },
+    {
+      "chunk_index": 5,
+      "chunk_type": "mixed",
+      "prompt_length": 4440,
+      "timestamp": "2025-10-24T22:29:52.111325"
+    },
+    {
+      "chunk_index": 6,
+      "chunk_type": "mixed",
+      "prompt_length": 4141,
+      "timestamp": "2025-10-24T22:29:52.111566"
+    },
+    {
+      "chunk_index": 7,
+      "chunk_type": "mixed",
+      "prompt_length": 4222,
+      "timestamp": "2025-10-24T22:29:52.111764"
+    },
+    {
+      "chunk_index": 8,
+      "chunk_type": "mixed",
+      "prompt_length": 4434,
+      "timestamp": "2025-10-24T22:29:52.112037"
+    },
+    {
+      "chunk_index": 9,
+      "chunk_type": "mixed",
+      "prompt_length": 2466,
+      "timestamp": "2025-10-24T22:29:52.112210"
+    },
+    {
+      "chunk_index": 10,
+      "chunk_type": "mixed",
+      "prompt_length": 4475,
+      "timestamp": "2025-10-24T22:29:52.112405"
+    },
+    {
+      "chunk_index": 11,
+      "chunk_type": "mixed",
+      "prompt_length": 4149,
+      "timestamp": "2025-10-24T22:29:52.112588"
+    },
+    {
+      "chunk_index": 12,
+      "chunk_type": "mixed",
+      "prompt_length": 4524,
+      "timestamp": "2025-10-24T22:29:52.112762"
+    },
+    {
+      "chunk_index": 13,
+      "chunk_type": "mixed",
+      "prompt_length": 3539,
+      "timestamp": "2025-10-24T22:29:52.112929"
+    },
+    {
+      "chunk_index": 14,
+      "chunk_type": "mixed",
+      "prompt_length": 4452,
+      "timestamp": "2025-10-24T22:29:52.113110"
+    },
+    {
+      "chunk_index": 15,
+      "chunk_type": "mixed",
+      "prompt_length": 4212,
+      "timestamp": "2025-10-24T22:29:52.113293"
+    },
+    {
+      "chunk_index": 16,
+      "chunk_type": "article",
+      "prompt_length": 2102,
+      "timestamp": "2025-10-24T22:29:52.113446"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "index": 15,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الأول",
+    "section:الثالث",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "120",
+    "121",
+    "122",
+    "123",
+    "123 مكرر",
+    "123 مكرر 1",
+    "124",
+    "124 مكرر",
+    "125",
+    "126"
+  ],
+  "start_line": 272,
+  "end_line": 296,
+  "size": 2358,
+  "file": "chunk_015.txt"
+}

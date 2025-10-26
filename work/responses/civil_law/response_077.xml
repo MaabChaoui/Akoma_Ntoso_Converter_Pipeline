@@ -1,0 +1,13 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_681bis3">
+    <ns0:num>681 مكرر 3</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:status>new</ns0:status> <ns0:def refersTo="#استيلاء_تعسفي">يعد تعسفيا كل استيلاء تم خارج نطاق الحالات والشروط المحددة قانونا وأحكام <ns0:ref href="#art_679">المادة 679 وما يليها أعلاه</ns0:ref></ns0:def>، ويمكن أن يترتب عليه، زيادة على العقوبات الأخرى المنصوص عليها في التشريع المعمول به دفع تعويض يصدر عن طريق القضاء.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يتعلق هذا التعويض بإصلاح الضرر المتسبب ومكافأة العمل والرأسمال وكذا بتعويض كل نقص في الربح.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="chp_1_sec_

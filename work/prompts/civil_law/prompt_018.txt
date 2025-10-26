@@ -1,0 +1,60 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الأول > section:الرابع > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 18
+
+**Text to Convert:**
+المادة 147 : إذا كان من تسلم غير مستحق حسن النية فلا يلزم أن يرد إلا ما تسلم.
+أما إذا كان سيئ النية فإنه يلزم أيضا برد الأرباح التي جناها، أو التي قصر في جنيها من الشيء الذي تسلمه بغير حق، وذلك من يوم الوفاء، أو من اليوم الذي أصبح فيه سيئ النية.
+وعلى أي حال يلزم من تسلم غير المستحق برد الثمرات من يوم رفع الدعوى.
+المادة 148 : إذا لم تتوافر أهلية التعاقد فيمن تسلم غير المستحق فلا يكون ملزما إلا بالقدر الذي أثرى به.
+المادة 149 : تسقط دعوى استرداد ما دفع بغير حق بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه من دفع غير المستحق بحقه في الاسترداد وتسقط الدعوى في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.
+‫القسم الثالث
+الفضالة
+المادة 150 : الفضالة هي أن يتولى شخص عن قصد القيام بالشأن لحساب شخص آخر، دون أن يكون ملزما بذلك.
+المادة 151 : تتحقق الفضالة ولو كان الفضولي، أثناء توليه شأنا لنفسه، قد تولى شأن غيره لما بين الأمرين من ارتباط لا يمكن معه القيام بأحدهما منفصلا عن الآخر.
+المادة 152 : تسري قواعد الوكالة إذا أجاز رب العمل ما قام به الفضولي.
+المادة 153 : يجب على الفضولي أن يمضي في العمل الذي بدأه إلى أن يتمكن رب العمل من مباشرته بنفسه كما يجب عليه أن يخطر بتدخله رب العمل متى استطاع ذلك.
+المادة 154 : يجب على الفضولي أن يبذل في القيام بالعمل عناية الشخص العادي، ويكون مسؤولا عن خطئه.
+ومع ذلك فللقاضي أن ينقص مبلغ التعويض المترتب على هذا الخطأ، إذا كانت الظروف تبرر ذلك.
+وإذا عهد الفضولي إلى غيره، بكل العمل الذي تكلف به أو ببعضه كان مسؤولا عن تصرفات نائبه، دون إخلال بما لرب العمل من الرجوع مباشرة على هذا النائب.
+وإذا تعدد الفضوليون في القيام بعمل واحد كانوا متضامنين في المسؤولية.
+المادة 155 : يلزم الفضولي بما يلزم به الوكيل من رد ما تسلمه بسبب الفضالة، وتقديم حساب ما قام به.
+المادة 156 : إذا مات الفضولي التزم ورثته بما يلزم به ورثة الوكيل طبقا لاحكام المادة 589 فقرة 2.
+وإذا مات رب العمل بقي الفضولي ملتزما نحو الورثة بما كان ملزما به نحو مورثهم.
+المادة 157 : يعتبر الفضولي نائبا عن رب العمل، متى كان قد بذل في إدارته عناية الشخص العادي، ولو لم تتحقق النتيجة المقصودة وفي هذه الحالة يكون رب العمل ملزما بتنفيذ التعهدات التي عقدها الفضولي لحسابه، وبتعويضه عن التعهدات التي التزم بها، وبرد النفقات الضرورية أو النافعة التي سوغتها الظروف، وبتعويضه عن الضرر الذي لحقه بسبب قيامه بالعمل، ولا يستحق الفضولي أجرا على عمله إلا إذا كان هذا العمل من أعمال مهنته.
+المادة 158 : إذا لم تتوافر في الفضولي أهلية التعاقد فلا يكون مسؤولا عن ادارته الا بالقدر الذي أثرى به، ما لم تكن مسئوليته ناشئة عن عمل غير مشروع.
+أما رب العمل فتبقى مسئوليته كاملة، ولو لم تتوافر فيه أهلية التعاقد.
+‫المادة 159 : تسقط الدعوى الناشئة عن الفضالة بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه كل طرف بحقه، وتسقط في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

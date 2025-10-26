@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:act name="law">
+    <ns0:preface>
+      <ns0:p>الجمهورية الجزائرية الديمقراطية الشعبية</ns0:p>
+      <ns0:p>رئاسة الجمهورية</ns0:p>
+      <ns0:p>الأمانة العامة للحكومة</ns0:p>
+      <ns0:p>مارس 2016</ns0:p>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:docTitle>قانون الصفقات العمومية وتفويضات المرفق العام</ns0:docTitle>
+      <ns0:docSubtitle>مرسوم رئاسي رقم -15 247 مؤرخ في 2 ذي الحجة عام 1436 الموافق 16 سبتمبر سنة 2015</ns0:docSubtitle>
+      <ns0:docSubtitle>يتضمن تنظيم الصفقات العمومية وتفويضات المرفق العام.</ns0:docSubtitle>
+      <ns0:formula name="enactingFormula">
+        <ns0:p>إن رئيس الجمهورية،</ns0:p>
+        <ns0:recitals>
+          <ns0:recital eId="rec_1">
+            <ns0:p>- بناء على تقرير وزير المالية،</ns0:p>
+          </ns0:recital>
+        </ns0:recitals>
+        <ns0:enactingFormula>
+          <ns0:p>يرسم ما يأتي :</ns0:p>
+        </ns0:enactingFormula>
+      </ns0:formula>
+    </ns0:preamble>
+    <ns0:body>
+      <ns0:article eId="art_1">
+        <ns0:num>1</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يتم تطبيق سياسة إعداد وإبرام وتنفيذ ومراقبة الصفقات العمومية وتفويضات المرفق العام التي تبرمها على التوالي المصالح المتعاقدة والسلطات المفوضة طبقا للقوانين والتنظيمات المعمول بها وأحكام <ns0:ref href="#">هذا المرسوم</ns0:ref>.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

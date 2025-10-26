@@ -1,0 +1,23 @@
+# Prompt 7 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T14:37:01.504087
+# Response Time: 74.07 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_27">
+    <ns0:num>27</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_27__para_1__obligation_1">تحدد حاجات المصالح المتعاقدة الواجب تلبيتها مسبقا، قبل الشروع في أي إجراء لإبرام صفقة عمومية.</ns0:obligation></ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يحدد مبلغ حاجات المصالح المتعاقدة استنادا إلى تقدير إداري صادق وعقلاني، حسب الشروط المحددة في هذه المادة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تخضع حاجات المصالح المتعاقدة، مهما تكن مبالغها، لأحكام هذه المادة، إلا في الحالات الاستثنائية المنصوص عليها في هذا المرسوم.</ns0:p>
+      </ns0:content

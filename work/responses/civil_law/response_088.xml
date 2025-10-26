@@ -1,0 +1,82 @@
+<ns0:subsection eId="sec_2_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:article eId="art_781">
+    <ns0:num>781</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>الأراضي التي يحولها النهر من مكانها أو ينكشف عنها والجزر التي تتكون في مجراه تكون ملكيتها خاضعة للقوانين الخاصة بها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_782">
+    <ns0:num>782</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>كل ما على الأرض أو تحتها من غراس أو بناء أو منشآت أخرى <def eId="art_782__def_1">يعتبر من عمل صاحب الأرض وأقامه على نفقته ويكون مملوكا له</def>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه <right eId="art_782__right_1">يجوز أن تقام البينة على أن أجنبيا أقام المنشآت على نفقته</right> كما <right eId="art_782__right_2">يجوز أن تقام البينة على أن صاحب الأرض قد خول أجنبيا ملكية منشآت كانت قائمة من قبل أو خوله الحق في إقامة هذه المنشآت وفي تملكها</right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_783">
+    <ns0:num>783</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يكون ملكا خالصا لصاحب الأرض ما يحدثه فيها من غراس أو بناء أو منشآت أخرى يقيمها بمواد مملوكة لغيره إذا لم يكن ممكنا نزع هذه المواد دون أن يلحق المنشآت ضرر جسيم أو كان ممكنا نزعها ولكن لم ترفع الدعوى بالاسترداد خلال سنة من اليوم الذي علم فيه مالك المواد أنها اندمجت في هذه المنشآت.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p><obligation eId="art_783__obligation_1">إذا تملك صاحب الأرض المواد كان عليه أن يدفع قيمتها مع التعويض عن الضرر الحاصل إذا اقتضى الحال ذلك</obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة استرداد المواد من صاحبها فإن نزعها يكون على نفقة مالك الأرض.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_784">
+    <ns0:num>784</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا أقام شخص المنشآت بمواد من عنده على أرض يعلم أنها ملك لغيره دون رضاء صاحبها فلصاحب الأرض <right eId="art_784__right_1">أن يطلب في أجل سنة من اليوم الذي علم فيه بإقامة المنشآت إزالة المنشآت على نفقة من أقامها مع التعويض عن الضرر إذا اقتضى الحال ذلك، أو أن يطلب استبقاءها مقابل دفع قيمتها أو قيمتها في حالة الهدم أو دفع مبلغ يساوي ما زاد في ثمن الأرض بسبب وجود المنشآت بها</right>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p><right eId="art_784__right_2">ويجوز لمن أقام المنشآت أن يطلب نزعها أن كان ذلك لا يلحق بالأرض ضررا</right> الا إذا اختار صاحب الأرض استبقاءها طبقا لأحكام الفقرة السابقة.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_785">
+    <ns0:num>785</ns0:num>
+    <ns0:content>
+      <ns0:paragraph eId="art_785__para_1">
+        <ns0:p>إذا كان من أقام المنشآت المشار إليها في <ref href="#art_784">المادة 784</ref> يعتقد بحسن نية أن له الحق في إقامتها فليس لصاحب الأرض أن يطلب الازالة وإنما <right eId="art_785__right_1">يخير بين أن يدفع قيمة المواد وأجرة العمل أو مبلغا يساوي ما زاد في قيمة الأرض بسبب هذه المنشآت</right> هذا ما لم يطلب صاحب المنشآت نزعها.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه إذا كانت المنشآت قد بلغت حدا من الأهمية وكان تسديدها مرهقا لصاحب الأرض <right eId="art_785__right_2">جاز له أن يطلب تمليك الأرض لمن أقام المنشآت نظير تعويض عادل</right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_786">
+    <ns0:num>786</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا أقام أجنبي منشآت بمواد من عنده بعد الترخيص له من مالك الأرض فلا يجوز لمالك الأرض أن يطلب إزالة المنشآت إذا لم يوجد اتفاق في شأنها، <obligation eId="art_786__obligation_1">ويجب عليه أن يدفع للغير إذا لم يطلب هذا الأجر نزعها إحدى القيمتين المنصوص عليهما في الفقرة الأولى من <ref href="#art_785__para_1">المادة 785</ref></obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_787">
+    <ns0:num>787</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تطبق أحكام <ref href="#art_841">المادة 841</ref> في أداء التعويض المنصوص عليه في المواد <ref href="#art_784">784</ref> و <ref href="#art_785">785</ref> و<ref href="#art_786">786</ref>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_788">
+    <ns0:num>788</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان مالك الأرض وهو يقيم بناء بها قد تعدى بحسن نية على جزء من الأرض الملاصقة <right eId="art_788__right_1">جاز للمحكمة إذا رأت محلا لذلك أن تجبر صاحب الأرض الملاصقة على أن يتنازل لجاره عن ملكية الجزء المشغول بالبناء مقابل تعويض عادل</right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

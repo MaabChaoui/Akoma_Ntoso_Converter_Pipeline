@@ -1,0 +1,29 @@
+# Prompt 10 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:43:39.687790
+# Response Time: 62.42 seconds
+# ============================================================
+
+```xml
+<ns0:fragment eId="chp_1_chp_2_sec_2_subsec_2__chunk_10" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:chapter eId="chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:chapter eId="chp_2">
+      <ns0:num>إلا</ns0:num>
+      <ns0:section eId="sec_2">
+        <ns0:num>الثاني</ns0:num>
+        <ns0:subsection eId="subsec_2">
+          <ns0:num>الثاني</ns0:num>
+          <ns0:article eId="art_34">
+            <ns0:num>34</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def refersTo="#framework_agreement">تشتمل صفقة الطلبات على إنجاز الأشغال أو اقتناء اللوازم أو تقديم الخدمات أو إنجاز الدراسات ذات النمط العادي والطابع المتكرر.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>تكون مدة صفقة الطلبات سنة واحدة قابلة للتجديد، ويمكن أن تتداخل في سنتين ماليتين أو أكثر.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation>لا يمكن أن تتجاوز صفقة الطلبات

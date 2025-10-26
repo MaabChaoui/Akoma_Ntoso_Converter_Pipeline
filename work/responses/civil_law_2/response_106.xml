@@ -1,0 +1,64 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_931">
+    <ns0:num>931</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:right eId="art_931__right_1">يرجع الحائز بدعوى الضمان على المالك السابق في الحدود التي يرجع بها الخلف على من تلقى منه الملكية معاوضة أو تبرعا.</ns0:right></ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:right eId="art_931__right_2">ويرجع الحائز أيضا على المدين بما دفعه زيادة على ما هو مستحق في ذمته بمقتضى سند ملكية أيا كان السبب في دفع هذه الزيادة، ويحل محل الدائنين الذين وفاهم حقوقهم، وبوجه خاص فيما لهم من تأمينات قدمها المدين دون التأمينات التي قدمها شخص آخر غير المدين.</ns0:right></ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_932">
+    <ns0:num>932</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_932__obligation_1">الحائز مسؤول شخصيا تجاه الدائنين عما يصيب العقار من تلف بخطئه.</ns0:obligation></ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:section eId="chp_1_sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>انقضاء الرهن</ns0:heading>
+    <ns0:article eId="art_933">
+      <ns0:num>933</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ينقضي حق الرهن الرسمي بانقضاء الدين المضمون ويعود معه إذا زال السبب الذي انقضى به الدين، دون إخلال بالحقوق التي يكون الغير حسن النية كسبها في الفترة ما بين انقضاء الحق وعودته.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_934">
+      <ns0:num>934</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا تمت اجراءات التطهير انقضى حق الرهن الرسمي نهائيا، ولو زالت لأي سبب من الأسباب ملكية الحائز الذي طهر العقار.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_935">
+      <ns0:num>935</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يترتب على بيع عقار مرهون انتقال الدين إلى المشتري إلا إذا وجد اتفاق صريح على ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا اتفق البائع والمشتري على تحويل الدين وكان عقد البيع مقيدا، وجب على الدائن، بعد الاعلان الموجه إليه بذلك بطريقة قانونية، أن يوافق على التحويل أو يرفضه في أجل لا يتجاوز ستة (6) أشهر وإذا سكت إلى انقضاء الأجل، كان سكوته بمثابة تصديق.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_936">
+      <ns0:num>936</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا بيع العقار المرهون بيعا جبريا بالمزاد العلني سواء كان ذلك في مواجهة مالك العقار أو الحائز أو الحارس الذي سلم إليه العقار عند التخلية، فإن حقوق الرهن على هذا العقار تنقضي بإيداع الثمن الذي رسا به المزاد، أو بدفعه إلى الدائنين المقيدين الذين تسمح مرتبتهم باستيفاء حقوقهم من هذا الثمن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>

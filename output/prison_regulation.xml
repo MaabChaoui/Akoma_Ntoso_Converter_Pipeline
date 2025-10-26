@@ -1,0 +1,3970 @@
+<?xml version="1.0" ?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:ns1="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:ns3="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD11" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:akn="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:meta>
+      <ns0:identification>
+        <ns0:FRBRWork>
+          <ns0:FRBRuri value="/akn/dz/act/legal-document"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRuri value="/akn/dz/act/legal-document/ara@"/>
+          <ns0:FRBRlanguage language="ara"/>
+        </ns0:FRBRExpression>
+      </ns0:identification>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:docTitle>Legal Document</ns0:docTitle>
+    </ns0:preface>
+    <ns0:body>
+      <ns1:book eId="book_1">
+        <ns1:num>الباب الأول</ns1:num>
+        <ns1:heading>أحكام عامة</ns1:heading>
+        <ns1:chapter eId="book_1__chp_1">
+          <ns1:num>الفصل الأول</ns1:num>
+          <ns1:heading>أحكام تمهيدية</ns1:heading>
+          <ns1:article eId="art_1">
+            <ns1:num>المادة الأولى</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  يهدف 
+                  <ns1:ref href="#">هذا القانون</ns1:ref>
+                   إلى تكريس مبادئ وقواعد لإرساء سياسة عقابية قائمة على فكرة الدفاع الاجتماعي التي تجعل من تطبيق العقوبة وسيلة لحماية المجتمع بواسطة إعادة التربية والإدماج الاجتماعي للمحبوسين
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_2">
+            <ns1:num>المادة 2</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:role eId="right" refersTo="#محجوز">يعامل المحبوسون معاملة تصون كرامتهم الإنسانية</ns1:role>
+                  ، وتعمل على الرفع من مستواهم الفكري والمعنوي بصفة دائمة، دون تمييز بسبب العرق أو الجنس أو اللغة أو الدين أو الرأي.
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_3">
+            <ns1:num>المادة 3</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يرتكز تطبيق العقوبة السالبة للحرية على مبدأ تفريد العقوبة الذي يتمثل في معاملة المحبوس وفقا لوضعيته الجزائية، وحالته البدنية والعقلية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_4">
+            <ns1:num>المادة 4</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  لا يحرم المحبوس من ممارسة حقوقه كليا أو جزئيا، إلا في حدود ما هو ضروري، لإعادة تربيته، وإدماجه الاجتماعي، وفقا لأحكام 
+                  <ns1:ref href="#">هذا القانون</ns1:ref>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_5">
+            <ns1:num>المادة 5</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:role eId="obligation" refersTo="#إدارة_السجون">تتولى إدارة السجون ضمان تطبيق العقوبات السالبة للحرية والتدابير الأمنية، والعقوبات البديلة، وفقا للقانون</ns1:role>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_6">
+            <ns1:num>المادة 6</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:role eId="obligation" refersTo="#إدارة_السجون">تسهر إدارة السجون على حسن اختيار موظفي المؤسسات العقابية وتضمن ترقية دائمة لمستوى أدائهم المهني</ns1:role>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_7">
+            <ns1:num>المادة 7</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:def eId="def_1" refersTo="#محبوس">
+                    يقصد بكلمة محبوس في مفهوم 
+                    <ns1:ref href="#">هذا القانون</ns1:ref>
+                     كل شخص تم إيداعه بمؤسسة عقابية، تنفيذا لأمر، أو حكم، أو قرار قضائي
+                  </ns1:def>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>ويصنف المحبوسون إلى:</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list>
+              <ns1:item>
+                <ns1:num>1-</ns1:num>
+                <ns1:p>محبوسين مؤقتا، وهم الأشخاص المتابعون جزائيا، والذين لم يصدر بشأنهم أمر ، أو حكم، أو قرار قضائي نهائي.</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:num>2-</ns1:num>
+                <ns1:p>محبوسين محكوم عليهم، وهم الأشخاص الذين صدر في حقهم حكم أو قرار أصبح نهائيا.</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:num>3-</ns1:num>
+                <ns1:p>محبوسين تنفيذا لإكراه بدني.</ns1:p>
+              </ns1:item>
+            </ns1:list>
+          </ns1:article>
+        </ns1:chapter>
+        <ns1:chapter eId="book_1__chp_2">
+          <ns1:num>الفصل الثاني</ns1:num>
+          <ns1:heading>تنفيذ الأحكام الجزائية</ns1:heading>
+          <ns1:article eId="art_8">
+            <ns1:num>المادة 8</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  تنفذ الأحكام الجزائية وفقا لأحكام 
+                  <ns1:ref href="#">هذا القانون</ns1:ref>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_9">
+            <ns1:num>المادة 9</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تنفذ العقوبة السالبة للحرية في مؤسسات البيئة المغلقة، ومؤسسات البيئة المفتوحة، وفق الكيفيات المحددة في القانون والتنظيم المعمول بهما.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_10">
+            <ns1:num>المادة 10</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تختص النيابة العامة، دون سواها، بمتابعة تنفيذ الأحكام الجزائية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>غير أنه، تقوم مصالح الضرائب أو إدارة الأملاك الوطنية، بناء على طلب النائب العام أو وكيل الجمهورية، بتحصيل الغرامات، ومصادرة الأموال، وملاحقة المحكوم عليهم بها.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>للنائب العام أو وكيل الجمهورية، تسخير القوة العمومية لتنفيذ الأحكام الجزائية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_11">
+            <ns1:num>المادة 11</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يمسك بكل نيابة سجل لتنفيذ الأحكام الجزائية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يخصص في كل مؤسسة عقابية سجل للحبس.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_12">
+            <ns1:num>المادة 12</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تنفذ العقوبة السالبة للحرية بمستخرج حكم أو قرار جزائي، يعده النائب العام أو وكيل الجمهورية، يوضع بموجبه المحكوم عليه في المؤسسة العقابية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_13">
+            <ns1:num>المادة 13</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يبدأ حساب سريان مدة العقوبة السالبة للحرية، بتسجيل مستند الإيداع الذي يذكر فيه، تاريخ وساعة وصول المحكوم عليه إلى المؤسسة العقابية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تحسب عقوبة يوم بأربع وعشرين (24) ساعة، وعقوبة عدة أيام بعددها مضروبا في أربع وعشرين (24) ساعة، وعقوبة شهر واحد بثلاثين (30) يوما، وعقوبة سنة واحدة باثني عشر (12) شهرا ميلاديا، وتحسب من يوم إلى مثله من السنة، وعقوبة عدة أشهر من اليوم إلى مثله من الشهر.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تخصم مدة الحبس المؤقت بتمامها من مدة العقوبة المحكوم بها، وتحسب هذه المدة من يوم حبس المحكوم عليه بسبب الجريمة التي أدت إلى الحكم عليه.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>في حالة تعدد المتابعات المتعاقبة في الزمن دون انقطاع للحبس ، يكون بدء حساب مدة العقوبة السالبة للحرية، بتسجيل مستند الإيداع الأول حتى لو كان مآل المتابعات الأولى البراءة، أو وقف التنفيذ، أو عقوبة غير سالبة للحرية، أو أمرا، أو قرار، بألا وجه للمتابعة.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>عندما يصادف نهاية تنفيذ مدة العقوبة السالبة للحرية يوم عطلة، يفرج عن المحبوس في اليوم السابق له.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:chapter>
+      </ns1:book>
+      <article eId="art_14">
+        <num>المادة 14</num>
+        <paragraph>
+          <content>
+            <p>
+              <obligation eId="art_14__para_1__obligation_1">ترفع النزاعات العارضة المتعلقة بتنفيذ الأحكام الجزائية بموجب طلب أمام الجهة القضائية التي أصدرت الحكم أو القرار.</obligation>
+            </p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>ويرفع هذا الطلب من النائب العام، أو وكيل الجمهورية، أو من قاضي تطبيق العقوبات، أو المحكوم عليه أو محاميه.</p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>وفي حالة رفع الطلب من قاضي تطبيق العقوبات، أو المحكوم عليه، يرسل الطلب إلى النائب العام، أو وكيل الجمهورية، للإطلاع وتقديم التماساته المكتوبة في غضون ثمانية (8) أيام.</p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>
+              <def eId="art_14__para_4__def_1">تختص الجهة القضائية التي أصدرت الحكم بتصحيح الأخطاء المادية الواردة فيه.</def>
+            </p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>
+              <def eId="art_14__para_5__def_1">تختص غرفة الاتهام بتصحيح الأخطاء المادية والفصل في الطلبات العارضة المتعلقة بتنفيذ الأحكام الصادرة عن محكمة الجنايات.</def>
+            </p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>
+              <right eId="art_14__para_6__right_1">يجوز للجهة القضائية الناظرة في الطلب أن تأمر بوقف تنفيذ الحكم أو باتخاذ كل تدبير تراه لازما ريثما تفصل في النزاع، وذلك ما لم يكن المحكوم عليه محبوسا.</right>
+            </p>
+          </content>
+        </paragraph>
+        <paragraph>
+          <content>
+            <p>ترفع طلبات دمج العقوبات، أو ضمها، وفقا لنفس الإجراءات المحددة في الفقرات السابقة من هذه المادة أمام آخر جهة قضائية أصدرت العقوبة السالبة للحرية.</p>
+          </content>
+        </paragraph>
+      </article>
+      <chapter eId="chp_3">
+        <num>الفصل الثالث</num>
+        <heading>التأجيل المؤقت لتنفيذ الأحكام الجزائية</heading>
+        <article eId="art_15">
+          <num>المادة 15</num>
+          <paragraph eId="art_15__para_1">
+            <content>
+              <p>
+                <right eId="art_15__para_1__right_1">
+                  مع مراعاة أحكام 
+                  <ref href="#art_19">المادة 19 أدناه</ref>
+                  ، يمكن التأجيل المؤقت لتنفيذ العقوبة السالبة للحرية الصادرة ضد الأشخاص الذين لم يكونوا محبوسين عندما أصبح الحكم، أو القرار الصادر عليهم نهائيا.
+                </right>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_15__para_2">
+            <content>
+              <p>
+                غير أنه، لا يستفيد من أحكام 
+                <ref href="#art_15__para_1">الفقرة أعلاه</ref>
+                ، المحكوم عليهم معتادو الإجرام والمحكوم عليهم، لارتكاب جرائم المساس بأمن الدولة، أو أفعال إرهابية، أو تخريبية.
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_16">
+          <num>المادة 16</num>
+          <paragraph>
+            <content>
+              <p>
+                <right eId="art_16__para_1__right_1">يجوز منح المحكوم عليه نهائيا ، الاستفادة من التأجيل المؤقت لتنفيذ الأحكام السالبة للحرية في الحالات الآتية:</right>
+              </p>
+            </content>
+          </paragraph>
+          <list>
+            <item eId="art_16__list_1__item_1">
+              <num>1-</num>
+              <content>
+                <p>إذا كان مصابا بمرض خطير ، يتنافى مع وجوده في الحبس، وثبت ذلك قانونا بتقرير طبي لطبيب سخرته النيابة العامة.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_2">
+              <num>2-</num>
+              <content>
+                <p>إذا توفي أحد أفراد عائلته.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_3">
+              <num>3-</num>
+              <content>
+                <p>إذا كان أحد أفراد عائلته مصابا بمرض خطير أو عاهة مستديمة، وأثبت بأنه هو المتكفل بالعائلة.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_4">
+              <num>4-</num>
+              <content>
+                <p>إذا كان التأجيل ضروريا لتمكين المحكوم عليه من إتمام أشغال فلاحية أو صناعية أو أشغال متعلقة بصناعة تقليدية، وأثبت بأنه ليس في وسع أحد من أفراد عائلته أو مستخدميه إتمام هذه الأشغال ، وبأن توقف هذه الأشغال يتمخض عنه ضرر كبير له ولعائلته.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_5">
+              <num>5-</num>
+              <content>
+                <p>إذا أثبت مشاركته في امتحان هام بالنسبة لمستقبله.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_6">
+              <num>6-</num>
+              <content>
+                <p>إذا كان زوجه محبوسا أيضا، وكان من شأن حبسه هو الآخر إلحاق ضرر بالغ بالأولاد القصر أو بأي فرد من أفراد العائلة الآخرين المرضى منهم أو العجزة.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_7">
+              <num>7-</num>
+              <content>
+                <p>إذا كانت امرأة حاملا ، أو كانت أما لولد يقل سنه عن أربعة وعشرين (24) شهرا.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_8">
+              <num>8-</num>
+              <content>
+                <p>إذا كانت مدة الحبس المحكوم بها عليه، تقل عن ستة (6) أشهر، أو مساوية لها، وكان قد قدم طلب عفو عنها.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_9">
+              <num>9-</num>
+              <content>
+                <p>إذا كان المحكوم عليه محل إجراءات الإكراه البدني من أجل عدم تنفيذ عقوبة غرامة، قدم بشأنها طلب عفو.</p>
+              </content>
+            </item>
+            <item eId="art_16__list_1__item_10">
+              <num>10-</num>
+              <content>
+                <p>إذا كان المحكوم عليه مستد لأداء واجب الخدمة الوطنية.</p>
+              </content>
+            </item>
+          </list>
+        </article>
+        <article eId="art_17">
+          <num>المادة 17</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation eId="art_17__para_1__obligation_1">
+                  يؤجل تنفيذ العقوبة في الحالات المنصوص عليها في 
+                  <ref href="#art_16">المادة 16 أعلاه</ref>
+                  ، لمدة لا تزيد عن ستة (6) أشهر، فيما عدا الحالات الآتية :
+                </obligation>
+              </p>
+            </content>
+          </paragraph>
+          <list>
+            <item eId="art_17__list_1__item_1">
+              <content>
+                <p>- في حالة الحمل، وإلى ما بعد وضع الحامل حملها بشهرين كاملين حال وضعها له ميتا، وإلى أربعة (24) وعشرين شهرا، حال وضعها له حيا.</p>
+              </content>
+            </item>
+            <item eId="art_17__list_1__item_2">
+              <content>
+                <p>- في حالة المرض الخطير الذي ثبت تنافيه مع الحبس إلى حين زوال حالة التنافي.</p>
+              </content>
+            </item>
+            <item eId="art_17__list_1__item_3">
+              <content>
+                <p>
+                  - في الحالتين 8 و 9 من 
+                  <ref href="#art_16">المادة 16 أعلاه</ref>
+                  ، ينقضي الأجل بالفصل في طلب العفو.
+                </p>
+              </content>
+            </item>
+            <item eId="art_17__list_1__item_4">
+              <content>
+                <p>
+                  - في الحالة 10 من 
+                  <ref href="#art_16">المادة 16 أعلاه</ref>
+                  ، ينقضي الأجل بانتهاء مدة الخدمة الوطنية.
+                </p>
+              </content>
+            </item>
+          </list>
+        </article>
+      </chapter>
+      <ns1:container name="mixed_3" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns1:article eId="art_18">
+          <ns1:num>18</ns1:num>
+          <ns1:content>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يتخذ النائب العام لدى المجلس القضائي التابع له محل التنفيذ مقرر التأجيل، إذا كانت مدة العقوبة لا تزيد عن ستة (6) أشهر.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  لا يمكن منح التأجيل، إذا كانت العقوبة تفوق ستة (6) أشهر وتقل عن أربعة (24) وعشرين شهرا، وكذا في الحالات المنصوص عليها في 
+                  <ns1:ref href="#art_17">المادة 17 أعلاه</ns1:ref>
+                  ، إلا من وزير العدل حافظ الأختام.
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_19">
+          <ns1:num>19</ns1:num>
+          <ns1:content>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يقدم طلب التأجيل، حسب الحالة، لوزير العدل حافظ الأختام، أو للنائب العام لمكان تنفيذ العقوبة، مرفقا بالوثائق التي تثبت الوقائع والوضعية المحتج بها.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يعد سكوت النائب العام رفضا منه لطلب التأجيل، بعد انقضاء خمسة عشر (15) يوما من تاريخ استلامه الطلب.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>في الحالة التي يرجع فيها الاختصاص لوزير العدل حافظ الأختام، يعد سكوته لأكثر من ثلاثين (30) يوما من تاريخ استلامه الطلب رفضا للتأجيل.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_20">
+          <ns1:num>20</ns1:num>
+          <ns1:content>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  يقصد ب
+                  <ns1:def>العائلة</ns1:def>
+                   في مفهوم هذا القانون الزوج والأولاد والأب والأم والإخوة والأخوات والمكفولون.
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:content>
+        </ns1:article>
+      </ns1:container>
+      <ns1:chapter eId="chapter_2">
+        <ns1:num>الباب الثاني</ns1:num>
+        <ns1:heading>مؤسسات الدفاع الاجتماعي</ns1:heading>
+        <ns1:section eId="chapter_2__section_1">
+          <ns1:num>الفصل الأول</ns1:num>
+          <ns1:heading>اللجنة الوزارية المشتركة لتنسيق نشاطات
+إعادة تربية المحبوسين وإعادة إدماجهم الاجتماعي</ns1:heading>
+          <ns1:article eId="article_21">
+            <ns1:num>المادة 21</ns1:num>
+            <ns1:paragraph eId="article_21__para_1">
+              <ns1:content>
+                <ns1:p>
+                  تحدث لجنة وزارية مشتركة لتنسيق نشاطات إعادة تربية المحبوسين، وإعادة إدماجهم الاجتماعي، 
+                  <ns1:def eId="article_21__para_1__def_1">هدفها مكافحة الجنوح وتنظيم الدفاع الاجتماعي</ns1:def>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="article_21__para_2">
+              <ns1:content>
+                <ns1:p>يحدد تنظيم هذه اللجنة ومهامها وسيرها عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:section>
+        <ns1:section eId="chapter_2__section_2">
+          <ns1:num>الفصل الثاني</ns1:num>
+          <ns1:heading>قاضي تطبيق العقوبات</ns1:heading>
+          <ns1:article eId="article_22">
+            <ns1:num>المادة 22</ns1:num>
+            <ns1:paragraph eId="article_22__para_1">
+              <ns1:content>
+                <ns1:p>يعين بموجب قرار من وزير العدل حافظ الأختام، في دائرة اختصاص كل مجلس قضائي، قاض أو أكثر، تسند إليه مهام قاضي تطبيق العقوبات.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="article_22__para_2">
+              <ns1:content>
+                <ns1:p>يختار قاضي تطبيق العقوبات من بين القضاة المصنفين في رتب المجلس القضائي، على الأقل، ممن يولون عناية خاصة بمجال السجون.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="article_23">
+            <ns1:num>المادة 23</ns1:num>
+            <ns1:paragraph eId="article_23__para_1">
+              <ns1:content>
+                <ns1:p>
+                  <ns1:obligation eId="article_23__para_1__obligation_1">
+                    يسهر قاضي تطبيق العقوبات، فضلا عن الصلاحيات المخولة له 
+                    <ns1:ref href="#">بمقتضى أحكام هذا القانون</ns1:ref>
+                    ، على مراقبة مشروعية تطبيق العقوبات السالبة للحرية، والعقوبات البديلة عند الاقتضاء، وعلى ضمان التطبيق السليم لتدابير تفريد العقوبة
+                  </ns1:obligation>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:section>
+        <ns1:section eId="chapter_2__section_3">
+          <ns1:num>الفصل الثالث</ns1:num>
+          <ns1:heading>لجنة تطبيق العقوبات</ns1:heading>
+          <ns1:article eId="article_24">
+            <ns1:num>المادة 24</ns1:num>
+            <ns1:paragraph eId="article_24__para_1">
+              <ns1:content>
+                <ns1:p>تنشأ لدى كل مؤسسة وقاية وكل مؤسسة إعادة التربية، وكل مؤسسة إعادة التأهيل، وفي المراكز المخصصة للنساء، لجنة تطبيق العقوبات يرأسها قاضي تطبيق العقوبات.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="article_24__para_2">
+              <ns1:content>
+                <ns1:p>تختص لجنة تطبيق العقوبات بما يأتي :</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list eId="article_24__list_1">
+              <ns1:point eId="article_24__list_1__point_1">
+                <ns1:num>1-</ns1:num>
+                <ns1:content>
+                  <ns1:p>ترتيب وتوزيع المحبوسين، حسب وضعيتهم الجزائية، وخطورة الجريمة المحبوسين من أجلها، وجنسهم وسنهم وشخصيتهم، ودرجة استعدادهم للإصلاح.</ns1:p>
+                </ns1:content>
+              </ns1:point>
+              <ns1:point eId="article_24__list_1__point_2">
+                <ns1:num>2-</ns1:num>
+                <ns1:content>
+                  <ns1:p>متابعة تطبيق العقوبات السالبة للحرية والبديلة عند الاقتضاء.</ns1:p>
+                </ns1:content>
+              </ns1:point>
+              <ns1:point eId="article_24__list_1__point_3">
+                <ns1:num>3-</ns1:num>
+                <ns1:content>
+                  <ns1:p>دراسة طلبات إجازات الخروج وطلبات التوقيف المؤقت لتطبيق العقوبة، وطلبات الإفراج المشروط، أو الإفراج المشروط لأسباب صحية.</ns1:p>
+                </ns1:content>
+              </ns1:point>
+              <ns1:point eId="article_24__list_1__point_4">
+                <ns1:num>4-</ns1:num>
+                <ns1:content>
+                  <ns1:p>دراسة طلبات الوضع في الوسط المفتوح، والحرية النصفية، والورشات الخارجية.</ns1:p>
+                </ns1:content>
+              </ns1:point>
+              <ns1:point eId="article_24__list_1__point_5">
+                <ns1:num>5-</ns1:num>
+                <ns1:content>
+                  <ns1:p>متابعة تطبيق برامج إعادة التربية وتفعيل آلياتها.</ns1:p>
+                </ns1:content>
+              </ns1:point>
+            </ns1:list>
+            <ns1:paragraph eId="article_24__para_3">
+              <ns1:content>
+                <ns1:p>تحدد تشكيلة هذه اللجنة، وكيفيات سيرها عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:section>
+      </ns1:chapter>
+      <chapter eId="chp_3">
+        <num>الثالث</num>
+        <heading>المؤسسات العقابية وأوضاع المحبوسين</heading>
+        <section eId="chp_3__sec_1">
+          <num>الأول</num>
+          <heading>تنظيم المؤسسات العقابية وسيرها</heading>
+          <subsection eId="chp_3__sec_1__subsec_1">
+            <num>الأول</num>
+            <heading>تعريف المؤسسة العقابية وسيرها</heading>
+            <article eId="art_25">
+              <num>25</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>
+                      <def eId="art_25__para_1__def_1">المؤسسة العقابية هي مكان للحبس تنفذ فيه وفقا للقانون العقوبات السالبة للحرية، والأوامر الصادرة عن الجهات القضائية، والإكراه البدني عند الاقتضاء.</def>
+                    </p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>وتأخذ المؤسسة العقابية شكل البيئة المغلقة أو شكل البيئة المفتوحة.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>يتميز نظام البيئة المغلقة بفرض الانضباط، وبإخضاع المحبوسين للحضور والمراقبة الدائمة.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>تقوم مؤسسة البيئة المفتوحة على أساس قبول المحبوس مبدأ الطاعة دون لجوء إدارة المؤسسة العقابية إلى استعمال أساليب الرقابة المعتادة، وعلى شعوره بالمسؤولية تجاه المجتمع الذي يعيش فيه.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>تحدد كيفيات تنظيم المؤسسة العقابية وسيرها عن طريق التنظيم.</p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="art_26">
+              <num>26</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>
+                      يعين لدى كل مؤسسة عقابية، مدير يتولى شؤون إدارتها ويمارس الصلاحيات المخولة له بمقتضى 
+                      <ref href="#">هذا القانون</ref>
+                      ، بالإضافة إلى ما يسند له من صلاحيات بموجب أحكام تنظيمية.
+                    </p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="art_27">
+              <num>27</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>تحدث لدى كل مؤسسة عقابية :</p>
+                  </content>
+                </paragraph>
+                <list>
+                  <item>
+                    <num>-</num>
+                    <content>
+                      <p>كتابة ضبط قضائية تكلف بمتابعة الوضعية الجزائية للمحبوسين.</p>
+                    </content>
+                  </item>
+                  <item>
+                    <num>-</num>
+                    <content>
+                      <p>كتابة ضبط محاسبة تكلف بمسك أموال وودائع المحبوسين وتسييرها.</p>
+                    </content>
+                  </item>
+                </list>
+                <paragraph>
+                  <content>
+                    <p>يمكن إحداث مصالح أخرى لضمان حسن سير المؤسسة العقابية.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>ويحدد عددها وتنظيمها ومهامها عن طريق التنظيم.</p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+          </subsection>
+          <subsection eId="chp_3__sec_1__subsec_2">
+            <num>الثاني</num>
+            <heading>تصنيف مؤسسات البيئة المغلقة</heading>
+            <article eId="art_28">
+              <num>28</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>تصنف مؤسسات البيئة المغلقة إلى مؤسسات ومراكز متخصصة :</p>
+                  </content>
+                </paragraph>
+                <list eId="art_28__list_1">
+                  <item eId="art_28__list_1__item_1">
+                    <num>أولا -</num>
+                    <heading>المؤسسات :</heading>
+                    <list eId="art_28__list_1__item_1__list_1">
+                      <item eId="art_28__list_1__item_1__list_1__item_1">
+                        <num>1-</num>
+                        <content>
+                          <p>مؤسسة وقاية بدائرة اختصاص كل محكمة، وهي مخصصة لاستقبال المحبوسين مؤقتا والمحكوم عليهم نهائيا بعقوبة سالبة للحرية لمدة تساوي أو تقل عن سنتين (2) ، ومن بقي منهم لانقضاء مدة عقوبتهم سنتان (2) أو أقل والمحبوسين لإكراه بدني.</p>
+                        </content>
+                      </item>
+                      <item eId="art_28__list_1__item_1__list_1__item_2">
+                        <num>2-</num>
+                        <content>
+                          <p>مؤسسة إعادة التربية بدائرة اختصاص كل مجلس قضائي، وهي مخصصة لاستقبال المحبوسين مؤقتا، والمحكوم عليهم نهائيا بعقوبة سالبة للحرية تساوي أو تقل عن خمس (5) سنوات، ومن بقي منهم لإنقضاء عقوبته خمس (5) سنوات أو أقل والمحبوسين لإكراه بدني.</p>
+                        </content>
+                      </item>
+                      <item eId="art_28__list_1__item_1__list_1__item_3">
+                        <num>3-</num>
+                        <content>
+                          <p>مؤسسة إعادة التأهيل وهي مخصصة لحبس المحكوم عليهم نهائيا بعقوبة الحبس لمدة تفوق خمس (5) سنوات وبعقوبة السجن، والمحكوم عليهم معتادي الإجرام والخطرين مهما تكن مدة العقوبة المحكوم بها عليهم والمحكوم عليهم بالإعدام.</p>
+                        </content>
+                      </item>
+                    </list>
+                    <paragraph>
+                      <content>
+                        <p>
+                          يمكن أن تخصص بالمؤسسات المصنفة في الفقرتين 
+                          <ref href="#art_28__list_1__item_1__list_1__item_2">2</ref>
+                           و 
+                          <ref href="#art_28__list_1__item_1__list_1__item_3">3</ref>
+                           من هذه المادة أجنحة مدعمة أمنيا، لاستقبال المحبوسين الخطرين الذين لم تجد معهم طرق إعادة التربية المعتادة ووسائل الأمن العادية.
+                        </p>
+                      </content>
+                    </paragraph>
+                  </item>
+                  <item eId="art_28__list_1__item_2">
+                    <num>ثانيا-</num>
+                    <heading>المراكز المتخصصة :</heading>
+                    <list eId="art_28__list_1__item_2__list_1">
+                      <item eId="art_28__list_1__item_2__list_1__item_1">
+                        <num>1-</num>
+                        <content>
+                          <p>مراكز متخصصة للنساء، مخصصة لاستقبال النساء المحبوسات مؤقتا، والمحكوم عليهن نهائيا بعقوبة سالبة للحرية مهما تكن مدتها، والمحبوسات لإكراه بدني.</p>
+                        </content>
+                      </item>
+                      <item eId="art_28__list_1__item_2__list_1__item_2">
+                        <num>2 -</num>
+                        <content>
+                          <p>مراكز متخصصة للأحداث، مخصصة لاستقبال الأحداث الذين تقل أعمارهم عن ثماني عشرة (18) سنة، المحبوسين مؤقتا، والمحكوم عليهم نهائيا بعقوبة سالبة للحرية مهما تكن مدتها.</p>
+                        </content>
+                      </item>
+                    </list>
+                  </item>
+                </list>
+              </content>
+            </article>
+            <article eId="art_29">
+              <num>29</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>تخصص بمؤسسات الوقاية ومؤسسات إعادة التربية عند اللزوم، أجنحة منفصلة، لاستقبال المحبوسين مؤقتا من الأحداث والنساء، والمحكوم عليهم نهائيا، بعقوبة سالبة للحرية مهما تكن مدتها.</p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="art_30">
+              <num>30</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>يمكن أن تحدث بالمؤسسات العقابية مصالح صحية تجهز لاستقبال المحبوسين الذين تتطلب حالتهم الصحية تكفلا خاصا.</p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="art_31">
+              <num>31</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>
+                      يتم تحديد وتخصيص المؤسسات العقابية المنصوص عليها في 
+                      <ref href="#chp_3__sec_1__subsec_2">هذا القسم</ref>
+                       بموجب قرار من وزير العدل حافظ الأختام.
+                    </p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="art_32">
+              <num>32</num>
+              <content>
+                <paragraph>
+                  <content>
+                    <p>يقرر وزير العدل حافظ الأختام، بناء على اقتراح من إدارة السجون، نظاما داخليا نموذجيا للمؤسسات العقابية.</p>
+                  </content>
+                </paragraph>
+              </content>
+            </article>
+          </subsection>
+          <subsection eId="chp_3__sec_1__subsec_3">
+            <num>الثالث</num>
+            <heading>مراقبة المؤسسات العقابية وزيارتها</heading>
+          </subsection>
+        </section>
+      </chapter>
+      <article eId="art_33">
+        <num>33</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>تخضع المؤسسات العقابية والمراكز المتخصصة للنساء والمراكز المتخصصة للأحداث إلى مراقبة دورية يقوم بها قضاة، كل في مجال اختصاصه:</p>
+            </content>
+          </paragraph>
+          <list>
+            <item>
+              <p>- وكيل الجمهورية، وقاضي الأحداث، وقاضي التحقيق مرة في الشهر على الأقل،</p>
+            </item>
+            <item>
+              <p>- رئيس غرفة الاتهام، مرة كل ثلاثة (3) أشهر على الأقل،</p>
+            </item>
+            <item>
+              <p>- رئيس المجلس القضائي، والنائب العام، مرة كل ثلاثة (3) أشهر على الأقل،</p>
+            </item>
+          </list>
+          <paragraph>
+            <content>
+              <p>
+                <obligation eId="art_33__para_2__obligation_1">يتعين على رئيس المجلس القضائي والنائب العام، إعداد تقرير دوري مشترك كل ستة (6) أشهر، يتضمن تقييما شاملا لسير المؤسسات العقابية التابعة لدائرة اختصاصهما، يوجه إلى وزير العدل حافظ الأختام.</obligation>
+              </p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_34">
+        <num>34</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>
+                <obligation eId="art_34__para_1__obligation_1">تقوم هيئات الرقابة بالعمل تحت إشراف السلطة الوصية على ضمان المراقبة الإدارية للمؤسسات العقابية، ومتابعة نشاطها ودعم آليات إعادة تربية المحبوسين لإعادة إدماجهم الاجتماعي.</obligation>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يحدد تنظيم هيئات الرقابة ومهامها وسيرها عن طريق التنظيم.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_35">
+        <num>35</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>
+                <obligation eId="art_35__para_1__obligation_1">يتعين على الوالي أن يقوم شخصيا بزيارة المؤسسات العقابية المتواجدة بإقليم الولاية، مرة في السنة على الأقل.</obligation>
+              </p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_36">
+        <num>36</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>يمكن بترخيص من وزير العدل حافظ الأختام، أو النائب العام المختص إقليميا، أن تستقبل المؤسسات العقابية، زيارة الباحثين والجمعيات والمنظمات الحكومية أو غير الحكومية ذات الطابع الإنساني أو الخيري، المهتمة بعالم السجون.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <section eId="sec_4">
+        <num>الرابع</num>
+        <heading>تنظيم أمن المؤسسات العقابية</heading>
+        <article eId="art_37">
+          <num>37</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  يتولى موظفو المؤسسات العقابية تحت سلطة المدير ، 
+                  <def eId="art_37__para_1__def_1">مهمة حفظ النظام والأمن داخل المؤسسة العقابية</def>
+                  .
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_37__para_2__obligation_1">يجب على مدير المؤسسة العقابية عند عدم التحكم في الأمن وحفظ النظام داخل المؤسسة العقابية بواسطة الموظفين العاملين تحت سلطته أن يخطر فورا مصالح الأمن لاتخاذ كل التدابير الوقائية اللازمة، ويشعر فورا بذلك، وكيل الجمهورية والنائب العام.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_38">
+          <num>38</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>لا يمكن القوة العمومية التدخل داخل المؤسسة العقابية إلا بموجب تسخيرة صادرة وفقا للقوانين والأنظمة المعمول بها عن الوالي بناء على طلب من النائب العام.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_39">
+          <num>39</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>عندما تكون المؤسسة العقابية مهددة في أمنها و حفظ النظام بداخلها، بسبب تمرد أو عصيان أو هروب جماعي، أو أي ظرف خطير آخر، أو حالة قوة قاهرة، يجوز لوزير العدل، حافظ الأختام، أن يقرر وقف العمل مؤقتا بالقواعد العادية لمعاملة المحبوسين، كليا أو جزئيا، وأن يتخذ كل التدابير الملائمة لحفظ النظام والأمن داخل المؤسسة العقابية.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_40">
+          <num>40</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تزود المؤسسات العقابية لحفظ النظام بها وضمان أمنها طبقا للتشريع والتنظيم المعمول بهما، بالأسلحة والذخيرة، وجميع الوسائل الأمنية ووسائل الدفاع، للتصدي للحالات الخطيرة الطارئة.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_41">
+          <num>41</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_41__para_1__obligation_1">لا يجوز لموظفي المؤسسة العقابية استعمال السلاح الناري أو اللجوء إلى استخدام القوة تجاه المحبوسين، إلا في حالة الدفاع المشروع، أو التصدي لحالة تمرد أو عصيان، أو استعمال عنف أو محاولة هروب أو مقاومة جسمانية سلبية للأوامر، من أجل السيطرة عليهم.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_42">
+          <num>42</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يمكن إخضاع المحبوس للتدابير الوقائية، باستعمال وسائل التحكم أو الوسائل الطبية الملائمة في الحالات الآتية :</p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <num>1-</num>
+                <p>إذا أظهر المحبوس عدوانية، أو صدر عنه عنف جسدي خطير تجاه الغير،</p>
+              </item>
+              <item>
+                <num>2-</num>
+                <p>إذا حاول المحبوس الانتحار، أو تشويه جسده،</p>
+              </item>
+              <item>
+                <num>3-</num>
+                <p>إذا اختلت قواه العقلية،</p>
+              </item>
+            </list>
+            <paragraph>
+              <content>
+                <p>وفي الحالتين 2 و 3 أعلاه، يخطر الطبيب والأخصائي النفساني للمؤسسة العقابية فورا لاتخاذ التدابير اللازمة.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_43">
+          <num>43</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_43__para_1__obligation_1">تتوفر كل المؤسسة عقابية على نطاق أمني يتم تحديده بموجب قرار من وزير العدل حافظ الأختام، بعد أخذ رأي الوالي.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+      </section>
+      <chapter eId="chp_2">
+        <num>الثاني</num>
+        <heading>أوضاع المحبوسين</heading>
+        <section eId="sec_1">
+          <num>الأول</num>
+          <heading>أنظمة الاحتباس</heading>
+          <subsection eId="subsec_1">
+            <num>الأول</num>
+            <heading>النظام العام للاحتباس</heading>
+          </subsection>
+        </section>
+      </chapter>
+      <section eId="error_response_7" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 7</heading>
+        <content>
+          <p>[Merge error for response 7: not well-formed (invalid token): line 44, column 9]</p>
+        </content>
+      </section>
+      <ns0:fragment>
+        <ns0:article eId="art_57">
+          <ns0:num>المادة 57</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/right">الحق في الرعاية الصحية مضمون</ns0:FRBRuri>
+                 لجميع فئات المحبوسين.
+              </ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>يستفيد المحبوس من الخدمات الطبية في مصحة المؤسسة العقابية، وعند الضرورة في أي مؤسسة إستشفائية أخرى.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_58">
+          <ns0:num>المادة 58</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">يتم فحص المحبوس وجوبا</ns0:FRBRuri>
+                 من طرف الطبيب والأخصائي النفساني عند دخوله إلى المؤسسة العقابية وعند الإفراج عنه، وكلما دعت الضرورة لذلك.
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_59">
+          <ns0:num>المادة 59</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">تقدم الإسعافات والعلاجات الضرورية للمحبوس وتجرى له الفحوصات الطبية والتلقيحات والتحاليل للوقاية من الأمراض المتنقلة والمعدية، تلقائيا</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_60">
+          <ns0:num>المادة 60</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">يسهر طبيب المؤسسة العقابية على مراعاة قواعد الصحة والنظافة الفردية والجماعية داخل أماكن الاحتباس</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">وعلى طبيب المؤسسة العقابية أن يتفقد مجموع الأماكن بها، ويخطر المدير بكل معاينة للنقائص، أو كل الوضعيات التي من شأنها الإضرار بصحة المحبوسين</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_61">
+          <ns0:num>المادة 61</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يوضع المحبوس المحكوم عليه الذي ثبتت حالة مرضه العقلي، أو الذي ثبت إدمانه على المخدرات، أو المدمن الذي يرغب في إزالة التسمم بهيكل استشفائي متخصص لتلقيه العلاج، وفقا للتشريع المعمول به.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>يصدر النائب العام المختص مقرر الوضع التلقائي رهن الملاحظة، بناء على رأي مختص، أو في حالة الاستعجال، بناء على شهادة طبية لطبيب المؤسسة العقابية.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>ينتهي الوضع التلقائي رهن الملاحظة، وفق الإجراءات المنصوص عليها في التشريع المعمول به، وذلك إما برجوع المحبوس المحكوم عليه معافى إلى المؤسسة العقابية لقضاء ما تبقى من العقوبة، عند الاقتضاء، وإما بالوضع الإجباري لثبوت إصابته بمرض عقلي موصوف بالخطورة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_62">
+          <ns0:num>المادة 62</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">يتخذ مدير المؤسسة العقابية بالتنسيق مع الطبيب، وإذا اقتضى الأمر مع السلطات العمومية المؤهلة، كل التدابير الضرورية للوقاية من ظهور وانتشار الأوبئة، أو الأمراض المعدية بالمؤسسة العقابية</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_63">
+          <ns0:num>المادة 63</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">يجب أن تكون الوجبة الغذائية للمحبوسين متوازنة، وذات قيمة غذائية كافية</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_64">
+          <ns0:num>المادة 64</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">يتعين على كل محبوس يرغب في الإضراب عن الطعام، أو يلجأ إليه، أو يرفض العلاج، أن يقدم إلى مدير المؤسسة العقابية تصريحا مكتوبا يبين فيه أسباب اللجوء إلى الإضراب أو رفض العلاج</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>يوضع المحبوس المضرب عن الطعام في النظام الانفرادي كإجراء وقائي، وإذا تعدد المضربون، يعزلون عن غير المضربين ويوضعون تحت المتابعة الطبية.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>
+                إذا أصبحت حياة المحبوس المضرب عن الطعام، أو الرافض للعلاج، معرضة للخطر، 
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">وجب إخضاعه للعلاجات الضرورية تحت مراقبة طبية مستمرة</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_65">
+          <ns0:num>المادة 65</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">في حالة وفاة محبوس، يبلغ مدير المؤسسة العقابية واقعة الوفاة إلى المصالح المختصة بوزارة العدل، والسلطات القضائية والإدارية المختصة محليا وعائلة المعني</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">تسلم جثة المحبوس المتوفى لعائلته</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>في حالة الوفاة المشبوهة، لا تسلم الجثة للعائلة، إلا بعد إتمام عملية التشريح، وتحفظ نسخة من تقرير تشريح الجثة بالملف الشخصي للمحبوس المتوفى على مستوى المؤسسة العقابية.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>
+                إذا لم تتم المطالبة بالجثة، وأصبحت حالتها لا تسمح بالحفظ، 
+                <ns0:FRBRuri href="/akn/ontology/concept/akn/obligation">تتولى مصالح البلدية المختصة عملية الدفن وفقا للتشريع والتنظيم المعمول بهما</ns0:FRBRuri>
+                .
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:subsection eId="chp_1__chp_3__sec_2__subsec_2">
+          <ns0:num>الفرع الثاني</ns0:num>
+          <ns0:heading>الزيارات والمحادثة</ns0:heading>
+          <ns0:article eId="art_66">
+            <ns0:num>المادة 66</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:FRBRuri href="/akn/ontology/concept/akn/right">للمحبوس الحق في أن يتلقى زيارة</ns0:FRBRuri>
+                   أصوله وفروعه إلى غاية الدرجة الرابعة، وزوجه ومكفوله، وأقاربه بالمصاهرة إلى غاية الدرجة الثالثة.
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>يمكن الترخيص، استثناء، بزيارة المحبوس من طرف أشخاص آخرين أو جمعيات إنسانية وخيرية، إذا تبين أن في زيارتهم له فائدة لإعادة إدماجه اجتماعيا.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  كما أن 
+                  <ns0:FRBRuri href="/akn/ontology/concept/akn/right">للمحبوس الحق في ممارسة واجباته الدينية، وفي أن يتلقى زيارة رجل دين من ديانته</ns0:FRBRuri>
+                  .
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:fragment>
+      <section eId="error_response_9" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 9</heading>
+        <content>
+          <p>[Merge error for response 9: mismatched tag: line 17, column 155]</p>
+        </content>
+      </section>
+      <akomaNtoso>
+        <doc name="main">
+          <mainBody>
+            <article eId="art_79">
+              <num>79</num>
+              <content>
+                <paragraph>
+                  <role eId="right">يجوز للمحبوس عند المساس بأي حق من حقوقه أن يقدم شكوى إلى مدير المؤسسة العقابية الذي يتعين عليه قيدها في سجل خاص والنظر فيها، والتأكد من صحة ما ورد بها واتخاذ كل الإجراءات القانونية اللازمة في شأنها.</role>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>إذا لم يتلق المحبوس ردا على شكواه من مدير المؤسسة العقابية بعد مرور عشرة (10) أيام من تاريخ تقديمها، جاز له إخطار قاضي تطبيق العقوبات مباشرة.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <role eId="right">للمحبوس أن يقدم شكواه وأن يرفع تظلمه أيضا إلى الموظفين المؤهلين، والقضاة المكلفين بالتفتيش الدوري للمؤسسة العقابية، وله الحق في مقابلة هؤلاء دون حضور موظفي المؤسسة العقابية.</role>
+                </paragraph>
+                <paragraph>
+                  <role eId="obligation">يمنع على المحبوسين في كل الأحوال تقديم الشكاوى والتظلمات أو المطالب بصفة جماعية.</role>
+                </paragraph>
+                <paragraph>
+                  <role eId="obligation">إذا كانت الوقائع موضوع التظلم تكتسي الطابع الجزائي، أو من شأنها الإخلال بالنظام داخل المؤسسة العقابية أو تهديد أمنها، فإنه يجب على مدير المؤسسة العقابية أن يراجع وكيل الجمهورية وقاضي تطبيق العقوبات فورا.</role>
+                </paragraph>
+              </content>
+            </article>
+            <section eId="sec_3">
+              <num>الثالث</num>
+              <heading>واجبات المحبوسين</heading>
+              <article eId="art_80">
+                <num>80</num>
+                <content>
+                  <paragraph>
+                    <role eId="obligation">يجب على المحبوس أن يحترم قواعد الانضباط، وأن يحافظ على النظام والأمن والصحة والنظافة داخل المؤسسة العقابية.</role>
+                  </paragraph>
+                </content>
+              </article>
+              <article eId="art_81">
+                <num>81</num>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>مع مراعاة الظروف الصحية للمحبوس ، وكفاءته ووضعيته الجزائية، يعين في كل مؤسسة عقابية محبوسون للقيام بالخدمة العامة من أجل المحافظة على نظافة أماكن الاحتباس وضمان الأعمال المختلفة اللازمة لحسن سير المصالح.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+              <article eId="art_82">
+                <num>82</num>
+                <content>
+                  <paragraph>
+                    <role eId="obligation">يجب على المحبوس الامتثال للتفتيش في كل حين.</role>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>تحدد الكيفيات العملية لتفتيش الأماكن والأشخاص في النظام الداخلي للمؤسسة العقابية.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+            </section>
+            <section eId="sec_4">
+              <num>الرابع</num>
+              <heading>النظام التأديبي</heading>
+              <article eId="art_83">
+                <num>83</num>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>كل محبوس يخالف القواعد المتعلقة بسير المؤسسة العقابية، ونظامها الداخلي، وأمنها وسلامتها، أو يخل بقواعد النظافة والانضباط داخلها ، يتعرض للتدابير التأديبية حسب الترتيب الآتي:</p>
+                    </content>
+                  </paragraph>
+                  <list eId="art_83__list_1">
+                    <intro>تدابير من الدرجة الأولى :</intro>
+                    <item>
+                      <num>1-</num>
+                      <p>الإنذار الكتابي،</p>
+                    </item>
+                    <item>
+                      <num>2-</num>
+                      <p>التوبيخ.</p>
+                    </item>
+                  </list>
+                  <list eId="art_83__list_2">
+                    <intro>تدابير من الدرجة الثانية :</intro>
+                    <item>
+                      <num>1-</num>
+                      <p>الحد من حق مراسلة العائلة لمدة لا تتجاوز شهرين (2) على الأكثر،</p>
+                    </item>
+                    <item>
+                      <num>2-</num>
+                      <p>الحد من الاستفادة من المحادثة دون فاصل، ومن الاتصال عن بعد، لمدة لا تتجاوز شهرا (1) واحد،</p>
+                    </item>
+                    <item>
+                      <num>3-</num>
+                      <p>المنع من استعمال الحصة القابلة للتصرف من مكسبه المالي، فيما يلزم من حاجات شخصية لمدة لا تتجاوز شهرين (2).</p>
+                    </item>
+                  </list>
+                  <list eId="art_83__list_3">
+                    <intro>تدابير من الدرجة الثالثة</intro>
+                    <item>
+                      <num>1-</num>
+                      <p>المنع من الزيارة لمدة لا تتجاوز شهرا (1) واحد، فيما عدا زيارة المحامي،</p>
+                    </item>
+                    <item>
+                      <num>2-</num>
+                      <p>الوضع في العزلة لمدة لا تتجاوز ثلاثين (30) يوما.</p>
+                    </item>
+                  </list>
+                  <paragraph>
+                    <content>
+                      <p>يحدد النظام الداخلي للمؤسسة العقابية الأخطاء ويصنفها حسب التدابير التي تقابل كلا منها.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+              <article eId="art_84">
+                <num>84</num>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>
+                        تتخذ التدابير المنصوص عليها في 
+                        <ref href="#art_83">المادة 83 أعلاه</ref>
+                        ، بعد الاستماع إلى المعني، بموجب مقرر مسبب لمدير المؤسسة العقابية.
+                      </p>
+                    </content>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>يبلغ مقرر التأديب إلى المحبوس فور صدوره بواسطة كاتب ضبط المؤسسة العقابية.</p>
+                    </content>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>لا يمكن التظلم سوى من تدابير الدرجة الثالثة فقط، ويتم التظلم بمجرد تصريح لدى كتابة ضبط المؤسسة العقابية خلال ثمان وأربعين (48) ساعة من تبليغ المقرر.</p>
+                    </content>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>ليس للتظلم أثر موقف.</p>
+                    </content>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>يحال ملف التظلم إلى قاضي تطبيق العقوبات دون تأخير للنظر فيه وجوبا في أجل أقصاه خمسة (5) أيام من تاريخ إخطاره.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+              <article eId="art_85">
+                <num>85</num>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>فيما عدا حالات الاستعجال، إذا كان التدبير التأديبي هو الوضع في العزلة، فلا يمكن تنفيذه إلا بعد استشارة الطبيب و/أو الأخصائي النفساني للمؤسسة العقابية.</p>
+                    </content>
+                  </paragraph>
+                  <paragraph>
+                    <content>
+                      <p>يظل المحبوس الموضوع في العزلة محل متابعة طبية مستمرة.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+            </section>
+          </mainBody>
+        </doc>
+      </akomaNtoso>
+      <chapter eId="chp_1" akn_level="1">
+        <num>الأول</num>
+        <chapter eId="chp_1__chp_3" akn_level="2">
+          <num>الثالث</num>
+          <section eId="chp_1__chp_3__sec_2" akn_level="3">
+            <num>الثاني</num>
+            <subsection eId="chp_1__chp_3__sec_2__sub_4" akn_level="4">
+              <num>الرابع</num>
+              <article eId="art_86">
+                <num>86</num>
+                <heading>المادة 86</heading>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>يمكن وقف تنفيذ التدبير التأديبي ضد المحبوس، أو رفعه أو تأجيل تنفيذه، من طرف الجهة التي قررته، إذا حسن المحبوس سلوكه أو لمتابعة دروس أو تكوين أو لأسباب صحية أو حادث عائلي طارئ، أو بمناسبة الأعياد الدينية أو الوطنية.</p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+              <article eId="art_87">
+                <num>87</num>
+                <heading>المادة 87</heading>
+                <content>
+                  <paragraph>
+                    <content>
+                      <p>
+                        عندما يصبح المحبوس يشكل خطرا على حفظ النظام والأمن داخل المؤسسة العقابية، أو تصبح التدابير التأديبية المتخذة حياله غير مجدية، 
+                        <obligation eId="art_87__para_1__obligation_1">يتم تحويله إلى مؤسسة من المؤسسات العقابية التي تتوفر على الأجنحة المدعمة أمنيا</obligation>
+                        .
+                      </p>
+                    </content>
+                  </paragraph>
+                </content>
+              </article>
+            </subsection>
+          </section>
+        </chapter>
+      </chapter>
+      <book name="الباب الرابع" eId="book_4">
+        <num>الرابع</num>
+        <heading>إعادة التربية وإعادة الإدماج الاجتماعي للمحبوسين</heading>
+        <chapter name="الفصل الأول" eId="book_4__chapter_1">
+          <num>الأول</num>
+          <heading>إعادة التربية في البيئة المغلقة</heading>
+          <section name="القسم الأول" eId="book_4__chapter_1__section_1">
+            <num>الأول</num>
+            <heading>تنظيم إعادة التربية ووسائلها</heading>
+            <article eId="article_88">
+              <num>المادة 88 :</num>
+              <content>
+                <paragraph>
+                  <p>تهدف عملية إعادة تربية المحبوس إلى تنمية قدراته ومؤهلاته الشخصية، والرفع المستمر من مستواه الفكري والأخلاقي وإحساسه بالمسؤولية، وبعث الرغبة فيه للعيش في المجتمع في ظل احترام القانون.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_89">
+              <num>المادة 89 :</num>
+              <content>
+                <paragraph>
+                  <p>يعين في كل مؤسسة عقابية مربون وأساتذة ومختصون في علم النفس، ومساعدات ومساعدون اجتماعيون يوضعون تحت سلطة المدير ويباشرون مهامهم تحت رقابة قاضي تطبيق العقوبات.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_90">
+              <num>المادة 90 :</num>
+              <content>
+                <paragraph>
+                  <p>تحدث في كل مؤسسة عقابية مصلحة متخصصة ، مهمتها ضمان المساعدة الاجتماعية للمحبوسين، والمساهمة في تهيئة وتيسير إعادة إدماجهم الاجتماعي.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_91">
+              <num>المادة 91 :</num>
+              <content>
+                <paragraph>
+                  <p>يكلف المختصون في علم النفس والمربون العاملون في المؤسسة العقابية بالتعرف على شخصية المحبوس، ورفع مستوى تكوينه العام، ومساعدته على حل مشاكله الشخصية والعائلية، وتنظيم أنشطته الثقافية والتربوية والرياضية.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_92">
+              <num>المادة 92 :</num>
+              <content>
+                <paragraph>
+                  <p>يجب على إدارة المؤسسة العقابية، وتحت إشرافها ورقابتها، تمكين المحبوسين من متابعة برامج الإذاعة والتلفزة، والاطلاع على الجرائد والمجلات، وتلقي المحاضرات في المجال التربوي والثقافي والديني.</p>
+                </paragraph>
+                <paragraph>
+                  <p>كما يمكن بث البرامج السمعية أو السمعية البصرية الهادفة إلى إعادة التربية بعد استشارة لجنة تطبيق العقوبات، أو لجنة إعادة تربية الأحداث، حسب كل حالة.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_93">
+              <num>المادة 93 :</num>
+              <content>
+                <paragraph>
+                  <p>يمكن إدارة المؤسسة العقابية إصدار نشرية داخلية يساهم المحبوسون في إعدادها بإنتاجاتهم الأدبية والثقافية.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_94">
+              <num>المادة 94 :</num>
+              <content>
+                <paragraph>
+                  <p>تنظم لفائدة المحبوسين دروس في التعليم العام والتقني والتكوين المهني والتمهين والتربية البدنية، وفقا للبرامج المعتمدة رسميا، مع توفير الوسائل اللازمة لذلك.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_95">
+              <num>المادة 95 :</num>
+              <content>
+                <paragraph>
+                  <p>يتم التكوين المهني داخل المؤسسة العقابية، أو في معامل المؤسسات العقابية، أو في الورشات الخارجية، أو في مراكز التكوين المهني.</p>
+                </paragraph>
+              </content>
+            </article>
+          </section>
+          <section name="القسم الثاني" eId="book_4__chapter_1__section_2">
+            <num>الثاني</num>
+            <heading>تنظيم العمل في البيئة المغلقة</heading>
+            <article eId="article_96">
+              <num>المادة 96 :</num>
+              <content>
+                <paragraph>
+                  <p>في إطار عملية التكوين بغرض تأهيل المحبوس وإعادة إدماجه الاجتماعي، يتولى مدير المؤسسة العقابية، بعد استطلاع رأي لجنة تطبيق العقوبات، إسناد بعض الأعمال المفيدة للمحبوس ، مع واجب مراعاته في ذلك الحالة الصحية للمحبوس واستعداده البدني والنفسي، وقواعد حفظ النظام والأمن داخل المؤسسة العقابية.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_97">
+              <num>المادة 97 :</num>
+              <content>
+                <paragraph>
+                  <p>تقوم إدارة المؤسسة العقابية دون سواها، بتحصيل المقابل المالي لصالح المحبوس عن عمله المؤدى.</p>
+                </paragraph>
+              </content>
+            </article>
+            <article eId="article_98">
+              <num>المادة 98 :</num>
+              <content>
+                <paragraph>
+                  <p>يتكون المكسب المالي للمحبوس من المبالغ التي يمتلكها والمنح التي يتحصل عليها مقابل عمله المؤدى.</p>
+                </paragraph>
+                <paragraph>
+                  <p>توزع إدارة المؤسسة العقابية المكسب المالي للمحبوس على ثلاث (3) حصص متساوية :</p>
+                </paragraph>
+                <list>
+                  <item>
+                    <num>1-</num>
+                    <p>حصة ضمان لدفع الغرامات والمصاريف القضائية والاشتراكات القانونية، عند الاقتضاء.</p>
+                  </item>
+                  <item>
+                    <num>2 -</num>
+                    <p>حصة قابلة للتصرف تخصص لاقتناء المحبوس حاجاته الشخصية والعائلية.</p>
+                  </item>
+                  <item>
+                    <num>3-</num>
+                    <p>حصة احتياط تسلم للمحبوس عند الإفراج عنه.</p>
+                  </item>
+                </list>
+              </content>
+            </article>
+            <article eId="article_99">
+              <num>المادة 99 :</num>
+              <content>
+                <paragraph>
+                  <p>تسلم للمحبوس الذي اكتسب كفاءة مهنية من خلال عمله أثناء قضائه لعقوبته، شهادة عمل يوم الإفراج عنه.</p>
+                </paragraph>
+              </content>
+            </article>
+          </section>
+        </chapter>
+        <chapter name="الفصل الثاني" eId="book_4__chapter_2">
+          <num>الثاني</num>
+          <heading>إعادة التربية خارج البيئة المغلقة</heading>
+          <section name="القسم الأول" eId="book_4__chapter_2__section_1">
+            <num>الأول</num>
+            <heading>الورشات الخارجية</heading>
+            <article eId="article_100">
+              <num>المادة 100 :</num>
+              <content>
+                <paragraph>
+                  <p>
+                    <def refersTo="#def_workshop">يقصد بنظام الورشات الخارجية</def>
+                    ، قيام المحبوس المحكوم عليه نهائيا بعمل ضمن فرق خارج المؤسسة العقابية، تحت مراقبة إدارة السجون لحساب الهيئات والمؤسسات العمومية.
+                  </p>
+                </paragraph>
+                <paragraph>
+                  <p>يمكن تخصيص اليد العاملة من المحبوسين ضمن نفس الشروط، للعمل في المؤسسات الخاصة التي تساهم في إنجاز مشاريع ذات منفعة عامة.</p>
+                </paragraph>
+              </content>
+            </article>
+          </section>
+        </chapter>
+      </book>
+      <article eId="art_101">
+        <num>المادة 101</num>
+        <content>
+          <intro>
+            <p>يوضع في الورشات الخارجية من المحبوسين :</p>
+          </intro>
+          <list>
+            <item>
+              <num>1-</num>
+              <p>المحبوس المبتدئ الذي قضى ثلث (1/3) العقوبة المحكوم بها عليه.</p>
+            </item>
+            <item>
+              <num>2-</num>
+              <p>المحبوس الذي سبق الحكم عليه بعقوبة سالبة للحرية وقضى نصف (1/2) العقوبة المحكوم بها عليه.</p>
+            </item>
+          </list>
+          <paragraph>
+            <p>
+              يتم الوضع في الورشات الخارجية وفقا للشروط المحددة في 
+              <ref href="#art_95">المادة 95 من هذا القانون</ref>
+               بموجب مقرر يصدره قاضي تطبيق العقوبات، ويشعر به المصالح المختصة بوزارة العدل.
+            </p>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_102">
+        <num>المادة 102</num>
+        <content>
+          <paragraph>
+            <p>
+              يغادر المحبوس الذي وضع في الورشة الخارجية المؤسسة العقابية، خلال أوقات المدة المحددة في الاتفاقية المبرمة، وفق أحكام 
+              <ref href="#art_103">المادة 103 من هذا القانون</ref>
+              .
+            </p>
+          </paragraph>
+          <paragraph>
+            <p>يرجع المحبوس إلى المؤسسة العقابية عند انتهاء المدة المحددة في الاتفاقية أو فسخها بأمر من قاضي تطبيق العقوبات.</p>
+          </paragraph>
+          <paragraph>
+            <p>يمكن إرجاع المحبوس إلى المؤسسة العقابية مساء كل يوم بعد انتهاء مدة دوام العمل.</p>
+          </paragraph>
+          <paragraph>
+            <p>يتولى مهمة حراسة المحبوس الموضوع في نظام الورشة الخارجية أثناء النقل وفي ورشات العمل، وخلال أوقات الاستراحة، موظفو المؤسسة العقابية. ويجوز النص في الاتفاقية على إمكانية مساهمة الجهة المستخدمة في الحراسة جزئيا.</p>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_103">
+        <num>المادة 103</num>
+        <content>
+          <paragraph>
+            <p>توجه طلبات تخصيص اليد العاملة العقابية إلى قاضي تطبيق العقوبات الذي يحيلها بدوره على لجنة تطبيق العقوبات لإبداء الرأي. وفي حالة الموافقة تبرم مع الهيئة الطالبة اتفاقية تحدد فيها الشروط العامة والخاصة لاستخدام اليد العاملة من المحبوسين.</p>
+          </paragraph>
+          <paragraph>
+            <p>يوقع على الاتفاقية كل من مدير المؤسسة العقابية وممثل الهيئة الطالبة.</p>
+          </paragraph>
+        </content>
+      </article>
+      <subsection eId="subsec_2">
+        <num>القسم الثاني</num>
+        <heading>الحرية النصفية</heading>
+        <article eId="art_104">
+          <num>المادة 104</num>
+          <content>
+            <paragraph>
+              <p>
+                <def refersTo="#semi_liberty">يقصد بنظام الحرية النصفية، وضع المحبوس المحكوم عليه نهائيا خارج المؤسسة العقابية خلال النهار منفردا ودون حراسة أو رقابة الإدارة ليعود إليها مساء كل يوم</def>
+                .
+              </p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_105">
+          <num>المادة 105</num>
+          <content>
+            <paragraph>
+              <p>تمنح الاستفادة من نظام الحرية النصفية للمحبوس وفق الشروط المحددة في هذا القسم، لتمكينه من تأدية عمل، أو مزاولة دروس في التعليم العام أو التقني، أو متابعة دراسات عليا أو تكوين مهني.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_106">
+          <num>المادة 106</num>
+          <content>
+            <intro>
+              <p>يمكن أن يستفيد من نظام الحرية النصفية المحبوس :</p>
+            </intro>
+            <list>
+              <item>
+                <num>-</num>
+                <p>المحكوم عليه المبتدئ الذي بقي على انقضاء عقوبته أربعة وعشرين (24) شهرا.</p>
+              </item>
+              <item>
+                <num>-</num>
+                <p>المحكوم عليه الذي سبق الحكم عليه بعقوبة سالبة للحرية، وقضى نصف (1/2) العقوبة، وبقي على انقضائها مدة لا تزيد عن أربعة وعشرين (24) شهرا.</p>
+              </item>
+            </list>
+            <paragraph>
+              <p>يوضع المحبوس في نظام الحرية النصفية بمقرر لقاضي تطبيق العقوبات، بعد استشارة لجنة تطبيق العقوبات، وتشعر بذلك المصالح المختصة بوزارة العدل.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_107">
+          <num>المادة 107</num>
+          <content>
+            <paragraph>
+              <p>
+                <obligation refersTo="#prisoner">يلتزم المحبوس المستفيد من نظام الحرية النصفية، في تعهد مكتوب، باحترام الشروط التي يتضمنها مقرر الاستفادة</obligation>
+                .
+              </p>
+            </paragraph>
+            <paragraph>
+              <p>في حالة إخلال المحبوس بالتعهد، أو خرقه لأحد شروط الاستفادة، يأمر مدير المؤسسة العقابية بإرجاع المحبوس، ويخبر قاضي تطبيق العقوبات ليقرر الإبقاء على الاستفادة من نظام الحرية النصفية، أو وقفها، أو إلغائها، وذلك بعد استشارة لجنة تطبيق العقوبات.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_108">
+          <num>المادة 108</num>
+          <content>
+            <paragraph>
+              <p>
+                <permission refersTo="#prisoner">يؤذن للمحبوس المستفيد من نظام الحرية النصفية بحيازة مبلغ مالي من مكسبه المودع بحسابه لدى كتابة ضبط المحاسبة لتغطية مصاريف النقل والتغذية عند الاقتضاء</permission>
+                .
+              </p>
+            </paragraph>
+            <paragraph>
+              <p>
+                <obligation refersTo="#prisoner">يجب على المحبوس تبرير مصاريفه من المبلغ المالي المأذون له به، وإرجاع ما بقي منه إلى حسابه لدى كتابة ضبط المحاسبة بالمؤسسة العقابية</obligation>
+                .
+              </p>
+            </paragraph>
+          </content>
+        </article>
+      </subsection>
+      <subsection eId="subsec_3">
+        <num>القسم الثالث</num>
+        <heading>مؤسسات البيئة المفتوحة</heading>
+        <article eId="art_109">
+          <num>المادة 109</num>
+          <content>
+            <paragraph>
+              <p>تتخذ مؤسسات البيئة المفتوحة شكل مراكز ذات طابع فلاحي أو صناعي أو حرفي أو خدماتي، أو ذات منفعة عامة، وتتميز بتشغيل وإيواء المحبوسين بعين المكان.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_110">
+          <num>المادة 110</num>
+          <content>
+            <paragraph>
+              <p>يمكن أن يوضع في نظام البيئة المفتوحة، المحبوس الذي يستوفي شروط الوضع في نظــام الورشات الخارجية.</p>
+            </paragraph>
+          </content>
+        </article>
+      </subsection>
+      <container name="akomaNtosoChunk">
+        <article eId="art_111">
+          <num>المادة 111</num>
+          <paragraph>
+            <content>
+              <p>يتخذ قاضي تطبيق العقوبات مقرر الوضع في نظام البيئة المفتوحة بعد استشارة لجنة تطبيق العقوبات، وإشعار المصالح المختصة بوزارة العدل بذلك.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يقرر الرجوع إلى نظام البيئة المغلقة بنفس الطريقة التي تم بها الوضع في نظام البيئة المفتوحة.</p>
+            </content>
+          </paragraph>
+        </article>
+        <section eId="section_3">
+          <num>الفصل الثالث</num>
+          <heading>إعادة الإدماج الاجتماعي للمحبوسين</heading>
+          <article eId="art_112">
+            <num>المادة 112</num>
+            <paragraph>
+              <content>
+                <p>
+                  <def eId="art_112__para_1__def_1">
+                    إعادة الإدماج الاجتماعي للمحبوسين هي مهمة تضطلع بها هيئات الدولة، ويساهم فيها المجتمع المدني، وفقا للبرامج التي تسطرها اللجنة الوزارية المشتركة لتنسيق نشاطات إعادة التربية وإعادة الإدماج الاجتماعي للمحبوسين المنصوص عليها في 
+                    <ref href="#art_21">المادة 21 من هذا القانون</ref>
+                    .
+                  </def>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_113">
+            <num>المادة 113</num>
+            <paragraph>
+              <content>
+                <p>تنشأ مصالح خارجية تابعة لإدارة السجون تكلف بالتعاون مع المصالح المختصة للدولة والجماعات المحلية بتطبيق برامج إعادة الإدماج الاجتماعي للمحبوسين.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تقوم هذه المصالح بمتابعة الأشخاص الخاضعين للالتزامات والشروط الخاصة المترتبة على وضعهم في أحد الأنظمة المنصوص عليها في هذا القانون.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>كما يمكنها أن تقوم بتكليف من السلطات القضائية بإجراء التحقيقات الاجتماعية، ومتابعة الأشخاص الموضوعين تحت نظام الرقابة القضائية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تنظيم المصالح الخارجية لإدارة السجون وسيرها عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_114">
+            <num>المادة 114</num>
+            <paragraph>
+              <content>
+                <p>تؤسس مساعدة اجتماعية ومالية تمنح للمحبوسين المعوزين عند الإفراج عنهم.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد شروط وكيفيات منح هذه المساعدة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_115">
+            <num>المادة 115</num>
+            <paragraph>
+              <content>
+                <p>تحدث مؤسسة عمومية تقوم بتشغيل اليد العاملة العقابية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد مهام هذه المؤسسة وتنظيمها وسيرها عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+        </section>
+      </container>
+      <ns1:book eId="book_5">
+        <ns1:num>الخامس</ns1:num>
+        <ns1:heading>إعادة تربية وإدماج الأحداث</ns1:heading>
+        <ns1:chapter eId="chapter_1">
+          <ns1:num>الأول</ns1:num>
+          <ns1:heading>الأنظمة الخاصة بالأحداث وأوضاعهم</ns1:heading>
+          <ns1:article eId="article_116">
+            <ns1:num>116</ns1:num>
+            <ns1:content>
+              <ns1:p>يتم ترتيب وتوزيع الأحداث المحبوسين داخل مراكز إعادة تربية وإدماج الأحداث حسب جنسهم وسنهم ووضعيتهم الجزائية، ويخضعون لفترة ملاحظة وتوجيه ومتابعة.</ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_117">
+            <ns1:num>117</ns1:num>
+            <ns1:content>
+              <ns1:p>يطبق على الأحداث النظام الجماعي، غير أنه يمكن لأسباب صحية أو وقائية عزل الحدث في مكان ملائم.</ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_118">
+            <ns1:num>118</ns1:num>
+            <ns1:content>
+              <ns1:p>
+                يستفيد الحدث في حدود ما هو ملائم له من التدابير الواردة في 
+                <ns1:ref href="#">البابين الثالث والرابع من هذا القانون</ns1:ref>
+                .
+              </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_119">
+            <ns1:num>119</ns1:num>
+            <ns1:content>
+              <ns1:p>يعامل الحدث خلال تواجده بالمركز، أو الجناح المخصص للأحداث بالمؤسسة العقابية، معاملة تراعي فيها مقتضيات سنه وشخصيته بما يصون كرامته، ويحقق له رعاية كاملة.</ns1:p>
+              <ns1:p>ويستفيد الحدث المحبوس على وجه الخصوص من :</ns1:p>
+              <ns1:list>
+                <ns1:item>
+                  <ns1:p>- وجبة غذائية متوازنة وكافية لنموه الجسدي والعقلي،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- لباس مناسب،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- رعاية صحية وفحوص طبية مستمرة،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- فسحة في الهواء الطلق يوميا،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- محادثة زائريه مباشرة من دون فاصل</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- استعمال وسائل الاتصال عن بعد، تحت رقابة الإدارة.</ns1:p>
+                </ns1:item>
+              </ns1:list>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_120">
+            <ns1:num>120</ns1:num>
+            <ns1:content>
+              <ns1:p>
+                يمكن أن يسند إلى الحدث المحبوس عمل ملائم بغرض رفع مستواه الدراسي أو المهني ما لم يتعارض ذلك مع مصلحة الحدث، وأحكام 
+                <ns1:ref href="#article_160">المادة 160 من هذا القانون</ns1:ref>
+                .
+              </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_121">
+            <ns1:num>121</ns1:num>
+            <ns1:content>
+              <ns1:p>يتعرض الحدث المحبوس الذي يخالف قواعد الانضباط والأمن والنظافة إلى أحد التدابير التأديبية الآتية :</ns1:p>
+              <ns1:list>
+                <ns1:item>
+                  <ns1:num>1-</ns1:num>
+                  <ns1:p>الإنذار،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:num>2-</ns1:num>
+                  <ns1:p>التوبيخ،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:num>3 -</ns1:num>
+                  <ns1:p>الحرمان المؤقت من بعض النشاطات الترفيهية،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:num>4-</ns1:num>
+                  <ns1:p>المنع المؤقت من التصرف في مكسبه المالي.</ns1:p>
+                </ns1:item>
+              </ns1:list>
+              <ns1:p>
+                يقرر مدير المركز أو المؤسسة العقابية، حسب الحالة التدبيرين الأول والثاني، ولا يقرر التدبيرين الثالث والرابع، إلا بعد أخذ رأي 
+                <ns1:ref href="#article_122">لجنة التأديب المنصوص عليها في المادة 122 من هذا القانون</ns1:ref>
+                .
+              </ns1:p>
+              <ns1:p>
+                يجب على المدير، في جميع الحالات، إخطار 
+                <ns1:ref href="#article_126">لجنة إعادة التربية المنصوص عليها في المادة 126 من هذا القانون</ns1:ref>
+                ، بكل التدابير المتخذة ضد الحدث المحبوس.
+              </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="article_122">
+            <ns1:num>122</ns1:num>
+            <ns1:content>
+              <ns1:p>تحدث على مستوى كل مركز إعادة التربية وإدماج الأحداث، وفي كل جناح للأحداث بالمؤسسات العقابية، لجنة للتأديب يرأسها مدير مركز إعادة التربية وإدماج الأحداث، أو مدير المؤسسة العقابية، حسب وتتشكل من عضوية :</ns1:p>
+              <ns1:list>
+                <ns1:item>
+                  <ns1:p>- رئيس مصلحة الاحتباس،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- مختص في علم النفس،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- مساعدة اجتماعية،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- الحالة،</ns1:p>
+                </ns1:item>
+                <ns1:item>
+                  <ns1:p>- مرب.</ns1:p>
+                </ns1:item>
+              </ns1:list>
+            </ns1:content>
+          </ns1:article>
+        </ns1:chapter>
+        <ns1:chapter eId="chapter_2">
+          <ns1:num>الثاني</ns1:num>
+          <ns1:heading>تأطير نشاطات إعادة تربية الأحداث وإدماجهم الاجتماعي</ns1:heading>
+          <ns1:section eId="section_1">
+            <ns1:num>الأول</ns1:num>
+            <ns1:heading>مدير المركز</ns1:heading>
+            <ns1:article eId="article_123">
+              <ns1:num>123</ns1:num>
+              <ns1:content>
+                <ns1:p>تسند إدارة مركز إعادة تربية وإدماج الأحداث إلى مدير يختار من بين الموظفين المؤهلين الذين يولون اهتماما خاصا لشؤون الأحداث الجانحين.</ns1:p>
+                <ns1:p>يعمل تحت إشراف المدير موظفون يسهرون على تربية الأحداث وتكوينهم الدراسي والمهني، وعلى متابعة تطور سلوكهم، لإحياء شعورهم بالمسؤولية والواجب تجاه المجتمع.</ns1:p>
+              </ns1:content>
+            </ns1:article>
+            <ns1:article eId="article_124">
+              <ns1:num>124</ns1:num>
+              <ns1:content>
+                <ns1:p>
+                  في حالة مرض الحدث المحبوس أو وضعه في المستشفى، أو هروبه أو وفاته، يجب على مدير مركز إعادة تربية وإدماج الأحداث، أو مدير المؤسسة العقابية أن يخطر فورا، 
+                  <ns1:ref href="#">قاضي الأحداث المختص</ns1:ref>
+                  ، أو 
+                  <ns1:ref href="#">رئيس لجنة إعادة التربية</ns1:ref>
+                   ووالدي الحدث، أو وليه عند الاقتضاء.
+                </ns1:p>
+              </ns1:content>
+            </ns1:article>
+          </ns1:section>
+        </ns1:chapter>
+      </ns1:book>
+      <ns0:chapter eId="chap_6">
+        <ns0:num>السادس</ns0:num>
+        <ns0:heading>تكييف العقوبة</ns0:heading>
+        <ns0:section eId="chap_6-sec_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:heading>إجازة الخروج</ns0:heading>
+          <ns0:article eId="art_129">
+            <ns0:num>129</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يجوز لقاضي تطبيق العقوبات، بعد أخذ رأي لجنة تطبيق العقوبات، مكافأة المحبوس حسن السيرة والسلوك المحكوم عليه بعقوبة سالبة للحرية تساوي ثلاث (3) سنوات أو تقل عنها، بمنحه 
+                  <ns0:def eId="def_1">إجازة خروج</ns0:def>
+                   من دون حراسة لمدة أقصاها عشرة (10) أيام.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يمكن أن يتضمن مقرر منح إجازة الخروج شروطا خاصة، تحدد بموجب قرار من وزير العدل، حافظ الأختام.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:section>
+        <ns0:section eId="chap_6-sec_2">
+          <ns0:num>الثاني</ns0:num>
+          <ns0:heading>التوقيف المؤقت لتطبيق العقوبة</ns0:heading>
+          <ns0:article eId="art_130">
+            <ns0:num>130</ns0:num>
+            <ns0:intro>
+              <ns0:p>يجوز لقاضي تطبيق العقوبات، بعد أخذ رأي لجنة تطبيق العقوبات، إصدار مقرر مسبب بتوقيف تطبيق العقوبة السالبة للحرية لمدة لا تتجاوز ثلاثة (3) أشهر ، إذا كان باقي العقوبة المحكوم بها على المحبوس يقل عن سنة (1) واحدة أو يساويها، وتوفر أحد الأسباب الآتية :</ns0:p>
+            </ns0:intro>
+            <ns0:list>
+              <ns0:item eId="art_130-item_1">
+                <ns0:num>1-</ns0:num>
+                <ns0:p>إذا توفي أحد أفراد عائلة المحبوس،</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_130-item_2">
+                <ns0:num>2-</ns0:num>
+                <ns0:p>إذا أصيب أحد أفراد عائلة المحبوس بمرض خطير، وأثبت المحبوس بأنه المتكفل الوحيد بالعائلة،</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_130-item_3">
+                <ns0:num>3-</ns0:num>
+                <ns0:p>التحضير للمشاركة في امتحان،</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_130-item_4">
+                <ns0:num>4-</ns0:num>
+                <ns0:p>إذا كان زوجه محبوسا أيضا، وكان من شأن بقائه في الحبس إلحاق ضرر بالأولاد القصر، أو بأفراد العائلة الآخرين المرضى منهم أو العجزة،</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_130-item_5">
+                <ns0:num>5-</ns0:num>
+                <ns0:p>إذا كان المحبوس خاضعا لعلاج طبي خاص.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+          </ns0:article>
+          <ns0:article eId="art_131">
+            <ns0:num>131</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يترتب على مقرر التوقيف المؤقت لتطبيق العقوبة، رفع القيد عن المحبوس خلال فترة التوقيف، ولا تحسب هذه الفترة ضمن مدة الحبس التي قضاها المحبوس فعلا.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_132">
+            <ns0:num>132</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يقدم طلب التوقيف المؤقت لتطبيق العقوبة السالبة للحرية من المحبوس أو ممثله القانوني، أو من أحد أفراد عائلته إلى قاضي تطبيق العقوبات.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يجب أن يبت قاضي تطبيق العقوبات في الطلب خلال عشرة (10) أيام من تاريخ إخطاره.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_133">
+            <ns0:num>133</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يخطر قاضي تطبيق العقوبات النيابة العامة والمحبوس بمقرر التوقيف المؤقت لتطبيق العقوبة، أو الرفض في أجل أقصاه ثلاثة (3) أيام من تاريخ البت في الطلب.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يجوز للمحبوس والنائب العام الطعن في مقرر التوقيف المؤقت لتطبيق العقوبة، أو مقرر الرفض أمام اللجنة المنصوص عليها في 
+                  <ns0:ref href="#art_143">المادة 143 من هذا القانون</ns0:ref>
+                   خلال ثمانية (8) أيام من تاريخ تبليغ المقرر للطعن في مقرر التوقيف المؤقت لتطبيق العقوبة أمام اللجنة المنصوص عليها في 
+                  <ns0:ref href="#art_143">المادة 143 من هذا القانون</ns0:ref>
+                   أثر موقف.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:section>
+        <ns0:section eId="chap_6-sec_3">
+          <ns0:num>الثالث</ns0:num>
+          <ns0:heading>الإفراج المشروط</ns0:heading>
+          <ns0:article eId="art_134">
+            <ns0:num>134</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يمكن المحبوس الذي قضى فترة اختبار من مدة العقوبة المحكوم بها عليه أن يستفيد من 
+                  <ns0:def eId="def_2">الإفراج المشروط</ns0:def>
+                  ، إذا كان حسن السيرة والسلوك وأظهر ضمانات جدية لاستقامته.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تحدد فترة الاختبار بالنسبة للمحبوس المبتدئ بنصف (1/2) العقوبة المحكوم بها عليه.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تحدد فترة الاختبار بالنسبة للمحبوس المعتاد الإجرام بثلثي (2/3) العقوبة المحكوم بها عليه، على ألا تقل مدتها في جميع الأحوال عن سنة (1) واحدة.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تحدد فترة الاختبار بالنسبة للمحبوس المحكوم عليه بعقوبة السجن المؤبد بخمس عشرة (15) سنة.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تعد المدة التي تم خفضها من العقوبة بموجب عفو رئاسي كأنها مدة حبس قضاها المحبوس فعلا، وتدخل ضمن حساب فترة الاختبار، وذلك فيما عدا حالة المحبوس المحكوم عليه بعقوبة السجن المؤبد.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_135">
+            <ns0:num>135</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يمكن أن يستفيد من الإفراج المشروط دون شرط، فترة الاختبار المنصوص عليها في 
+                  <ns0:ref href="#art_134">المادة 134 أعلاه</ns0:ref>
+                  ، المحبوس الذي يبلغ السلطات المختصة عن حادث خطير قبل وقوعه من شأنه المساس بأمن المؤسسة العقابية، أو يقدم معلومات للتعرف على مدبريه، أو بصفة عامة، يكشف عن مجرمين وإيقافهم.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_136">
+            <ns0:num>136</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>لا يمكن المحبوس أن يستفيد من الإفراج المشروط ما لم يكن قد سدد المصاريف القضائية، ومبالغ الغرامات المحكوم بها عليه، وكذا التعويضات المدنية، أو ما يثبت تنازل الطرف المدني له عنها.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:section>
+      </ns0:chapter>
+      <ns1:section eId="sec_3">
+        <ns1:num>الثالث</ns1:num>
+        <ns1:article eId="art_137">
+          <ns1:num>137</ns1:num>
+          <ns1:content>
+            <ns1:p>يقدم طلب الإفراج المشروط من المحبوس شخصيا أو ممثله القانوني، أو في شكل اقتراح من قاضي تطبيق العقوبات، أو مدير المؤسسة العقابية.</ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_138">
+          <ns1:num>138</ns1:num>
+          <ns1:content>
+            <ns1:p>
+              يحيل قاضي تطبيق العقوبات طلب الإفراج المشروط على لجنة تطبيق العقوبات للبت فيه، وفقا لأحكام 
+              <ns1:ref href="#">هذا القانون</ns1:ref>
+              .
+            </ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_139">
+          <ns1:num>139</ns1:num>
+          <ns1:content>
+            <ns1:p>
+              <ns1:obligation>يجب أن تتضمن تشكيلة لجنة تطبيق العقوبات عند بتها في طلب الإفراج المشروط لمحبوس حدث، عضوية قاضي الأحداث، بصفته رئيس لجنة إعادة التربية، وكذا مدير مركز إعادة التربية وإدماج الأحداث.</ns1:obligation>
+            </ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_140">
+          <ns1:num>140</ns1:num>
+          <ns1:content>
+            <ns1:p>
+              <ns1:obligation>يجب أن يتضمن ملف الإفراج المشروط تقريرا مسببا لمدير المؤسسة العقابية، أو مدير مركز إعادة التربية وإدماج الأحداث حسب الحالة، حول سيرة وسلوك المحبوس ، والمعطيات الجدية لضمان استقامته.</ns1:obligation>
+            </ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_141">
+          <ns1:num>141</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>يصدر قاضي تطبيق العقوبات مقرر الإفراج المشروط، بعد أخذ رأي لجنة تطبيق العقوبات، إذا كان باقي العقوبة يساوي أو يقل عن أربعة وعشرين (24) شهرا.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>يبلغ مقرر الإفراج المشروط إلى النائب العام، عن طريق كتابة ضبط المؤسسة العقابية فور صدوره، ولا ينتج أثره إلا بعد انقضاء أجل الطعن.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:right>
+                  يجوز للنائب العام أن يطعن في مقرر الإفراج المشروط أمام اللجنة المنصوص عليها في 
+                  <ns1:ref href="#art_143">المادة 143 من هذا القانون</ns1:ref>
+                   في أجل ثمانية (8) أيام من تاريخ التبليغ.
+                </ns1:right>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>للطعن في مقرر الإفراج أمام هذه اللجنة أثر موقف.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:obligation>‫تبت لجنة تكييف العقوبات وجوبا في الطعن المرفوع أمامها من النائب العام خلال مهلة خمسة وأربعين (45) يوما ابتداء من تاريخ الطعن ويعد عدم البت خلالها رفضا للطعن.</ns1:obligation>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_142">
+          <ns1:num>142</ns1:num>
+          <ns1:content>
+            <ns1:p>
+              يصدر وزير العدل، حافظ الأختام، مقرر الإفراج المشروط عن المحبوس الباقي على انقضاء مدة عقوبته أكثر من أربعة وعشرين (24) شهرا، في الحالات المنصوص عليها في 
+              <ns1:ref href="#art_135">المادة 135 من هذا القانون</ns1:ref>
+              .
+            </ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_143">
+          <ns1:num>143</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                تحدث لدى وزير العدل، حافظ الأختام، لجنة لتكييف العقوبات، تتولى البت في الطعون المذكورة في المواد 
+                <ns1:ref href="#art_133">133</ns1:ref>
+                 و 
+                <ns1:ref href="#art_141">141</ns1:ref>
+                 و 
+                <ns1:ref href="#art_161">161</ns1:ref>
+                 من هذا القانون ودراسة طلبات الإفراج المشروط التي يعود اختصاص البت فيها لوزير العدل، حافظ الأختام، وإبداء رأيها فيها قبل إصداره مقررات بشأنها.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تحدد تشكيلة هذه اللجنة وتنظيمها وسيرها عن طريق التنظيم.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_144">
+          <ns1:num>144</ns1:num>
+          <ns1:content>
+            <ns1:p>
+              <ns1:right>يجوز لقاضي تطبيق العقوبات أو لوزير العدل، حافظ الأختام، حسب الحالة، قبل إصدار مقرر الإفراج المشروط، أن يطلب رأي والي الولاية التي يختار المحبوس الإقامة بها، على أن يخطر الوالي ومصالح الأمن المختصة بمقرر الإفراج المشروط.</ns1:right>
+            </ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_145">
+          <ns1:num>145</ns1:num>
+          <ns1:content>
+            <ns1:p>يمكن قاضي تطبيق العقوبات أو وزير العدل، حافظ الأختام، حسب حالة، أن يضمن مقرر الإفراج المشروط التزامات خاصة وتدابير مراقبة ومساعدة.</ns1:p>
+          </ns1:content>
+        </ns1:article>
+        <ns1:article eId="art_146">
+          <ns1:num>146</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:def refersTo="#duration">تكون مدة الإفراج المشروط عن محبوس لعقوبة مؤقتة، مساوية للجزء الباقي من العقوبة وقت الإفراج.</ns1:def>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:def refersTo="#duration">تحدد مدة الإفراج المشروط عن المحبوس المحكوم عليه بالسجن المؤبد بخمس (5) سنوات.</ns1:def>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>إذا لم تنقطع مدة الإفراج المشروط عند انقضاء الآجال المذكورة أعلاه، اعتبر المحكوم عليه مفرجا عنه نهائيا منذ تاريخ تسريحه المشروط.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+      </ns1:section>
+      <chapter eId="chp_6">
+        <num>السادس</num>
+        <section eId="sec_3">
+          <num>الثالث</num>
+          <article eId="art_147">
+            <num>المادة 147</num>
+            <paragraph>
+              <content>
+                <p>
+                  <right eId="art_147__para_1__right_1">يجوز لقاضي تطبيق العقوبات أو لوزير العدل، حافظ الأختام، حسب الحالة، إلغاء مقرر الإفراج المشروط</right>
+                   إذا صدر حكم جديد بالإدانة أو لم تحترم الشروط المنصوص عليها في 
+                  <ref href="#art_145">المادة 145 من هذا القانون</ref>
+                  .
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  في حالة الإلغاء، 
+                  <obligation eId="art_147__para_2__obligation_1">يلتحق المحكوم عليه بالمؤسسة العقابية التي كان يقضي فيها عقوبته، بمجرد تبليغه بمقرر الإلغاء من طرف قاضي تطبيق العقوبات</obligation>
+                  ، و
+                  <right eId="art_147__para_2__right_1">يمكن النيابة العامة أن تسخر القوة العمومية لتنفيذ هذا المقرر</right>
+                  .
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  يترتب على إلغاء مقرر الإفراج المشروط بالنسبة للمحكوم عليه 
+                  <obligation eId="art_147__para_3__obligation_1">قضاء ما تبقى من العقوبة المحكوم بها عليه</obligation>
+                  ، وتعد المدة التي قضاها في نظام الإفراج المشروط عقوبة مقضية.
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_148">
+            <num>المادة 148</num>
+            <paragraph>
+              <content>
+                <p>
+                  دون مراعاة أحكام 
+                  <ref href="#art_134">المادة 134 من هذا القانون</ref>
+                  ، 
+                  <right eId="art_148__para_1__right_1">يمكن المحكوم عليه نهائيا الاستفادة من الإفراج المشروط بموجب مقرر من وزير العدل، حافظ الأختام، لأسباب صحية</right>
+                   إذا كان مصابا بمرض خطير أو إعاقة دائمة تتنافى مع بقائه في الحبس، ومن شأنها أن تؤثر سلبا وبصفة مستمرة ومتزايدة على حالته الصحية البدنية والنفسية.
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_149">
+            <num>المادة 149</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_149__para_1__obligation_1">يشكل ملف الإفراج المشروط لأسباب صحية، من طرف قاضي تطبيق العقوبات</obligation>
+                  ، و
+                  <obligation eId="art_149__para_1__obligation_2">يجب أن يتضمن فضلا عن تقرير مفصل من طبيب المؤسسة العقابية، تقرير خبرة طبية أو عقلية يعده ثلاثة (3) أطباء أخصائيين في المرض، يسخرون لهذا الغرض</obligation>
+                  .
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_150">
+            <num>المادة 150</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_150__para_1__obligation_1">
+                    يمكن أن يخضع المفرج عنه بشرط لأسباب صحية لنفس الشروط والتدابير المنصوص عليها في 
+                    <ref href="#art_145">المادة 145 من هذا القانون</ref>
+                  </obligation>
+                  ، ما لم تتناف مع حالته الصحية.
+                </p>
+              </content>
+            </paragraph>
+          </article>
+        </section>
+      </chapter>
+      <ns0:chapter eId="chap_7">
+        <ns0:num>السابع</ns0:num>
+        <ns0:heading>الأحكام الخاصة بالمحكوم عليهم بالإعدام</ns0:heading>
+        <ns0:article eId="art_151">
+          <ns0:num>151</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                يقصد ب
+                <ns0:def eId="art_151__def_1">المحبوس المحكوم عليه بالإعدام</ns0:def>
+                 في مفهوم 
+                <ns0:ref href="#!main">هذا القانون</ns0:ref>
+                 :
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item eId="art_151__list__item_1">
+              <ns0:num>1-</ns0:num>
+              <ns0:p>المحبوس المحكوم عليه نهائيا بعقوبة الإعدام،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_151__list__item_2">
+              <ns0:num>2-</ns0:num>
+              <ns0:p>المحبوس المحكوم عليه بالإعدام ولم يصبح الحكم نهائيا في حقه.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+        <ns0:article eId="art_152">
+          <ns0:num>152</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_152__obligation_1">يحول كل محكوم عليه بالإعدام إلى إحدى المؤسسات العقابية المحددة بقرار من وزير العدل، حافظ الأختام، ويودع بها في جناح مدعم أمنيا.</ns0:obligation>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_153">
+          <ns0:num>153</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يخضع المحكوم عليه بالإعدام إلى نظام الحبس الانفرادي ليلا ونهارا.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>غير أنه بعد قضاء المحكوم عليه بالإعدام مدة خمس (5) سنوات في نظام الحبس الانفرادي، يمكن أن يطبق علیه نظام الحبس الجماعي نهارا مع محبوسين من نفس الفئة، لا يقل عددهم عن ثلاثة (3) ولا يزيد على خمس(5).</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_154">
+          <ns0:num>154</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_154__right_1">يستفيد المحكوم عليه بالإعدام من فترة راحة وفسحة يقضيها منفردا أو مع محبوسين آخرين في جناح مخصص لذلك، وفقا لنظام الداخلي للمؤسسة العقابية.</ns0:right>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_155">
+          <ns0:num>155</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا تنفذ عقوبة الإعدام إلا بعد رفض طلب العفو.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>كما لا تنفذ عقوبة الإعدام على الحامل أو المرضعة لطفل دون أربعة وعشرين (24) شهرا، ولا على المحكوم عليه المصاب بجنون أو بمرض خطير.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا تنفذ عقوبة الإعدام أيام الأعياد الوطنية والدينية، ولا يوم الجمعة، أو خلال شهر رمضان.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_156">
+          <ns0:num>156</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا يبلغ المحكوم عليه بالإعدام برفض العفو عنه إلا عند تنفيذ العقوبة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:chapter>
+      <ns3:chapter eId="chapter_21">
+        <ns3:article eId="article_157">
+          <ns3:num>157</ns3:num>
+          <ns3:content>
+            <ns3:paragraph>
+              <ns3:content>
+                <ns3:p>
+                  تحدد كيفيات تطبيق أحكام 
+                  <ns3:ref href="#chapter_21">هذا الباب</ns3:ref>
+                   عن طريق التنظيم.
+                </ns3:p>
+              </ns3:content>
+            </ns3:paragraph>
+          </ns3:content>
+        </ns3:article>
+      </ns3:chapter>
+      <ns1:chapter eId="chapter_8" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns1:num>الباب الثامن</ns1:num>
+        <ns1:heading>الأحكام المشتركة</ns1:heading>
+        <ns1:article eId="article_158">
+          <ns1:num>المادة 158 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تحدث مدارس متخصصة تضمن تكوين موظفي إدارة السجون وتحسين مستواهم المهني.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>ويحدد تنظيمها وسيرها عن طريق التنظيم.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_159">
+          <ns1:num>المادة 159 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                يمكن إعفاء المحبوس من بعض أو من كل الشروط الواجب توفرها للاستفادة من أحد أنظمة إعادة التربية والإدماج الاجتماعي، المنصوص عليها في هذا القانون عندما يقدم للسلطات بيانات أو معلومات كما هو محدد في 
+                <ns1:ref href="#article_135">المادة 135 من هذا القانون</ns1:ref>
+                .
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_160">
+          <ns1:num>المادة 160 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>يستفيد المحبوس المعين للقيام بعمل أو بخدمة من أحكام تشريع العمل والحماية الاجتماعية، ما لم يكن ذلك متعارضا مع وضعه كمحبوس.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_161">
+          <ns1:num>المادة 161 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                إذا وصل إلى علم وزير العدل، حافظ الأختام، أن مقرر قاضي تطبيق العقوبات المتخذ طبقا ل
+                <ns1:ref href="#article_129 #article_130 #article_141">لمواد 129 و 130 و 141 من هذا القانون</ns1:ref>
+                 يؤثر على سلبا على الأمن أو النظام العام، فله أن يعرض الأمر على لجنة تكييف العقوبات في أجل أقصاه ثلاثون (30) يوما.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>وفي حالة إلغاء المقرر ، يعاد المحكوم عليه المستفيد إلى نفس المؤسسة العقابية لقضاء باقي عقوبته.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_162">
+          <ns1:num>المادة 162 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                يتلقى المحبوس مقابل كل عمل مؤدى، فيما عدا ما يقوم به من أعمال طبقا لأحكام 
+                <ns1:ref href="#article_81">المادة 81 من هذا القانون</ns1:ref>
+                ، منحة مالية تقدر وفق جدول يحدد بموجب قرار مشترك بين وزير العدل حافظ الأختام، والوزير المكلف بالعمل.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_163">
+          <ns1:num>المادة 163 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تمنع الإشارة في الإجازات والشهادات التي تسلم للمحبوسين تطبيقا لأحكام هذا القانون، أنهم تحصلوا عليها خلال فترة حبسهم.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="article_164">
+          <ns1:num>المادة 164 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>لإدارة السجون أن تبرم اتفاقيات مع هيئات عمومية أو خاصة بغرض تحسين تسيير المؤسسات العقابية، وتجسيد أهداف إعادة التربية والإدماج الاجتماعي للمحبوسين.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+      </ns1:chapter>
+      <chapter eId="chapter_9">
+        <num>الباب التاسع</num>
+        <heading>الأحكام الجزائية</heading>
+        <article eId="article_165">
+          <num>المادة 165 :</num>
+          <paragraph>
+            <content>
+              <p>يعاقب طبقا للأحكام المنصوص عليها في قانون العقوبات، كل موظف تابع لإدارة السجون، أو أي شخص يساهم في نشاطات إعادة التربية وإعادة إدماج المحبوسين، أفشى سرا مهنيا.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="article_166">
+          <num>المادة 166 :</num>
+          <paragraph>
+            <content>
+              <p>يعاقب بالحبس من ستة (6) أشهر إلى ثلاث (3) سنوات وبغرامة من عشرة آلاف دينار (10.000دج) إلى خمسين ألف دينار (50.000 دج) كل من قام أو حاول بنفسه أو عن طريق الغير تسليم محبوس في غير الحالات المقررة قانونا، مبلغا ماليا أو مراسلة أو دواء، أو أي شيء آخر غير مرخص به.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يتعرض لنفس العقوبة المنصوص عليها في الفقرة أعلاه، كل من قام أو حاول القيام في نفس الظروف، بإخراج الأشياء السالف ذكرها.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>وإذا كان الفاعل من مستخدمي المؤسسة العقابية أو شخصا مؤهلا للاقتراب من المحبوسين بسبب وظيفته أو مهنته يعاقب بالحبس من سنة (1) إلى خمس (5) سنوات وبغرامة مالية من عشرة آلاف دينار (10.000 دج) إلى خمسين ألف دينار (50.000 دج).</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="article_167">
+          <num>المادة 167 :</num>
+          <paragraph>
+            <content>
+              <p>يعاقب بالحبس من شهرين (2) إلى سنتين (2) وبغرامة من عشرة آلاف دينار (10.000 دج) إلى خمسين ألف دينار (50.000 دج)، كل مستخدم تابع لإدارة السجون تسبب بتهاونه أو عدم حيطته أو عدم مراعاته الأنظمة في تعريض صحة المحبوسين أو نظام المؤسسة العقابية وأمنها، للخطر.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="article_168">
+          <num>المادة 168 :</num>
+          <paragraph>
+            <content>
+              <p>يعاقب بالحبس من شهرين (2) إلى سنتين (2) وبغرامة من خمسة آلاف دينار (5.000 دج) إلى عشرين ألف دينار (20.000 دج)، كل من قام أو ساهم في نشر بيانات أو وثائق لها علاقة بتنفيذ عقوبة الإعدام، فيما عدا محضر التنفيذ، والبلاغ الصادر عن وزارة العدل.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يتعرض لنفس العقوبة المنصوص عليها في الفقرة أعلاه، كل من نشر أو أفشى أو أذاع خبرا بأية وسيلة كانت عن قرار رئيس الجمهورية المتعلق بالعفو قبل تبليغ مرسوم العفو للمحكوم عليه بالإعدام وتعليق محضر التنفيذ وتسجيل العفو على النسخة الأصلية لحكم الإدانة.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="article_169">
+          <num>المادة 169 :</num>
+          <paragraph>
+            <content>
+              <p>
+                <def eId="article_169__def_1">
+                  يعتبر في حالة هروب ويتعرض للعقوبات المنصوص عليها في قانون العقوبات، المحبوس الذي استفاد من أحد التدابير المنصوص عليها في المواد 
+                  <ref href="#article_56">56</ref>
+                   و 
+                  <ref href="#article_100">100</ref>
+                   و 
+                  <ref href="#article_104">104</ref>
+                   و 
+                  <ref href="#article_110">110</ref>
+                   و 
+                  <ref href="#article_129">129</ref>
+                   و 
+                  <ref href="#article_130">130</ref>
+                   من هذا القانون، ولم يرجع إلى المؤسسة العقابية بعد انتهاء المدة المحددة له
+                </def>
+                .
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="article_170">
+          <num>المادة 170 :</num>
+          <paragraph>
+            <content>
+              <p>دون الإخلال بتطبيق عقوبات أشد منصوص عليها قانونا، يعاقب بالحبس من ثلاث (3) سنوات إلى خمس (5) سنوات، وبغرامة من عشرة آلاف دينار (10.000 دج إلى خمسين ألف دينار (50.000)، كل من أدخل أو حاول إدخال مواد مخدرة، أو مواد مؤثرة عقليا، أو أسلحة أو ذخيرة، إلى المؤسسة العقابية.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>ويعاقب بالحبس من خمس (5) سنوات إلى سبع (7) سنوات، وبغرامة من خمسين ألف دينار (50.000 دج) إلى مائة ألف دينار (100.000 دج)، إذا كان الفاعل من مستخدمي المؤسسة العقابية، أو شخصا مؤهلا للاقتراب من المحبوسين بسبب وظيفته.</p>
+            </content>
+          </paragraph>
+        </article>
+      </chapter>
+      <ns1:chapter eId="chp_10">
+        <ns1:num>الباب العاشر</ns1:num>
+        <ns1:heading>أحكام مختلفة وختامية</ns1:heading>
+        <ns1:article eId="art_171">
+          <ns1:num>المادة 171 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:obligation eId="art_171__obligation_1">يمارس مديرو وضباط إدارة السجون صلاحيات ضباط الشرطة القضائية</ns1:obligation>
+                 بالنسبة للجرائم التي ترتكب داخل المؤسسة العقابية أو خارجها بمناسبة تطبيق أحد الأنظمة العقابية المنصوص عليها في 
+                <ns1:ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ns1:ref>
+                .
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_172">
+          <ns1:num>المادة 172 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                دون الإخلال بأحكام 
+                <ns1:ref href="#">قانون القضاء العسكري</ns1:ref>
+                ، تلغى جميع الأحكام المخالفة ل
+                <ns1:ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ns1:ref>
+                ، ولا سيما 
+                <ns1:ref href="/akn/dz/act/1972-02-10/72-02/!main">الأمر رقم 72-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972 والمتضمن قانون تنظيم السجون وإعادة تربية المساجين</ns1:ref>
+                .
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_173">
+          <ns1:num>المادة 173 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                بصفة انتقالية، وفي انتظار صدور النصوص التطبيقية ل
+                <ns1:ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ns1:ref>
+                ، تبقى النصوص التنظيمية المتخذة تطبيقا ل
+                <ns1:ref href="/akn/dz/act/1972-02-10/22-02/!main">الأمر رقم 22-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972</ns1:ref>
+                 سارية المفعول.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_174">
+          <ns1:num>المادة 174 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                ينشر 
+                <ns1:ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ns1:ref>
+                 في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:conclusions>
+          <ns1:formula name="finalFormula">
+            <ns1:p>حرر بالجزائر في 27 ذي الحجة عام 1425 الموافق 6 فبراير سنة 2005.</ns1:p>
+          </ns1:formula>
+          <ns1:signature>
+            <ns1:person refersTo="#BouteflikaAbdelaziz">عبد العزيز بوتفليقة</ns1:person>
+          </ns1:signature>
+        </ns1:conclusions>
+      </ns1:chapter>
+      <section eId="error_response_25" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 25</heading>
+        <content>
+          <p>[Merge error for response 25: XML or text declaration not at start of entity: line 1, column 67]</p>
+        </content>
+      </section>
+      <section eId="error_response_26" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 26</heading>
+        <content>
+          <p>[Merge error for response 26: mismatched tag: line 265, column 24]</p>
+        </content>
+      </section>
+      <article eId="art_31">
+        <num>31</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>
+                مع مراعاة 
+                <ref href="#art_32">أحكام المادة 32 أدناه</ref>
+                ، يلصق مستخلص مداولة المجلس الشعبي الولائي، المصادق عليه بصفة من الوالي خلال الثمانية (8) أيام التي تلي دخولها حيز التنفيذ، في الأماكن المخصصة لإعلام الجمهور وبمقرات الولاية والبلديات وبكل وسيلة إعلام أخرى.
+              </p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_32">
+        <num>32</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>مع مراعاة الأحكام التشريعية والتنظيمية الملزمة باحترام الحياة الخاصة للمواطن وبسرية الإعلام والنظام العام، يحق لكل شخص له مصلحة أن يطلع في عين المكان على محاضر مداولات المجلس الشعبي الولائي وأن يحصلعلى نسخة كاملة أو جزئية منها على نفقته.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <section eId="sec_2">
+        <num>الثاني</num>
+        <heading>اللجان</heading>
+        <article eId="art_33">
+          <num>33</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يشكل المجلس الشعبي الولائي من بين أعضائه لجانا دائمة للمسائل التابعة لمجال اختصاصه ولا سيما المتعلقة بما يأتي :</p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- التربية والتعليم العالي والتكوين المهني،</p>
+              </item>
+              <item>
+                <p>- الاقتصاد والمالية،</p>
+              </item>
+              <item>
+                <p>- الصحة والنظافة وحماية البيئة،</p>
+              </item>
+              <item>
+                <p>- الاتصال وتكنولوجيات الإعلام،</p>
+              </item>
+              <item>
+                <p>- تهيئة الإقليم والنقل،</p>
+              </item>
+              <item>
+                <p>- التعمير والسكن،</p>
+              </item>
+              <item>
+                <p>- الري والفلاحة والغابات والصيد البحري والسياحة،</p>
+              </item>
+              <item>
+                <p>- الشؤون الاجتماعية والثقافة والشؤون الدينية والوقف والرياضة والشباب،</p>
+              </item>
+              <item>
+                <p>- التنمية المحلية، التجهيز والاستثمار والتشغيل.</p>
+              </item>
+            </list>
+            <paragraph>
+              <content>
+                <p>ويمكنه أيضا تشكيل لجان خاصة لدراسة كل المسائل الأخرى التي تهم الولاية.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_34">
+          <num>34</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تشكل اللجان الدائمة أو الخاصة عن طريق مداولة يصادق عليها بالأغلبية المطلقة لأعضاء المجلس الشعبي الولائي بناء على اقتراح من رئيسه أو الأغلبية المطلقة لأعضائه. ويجب أن يضمن تشكيل هذه اللجان تمثيلا نسبيا يعكس التركيبة السياسية للمجلس الشعبي الولائي.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تعد كل لجنة نظامها الداخلي وتصادق عليه.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يحدد النظام الداخلي النموذجي للجان عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يرأس كل لجنة عضو من المجلس الشعبي الولائي منتخب من طرفها.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تعتبر اللجنة الخاصة محلة عند انتهاء أشغالها.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_35">
+          <num>35</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تنشأ لجنة تحقيق بطلب من رئيس المجلس الشعبي الولائي أو من ثلث (3/1) أعضائه الممارسين.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتنتخب عن طريق الأغلبية المطلقة لأعضائه الحاضرين.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يحدد الموضوع والآجال الممنوحة للجنة التحقيق قصد إتمام مهمتها في المداولة التي أنشأتها.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يخطر رئيس المجلس الشعبي الولائي بذلك الوالي والوزير المكلف بالداخلية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تقدم السلطات المحلية المساعدة للجنة التحقيق لتمكينها من إتمام مهمتها.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتقدم نتائج التحقيق للمجلس الشعبي الولائي وتتبع بمناقشة.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_36">
+          <num>36</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يمكن لجان المجلس الشعبي الولائي دعوة كل شخص من شأنه تقديم معلومات مفيدة لأشغال اللجنة بحكم مؤهلاته أو خبرته.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_37">
+          <num>37</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يمكن أي عضو من أعضاء المجلس الشعبي الولائي توجيه سؤال كتابي لأي مدير أو مسؤول من مديري أو مسؤولي المصالح أو المديريات غير الممركزة للدولة المكلفة بمختلف قطاعات النشاط في إقليم الولاية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يجب على مديري ومسؤولي هذه المديريات والمصالح الإجابة كتابة عن أي سؤال يتعلق بنشاطهم على مستوى تراب الولاية في أجل لا يمكن أن يتجاوز الخمسة عشر (15) يوما من تاريخ تبليغه نص السؤال المبين على الإشعار بالاستلام.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+      </section>
+      <section eId="sec_3">
+        <num>الثالث</num>
+        <heading>القانون الأساسي للمنتخب وصلاحيات المجلس الشعبي الولائي وتجديده</heading>
+        <subsection eId="subsec_1">
+          <num>الأولى</num>
+          <heading>القانون الأساسي للمنتخب</heading>
+          <article eId="art_38">
+            <num>38</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    مع مراعاة 
+                    <ref href="#art_39">أحكام المادة 39 أدناه</ref>
+                     تكون العهدة الانتخابية مجانية.
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>إلا أن المنتخبين يستفيدون من تعويضات بمناسبة انعقاد دورات المجلس الشعبي الولائي أو مختلف اللجان التي يكونون أعضاء فيها.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_39">
+            <num>39</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>يجب على الهيئات المستخدمة منح مستخدميها، الأعضاء في مجلس شعبي ولائي، الوقت الضروري لممارسة عهدتهم الانتخابية.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    يعتبر الاستدعاء لأشغال المجلس الشعبي الولائي مبررا للغياب. ومع مراعاة 
+                    <ref href="#art_38">أحكام المادة 38 من هذا القانون</ref>
+                    ، تدفع الدولة أجر المنتخب غير الدائم مقابل الوقت المخصص لأداء العهدة.
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>لا يمكن أن يشكل التوقف عن العمل المنصوص عليه في هذه المادة سببا لفسخ عقد العمل من طرف الهيئة المستخدمة.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>يستفيد المنتخب من الحقوق المرتبطة بمساره المهني خلال كل الفترة المخصصة لعهدته الانتخابية.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_40">
+            <num>40</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <def eId="art_40__para_1__def_1">تزول صفة المنتخب بالمجلس الشعبي الولائي في حالة الوفاة أو الاستقالة أو الإقصاء أو حصول مانع قانوني.</def>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>ويقر المجلس الشعبي الولائي ذلك بموجب مداولة ويخطر الوالي بذلك.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>يثبت فقدان صفة المنتخب بموجب قرار من الوزير المكلف بالداخلية.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>يمكن أن يكون قرار الوزير المكلف بالداخلية المثبت لفقدان صفة المنتخب محل طعن أمام مجلس الدولة.</p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_41">
+            <num>41</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>في حالة الوفاة أو الاستقالة النهائية أو الإقصاء أو حصول المانع القانوني لمنتخب بالمجلس الشعبي الولائي يتم استخلافه قانونا في أجل لا يتجاوز الشهر بالمرشح الذي يلي مباشرة آخر منتخب من نفس القائمة.</p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+        </subsection>
+      </section>
+      <section eId="error_response_28" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 28</heading>
+        <content>
+          <p>[Merge error for response 28: mismatched tag: line 36, column 13]</p>
+        </content>
+      </section>
+      <section eId="error_response_29" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 29</heading>
+        <content>
+          <p>[Merge error for response 29: mismatched tag: line 178, column 80]</p>
+        </content>
+      </section>
+      <section eId="sec_4">
+        <num>الرابع</num>
+        <article eId="art_64">
+          <num>المادة 64</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  إذا تغيب رئيس المجلس الشعبي الولائي عن دورتين عاديتين في السنة دون عذر مقبول، 
+                  <obligation eId="art_64__obligation_1">فإنه يعلن في حالة تخل عن العهدة من طرف المجلس.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_65">
+          <num>المادة 65</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_65__obligation_1">يعلن رئيس المجلس الشعبي الولائي استقالته أمام المجلس المجتمع طبقا لأحكام هذا القانون ويبلغ الوالي بذلك.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تكون الاستقالة سارية المفعول ابتداء من تاريخ تقديمها أمام المجلس.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_66">
+          <num>المادة 66</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_66__obligation_1">
+                    يستخلف رئيس المجلس الشعبي الولائي المتوفى أو المستقيل أو المعفى أو الذي يكون محل مانع قانوني أو المنتهية مهامه بسبب التخلي عن العهدة الانتخابية، في أجل ثلاثين (30) يوما حسب الكيفيات المنصوص عليها في 
+                    <ref href="#art_59">المادة 59 أعلاه</ref>
+                    .
+                  </obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_67">
+          <num>المادة 67</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_67__obligation_1">يجب على الوالي أن يضع تحت تصرف رئيس المجلس الشعبي الولائي الوثائق والمعلومات والإمكانيات والوسائل الضرورية لتأدية مهام المجلس.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_68">
+          <num>المادة 68</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <right eId="art_68__right_1">لرئيس المجلس الشعبي الولائي ديوان يعمل على نحو دائم.</right>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يتكون هذا الديوان من موظفين يختارهم رئيس المجلس الشعبي الولائي من بين موظفي القطاعات التابعة للولاية.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_69">
+          <num>المادة 69</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_69__obligation_1">يتفرغ رئيس المجلس الشعبي الولائي ونواب الرئيس ورؤساء اللجان الدائمة بصفة تامة لعهدتهم الانتخابية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_69__obligation_2">يتم انتداب المنتخبين المذكورين أعلاه، بصفة دائمة من أجل أداء مهامهم.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_70">
+          <num>المادة 70</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <right eId="art_70__right_1">
+                    يتقاضى رئيس المجلس الشعبي الولائي ونوابه ورؤساء اللجان الدائمة وكذا أعضاء المندوبيات الولائية المنصوص عليهم في 
+                    <ref href="#art_34">المواد 34</ref>
+                     و 
+                    <ref href="#art_49">49</ref>
+                     و 
+                    <ref href="#art_59">59</ref>
+                     و 
+                    <ref href="#art_62">62</ref>
+                     بمناسبة ممارسة عهدتهم، علاوات وتعويضات ملائمة تتكفل بها ميزانية الولاية.
+                  </right>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_71">
+          <num>المادة 71</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_71__obligation_1">يبلغ رئيس المجلس الشعبي الولائي المجلس بالمسائل التابعة لاختصاصاته ويعلمه بالوضعية العامة للولاية ولا سيما منها النشاطات المسجلة بالولاية في الفترة ما بين الدورات.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_72">
+          <num>المادة 72</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_72__obligation_1">يمثل رئيس المجلس الشعبي الولائي المجلس الشعبي الولائي في جميع المراسم التشريفية والتظاهرات الرسمية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+      </section>
+      <chapter eId="chp_4">
+        <num>الفصل الرابع</num>
+        <heading>صلاحيات المجلس الشعبي الولائي</heading>
+        <section eId="sec_1">
+          <num>الفرع الأول</num>
+          <heading>أحكام عامة</heading>
+          <article eId="art_73">
+            <num>المادة 73</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    تمارس الولاية باعتبارها جماعة إقليمية لا مركزية صلاحياتها طبقا للمبادئ المحددة في 
+                    <ref href="#art_1">المواد الأولى</ref>
+                     و
+                    <ref href="#art_3">3</ref>
+                     و
+                    <ref href="#art_4">4</ref>
+                     من هذا القانون
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_73__right_1">يمكن المجلس الشعبي الولائي، بالإضافة إلى التكفل بالمهام المنوطة به التدخل في المجالات التابعة لاختصاصات الدولة بالمساهمة في تنفيذ النشاطات المقررة في إطار السياسات العمومية الاقتصادية والاجتماعية.</right>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>تحدد هذه المساهمة بموجب القوانين والتنظيمات التي تضبط بصفة خاصة كيفيات التكفل المالي.</p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_73__right_2">يمكن المجلس الشعبي الولائي أن يقترح سنويا قائمة مشاريع قصد تسجيلها في البرامج القطاعية العمومية.</right>
+                  </p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_74">
+            <num>المادة 74</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <obligation eId="art_74__obligation_1">يقدم المجلس الشعبي الولائي المساعدة للبلديات في إطار التكامل وانسجام الأعمال التي ينبغي القيام بها.</obligation>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_74__right_1">ويمكنه المبادرة بكل الأعمال التي تهدف إلى إنجاز التجهيزات التي بحكم حجمها وأهميتها أو استعمالها، تتجاوز قدرات البلديات.</right>
+                  </p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_75">
+            <num>المادة 75</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_75__right_1">يبادر المجلس الشعبي الولائي حسب قدرات وطابع و خصوصيات كل ولاية على عاتق الميزانية الخاصة بالولاية، بكل الأعمال التي من طبيعتها المساهمة في التنمية الاقتصادية والاجتماعية والثقافية وكذا إنجاز المعالم التذكارية بالتعاون مع البلديات.</right>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_75__right_2">كما يمكنه طبقا للتشريع المعمول به في مجال ترقية الاستثمار، تشجيع كل مبادرة ترمي إلى تفضيل التنمية المنسجمة والمتوازنة لإقليمها.</right>
+                  </p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_76">
+            <num>المادة 76</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <obligation eId="art_76__obligation_1">يعالج المجلس الشعبي الولائي الشؤون التي تدخل ضمن صلاحياته عن طريق المداولة.</obligation>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>ويتداول حول المواضيع التابعة لاختصاصاته المخول إياها بموجب القوانين والتنظيمات وكذا كل القضايا التي تهم الولاية التي ترفع إليه بناء على اقتراح ثلث (3/1) أعضائه أو رئيسه أو الوالي.</p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+          <article eId="art_77">
+            <num>المادة 77</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <right eId="art_77__right_1">يمارس المجلس الشعبي الولائي اختصاصات في إطار الصلاحيات المخولة للولاية بموجب القوانين والتنظيمات ويتداول في مجال :</right>
+                  </p>
+                </content>
+              </paragraph>
+              <list>
+                <item>
+                  <p>- الصحة العمومية وحماية الطفولة والأشخاص ذوي الاحتياجات الخاصة،</p>
+                </item>
+                <item>
+                  <p>- السياحة،</p>
+                </item>
+                <item>
+                  <p>- الإعلام والاتصال،</p>
+                </item>
+                <item>
+                  <p>- التربية والتعليم العالي والتكوين</p>
+                </item>
+                <item>
+                  <p>- الشباب والرياضة والتشغيل،</p>
+                </item>
+                <item>
+                  <p>- السكن والتعمير وتهيئة إقليم الولاية،</p>
+                </item>
+                <item>
+                  <p>- الفلاحة والري والغابات،</p>
+                </item>
+                <item>
+                  <p>- التجارة والأسعار والنقل،</p>
+                </item>
+                <item>
+                  <p>- الهياكل القاعدية والاقتصادية،</p>
+                </item>
+                <item>
+                  <p>- التضامن ما بين البلديات لفائدة البلديات المحتاجة والتي يجب ترقيتها،</p>
+                </item>
+                <item>
+                  <p>- التراث الثقافي المادي وغير المادي والتاريخي،</p>
+                </item>
+                <item>
+                  <p>- حماية البيئة،</p>
+                </item>
+                <item>
+                  <p>- التنمية الاقتصادية والاجتماعية والثقافية،</p>
+                </item>
+                <item>
+                  <p>- ترقية المؤهلات النوعية المحلية.</p>
+                </item>
+              </list>
+            </content>
+          </article>
+          <article eId="art_78">
+            <num>المادة 78</num>
+            <content>
+              <paragraph>
+                <content>
+                  <p>
+                    <obligation eId="art_78__obligation_1">يساهم المجلس الشعبي الولائي في إعداد مخطط تهيئة إقليم الولاية ويراقب تطبيقه طبقا للقوانين والتنظيمات المعمول بها.</obligation>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>
+                    <obligation eId="art_78__obligation_2">ويعلمه الوالي بالنشاطات المحلية أو الجهوية أو الوطنية الخاصة بتهيئة الإقليم ويتداول قبل المصادقة على كل أداة مقررة في هذا المجال لها انعكاسات على مخطط تهيئة الولاية.</obligation>
+                  </p>
+                </content>
+              </paragraph>
+            </content>
+          </article>
+        </section>
+      </chapter>
+      <section eId="error_response_31" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 31</heading>
+        <content>
+          <p>[Merge error for response 31: mismatched tag: line 118, column 43]</p>
+        </content>
+      </section>
+      <section eId="error_response_32" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 32</heading>
+        <content>
+          <p>[Merge error for response 32: mismatched tag: line 42, column 6]</p>
+        </content>
+      </section>
+      <section eId="error_response_33" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 33</heading>
+        <content>
+          <p>[Merge error for response 33: mismatched tag: line 27, column 16]</p>
+        </content>
+      </section>
+      <section eId="error_response_34" status="merge-error">
+        <heading>خطأ في دمج الاستجابة 34</heading>
+        <content>
+          <p>[Merge error for response 34: not well-formed (invalid token): line 169, column 25]</p>
+        </content>
+      </section>
+      <ns0:section eId="sec_4" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/AkomaNtoso-core-v1.0-os.xsd">
+        <ns0:num>الرابع</ns0:num>
+        <ns0:article eId="art_144">
+          <ns0:num>144</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تسجل إيرادات ونفقات الاستغلال المباشر في ميزانية الولاية حسب قواعد المحاسبة العمومية.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_145">
+          <ns0:num>145</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يمكن المجلس الشعبي الولائي أن يقرر ميزانية مستقلة لصالح بعض المصالح العمومية الولائية المستغلة عن طريق الاستغلال المباشر ويجب عليه ضمان توازنها المالي.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:division eId="sec_4__div_2">
+          <ns0:num>الفقرة 2</ns0:num>
+          <ns0:heading>المؤسسة العمومية الولائية</ns0:heading>
+          <ns0:article eId="art_146">
+            <ns0:num>146</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  يمكن المجلس الشعبي الولائي أن ينشئ 
+                  <ns0:def eId="art_146__def_1">مؤسسات عمومية ولائية تتمتع بالشخصية المعنوية والاستقلال المالي</ns0:def>
+                   قصد تسيير المصالح العمومية.
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_147">
+            <ns0:num>147</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  تأخذ المؤسسة العمومية الولائية شكل 
+                  <ns0:def eId="art_147__def_1">مؤسسة عمومية ذات طابع إداري</ns0:def>
+                   أو 
+                  <ns0:def eId="art_147__def_2">مؤسسة عمومية ذات طابع صناعي أو تجاري</ns0:def>
+                   حسب الهدف المرجو منها.
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_148">
+            <ns0:num>148</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  تحدث المؤسسات العمومية الولائية بموجب مداولة من المجلس الشعبي الولائي طبقا لأحكام 
+                  <ns0:ref href="#art_54">المادة 54 من هذا القانون</ns0:ref>
+                  .
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:division>
+        <ns0:division eId="sec_4__div_3">
+          <ns0:num>الفقرة 3</ns0:num>
+          <ns0:heading>الامتياز</ns0:heading>
+          <ns0:article eId="art_149">
+            <ns0:num>149</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  إذا تعذر استغلال المصالح العمومية الولائية المذكورة في 
+                  <ns0:ref href="#art_146">المادة 146 أعلاه</ns0:ref>
+                   عن طريق الاستغلال المباشر أو مؤسسة، فإنه يمكن المجلس الشعبي الولائي الترخيص باستغلالها عن طريق 
+                  <ns0:def eId="art_149__def_1">الامتياز</ns0:def>
+                   طبقا للتنظيم المعمول به.
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>يخضع الامتياز لدفتر شروط نموذجي يحدد عن طريق التنظيم ويصادق عليه حسب القواعد والإجراءات المعمول بها.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  ويصادق على العقود المبرمة في هذا الشأن طبقا لأحكام 
+                  <ns0:ref href="#art_54">المادة 54 من هذا القانون</ns0:ref>
+                  .
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:division>
+        <ns0:division eId="sec_4__div_4">
+          <ns0:num>الفقرة 4</ns0:num>
+          <ns0:heading>الأملاك والتجهيزات المشتركة ما بين الولايات</ns0:heading>
+          <ns0:article eId="art_150">
+            <ns0:num>150</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  يمكن ولايتين أو أكثر إنشاء 
+                  <ns0:def eId="art_150__def_1">مؤسسات ولائية مشتركة لإدارة الممتلكات أو التجهيزات المنجزة بصفة مشتركة والتي يكون تسييرها المشترك ضروريا من الناحية التقنية والقانونية</ns0:def>
+                   وذلك بعد مداولة مجالسها الشعبية الولائية، طبقا لأحكام 
+                  <ns0:ref href="#art_54">المادة 54 من هذا القانون</ns0:ref>
+                  .
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:division>
+      </ns0:section>
+      <ns1:book eId="book_5" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns1:num>الباب الخامس</ns1:num>
+        <ns1:heading>مالية الولاية</ns1:heading>
+        <ns1:chapter eId="book_5__chapter_1">
+          <ns1:num>الفصل الأول</ns1:num>
+          <ns1:heading>أحكام عامة</ns1:heading>
+          <ns1:article eId="art_151">
+            <ns1:num>المادة 151 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تتكون موارد الميزانية والمالية للولاية بصفة خاصة مما يأتي :</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list>
+              <ns1:item>
+                <ns1:p>- التخصيصات،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- ناتج الجباية والرسوم،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- الإعانات وناتج الهبات والوصايا،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- مداخيل ممتلكاتها،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- مداخيل أملاك الولاية،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- القروض،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- ناتج مقابل الخدمات الخاصة التي تؤديها الولاية،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- جزء من ناتج حق الامتياز للفضاءات العمومية بما فيما الفضاءات الإشهارية التابعة للأملاك الخاصة للدولة،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- الناتج المحصل مقابل مختلف الخدمات.</ns1:p>
+              </ns1:item>
+            </ns1:list>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_152">
+            <ns1:num>المادة 152 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:obligation eId="art_152__obligation_1">الولاية مسؤولة عن تسيير مواردها المالية الخاصة. وهي مسؤولة أيضا عن تعبئة مواردها.</ns1:obligation>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_153">
+            <ns1:num>المادة 153 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:right eId="art_153__right_1">يمكن الولاية في إطار تسيير أملاكها وسير المصالح العمومية المحلية أن تحدد بموجب مداولة المجلس الشعبي الولائي مساهمة مالية للمرتفقين تتناسب مع طبيعة الخدمات المقدمة ونوعيتها .</ns1:right>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_154">
+            <ns1:num>المادة 154 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تتلقى الولاية من الدولة إعانات ومخصصات تسيير بالنظر على الخصوص لما يأتي:</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list>
+              <ns1:item>
+                <ns1:p>- عدم مساواة مداخيل الولايات</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- عدم كفاية مداخيلها مقارنة بمهامها وصلاحياتها كما هو محدد في هذا القانون،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- عدم كفاية التغطية المالية للنفقات الإجبارية،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- التبعات الناجمة عن التكفل بحالات القوة القاهرة ولاسيما منها الكوارث الطبيعية أو الأضرار كما هي محددة في القانون،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- الأهداف الرامية إلى تلبية الاحتياجات المخولة لها قانونا،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- نقص القيمة للإيرادات الجبائية الولائية ولا سيما في إطار التشجيع على الاستثمار المنصوص عليه في قانون المالية.</ns1:p>
+              </ns1:item>
+            </ns1:list>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>وتخصص إعانات الدولة الممنوحة للولاية للغرض الذي منحت من أجله.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_155">
+            <ns1:num>المادة 155 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تقيد بتخصيص خاص الاعتمادات المالية للتجهيز بعنوان مساهمة الدولة في ميزانية الولاية أو الصندوق المشترك للجماعات المحلية وكل الإعانات الأخرى.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_156">
+            <ns1:num>المادة 156 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:right eId="art_156__right_1">يمكن المجلس الشعبي الولائي اللجوء إلى القرض لإنجاز مشاريع منتجة للمداخيل.</ns1:right>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:chapter>
+        <ns1:chapter eId="book_5__chapter_2">
+          <ns1:num>الفصل الثاني</ns1:num>
+          <ns1:heading>ميزانية الولاية</ns1:heading>
+          <ns1:article eId="art_157">
+            <ns1:num>المادة 157 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:def eId="art_157__def_1">ميزانية الولاية هي جدول تقديرات الإيرادات والنفقات السنوية الخاصة بالولاية ، وكما هي عقد ترخيص وإدارة يسمح بسير مصالح الولاية وتنفيذ برنامجها للتجهيز والاستثمار.</ns1:def>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_158">
+            <ns1:num>المادة 158 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تشتمل ميزانية الولاية على قسمين متوازنين في الإيرادات والنفقات وهما :</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list>
+              <ns1:item>
+                <ns1:p>- قسم التسيير،</ns1:p>
+              </ns1:item>
+              <ns1:item>
+                <ns1:p>- قسم التجهيز والاستثمار.</ns1:p>
+              </ns1:item>
+            </ns1:list>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>ينقسم كل قسم إلى إيرادات ونفقات متوازنة وجوبا.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يقتطع من إيرادات التسيير مبلغ يخصص لتغطية نفقات قسم التجهيز والاستثمار وفقا للشروط التي يحددها التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_159">
+            <ns1:num>المادة 159 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>ترتب الإيرادات والنفقات في آن واحد حسب الطبيعة أو المصلحة أو البرنامج أو العملية خارج البرنامج.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يحدد شكل ميزانية الولاية ومحتواها عن طريق التنظيم .</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:chapter>
+        <ns1:chapter eId="book_5__chapter_3">
+          <ns1:num>الفصل الثالث</ns1:num>
+          <ns1:heading>التصويت على الميزانية وضبطها</ns1:heading>
+          <ns1:article eId="art_160">
+            <ns1:num>المادة 160 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يتولى الوالي إعداد مشروع ميزانية الولاية وعرضه على المجلس الشعبي الولائي الذي يصوت ويصادق عليه وفق الشروط المنصوص عليها في هذا القانون.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  ويوافق عليه الوزير المكلف بالداخلية وفقا لأحكام 
+                  <ns1:ref href="#art_55">المادة 55 أعلاه</ns1:ref>
+                  .
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_161">
+            <ns1:num>المادة 161 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:obligation eId="art_161__obligation_1">يصوت المجلس الشعبي الولائي على مشروع ميزانية الولاية بالتوازن وجوبا.</ns1:obligation>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_162">
+            <ns1:num>المادة 162 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يصوت على مشروع ميزانية الولاية بابًا بابًا.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>ويشمل فضلا عن ذلك توزيعا للنفقات والإيرادات في شكل فصول وفصول فرعية ومواد.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_163">
+            <ns1:num>المادة 163 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تسجل السلطة المكلفة بضبط ميزانية الولاية تلقائيا النفقات الإجبارية التي لم يصوت عليها المجلس الشعبي الولائي وفقا للتنظيم المعمول به.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_164">
+            <ns1:num>المادة 164 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يعد مشروع ميزانية أولية قبل بدء السنة المالية. وتتم موازنة النفقات والإيرادات خلال السنة المالية بناء على نتائج السنة المالية السابقة بواسطة ميزانية إضافية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تأخذ الاعتمادات المصوت عليها بصفة منفردة في حالة الضرورة وبصفة استثنائية اسم &quot;الاعتمادات المفتوحة مسبقا&quot; قبل التصويت على الميزانية الإضافية واسم &quot;الترخيصات الخاصة &quot; بعد التصويت على هذه الميزانية . وتكون هذه الاعتمادات محددة بشرط توفر موارد جديدة.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_165">
+            <ns1:num>المادة 165 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:obligation eId="art_165__obligation_1">يجب أن يصوت على مشروع الميزانية الأولية قبل 31 أكتوبر من السنة المالية التي تسبق سنة تنفيذها.</ns1:obligation>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>
+                  <ns1:obligation eId="art_165__obligation_2">ويجب أن يصوت على الميزانية الإضافية قبل 15 يونيو من السنة المالية التي تطبق فيها.</ns1:obligation>
+                </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_166">
+            <ns1:num>المادة 166 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>عند غلق السنة المالية المعنية بتاريخ 31 مارس، يعد الوالي الحساب الإداري للولاية ويعرضه على المجلس الشعبي الولائي للمصادقة عليه.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>تتم المصادقة على الحساب الإداري وإعداد حساب التسيير وكذا التقارب الدوري للحسابات طبقا للقوانين والتنظيمات المعمول بها.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:chapter>
+      </ns1:book>
+      <ns0:subsection eId="subsect_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:chapter eId="chp_5">
+          <ns0:num>الخامس</ns0:num>
+          <ns0:section eId="sec_3">
+            <ns0:num>الثالث</ns0:num>
+            <ns0:article eId="art_167">
+              <ns0:num>المادة 167</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>إذا لم تضبط ميزانية الولاية نهائيا لسبب ما ، قبل بداية السنة المالية، فإنه يستمر العمل بالنفقات والإيرادات العادية المقيدة في السنة المالية الأخيرة إلى غاية المصادقة على الميزانية الجديدة.</ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      غير أنه 
+                      <ns0:obligation eId="art_167__obligation_1">لا يجوز الالتزام بالنفقات وصرفها</ns0:obligation>
+                       إلا في حدود الجزء الثاني عشر (12/1) المؤقت لكل شهر من مبلغ اعتمادات السنة المالية السابقة.
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_168">
+              <ns0:num>المادة 168</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      عندما لا يصوت على مشروع الميزانية بسبب اختلال داخل المجلس الشعبي الولائي، فإن الوالي 
+                      <ns0:obligation eId="art_168__obligation_1">يقوم استثناء باستدعاء المجلس الشعبي الولائي في دورة غير عادية للمصادقة عليه</ns0:obligation>
+                      .
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      غير أن هذه الدورة لا تعقد إلا إذا تجاوزت الفترة القانونية للمصادقة على مشروع الميزانية وبعد تطبيق أحكام 
+                      <ns0:ref href="#art_167">المادة 167 أعلاه</ns0:ref>
+                      .
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      وفي حالة عدم توصل هذه الدورة إلى المصادقة على مشروع الميزانية، 
+                      <ns0:obligation eId="art_168__obligation_2">يبلغ الوالي الوزير المكلف بالداخلية الذي يتخذ التدابير الملائمة لضبطها</ns0:obligation>
+                      .
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_169">
+              <ns0:num>المادة 169</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      عندما يظهر تنفيذ ميزانية الولاية عجزا فإنه 
+                      <ns0:obligation eId="art_169__obligation_1">يجب على المجلس الشعبي الولائي اتخاذ جميع التدابير اللازمة لامتصاص هذا العجز وضمان التوازن الصارم للميزانية الإضافية للسنة المالية الموالية</ns0:obligation>
+                      .
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:content>
+                    <ns0:p>
+                      إذا لم يتخذ المجلس الشعبي الولائي التدابير التصحيحية الضرورية ، 
+                      <ns0:obligation eId="art_169__obligation_2">يتولى اتخاذها الوزير المكلف بالداخلية والوزير المكلف بالمالية اللذين يمكنهما الإذن بامتصاص العجز على مدى سنتين أو عدة سنوات مالية</ns0:obligation>
+                      .
+                    </ns0:p>
+                  </ns0:content>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+          </ns0:section>
+        </ns0:chapter>
+      </ns0:subsection>
+      <ns1:fragment xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns1:article eId="art_170">
+          <ns1:num>المادة 170 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>يجوز للوالي نقل الاعتمادات داخل الباب الواحد ويمكنه في حالة الاستعجال نقل الاعتمادات من باب إلى باب بالاتفاق مع مكتب المجلس الشعبي الولائي الذي يتولى إخطار المجلس بذلك خلال دورته القادمة.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>غير أنه لا يجوز إجراء أي نقل للاعتمادات المقيدة بتخصيص خاص.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_171">
+          <ns1:num>المادة 171 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تودع ميزانية الولاية بمقر الولاية.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_172">
+          <ns1:num>المادة 172 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تعد ميزانية الولاية للسنة المدنية وتمتد فترة تنفيذها :</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:list>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- إلى غاية 15 مارس من السنة الموالية بالنسبة لعمليات التصفية ودفع النفقات،</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- إلى غاية 31 مارس بالنسبة لعمليات تصفية وتحصيل الإيرادات ودفع النفقات.</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+          </ns1:list>
+        </ns1:article>
+        <ns1:article eId="art_173">
+          <ns1:num>المادة 173 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تعتبر منجزة عند نهاية السنة المالية :</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:list>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>
+                    - 
+                    <ns1:def eId="art_173__item_1__def_1">كل النفقات المأمور بصرفها والمعترف بصحتها</ns1:def>
+                    ،
+                  </ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>
+                    - 
+                    <ns1:def eId="art_173__item_2__def_1">كل الإيرادات التي كانت موضوع إصدار سندات تحصيل</ns1:def>
+                    .
+                  </ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+          </ns1:list>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                تتولى الخزينة العمومية، من أجل تغطية حاجات خزينة الولايات تحصيل الإيرادات وتقدم تسبيقات على الإيرادات الجبائية وفقا للأحكام المحددة في 
+                <ns1:ref href="/akn/dz/act/xxxx-xx-xx/!main">قانون المالية</ns1:ref>
+                 وطبقا للإجراءات المحددة عن طريق التنظيم.
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:article eId="art_174">
+          <ns1:num>المادة 174 :</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>ترفع الولاية الديون المستحقة على الولاية التي لم تتم تصفيتها أو الإذن بصرفها أو دفعها في أجل أربع (4) سنوات من بداية السنة المالية التي ترتبط بها أمام المحكمة المختصة إقليميا لمعاينة انقضاء الأجل الرباعي للديون المذكورة أعلاه .</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+        <ns1:chapter eId="chp_4">
+          <ns1:num>الفصل الرابع</ns1:num>
+          <ns1:heading>مراقبة الحسابات وتطهيرها</ns1:heading>
+          <ns1:article eId="art_175">
+            <ns1:num>المادة 175 :</ns1:num>
+            <ns1:paragraph>
+              <ns1:content>
+                <ns1:p>يمارس مجلس المحاسبة مراقبة الحساب الإداري للوالي وحساب تسيير المحاسب وتطهيرهما طبقا للتشريع المعمول به.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:chapter>
+      </ns1:fragment>
+      <ns0:book eId="book_6">
+        <ns0:num>السادس</ns0:num>
+        <ns0:heading>التضامن</ns0:heading>
+        <ns0:chapter eId="book_6__chp_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:heading>التضامن المالي</ns0:heading>
+          <ns0:article eId="book_6__chp_1__art_176">
+            <ns0:num>176</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تتوفر الولايات قصد تجسيد التضامن المالي بينها وضمان المداخيل الجبائية، على صندوقين :</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item>
+                <ns0:p>
+                  - 
+                  <ns0:def eId="book_6__chp_1__art_176__def_1">صندوق تضامن الجماعات المحلية</ns0:def>
+                  ،
+                </ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>
+                  - 
+                  <ns0:def eId="book_6__chp_1__art_176__def_2">صندوق ضمان الجماعات المحلية</ns0:def>
+                  .
+                </ns0:p>
+              </ns0:item>
+            </ns0:list>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تحدد شروط تنظيم هذين الصندوقين وتسييرهما عن طريق التنظيم.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="book_6__chp_1__art_177">
+            <ns0:num>177</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يدفع صندوق تضامن الجماعات المحلية المذكور في 
+                  <ns0:ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ns0:ref>
+                  ، للولايات :
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item>
+                <ns0:p>- تخصيص سنوي للمعادلة، موجه لقسم تسيير ميزانية الولاية،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- إعانات تجهيز موجهة لقسم التجهيز والاستثمار في ميزانية الولاية،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- إعانات استثنائية للولايات التي تواجه على الخصوص وضعية مالية صعبة، أو التي تواجه أحداثا كارثية أو غير متوقعة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- إعانات تشجيع خاصة بالبحث والتكوين والاتصال،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- إعانات موجهة إلى تنمية المناطق الواجب ترقيتها.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="book_6__chp_1__art_178">
+            <ns0:num>178</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  يخصص صندوق ضمان الجماعات المحلية المذكور في 
+                  <ns0:ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ns0:ref>
+                   لتعويض نواقص القيمة على تقديرات الإيرادات الجبائية في مجال الجباية المحلية المقيدة في ميزانية الولاية.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>تتكون إيرادات صندوق ضمان الجماعات المحلية من مساهمات الولايات وتحدد نسبة هذه المساهمة عن طريق التنظيم.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يدفع الرصيد الدائن لصندوق ضمان الجماعات المحلية المستخلص من كل سنة مالية إلى صندوق ضمان الجماعات المحلية.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="book_6__chp_1__art_179">
+            <ns0:num>179</ns0:num>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>
+                  تحدد موارد الصندوقين المذكورين في 
+                  <ns0:ref href="#book_6__chp_1__art_176">المادة 176 أعلاه</ns0:ref>
+                   بموجب القانون.
+                </ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:chapter>
+      </ns0:book>
+      <ns0:chapter eId="chapter_7">
+        <ns0:num>الباب السابع</ns0:num>
+        <ns0:heading>أحكام ختامية</ns0:heading>
+        <ns0:article eId="art_180">
+          <ns0:num>المادة 180 :</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>
+                تلغى أحكام 
+                <ns0:ref href="/dz/law/1990-04-07/90-09/!main">القانون رقم 90-09 المؤرخ في 12 رمضان عام 1410 الموافق 7 أبريل سنة 1990 والمتعلق بالولاية</ns0:ref>
+                ، المتمم.
+              </ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_181">
+          <ns0:num>المادة 181 :</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>ينشر هذا القانون في الجريدة الرسميّة للجمهورية الجزائرية الديمقراطية الشعبية.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:conclusions>
+          <ns0:formula name="enactingFormula">
+            <ns0:p>حرّر بالجزائر في 28 ربيع الأول عام 1433 الموافق 21 فبراير سنة 2012.</ns0:p>
+          </ns0:formula>
+          <ns0:signature>
+            <ns0:person refersTo="#abdelazizBouteflika">عبد العزيز بوتفليقة</ns0:person>
+          </ns0:signature>
+        </ns0:conclusions>
+      </ns0:chapter>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

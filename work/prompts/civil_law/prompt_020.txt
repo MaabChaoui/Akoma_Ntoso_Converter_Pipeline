@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثاني > section:الأول
+- Chunk Type: mixed
+- Chunk Index: 20
+
+**Text to Convert:**
+الباب الثاني
+آثار الالتزام
+المادة 160 : المدين ملزم بتنفيذ ما تعهد به.
+غير أنه لا يجبر على التنفيذ إذا كان الالتزام طبيعيا.
+المادة 161 : يقدر القاضي، عند عدم النص ما إذا كان هناك التزام طبيعي وعلى أي حال فإنه لا يجوز أن
+يخالف الالتزام الطبيعي النظام العام.
+المادة 162 : لا يسترد المدين ما أداه باختياره، بقصد تنفيذ التزام طبيعي.
+المادة 163 : يمكن أن يكون الالتزام الطبيعي سببا لالتزام مدني.
+الفصل الأول
+التنفيذ العيني
+المادة 164 : يجبر المدين بعد اعذاره طبقا للمادتين 180 و 181 على تنفيذ التزامه تنفيذا عينيا، متى كان ذلك ممكنا.
+المادة 165 : الالتزام بنقل الملكية، أو أي حق عيني آخر من شأنه أن ينقل بحكم القانون الملكية أو الحق العيني، إذا كان محل الالتزام شيئا معينا بالذات يملكه الملتزم ، وذلك مع مراعاة الأحكام المتعلقة بالاشهار العقاري. 
+المادة 166 : إذا ورد الالتزام بنقل حق عيني على شيء لم يعين إلا بنوعه فلا ينتقل الحق إلا بإفراز هذا الشيء.
+فإذا لم يقم المدين بتنفيذ التزامه، جاز للدائن أن يحصل على شيء من النوع ذاته على نفقة المدين بعد استئذان القاضي كما يجوز له أن يطالب بقيمة الشيء من غير إخلال بحقه في التعويض.
+المادة 167 : الالتزام بنقل حق عيني يتضمن الالتزام بتسليم الشيء والمحافظة عليه حتى التسليم.
+‫المادة 168 : إذا كان المدين الملزم بالقيام بعمل يقتضي تسليم شيء ولم يسلمه بعد الاعذار فإن الاخطار تكون على حسابه ولو كانت قبل الاعذار على حساب الدائن.
+غير أن هذه الاخطار لا تتعدى إلى المدين رغم الاعذار إذا أثبت المدين أن الشيء قد يضيع عند الدائن لو سلم له، ما لم يكن المدين قد قبل أن يتحمل تبعية الحوادث المفاجئة.
+على أن الشيء المسروق إذا هلك أو ضاع بأية صورة كانت فإن تبعية الهلاك تقع على السارق.
+المادة 169 : في الالتزام بعمل، إذا نص الاتفاق، أو استوجبت طبيعة الدين أن ينفذ المدين الالتزام بنفسه جاز للدائن أن يرفض الوفاء من غير المدين.
+المادة 170 : في الالتزام بعمل، إذا لم يقم المدين بتنفيذ التزامه جاز للدائن أن يطلب ترخيصا من القاضي في تنفيذ الالتزام على نفقة المدين إذا كان هذا التنفيذ ممكنا.
+المادة 171 : في الالتزام بعمل، قد يكون حكم القاضي بمثابة سند التنفيذ، إذا سمحت بهذا طبيعة الالتزام مع مراعاة المقتضيات القانونية والتنظيمية.
+المادة 172 : في الالتزام بعمل، إذا كان المطلوب من المدين أن يحافظ على الشيء، أو أن يقوم بإدارته أو أن يتوخى الحيطة في تنفيذ التزامه فإن المدين يكون قد وفى بالالتزام إذا بذل في تنفيذه من العناية كل ما يبذله الشخص العادي، ولو لم يتحقق الغرض المقصود . هذا ما لم ينص القانون أو الاتفاق على خلاف ذلك.
+وعلى كل حال يبقى المدين مسؤولا عن غشه، أو خطئه الجسيم.
+المادة 173 : إذا التزم المدين بالامتناع عن عمل وأخل بهذا الالتزام جاز للدائن أن يطالب إزالة ما وقع مخالفا للالتزام ويمكنه أن يحصل من القضاء على ترخيص للقيام بهذه الازالة على نفقة المدين.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,69 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الأول > chapter:الثاني > section:الأول
+- Chunk Type: mixed
+- Chunk Index: 6
+
+**Text to Convert:**
+‫الباب الثاني
+الأشخاص الطبيعية والاعتبارية
+الفصل الأول
+الأشخاص الطبيعية
+المادة 25 : (معدلة) تبدأ شخصية الإنسان بتمام ولادته حيا وتنتهي بموته.
+على أن الجنين يتمتع بالحقوق التي يحددها القانون بشرط أن يولد حيا.
+المادة 26 : تثبت الولادة والوفاة بالسجلات المعدة لذلك.
+وإذا لم يوجد هذا الدليل، أو تبين عدم صحة ما أدرج بالسجلات، يجوز الاثبات بأية طريقة حسب الاجراءات التي ينص عليها قانون الحالة المدنية.
+المادة 27 : مسك دفاتر المواليد والوفيات، والتبليغات المتعلقة بها ينظمها القانون الخاص بالحالة المدنية.
+المادة 28 : يجب أن يكون لكل شخص لقب واسم فأكثر ولقب الشخص يلحق أولاده.
+يجب أن تكون الأسماء جزائرية وقد يكون خلاف ذلك بالنسبة للاطفال المولودين من أبوين غير مسلمين.
+المادة 29 : يسري على اكتساب الألقاب وتبديلها القانون المتعلق بالحالة المدنية.
+المادة 30 : ينظم الجنسية الجزائرية قانون الجنسية الخاص بها.
+المادة 31 : تجري على المفقود والغائب الأحكام المقررة في التشريع العائلي.
+المادة 32 : تتكون أسرة الشخص من ذوي قرباه ويعتبر من ذوي القربى كل من يجمعهم
+المادة 33 : القرابة المباشرة هي الصلة ما بين الأصول والفروع.
+أصل واحد.
+وقرابة الحواشي هي الرابطة ما بين أشخاص يجمعهم أصل واحد دون أن يكون أحدهم فرعا للآخر.
+‫المادة 34 : يراعى في ترتيب درجة القرابة المباشرة، اعتبار كل فرع درجة عند الصعود للأصل ما عدا هذا الأصل، وعند ترتيب درجة الحواشي تعد الدرجات صعودا من الفرع للأصل المشترك، ثم نزولا منه إلى الفرع الآخر، وكل فرع فيما عدا الأصل المشترك يعتبر درجة.
+المادة 35 : يعتبر أقارب أحد الزوجين في نفس القرابة والدرجة بالنسبة إلى الزوج الآخر.
+المادة 36 : (معدلة) موطن كل جزائري هو المحل الذي يوجد فيه سكناه الرئيسي، وعند عدم وجود سكنى يقوم محل الإقامة العادي مقام المواطن.
+ولا يجوز أن يكون للشخص أكثر من موطن واحد في نفس الوقت.
+المادة 37 : يعتبر المكان الذي يمارس فيه الشخص تجارة أو حرفة موطنا صا بالنسبة إلى المعاملات المتعلقة بهذه التجارة أو المهنة.
+المادة 38 : (معدلة) موطن القاصر والمحجور عليه والمفقود والغائب هو موطن من ينوب عن هؤلاء قانونا.
+غير أنه يكون للقاصر المرشد موطن خاص بالنسبة للتصرفات التي يعتبره القانون أهلا لمباشرتها.
+المادة 39 : (معدلة) يجوز اختيار موطن خاص لتنفيذ تصرف قانوني معين.
+يجب اثبات اختيار الموطن كتابة.
+الموطن المختار لتنفيذ تصرف قانوني يعد موطنا بالنسبة إلى كل ما يتعلق بهذا التصرف بما في ذلك اجراءات التنفيذ الجبري ما لم يشترط صراحة هذا الموطن على تصرفات معينة.
+المادة 40 : كل شخص بلغ سن الرشد متمتعا بقواه العقلية، ولم يحجر عليه، يكون كامل الأهلية لمباشرة حقوقه المدنية.
+وسن الرشد تسعة عشر (19) سنة كاملة.
+المادة 41 : (ملغاة) (4)
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

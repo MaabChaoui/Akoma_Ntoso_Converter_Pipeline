@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-10-24T20:52:02.497798",
+  "input_file": "/home/maab/Documents/pfe/gemini/laws/drugs.txt",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/chunks/drugs",
+  "total_lines": 127,
+  "total_chunks": 5,
+  "max_chunk_size": 3000,
+  "chunks": [
+    {
+      "index": 0,
+      "type": "mixed",
+      "articles_count": 3,
+      "size": 2653
+    },
+    {
+      "index": 1,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2840
+    },
+    {
+      "index": 2,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2994
+    },
+    {
+      "index": 3,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 2831
+    },
+    {
+      "index": 4,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2628
+    }
+  ]
+}

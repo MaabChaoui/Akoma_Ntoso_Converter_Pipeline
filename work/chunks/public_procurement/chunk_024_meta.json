@@ -1,0 +1,15 @@
+{
+  "index": 24,
+  "type": "chapter",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الثاني",
+    "subsection:الثالث"
+  ],
+  "articles": [],
+  "start_line": 424,
+  "end_line": 439,
+  "size": 2575,
+  "file": "chunk_024.txt"
+}

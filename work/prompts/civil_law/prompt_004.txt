@@ -1,0 +1,66 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الأول > chapter:الأول > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 4
+
+**Text to Convert:**
+‫المادة 17 مكرر : (جديدة) يسري على الأموال المعنوية قانون محل وجودها وقت تحقق السبب الذي ترتب
+عليه كسب الحيازة أو الملكية أو الحقوق العينية الأخرى أو فقدها.
+يعد محل وجود الملكية الأدبية والفنية مكان النشر الأول للمصنف أو إنجازه.
+ويعد محل وجود براءة الاختراع البلد الذي منحها.
+ويعد محل وجود الرسم والنموذج الصناعيين البلد الذي سجلا أو أودعا فيه.
+ويعد محل وجود العلامة التجارية منشأة الاستغلال.
+ويعد محل وجود الاسم التجاري بلد المقر الرئيسي للمحل التجاري.
+المادة 18 : (معدلة) يسري على الالتزامات التعاقدية القانون المختار من المتعاقدين إذا كانت له صلة حقيقية بالمتعاقدين أو بالعقد.
+وفي حالة عدم إمكان ذلك، يطبق قانون الموطن المشترك أو الجنسية المشتركة.
+وفي حالة إمكان ذلك، يطبق قانون محل إبرام العقد.
+غير أنه يسري على العقود المتعلقة بالعقار قانون موقعة.
+المادة 19 : (معدلة) تخضع التصرفات القانونية في جانبها الشكلي لقانون المكان الذي تمت فيه.
+ويجوز أيضا أن تخضع لقانون الموطن المشترك للمتقاعدين أو لقانونهما الوطني المشترك أو للقانون الذي يسري على أحكامها الموضوعية.
+المادة 20 : يسري على الالتزامات غير التعاقدية، قانون البلد الذي وقع فيه الفعل المنشئ للالتزام.
+غير أنه فيما يتعلق بالالتزامات الناشئة عن الفعل الضار ، لا تسري أحكام الفقرة السابقة على الوقائع التي تحدث في الخارج وتكون مشروعة في الجزائر وإن كانت تعد غير مشروعة في البلد الذي وقعت فيه.
+المادة 21 : لا تسري أحكام المواد السابقة الا حيث لا يوجد نص على خلاف ذلك، في قانون خاص، أو معاهدة دولية نافذة في الجزائر.
+المادة 21 مكرر : (جديدة) يسري على قواعد الاختصاص والاجراءات قانون الدولة التي ترفع فيها الدعوى أو تباشر فيها الاجراءات.
+‫المادة 22 : (معدلة) في حالة تعدد الجنسيات يطبق القاضي الجنسية الحقيقية.
+غير أن القانون الجزائري هو الذي يطبق إذا كانت للشخص في وقت واحد، بالنسبة إلى الجزائر الجنسية الجزائرية، وبالنسبة إلى دولة أو عدة دول أجنبية جنسية تلك الدول.
+وفي حالة انعدام الجنسية يطبق القاضي قانون المواطن أو قانون محل الإقامة.
+المادة 23 : (معدلة) متى ظهر من الأحكام الواردة في المواد المتقدمة أن القانون الواجب التطبيق هو قانون دولة معينة تتعدد فيها التشريعات، فإن القانون الداخلي لتلك الدولة هو الذي يقرر أي تشريع منها يجب تطبيقه.
+إذا لم يوجد في القانون المختص نص في هذا الشأن، طبق التشريع الغالب في البلد في حالة التعدد الطائفي، أو التشريع المطبق في عاصمة ذلك البلد في حالة التعدد الإقليمي.
+المادة 23 مكرر : (جديدة) يطبق القانون الجزائري إذا تعذر إثبات القانون الأجنبي الواجب تطبيقه.
+المادة 23 مكرر 1 : (جديدة) إذا تقرر أن قانونا أجنبيا هو الواجب التطبيق فلا تطبق منه إلا أحكامه الداخلية دون تلك الخاصة بتنازع القوانين من حيث المكان.
+غير أنه يطبق القانون الجزائري إذا أحالت عليه قواعد تنازع القوانين في القانون الأجنبي المختص.
+المادة 23 مكرر 2 : (جديدة) تطبق المبادئ العامة للقانون الدولي الخاص فيما لم يرد بشأنه نص في المواد الخاصة بتنازع القوانين.
+المادة 24 : (معدلة) لا يجوز تطبيق القانون الأجنبي بموجب النصوص السابقة إذا كان مخالفا للنظام العام أو الآداب العامة في الجزائر، أو ثبت له الاختصاص بواسطة الغش نحو القانون.
+يطبق القانون الجزائري محل القانون الأجنبي المخالف للنظام العام أو الآداب العامة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

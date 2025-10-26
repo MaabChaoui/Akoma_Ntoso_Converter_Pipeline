@@ -1,0 +1,62 @@
+<ns0:fragment eId="chunk_113" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_إعلان" name="إعلان">
+    <ns0:chapter eId="chp_الثالث" name="الثالث">
+      <ns0:section eId="sec_الخامس" name="الخامس">
+        <ns0:article eId="art_976">
+          <ns0:num>976</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يتم رهن السندات الاسمية أو السندات لأمر بالطريقة الخاصة المنصوص عليها قانونا بشرط أن يذكر أن الحوالة قد تمت على سبيل الرهن وبدون حاجة إلى إعلان.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_977">
+          <ns0:num>977</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>إذا كان الدين غير قابل للحوالة أو للحجز فلا يجوز رهنه.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_978">
+          <ns0:num>978</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p><ns0:right eId="art_978__para_1__right_1">يحق للدائن المرتهن أن يستوفي الاستحقاقات الدورية على أن يخصم ما يستوفيه أولا من المصاريف ثم من أصل الدين المضمون بالرهن</ns0:right> ما لم يتفق على غير ذلك.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:obligation eId="art_978__para_2__obligation_1">ويلتزم الدائن المرتهن بالمحافظة على الدين المرهون</ns0:obligation>، فإذا كان له أن يحصل شيئا من هذا الدين دون تدخل الراهن، <ns0:obligation eId="art_978__para_2__obligation_2">وجب عليه أن يحصله في الزمان والمكان المعينين للاستيفاء وأن يبادر بإخطار الراهن بذلك</ns0:obligation>.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_979">
+          <ns0:num>979</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p><ns0:right eId="art_979__para_1__right_1">يجوز للمدين في الدين المرهون أن يتمسك تجاه الدائن المرتهن بأوجه الدفع المتعلقة بصحة الحق المضمون بالرهن، وكذلك بأوجه الدفع التي تكون له هو تجاه دائنه الأصلي، كل ذلك بالقدر الذي يجوز فيه للمدين في حالة الحوالة أن يمسك بهذه الدفوع تجاه المحال إليه</ns0:right>.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_980">
+          <ns0:num>980</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>إذا حل الدين المرهون قبل حلول الدين المضمون بالرهن، فلا يجوز للمدين أن يوفي الدين إلا للمرتهن والراهن معا، و<ns0:right eId="art_980__para_1__right_1">يستطيع كل من هذين الأخيرين أن يطلب من المدين إيداع ما يؤديه</ns0:right>، وينتقل حق الرهن إلى ما تم إيداعه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:obligation eId="art_980__para_2__obligation_1">وعلى المرتهن والراهن أن يتعاونا على استغلال ما أداه المدين، وأن يكون ذلك على أنفع الوجوه للراهن دون أن يكون فيه ضرر للدائن المرتهن مع المبادرة إلى إنشاء رهن جديد لمصلحة هذا الدائن</ns0:obligation>.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_981">
+          <ns0:num>981</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>إذا أصبح كل من الدين المرهون والدين المضمون مستحق الأداء <ns0:right eId="art_981__para_1__right_1">جاز للدائن المرتهن إذا لم يستوف حقه، أن يقبض من الدين المرهون ما يكون مستحقا له أو أن يطلب بيع هذا الدين أو تملكه وفقا <ns0:ref href="#art_970__para_2">للمادة 970 الفقرة الثانية</ns0:ref></ns0:right>.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

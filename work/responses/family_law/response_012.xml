@@ -1,0 +1,200 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:heading>حجب النقصان</ns0:heading>
+  <ns0:article eId="book_3_chp_5_art_160">
+    <ns0:num>160</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>الورثة الذين لهم فرضان خمسة وهم :</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>الزوج، والزوجة، والأم، وبنت الابن، والأخت لأب.</ns0:p>
+      </ns0:paragraph>
+      <ns0:list eId="book_3_chp_5_art_160__list_1">
+        <ns0:item eId="book_3_chp_5_art_160__list_1__item_1">
+          <ns0:num>1-</ns0:num>
+          <ns0:p>الزوج يرث النصف عند عدم وجود الفرع الوارث، والربع عند وجوده،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_5_art_160__list_1__item_2">
+          <ns0:num>2-</ns0:num>
+          <ns0:p>الزوجة أو الزوجات ترث الربع عند عدم وجود الفرع الوارث، والثمن عند وجوده،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_5_art_160__list_1__item_3">
+          <ns0:num>3-</ns0:num>
+          <ns0:p>الأم ترث الثلث عند عدم وجود الفرع الوارث، أو عدم وجود عدد من الإخوة أو الأخوات
+            مطلقا، وترث السدس مع وجود من ذكر،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_5_art_160__list_1__item_4">
+          <ns0:num>4-</ns0:num>
+          <ns0:p>بنت الابن ترث النصف إذا انفردت، والسدس إذا كانت مع بنت الصلب الواحدة، وفي حالة تعدد
+            بنات الابن يرثن السدس بدل الثلثين وحكم كل بنت ابن مع بنت ابن أعلى منها درجة كحكم بنت
+            الابن مع بنت الصلب،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_5_art_160__list_1__item_5">
+          <ns0:num>5-</ns0:num>
+          <ns0:p>الأخت لأب ترث النصف إذا انفردت، والسدس إذا كانت مع الأخت الشقيقة، وفي حالة تعدد
+            الأخوات للأب مع الأخت الشقيقة يشتركن في السدس.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:heading>حجب الإسقاط</ns0:heading>
+  <ns0:article eId="book_3_chp_5_art_161">
+    <ns0:num>161</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تحجب الأم كل جدة، وتحجب الجدة لأم القريبة الجدة لأب البعيدة ويحجب الأب والجد أصلهما
+          من الجدات.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="book_3_chp_5_art_162">
+    <ns0:num>162</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحجب كل من الأب، والجد الصحيح وإن علا، والولد وولد الابن وان نزل، أولاد الأخ.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="book_3_chp_5_art_163">
+    <ns0:num>163</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحجب كل من الابن وابن الابن وان نزل بنت الابن التي تكون انزل منه درجة ويحجبهما أيضا
+          بنتان أو بنتا ابن أعلى منها درجة ما لم يكن معها من يعصبها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="book_3_chp_5_art_164">
+    <ns0:num>164</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحجب كل من الأب والابن وابن الابن وان ،نزل الأخت الشقيقة ويحجب الأخت لأب كل من الأب،
+        والابن، وابن الابن وان نزل، والأخ الشقيق والأخت الشقيقة إذا كانت عاصبة مع غيرها، والأختين
+        الشقيقتين، إذا لم يوجد أخ للأب.
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="book_3_chp_5_art_165">
+    <ns0:num>165</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحجب الأخ للأب أبناء الإخوة الأشقاء أو الأب.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يحجب أبناء الإخوة الأشقاء أبناء الإخوة لأب،</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يحجب أبناء الإخوة الأشقاء أولاد الأعمام وبنيهم.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:chapter eId="book_3_chp_6">
+    <ns0:num>السادس</ns0:num>
+    <ns0:heading>الفصل السادس</ns0:heading>
+    <ns0:heading>العول - والرد - والدفع</ns0:heading>
+    <ns0:article eId="book_3_chp_6_art_116">
+      <ns0:num>166</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_6_art_116__def_1">العول هو زيادة سهام أصحاب الفروض على أصل
+              المسألة.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>فإذا زادت أنصبة الفروض عليها قسمت التركة بينهم بنسبة أنصبائهم في الإرث.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>الرد على ذوي الفروض</ns0:heading>
+    <ns0:article eId="book_3_chp_6_art_167">
+      <ns0:num>167</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا لم تستغرق التركة ولم يوجد عصبة من النسب رد الباقي على غير الزوجين من أصحاب
+            الفروض بنسبة فروضهم.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويرد باقي التركة إلى أحد الزوجين إذا لم يوجد عصبة من النسب أو أحد أصحاب الفروض
+          النسبية، أو أحد ذوي الأرحام.
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>الدفع إلى ذوي الأرحام</ns0:heading>
+    <ns0:article eId="book_3_chp_6_art_168">
+      <ns0:num>168</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يرث ذوو الأرحام عند الاستحقاق على الترتيب الآتي :</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أولاد البنات وان نزلوا، وأولاد بنات الابن وان نزلوا، فأولادهم بالميراث أقربهم إلى
+            الميت درجة، فان استووا في الدرجة فولد صاحب الفرض أولى من ولد ذوي الرحم، وان استووا في
+            الدرجة ولم يكن فيهم ولد صاحب فرض أو كانوا كلهم يدلون بصاحب فرض اشتركوا في الإرث.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_3_chp_7">
+    <ns0:num>السابع</ns0:num>
+    <ns0:heading>الفصل السابع</ns0:heading>
+    <ns0:heading>التنزيل</ns0:heading>
+    <ns0:article eId="book_3_chp_7_art_169">
+      <ns0:num>169</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>من توفى وله أحفاد وقد مات مورثهم قبله أو معه وجب تنزيلهم منزلة أصلهم في التركة
+            بالشرائط التالية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_7_art_170">
+      <ns0:num>170</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>أسهم الأحفاد تكون بمقدار حصة أصلهم لو بقي حيا على أن لا يتجاوز ذلك ثلث التركة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_7_art_171">
+      <ns0:num>171
+      </ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يستحق هؤلاء الأحفاد التنزيل إن كانوا وارثين للأصل جدا كان أو جدة أو كان قد أوصى
+            لهم، أو أعطاهم في حياته بلا عوض مقدار ما يستحق بهذه الوصية، فان أوصى لهم أو لأحدهم بأقل
+            من ذلك وجب التنزيل بمقدار ما يتم به نصيبهم أو نصيب أحدهم من التركة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_7_art_172">
+      <ns0:num>172</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>أن لا يكون الأحفاد قد ورثوا من أبيهم أو أمهم ما لا يقل عن مناب مورثهم من أبيه أو
+            أمه.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويكون هذا التنزيل للذكر مثل حظ الأنثيين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_3_chp_8">
+    <ns0:num>الثامن</ns0:num>
+    <ns0:heading>الفصل الثامن</ns0:heading>
+    <ns0:heading>الحمل</ns0:heading>
+    <ns0:article eId="book_3_chp_8_art_173">
+      <ns0:num>173</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يوقف من التركة للحمل الأكثر من حظ ابن واحد أو بنت واحدة إذا كان الحمل يشارك الورثة
+            أو يحجبهم حجب نقصان، فان كان يحجبهم حجب حرمان يوقف الكل ولا تقسم التركة إلى أن تضع
+            الحامل حملها.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+</ns0:fragment>

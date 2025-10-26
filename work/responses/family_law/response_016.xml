@@ -1,0 +1,41 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:body>
+      <ns0:book eId="book_4">
+        <ns0:section eId="book_4__sec_1">
+          <ns0:section eId="book_4__sec_1__sec_4">
+            <ns0:article eId="art_7">
+              <ns0:num>7</ns0:num>
+              <ns0:content>
+                <ns0:paragraph eId="art_7__para_1">
+                  <ns0:obligation eId="art_7__para_1__obligation_1">يجب على الموثق أو ضابط الحالة المدنية التأكد من خلال الاستماع إلى كلا الطرفين في أن واحد من علمهما بنتائج الفحوصات التي خضع لها كل منهما وبالأمراض أو العوامل التي قد تشكل خطراً يتعارض مع الزواج و يؤشر بذلك في عقد الزواج.</ns0:obligation>
+                </ns0:paragraph>
+                <ns0:paragraph eId="art_7__para_2">
+                  <ns0:obligation eId="art_7__para_2__obligation_1">لا يجوز للموثق أو ضابط الحالة المدنية رفض إبرام عقد الزواج لأسباب طبية خلافا لإرادة المعنيين.</ns0:obligation>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_8">
+              <ns0:num>8</ns0:num>
+              <ns0:content>
+                <ns0:paragraph eId="art_8__para_1">
+                  <ns0:p>ينشر هذا المرسوم في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+          </ns0:section>
+        </ns0:section>
+      </ns0:book>
+      <ns0:conclusions>
+        <ns0:formula name="release">
+          <ns0:p>حرر بالجزائر في 13 ربيع الثاني عام 1427 الموافق 11 مايو سنة 2006.</ns0:p>
+        </ns0:formula>
+        <ns0:block name="signature">
+          <ns0:signature>
+            <ns0:person>أحمد أويحيى</ns0:person>
+          </ns0:signature>
+        </ns0:block>
+      </ns0:conclusions>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

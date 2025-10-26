@@ -1,0 +1,25 @@
+{
+  "prompt_index": 77,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 6421,
+  "timestamp": "2025-10-25T15:39:03.698799",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:36:45.883090",
+      "status": "xml_parse_error",
+      "api_response_time": 74.196269,
+      "error": "XML parsing error: not well-formed (invalid token): line 14, column 10",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:38:01.082071",
+      "status": "success",
+      "api_response_time": 62.614089,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,156 @@
+<fragment xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:ns0="https://akn.ontology.plus/arabic" eId="chp_9_sec_2_subsec_2-chp_9_sec_2_subsec_3">
+  <subsection eId="chp_9_sec_2_subsec_2">
+    <num>الثاني</num>
+    <heading>آثار الوكالة</heading>
+    <article eId="art_575">
+      <num>575</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_575__para_1__obligation_1">الوكيل ملزم بتنفيذ الوكالة دون أن يجاوز الحدود المرسومة.</obligation>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>لكن يسوغ له أن يتجاوز الحدود إذا تعذر عليه إخطار الموكل سلفا وكانت الظروف يغلب معها الظن بأنه ما كان يسع الموكل الا الموافقة على هذا التصرف <obligation eId="art_575__para_2__obligation_1">وعلى الوكيل في هذه الحالة أن يخبر الموكل حالا بتجاوزه حدود الوكالة.</obligation></p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_576">
+      <num>576</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_576__para_1__obligation_1">يجب دائما على الوكيل أن يبذل في تنفيذه للوكالة عناية الرجل العادي.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_577">
+      <num>577</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_577__para_1__obligation_1">على الوكيل أن يوافي الموكل بالمعلومات الضرورية عما وصل إليه في تنفيذ الوكالة وأن يقدم له حسابا عنها.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_578">
+      <num>578</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_578__para_1__obligation_1">لا يجوز للوكيل أن يستعمل مال الموكل لصالح نفسه.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_579">
+      <num>579</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_579__para_1__obligation_1">إذا تعدد الوكلاء كانوا مسؤولين بالتضامن متى كانت الوكالة غير قابلة للانقسام أو كان الضرر الذي أصاب الموكل نتيجة خطا مشترك على أن الوكلاء ولو كانوا متضامنين لا يسألون عما فعله أحدهم متجاوزا حدود الوكالة أو متعسفا في تنفيذها.</obligation>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_579__para_2__obligation_1">وإذا عين الوكلاء في عقد واحد دون أن يرخص في انفرادهم في العمل كان عليهم أن يعملوا مجتمعين الا إذا كان العمل مما لا يحتاج فيه إلى تبادل الرأي كقبض الدين أو وفائه.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_580">
+      <num>580</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_580__para_1__obligation_1">إذا أناب الوكيل عنه غيره في تنفيذ الوكالة دون أن يكون مرخصا له في ذلك كان مسؤولا عما فعل النائب كما لو كان هذا العمل قد صدر منه هو، ويكون الوكيل ونائبه في هذه الحالة متضامنين في المسؤولية.</obligation>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_580__para_2__obligation_1">أما إذا رخص للوكيل في إقامة نائب عنه دون أن يعين شخص النائب فإن الوكيل لا يكون مسؤولا الا عن خطئه في اختيار نائبه أو عن خطئه فيما أصدره له من تعليمات.</obligation>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>
+            <right eId="art_580__para_3__right_1">ويجوز في الحالتين السابقتين للموكل والنائب الوكيل أن يرجع كل منهما مباشرة على الآخر.</right>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_581">
+      <num>581</num>
+      <paragraph>
+        <content>
+          <p>
+            <def eId="art_581__para_1__def_1">الوكالة تبرعية ما لم يتفق على غير ذلك صراحة أو يستخلص ضمنيا من حالة الوكيل.</def>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>فإذا اتفق على أجر للوكالة كان هذا الأجر خاضعا لتقدير القاضي الا إذا دفع طوعا بعد تنفيذ الوكالة.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_582">
+      <num>582</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_582__para_1__obligation_1">على الموكل أن يرد للوكيل ما أنفقه في تنفيذ الوكالة تنفيذا معتادا وذلك مهما كان حظ الوكيل من النجاح في تنفيذ الوكالة</obligation> فإذا اقتضى تنفيذ الوكالة أن يقدم الموكل للوكيل مبالغ للانفاق منها في شؤون الوكالة <obligation eId="art_582__para_1__obligation_2">وجب على الموكل أن يقدم هذه المبالغ إذا طلب الوكيل ذلك.</obligation></p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_583">
+      <num>583</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_583__para_1__obligation_1">يكون الموكل مسؤولا عما أصاب الوكيل من ضرر دون خطأ منه بسبب تنفيذ الوكالة تنفيذا معتادا.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_584">
+      <num>584</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_584__para_1__obligation_1">إذا وكل أشخاص متعددون وكيلا واحدا في عمل مشترك كان جميع الموكلين متضامنين تجاه الوكيل في تنفيذ الوكالة ما لم يتفق على غير ذلك.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_585">
+      <num>585</num>
+      <paragraph>
+        <content>
+          <p>تطبق <ref href="#art_74-art_77">المواد من 74 إلى 77</ref> الخاصة بالنيابة في علاقات الموكل والوكيل بالغير الذي يتعامل مع الوكيل.</p>
+        </content>
+      </paragraph>
+    </article>
+  </subsection>
+  <subsection eId="chp_9_sec_2_subsec_3">
+    <num>الثالث</num>
+    <heading>انتهاء الوكالة</heading>
+    <article eId="art_586">
+      <num>586</num>
+      <paragraph>
+        <content>
+          <p>تنتهي الوكالة بإتمام العمل الموكل فيه أو بانتهاء الأجل المعين للوكالة وتنتهي أيضا بموت الموكل أو الوكيل. كما تنتهي الوكالة أيضا بعزل الوكيل أو بعدول الموكل.</p>
+        </content>
+      </paragraph>
+    </article>
+  </subsection>
+</fragment>

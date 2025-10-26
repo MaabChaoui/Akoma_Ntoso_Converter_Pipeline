@@ -1,0 +1,26 @@
+{
+  "index": 19,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثالث",
+    "section:الخامس"
+  ],
+  "articles": [
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "159"
+  ],
+  "start_line": 455,
+  "end_line": 497,
+  "size": 2422,
+  "file": "chunk_019.txt"
+}

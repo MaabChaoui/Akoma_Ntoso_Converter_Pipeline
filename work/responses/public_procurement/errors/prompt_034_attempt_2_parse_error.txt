@@ -1,0 +1,95 @@
+# XML Parsing Error - Prompt 34, Attempt 2
+# Error: XML parsing error: not well-formed (invalid token): line 43, column 7
+# Timestamp: 2025-10-25T15:24:51.151562
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment eId="chp_1_chp_2_sec_4_subsec_2__ch_34" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:paragraph eId="chp_1_chp_2_sec_4_subsec_2__para_1">
+    <ns0:content>
+      <ns0:p>لا يمكن أن تكون محل تحيين ومراجعة أسعار الصفقات العمومية التي تقل مبالغها عن الحدود المنصوص عليها في <ns0:ref href="#art_13__para_1">الفقرة الأولى من المادة 13 من هذا المرسوم</ns0:ref> وتلك التي يقل أجلها عن ثلاثة (3) أشهر.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:article eId="art_98">
+    <ns0:num>98</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يمكن قبول تحيين الأسعار التي يحدد مبلغها طبقا <ns0:ref href="#art_100">للمادة 100 من هذا المرسوم</ns0:ref> ، إذا كان يفصل بين التاريخ المحدد لإيداع العروض وتاريخ الأمر بالشروع في تنفيذ الخدمة، أجل يفوق مدة تحضير العرض زائد ثلاثة (3) أشهر، وكذلك إذا تطلبت الظروف الاقتصادية ذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>الصفقات العمومية المبرمة عن طريق التراضي البسيط غير قابلة للتحيين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_99">
+    <ns0:num>99</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_99__para_1__obligation_1">يجب على المصلحة المتعاقدة تبليغ الصفقة للمتعهد المقبول قبل انقضاء آجال صلاحية العروض.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يمكن المصلحة المتعاقدة في حالة ما إذا لم يكن في استطاعتها منح الصفقة وتبليغها قبل انقضاء آجال صلاحية العروض، تمديدها بعد موافقة المتعهدين المعنيين.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة المؤسسة الحائزة صفقة عمومية، تمدد أجال صلاحية العروض تلقائيا بشهر إضافي.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ومهما يكن من أمر، فإن <ns0:right eId="art_99__para_4__right_1">تجاوز مدة صلاحية العروض يعطي للمتعهد المعني الحق في تحيين الأسعار حسب الشروط المنصوص عليها في <ns0:ref href="#art_100">المادة 100 أدناه</ns0:ref></ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_100">
+    <ns0:num>100</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ورد في الصفقة بند ينص على تحيين الأسعار، فإن تطبيق هذا البند يتوقف على الشروط الآتية :</ns0:p>
+      </ns0:paragraph>
+      <
+
+## Cleaned Response:
+<ns0:fragment eId="chp_1_chp_2_sec_4_subsec_2__ch_34" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:paragraph eId="chp_1_chp_2_sec_4_subsec_2__para_1">
+    <ns0:content>
+      <ns0:p>لا يمكن أن تكون محل تحيين ومراجعة أسعار الصفقات العمومية التي تقل مبالغها عن الحدود المنصوص عليها في <ns0:ref href="#art_13__para_1">الفقرة الأولى من المادة 13 من هذا المرسوم</ns0:ref> وتلك التي يقل أجلها عن ثلاثة (3) أشهر.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:article eId="art_98">
+    <ns0:num>98</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يمكن قبول تحيين الأسعار التي يحدد مبلغها طبقا <ns0:ref href="#art_100">للمادة 100 من هذا المرسوم</ns0:ref> ، إذا كان يفصل بين التاريخ المحدد لإيداع العروض وتاريخ الأمر بالشروع في تنفيذ الخدمة، أجل يفوق مدة تحضير العرض زائد ثلاثة (3) أشهر، وكذلك إذا تطلبت الظروف الاقتصادية ذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>الصفقات العمومية المبرمة عن طريق التراضي البسيط غير قابلة للتحيين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_99">
+    <ns0:num>99</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_99__para_1__obligation_1">يجب على المصلحة المتعاقدة تبليغ الصفقة للمتعهد المقبول قبل انقضاء آجال صلاحية العروض.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يمكن المصلحة المتعاقدة في حالة ما إذا لم يكن في استطاعتها منح الصفقة وتبليغها قبل انقضاء آجال صلاحية العروض، تمديدها بعد موافقة المتعهدين المعنيين.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة المؤسسة الحائزة صفقة عمومية، تمدد أجال صلاحية العروض تلقائيا بشهر إضافي.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ومهما يكن من أمر، فإن <ns0:right eId="art_99__para_4__right_1">تجاوز مدة صلاحية العروض يعطي للمتعهد المعني الحق في تحيين الأسعار حسب الشروط المنصوص عليها في <ns0:ref href="#art_100">المادة 100 أدناه</ns0:ref></ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_100">
+    <ns0:num>100</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ورد في الصفقة بند ينص على تحيين الأسعار، فإن تطبيق هذا البند يتوقف على الشروط الآتية :</ns0:p>
+      </ns0:paragraph>
+      <

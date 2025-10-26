@@ -1,0 +1,20 @@
+{
+  "index": 27,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثاني"
+  ],
+  "articles": [
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220"
+  ],
+  "start_line": 700,
+  "end_line": 723,
+  "size": 1397,
+  "file": "chunk_027.txt"
+}

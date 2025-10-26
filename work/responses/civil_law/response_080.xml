@@ -1,0 +1,104 @@
+<ns0:subsection eId="sec_1_subsec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>القسم الرابع</ns0:num>
+  <ns0:heading>الملكية الشائعة</ns0:heading>
+  <ns0:article eId="art_713">
+    <ns0:num>المادة 713</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا ملك اثنان أو أكثر شيئا وكانت حصة كل منهم فيه غير مقررة فهم <ns0:def eId="art_713__def_1">شركاء على الشيوع</ns0:def> وتعتبر الحصص متساوية إذا لم يقم دليل على غير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_714">
+    <ns0:num>المادة 714</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>كل شريك في الشيوع يملك حصته ملكا تاما، <ns0:ref eId="art_714__ref_1" akn_role="right">وله أن يتصرف فيها وأن يستولي على ثمارها وأن يستعملها</ns0:ref> بحيث لا يلحق الضرر بحقوق سائر الشركاء.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا كان التصرف منصبا على جزء مفرز من المال الشائع ولم يقع هذا الجزء عند القسمة في نصيب المتصرف انتقل حق المتصرف إليه من وقت التصرف إلى الجزء الذي آل إلى المتصرف بطريق القسمة. <ns0:ref eId="art_714__ref_2" akn_role="right">وللمتصرف إليه الحق في إبطال التصرف</ns0:ref> إذا كان يجهل أن المتصرف لا يملك العين المتصرف فيها مفرزة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_715">
+    <ns0:num>المادة 715</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_715__ref_1" akn_role="right">تكون إدارة المال الشائع من حق الشركاء مجتمعين</ns0:ref> ما لم يوجد اتفاق يخالف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_716">
+    <ns0:num>المادة 716</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_716__ref_1" akn_role="obligation">يكون ملزما للجميع كل ما يستقر عليه رأي أغلبية الشركاء في أعمال الادارة المعتادة</ns0:ref>، وتحسب الأغلبية على أساس قيمة الأنصباء. فإن لم توجد أغلبية فللمحكمة بناء على طلب أحد الشركاء، أن تتخذ التدابير اللازمة، ولها أن تعين عند الحاجة من يدير المال الشائع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_716__ref_2" akn_role="right">وللأغلبية أيضا أن تختار مديرا ، كما أن لها أن تضع للادارة ولحسن الانتفاع بالمال الشائع نظاما يسري حتى على خلفاء الشركاء جميعا</ns0:ref> سواء أكان الخلف عاما، أو خاصا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا تولى أحد الشركاء الادارة دون اعتراض من الباقين عد وكيلا عنهم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_717">
+    <ns0:num>المادة 717</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_717__ref_1" akn_role="right">للشركاء الذين يملكون على الأقل ثلاثة أرباع (3/4) المال الشائع، يقرروا في سبيل تحسين الانتفاع بهذا المال من التغييرات الأساسية والتعديل في الغرض الذي أعد له ما يخرج عن حدود الادارة المعتادة</ns0:ref> على أن يعلنوا قراراتهم إلى باقي الشركاء <ns0:ref eId="art_717__ref_2" akn_role="right">ولمن خالف من هؤلاء حق الرجوع إلى المحكمة</ns0:ref> خلال شهرين من وقت الاعلان.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وللمحكمة عند الرجوع إليها إذا وافقت على قرار تلك الأغلبية، أن تقرر مع هذا كل ما تراه مناسبا من التدابير ولها بوجه خاص أن تأمر باعطاء المخالف من الشركاء كفالة تضمن له الوفاء بما قد يستحق من التعويضات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_718">
+    <ns0:num>المادة 718</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_718__ref_1" akn_role="right">لكل شريك في الشيوع الحق في أن يتخذ من الوسائل ما يلزم لحفظ الشيء</ns0:ref>، ولو كان ذلك بغير موافقة باقي الشركاء.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_719">
+    <ns0:num>المادة 719</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_719__ref_1" akn_role="obligation">يتحمل جميع الشركاء، كل بقدر حصته نفقات إدارة المال الشائع، وحفظه، والضرائب المفروضة عليه، وسائر التكاليف الناتجة عن الشيوع أو المقررة على المال</ns0:ref>، كل ذلك ما لم يوجد نص يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_720">
+    <ns0:num>المادة 720</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:ref eId="art_720__ref_1" akn_role="right">للشركاء الذين يملكون على الأقل ثلاثة أرباع (3/4) المال الشائع أن يقرروا التصرف فيه</ns0:ref> إذا استندوا في ذلك إلى أسباب قوية على أن يعلنوا بعقد غير قضائي قراراتهم إلى باقي الشركاء <ns0:ref eId="art_720__ref_2" akn_role="right">ولمن خالف من هؤلاء حق الرجوع إلى المحكمة</ns0:ref> خلال شهرين من وقت الاعلان، وللمحكمة عندما تكون قسمة المال الشائع ضارة بمصالح الشركاء، أن تقدر تبعا للظروف ما إذا كان التصرف واجبا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

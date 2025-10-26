@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: subsection:الأول > chapter:الرابع > section:الرابع
+- Chunk Type: mixed
+- Chunk Index: 35
+
+**Text to Convert:**
+المادة 144 : تسجل إيرادات ونفقات الاستغلال المباشر في ميزانية الولاية حسب قواعد المحاسبة العمومية.
+المادة 145 : يمكن المجلس الشعبي الولائي أن يقرر ميزانية مستقلة لصالح بعض المصالح العمومية الولائية المستغلة عن طريق الاستغلال المباشر ويجب عليه ضمان توازنها المالي.
+الفقرة 2
+المؤسسة العمومية الولائية
+المادة 146 : يمكن المجلس الشعبي الولائي أن ينشئ مؤسسات عمومية ولائية تتمتع بالشخصية المعنوية والاستقلال المالي قصد تسيير المصالح العمومية.
+المادة 147 : تأخذ المؤسسة العمومية الولائية شكل مؤسسة عمومية ذات طابع إداري أو مؤسسة عمومية ذات طابع صناعي أو تجاري حسب الهدف المرجو منها.
+المادة 148 : تحدث المؤسسات العمومية الولائية بموجب مداولة من المجلس الشعبي الولائي طبقا لأحكام المادة 54 من هذا القانون.
+تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.
+الفقرة 3
+الامتياز
+المادة 149 : إذا تعذر استغلال المصالح العمومية الولائية المذكورة في المادة 146 أعلاه عن طريق الاستغلال المباشر أو مؤسسة، فإنه يمكن المجلس الشعبي الولائي الترخيص باستغلالها عن طريق الامتياز طبقا للتنظيم المعمول به.
+يخضع الامتياز لدفتر شروط نموذجي يحدد عن طريق التنظيم ويصادق عليه حسب القواعد والإجراءات المعمول بها.
+ويصادق على العقود المبرمة في هذا الشأن طبقا لأحكام المادة 54 من هذا القانون.
+الفقرة 4
+الأملاك والتجهيزات المشتركة ما بين الولايات
+المادة 150 : يمكن ولايتين أو أكثر إنشاء مؤسسات ولائية مشتركة لإدارة الممتلكات أو التجهيزات المنجزة بصفة مشتركة والتي يكون تسييرها المشترك ضروريا من الناحية التقنية والقانونية وذلك بعد مداولة مجالسها الشعبية الولائية،
+طبقا لأحكام المادة 54 من هذا القانون.
+تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

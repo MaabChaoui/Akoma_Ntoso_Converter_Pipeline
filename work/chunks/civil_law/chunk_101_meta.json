@@ -1,0 +1,25 @@
+{
+  "index": 101,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الرابع",
+    "chapter:الأول",
+    "section:الثاني",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "891",
+    "892",
+    "893",
+    "894",
+    "895",
+    "896",
+    "897",
+    "898",
+    "899"
+  ],
+  "start_line": 1875,
+  "end_line": 1890,
+  "size": 2037,
+  "file": "chunk_101.txt"
+}

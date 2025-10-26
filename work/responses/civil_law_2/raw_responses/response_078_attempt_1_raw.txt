@@ -1,0 +1,116 @@
+# Prompt 78 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:40:09.923896
+# Response Time: 66.22 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>في حق المرور</ns0:heading>
+  <ns0:article eId="art_692">
+    <ns0:num>692</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>الأرض ملك لمن يخدمها وتعتبر جميع موارد المياه ملكا للجماعة الوطنية.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تحدد اجراءات تطبيق <ns0:ref href="#art_692">هذه المادة</ns0:ref> بالنصوص الخاصة بالثورة الزراعية والنصوص المتعلقة بالبحث والتوزيع، واستعمال، واستغلال المياه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_693">
+    <ns0:num>693</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right>يجوز لمالك الأرض المحصورة التي ليس لها أي ممر يصلها بالطريق العام أو كان لها ممر ولكنه غير كاف للمرور، أن يطلب حق المرور على الأملاك المجاورة مقابل تعويض يتناسب مع الاضرار التي يمكن أن تحدث من جراء ذلك.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_694">
+    <ns0:num>694</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def>يعتبر الممر على الطريق العام غير كاف، أو غير ممكن إذا كان ذلك يكلف مشاق كبيرة لا يمكن تسويتها ببذل أعمال باهظة لا تتناسب مع قيمة العقار.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def>ويعتبر الممر عكس ذلك كافيا إذا كانت الاضرار عارضة يمكن إزالتها بنفقات قليلة، أو إذا وجد الممر على وجه الاباحة ما دام لم يمنع استعماله.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_695">
+    <ns0:num>695</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation>لا يجوز لمالك الأرض المحصورة أو التي لها ممر كاف على الطريق العام أن يطلب حق المرور على أرض الغير إذا كان الحصر ناتجا عن إرادته هو.</ns0:obligation>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:obligation>وليس له أن يطالب بحق المرور إذا كان يتمتع إما بحق المرور على وجه الاتفاق وإما بحق المرور على وجه الاباحة ما دام المرور الاتفاقي لم ينقض بعد، وحق الاباحة لم يزل.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_696">
+    <ns0:num>696</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation>يجب أن يؤخذ حق المرور من الجهة التي تكون فيها المسافة بين العقار والطريق العام ملائمة والتي تحقق أقل ضرر بالملاك المجاورين.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_697">
+    <ns0:num>697</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كانت الأرض المحصورة ناتجة عن تجزئة عقار، بسبب بيع أو مبادلة، أو قسمة، أو من أي معاملة أخرى فلا يطلب حق المرور الا على الأراضي التي تشملها تلك المعاملات.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_698">
+    <ns0:num>698</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إن القاعدة والكيفية التي يتم بهما ارتفاق حق المرور بسبب الحصر تحددان بتقادم خمسة عشرة (15) سنة فإذا اكتملت هذه المدة فلا يجوز لصاحب العقار المحصور تغيير قاعدة الارتفاق، ولا تحويلها أو نقلها من طرف صاحب العقار المرتفق به دون إذن من صاحب العقار المحصور.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_699">
+    <ns0:num>699</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>أن حيازة الممر الذي يستعمله صاحب العقار المحصور لمدة خمسة عشرة (15) سنة، يعد بمثابة سند ملكية للارتفاق ويصبح تابعا للعقار الذي أنشئ من أجله وإذا كان ارتفاق المرور قد تقرر بالحيازة لصالح العقار المحصور فإنه لا يزول بتوقف الحصر الذي كان السبب الأصلي فيه عارضا كان، أو نهائيا.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_700">
+    <ns0:num>700</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation>لا يجوز لمالك العقار المرتفق به أن يطلب التعويض إذا سكت حتى حصل صاحب الأرض المحصورة بالاستعمال والحيازة على حق المرور بالتقادم لمدة خمسة عشرة (15) سنة.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_701">
+    <ns0:num>701</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا استحق صاحب العقار المرتفق به تعويضا فإنه يمكن أن يحتوي ذلك التعويض على مبلغ مالي يسدد دفعة واحدة أو على أقساط متساوية تتناسب مع الضرر الناجم من استعمال الممر.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_702">
+    <ns0:num>702</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إن ارتفاق المرور في حالة العقار المحصور، ولو كان غير متواصل، تترتب عليه دعوى الحيازة حتى ولو يتم لصاحب العقار المحصور التقادم من حيث القاعدة وكيفية الارتفاق.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_703">
+    <ns0:num>703</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لكل مالك أن يجبر جاره على وضع حدود لأملاكهما المتلاصقة، وتكون نفقات التحديد مشتركة بينهما.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>
+```

@@ -1,0 +1,27 @@
+<book eId="book_3" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <num>الباب الثالث</num>
+  <heading>الوالي</heading>
+  <chapter eId="book_3__chapter_1">
+    <num>الفصل الأول</num>
+    <heading>سلطات الوالي بصفته ممثلا للولاية</heading>
+    <article eId="art_102">
+      <num>المادة 102 :</num>
+      <paragraph>
+        <content>
+          <p>يسهر الوالي على نشر مداولات المجلس الشعبي الولائي وتنفيذها.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_103">
+      <num>المادة 103 :</num>
+      <paragraph>
+        <content>
+          <p>يقدم الوالي عند افتتاح كل دورة عادية تقريرا عن تنفيذ المداولات المتخذة خلال الدورات السابقة.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>كما يطلع المجلس الشعبي الولائي سنويا على نشاط القطاعات غير الممركزة بالولاية.</p>
+        </content>
+      </paragraph>
+    </article>

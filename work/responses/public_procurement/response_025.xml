@@ -1,0 +1,98 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_73">
+    <ns0:num>73</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>عندما يتعلق الأمر بالصالح العام، <ns0:right eId="art_73__right_1">يمكن المصلحة المتعاقدة، أثناء كل مراحل إبرام الصفقة العمومية، إعلان إلغاء الإجراء و/أو المنح المؤقت للصفقة العمومية</ns0:right>. <ns0:right eId="art_73__right_2">ولا يمكن المتعهدين أن يطلبوا أي تعويض في حال عدم اختیار عروضهم أو في حال إلغاء الإجراء و/أو المنح المؤقت للصفقة العمومية</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_74">
+    <ns0:num>74</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تنازل حائز صفقة عمومية قبل تبليغه الصفقة أو رفض استلام الإشعار بتبليغ الصفقة، فإنه <ns0:right eId="art_74__right_1">يمكن المصلحة المتعاقدة مواصلة تقييم العروض الباقية، بعد إلغاء المنح المؤقت للصفقة، مع مراعاة مبدأ حرية المنافسة ومتطلبات اختيار أحسن عرض من حيث المزايا الاقتصادية، وأحكام <ref href="#art_99">المادة 99 من هذا المرسوم</ref></ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويبقى عرض المتعهد الذي يتنازل عن الصفقة التي منحت له في ترتيب العروض.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="sec_5_subsec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>حالات الإقصاء من المشاركة في الصفقات العمومية</ns0:heading>
+    <ns0:article eId="art_75">
+      <ns0:num>75</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_75__obligation_1">يقصى، بشكل مؤقت أو نهائي من المشاركة في الصفقات العمومية المتعاملون الاقتصاديون</ns0:obligation> :</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>الذين رفضوا استكمال عروضهم أو تنازلوا عن تنفيذ صفقة عمومية قبل نفاذ أجال صلاحية العروض، حسب الشروط المنصوص عليها في <ref href="#art_71">المادتين 71</ref> و<ref href="#art_74">74 أعلاه</ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين هم في حالة الإفلاس أو التصفية أو التوقف عن النشاط أو التسوية القضائية أو الصلح،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين هم محل إجراء عملية الإفلاس أو التصفية أو التوقف عن النشاط أو التسوية القضائية أو الصلح،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين كانوا محل حكم قضائي حاز قوة الشيء المقضي فيه بسبب مخالفة تمس بنزاهتهم المهنية،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين لا يستوفون واجباتهم الجبائية وشبه الجبائية،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين لا يستوفون الإيداع القانوني لحسابات شركاتهم،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين قاموا بتصريح كاذب،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>المسجلون في قائمة المؤسسات المخلة بالتزاماتها بعدما كانوا محل مقررات الفسخ تحت مسؤوليتهم، من أصحاب المشاريع،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>المسجلون في قائمة المتعاملين الاقتصاديين الممنوعين من المشاركة في الصفقات العمومية المنصوص عليها في <ref href="#art_89">المادة 89 من هذا المرسوم</ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>المسجلون في البطاقية الوطنية لمرتكبي الغش ومرتكبي المخالفات الخطيرة للتشريع والتنظيم في مجال الجباية والجمارك والتجارة،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين كانوا محل إدانة بسبب مخالفة خطيرة لتشريع العمل والضمان الاجتماعي،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>الذين أخلوا بالتزاماتهم المحددة في <ref href="#art_84">المادة 84 من هذا المرسوم</ref>.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>توضح كيفيات تطبيق هذه المادة بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="sec_5_subsec_5">
+    <ns0:num>الخامس</ns0:num>
+    <ns0:heading>اختيار المتعامل المتعاقد</ns0:heading>
+    <ns0:article eId="art_76">
+      <ns0:num>76</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_76__right_1">تختص المصلحة المتعاقدة باختيار المتعاقد</ns0:right> مع مراعاة تطبيق أحكام <ref href="#">الفصل الخامس من هذا المرسوم</ref> المتعلق برقابة الصفقات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_77">
+      <ns0:num>77</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_77__obligation_1">لا يمكن متعهدا أو مرشحا ، وحده أو في إطار تجمع، أن يقدم أكثر من عرض واحد في كل إجراء لإبرام صفقة عمومية</ns0:obligation>. <ns0:obligation eId="art_77__obligation_2">ولا يمكن نفس الشخص أن يمثل أكثر من متعهد أو مرشح في نفس الصفقة العمومية</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>

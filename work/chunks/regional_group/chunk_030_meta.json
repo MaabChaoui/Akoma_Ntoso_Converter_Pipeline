@@ -1,0 +1,24 @@
+{
+  "index": 30,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثاني",
+    "section:الأول"
+  ],
+  "articles": [
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35"
+  ],
+  "start_line": 796,
+  "end_line": 834,
+  "size": 2905,
+  "file": "chunk_030.txt"
+}

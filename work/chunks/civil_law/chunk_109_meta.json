@@ -1,0 +1,18 @@
+{
+  "index": 109,
+  "type": "mixed",
+  "hierarchy": [
+    "book:إعلان",
+    "section:الثاني"
+  ],
+  "articles": [
+    "944",
+    "945",
+    "946",
+    "947"
+  ],
+  "start_line": 1976,
+  "end_line": 1984,
+  "size": 1135,
+  "file": "chunk_109.txt"
+}

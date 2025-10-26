@@ -1,0 +1,65 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الأول > section:الثالث > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 15
+
+**Text to Convert:**
+‫القسم الرابع
+انحلال العقد
+المادة 119 : في العقود الملزمة للجانبين، إذا لم يوف أحد المتعاقدين بالتزامه جاز للمتعاقد الآخر بعد اعذاره المدين أن يطالب بتنفيذ العقد أو فسخه، مع التعويض في الحالتين إذا اقتضى الحال ذلك.
+ويجوز للقاضي أن يمنح المدين أجلا حسب الظروف، كما يجوز له أن يرفض الفسخ إذا كان ما لم يوف به المدين قليل الأهمية بالنسبة إلى كامل الالتزامات.
+المادة 120 : يجوز الاتفاق على أن يعتبر العقد مفسوخا بحكم القانون عند عدم الوفاء بالالتزامات الناشئة عنه بمجرد تحقيق الشروط المتفق عليها وبدون حاجة إلى حكم قضائي.
+وهذا الشرط لا يعفي من الاعذار ، الذي يحدد حسب العرف عند عدم تحديده من طرف المتعاقدين.
+المادة 121 : (معدلة) في العقود الملزمة للجانبين إذا انقضى التزام بسبب استحالة تنفيذه انقـضــت معـه الالتزامات المقابلة له وينفسخ العقد بحكم القانون.
+المادة 122 : إذا فسخ العقد أعيد المتعاقدان إلى الحالة التي كانا عليها قبل العقد، فإذا استحال ذلك جاز للمحكمة أن تحكم بالتعويض.
+المادة 123 : في العقود الملزمة للجانبين إذا كانت الالتزامات المتقابلة مستحقة الوفاء جاز لكل من المتعاقدين أن يمتنع عن تنفيذ التزامه إذا لم يقم المتعاقد الآخر بتنفيذ ما التزم به.
+‫الفصل الثاني مكرر
+الالتزام بالإرادة المنفردة
+المادة 123 مكرر : ( جديدة) يجوز أن يتم التصرف بالإرادة المنفردة للمتصرف ما لم يلزم الغير.
+ويسري على التصرف بالإرادة المنفردة ما يسري على العقد من الأحكام باستثناء أحكام القبول.
+المادة 123 مكرر 1 : ( جديدة) من وعد الجمهور بجائزة يعطيها عن عمل معين يلزم بإعطائها لمن قام بالعمل، ولو قام به دون نظر إلى الوعد بالجائزة أو دون علم بها.
+وإذا لم يعين الواعد أجلا لإنجاز العمل جاز له الرجوع في وعده بإعلان الجمهور، على ألا يؤثر ذلك في حق من أتم العمل قبل الرجوع في الوعد.
+يمارس حق المطالبة بالجائزة تحت طائلة السقوط في أجل ستة (6) أشهر من تاريخ إعلان العدول للجمهور.
+الفصل الثالث
+العمل المستحق للتعويض
+القسم الأول
+المسؤولية عن الأفعال الشخصية
+المادة 124 : (معدلة) كل فعل أيا كان يرتكبه الشخص بخطئه، ويسبب ضررا للغير يلزم من كان سببا في حدوثه بالتعويض.
+المادة 124 مكرر : (جديدة) يشكل الاستعمال التعسفي للحق خطأ لاسيما في الحالات الآتية :
+- إذا وقع بقصد الاضرار بالغير،
+- إذا كان يرمي للحصول على فائدة قليلة بالنسبة إلى الضرر الناشئ للغير،
+- إذا كان الغرض منه الحصول على فائدة غير مشروعة.
+‫المادة 125 : (معدلة) لا يسأل المتسبب في الضرر الذي يحدثه بفعله أو امتناعه أو بإهمال منه أو عدم حيطته إلا إذا كان مميزا.
+المادة 126 : (معدلة) إذا تعدد المسؤولون عن فعل ضار كانوا متضامنين في التزامهم بتعويض الضرر، وتكون المسؤولية فيما بينهم بالتساوي إلا إذا عين القاضي نصيب كل منهم في الالتزام بالتعويض.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

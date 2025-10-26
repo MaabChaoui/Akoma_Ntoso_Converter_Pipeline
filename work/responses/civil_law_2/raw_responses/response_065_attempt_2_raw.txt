@@ -1,0 +1,23 @@
+# Prompt 65 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:23:21.514335
+# Response Time: 69.10 seconds
+# ============================================================
+
+```xml
+<ns0:article eId="art_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>3</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>تضع المؤسسة العمومية الاقتصادية أو الشركة المختلطة الاقتصاد تحت تصرف المسير الوسائل اللازمة لأداء مهمته، وتعقد جميع التأمينات التي تحفظ وتصون الملك المسير.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:subsection eId="sec_2__subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>القسم الثالث</ns0:num>
+  <ns0:heading>التزامات المسير</ns0:heading>
+  <ns0:article eId="art_4">
+    <ns0:num>4</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_4__obligation_1">يلتزم المسير بتحسين المردودية الاقتصادية والمالية للملك واقتح

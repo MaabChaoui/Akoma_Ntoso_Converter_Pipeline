@@ -1,0 +1,252 @@
+<ns0:book eId="book_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>الأول</ns0:num>
+  <ns0:heading>الزواج وانحلاله</ns0:heading>
+  <ns0:chapter eId="chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>الزواج</ns0:heading>
+    <ns0:section eId="sec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>الخطبة والزواج</ns0:heading>
+      <ns0:subsection eId="sec_1_subsec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>في الخطبة</ns0:heading>
+        <ns0:article eId="art_4">
+          <ns0:num>4</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:def eId="art_4__para_1__def_1">الزواج هو عقد رضائي يتم بين رجل وامرأة على الوجه الشرعي، من أهدافه، تكوين أسرة</ns0:def>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_5">
+          <ns0:num>5</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:def eId="art_5__para_1__def_1">الخطبة وعد بالزواج</ns0:def>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجوز للطرفين العدول عن الخطبة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا ترتب عن العدول عن الخطبة ضرر مادي أو معنوي لأحد الطرفين جاز الحكم له بالتعويض.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يسترد الخاطب من المخطوبة شيئا مما أهداها إن كان العدول منه، وعليه أن يرد للمخطوبة ما لم يستهلك مما أهدته له أو قيمته.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وإن كان العدول من المخطوبة ، فعليها أن ترد للخاطب ما لم يستهلك من هدايا أو قيمته.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_6">
+          <ns0:num>6</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إن اقتران الفاتحة بالخطبة لا يعد زواجا.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>غير أن اقتران الفاتحة بالخطبة بمجلس العقد يعتبر زواجا متى توافر ركن الرضا وشروط الزواج المنصوص عليها في <ns0:ref href="#art_9__m">المادة 9 مكرر من هذا القانون</ns0:ref>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subsection>
+      <ns0:subsection eId="sec_1_subsec_2">
+        <ns0:num>الثاني</ns0:num>
+        <ns0:heading>في الزواج</ns0:heading>
+        <ns0:article eId="art_7">
+          <ns0:num>7</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تكتمل أهلية الرجل والمرأة في الزواج بتمام 19 سنة. وللقاضي أن يرخص بالزواج قبل ذلك لمصلحة أو ضرورة، متى تأكدت قدرة الطرفين على الزواج.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يكتسب الزوج القاصر أهلية التقاضي فيما يتعلق بآثار عقد الزواج من حقوق والتزامات.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_7__m">
+          <ns0:num>7 مكرر</ns0:num>
+          <ns0:heading>
+            <ns0:status>جديدة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجب على طالبي الزواج أن يقدما وثيقة طبية، لا يزيد تاريخها عن ثلاثة (3) أشهر تثبت خلوهما من أي مرض أو أي عامل قد يشكل خطرا يتعارض مع الزواج.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يتعين على الموثق أو ضابط الحالة المدنية، أن يتأكد قبل تحرير عقد الزواج من خضوع الطرفين للفحوصات الطبية ومن علمهما بما قد تكشف عنه من أمراض أو عوامل قد تشكل خطرا يتعارض مع الزواج. ويؤشر بذلك في عقد الزواج.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تحدد شروط وكيفيات تطبيق هذه المادة عن طريق التنظيم.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_8">
+          <ns0:num>8</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يسمح بالزواج بأكثر من زوجة واحدة في حدود الشريعة الإسلامية متى وجد المبرر الشرعي وتوفرت شروط ونية العدل.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجب على الزوج إخبار الزوجة السابقة والمرأة التي يقبل على الزواج بها وأن يقدم طلب الترخيص بالزواج إلى رئيس المحكمة لمكان مسكن الزوجية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يمكن رئيس المحكمة أن يرخص بالزواج الجديد، إذا تأكد من موافقتهما وأثبت الزوج المبرر الشرعي وقدرته على توفير العدل والشروط الضرورية للحياة الزوجية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_8__m">
+          <ns0:num>8 مكرر</ns0:num>
+          <ns0:heading>
+            <ns0:status>جديدة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>في حالة التدليس، يجوز لكل زوجة رفع دعوى قضائية ضد الزوج للمطالبة بالتطليق.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_8__m1">
+          <ns0:num>8 مكرر 1</ns0:num>
+          <ns0:heading>
+            <ns0:status>جديدة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يفسخ الزواج الجديد قبل الدخول، إذا لم يستصدر الزوج ترخيصا من القاضي وفقا للشروط المنصوص عليها في <ns0:ref href="#art_8">المادة 8 أعلاه</ns0:ref>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:subdivision eId="sec_1_subsec_2_subd_1">
+          <ns0:heading>أركان الزواج</ns0:heading>
+          <ns0:article eId="art_9">
+            <ns0:num>9</ns0:num>
+            <ns0:heading>
+              <ns0:status>معدلة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>ينعقد الزواج بتبادل رضا الزوجين.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_9__m">
+            <ns0:num>9 مكرر</ns0:num>
+            <ns0:heading>
+              <ns0:status>جديدة</ns0:status>
+            </ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يجب أن تتوفر في عقد الزواج الشروط الآتية :</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item>
+                <ns0:p>- أهلية الزواج،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- الصداق،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- الولي،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- شاهدان</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>- انعدام الموانع الشرعية للزواج.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+          </ns0:article>
+        </ns0:subdivision>
+        <ns0:article eId="art_10">
+          <ns0:num>10</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يكون الرضا بإيجاب من أحد الطرفين وقبول من الطرف الآخر بكل لفظ يفيد معنى النكاح شرعا.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ويصح الإيجاب والقبول من العاجز بكل ما يفيد معنى النكاح لغة أو عرفا كالكتابة والإشارة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_11">
+          <ns0:num>11</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تعقد المرأة الراشدة زواجها بحضور واليها وهو أبوها أو أحد أقاربها أو أي شخص آخر تختاره. دون الإخلال بأحكام <ns0:ref href="#art_7">المادة 7 من هذا القانون</ns0:ref>، يتولى زواج القصر أولياؤهم وهم الأب، فأحد الأقارب الأولين والقاضي ولي من لا ولي له.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_12">
+          <ns0:num>12</ns0:num>
+          <ns0:heading>
+            <ns0:status>ملغاة</ns0:status>
+          </ns0:heading>
+        </ns0:article>
+        <ns0:article eId="art_13">
+          <ns0:num>13</ns0:num>
+          <ns0:heading>
+            <ns0:status>معدلة</ns0:status>
+          </ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا يجوز للولي، أبا كان أو غيره، أن يجبر القاصرة التي هي في ولايته على الزواج، ولا يجوز له أن يزوجها بدون موافقتها.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_14">
+          <ns0:num>14</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:def eId="art_14__para_1__def_1">الصداق هو ما يدفع نحلة للزوجة من نقود أو غيرها من كل ما هو مباح شرعا وهو ملك لها تتصرف فيه كما تشاء</ns0:def>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subsection>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:book>

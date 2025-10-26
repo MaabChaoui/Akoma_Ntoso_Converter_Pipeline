@@ -1,0 +1,27 @@
+{
+  "index": 18,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الأول",
+    "section:الرابع",
+    "subsection:الثالث"
+  ],
+  "articles": [
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158"
+  ],
+  "start_line": 338,
+  "end_line": 358,
+  "size": 2410,
+  "file": "chunk_018.txt"
+}

@@ -1,0 +1,74 @@
+<ns0:fragment eId="chp_x_sec_x_subsec_x_art_x_part_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:list>
+    <ns0:item eId="chp_x_sec_x_subsec_x_art_x_part_1_list_1_item_1">
+      <ns0:num>-</ns0:num>
+      <ns0:p>عندما يكون الملحق في مفهوم <ns0:ref href="#art_136">المادة 136 أعلاه</ns0:ref>، عديم الأثر المالي ويتعلق بإدخال و / أو تعديل بند تعاقدي أو أكثر، غير البنود المتعلقة بأجال التنفيذ،</ns0:p>
+    </ns0:item>
+    <ns0:item eId="chp_x_sec_x_subsec_x_art_x_part_1_list_1_item_2">
+      <ns0:num>-</ns0:num>
+      <ns0:p>إذا ترتب على أسباب استثنائية وغير متوقعة وخارجة عن إرادة الطرفين، اختلال التوازن الاقتصادي للعقد اختلالا معتبرا و / أو أدى إلى تأخير الأجل التعاقدي الأصلي،</ns0:p>
+    </ns0:item>
+    <ns0:item eId="chp_x_sec_x_subsec_x_art_x_part_1_list_1_item_3">
+      <ns0:num>-</ns0:num>
+      <ns0:p>إذا لم يكن من الممكن، وبصفة استثنائية، إبرام الملحق محل ضبط الكميات النهائية للصفقة، في الآجال التعاقدية.</ns0:p>
+    </ns0:item>
+  </ns0:list>
+  <ns0:paragraph eId="chp_x_sec_x_subsec_x_art_x_part_1_para_1">
+    <ns0:p>ويمكن إبرام هذا الملحق حتى بعد الاستلام المؤقت للصفقة، لكن ومهما كان الأمر ، قبل إمضاء الحساب العام والنهائي.</ns0:p>
+  </ns0:paragraph>
+  <ns0:paragraph eId="chp_x_sec_x_subsec_x_art_x_part_1_para_2">
+    <ns0:p>تعرض الملاحق المنصوص عليها في <ns0:ref href="#chp_x_sec_x_subsec_x_art_x_part_1_list_1">الفقرتين 2 و 3 أعلاه</ns0:ref>، مهما تكن مبالغها، على هيئة الرقابة الخارجية القبلية للجنة الصفقات المختصة.</ns0:p>
+  </ns0:paragraph>
+</ns0:fragment>
+<ns0:article eId="art_139" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>139</ns0:num>
+  <ns0:paragraph eId="art_139_para_1">
+    <ns0:p>لا يخضع الملحق في مفهوم <ns0:ref href="#art_136">المادة 136 أعلاه</ns0:ref>، إلى فحص هيئات الرقابة الخارجية القبلية، إذا كان موضوعه لا يعدل تسمية الأطراف المتعاقدة والضمانات التقنية والمالية وأجل التعاقد، وكان مبلغه أو المبلغ الإجمالي لمختلف الملاحق، لا يتجاوز ، زيادة أو نقصانا، نسبة عشرة في المائة (10) من المبلغ الأصلي للصفقة.</ns0:p>
+  </ns0:paragraph>
+  <ns0:paragraph eId="art_139_para_2">
+    <ns0:p>ويخضع الملحق لهيئة الرقابة الخارجية في حالة ما إذا تضمن خدمات تكميلية في مفهوم <ns0:ref href="#art_136">المادة 136 أعلاه</ns0:ref> تتجاوز مبالغها النسبة المحددة أعلاه.</ns0:p>
+  </ns0:paragraph>
+</ns0:article>
+<ns0:subsection eId="sec_4_subsec_6" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>السادس</ns0:num>
+  <ns0:heading>المناولة</ns0:heading>
+  <ns0:article eId="art_140">
+    <ns0:num>140</ns0:num>
+    <ns0:paragraph eId="art_140_para_1">
+      <ns0:p><ns0:right eId="art_140_para_1_right_1">يمكن المتعامل المتعاقد للمصلحة المتعاقدة منح تنفيذ جزء من الصفقة لمناول بواسطة عقد مناولة</ns0:right>، حسب الشروط المنصوص عليها في هذا المرسوم.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_140_para_2">
+      <ns0:p>ومهما يكن من أمر ، <ns0:obligation eId="art_140_para_2_obligation_1">لا يمكن أن تتجاوز المناولة أربعين في المائة (40%) من المبلغ الإجمالي للصفقة</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_140_para_3">
+      <ns0:p><ns0:obligation eId="art_140_para_3_obligation_1">ولا يمكن أن تكون صفقات اللوازم العادية محل مناولة</ns0:obligation> و<ns0:def eId="art_140_para_3_def_1">يقصد باللوازم العادية اللوازم الموجودة في السوق والتي هي غير مصنعة استنادا إلى مواصفات تقنية خصوصية أعدتها المصلحة المتعاقدة</ns0:def>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_141">
+    <ns0:num>141</ns0:num>
+    <ns0:paragraph eId="art_141_para_1">
+      <ns0:p><ns0:obligation eId="art_141_para_1_obligation_1">المتعامل المتعاقد هو المسؤول الوحيد تجاه المصلحة المتعاقدة عن تنفيذ جزء الصفقة المتعامل فيها بالمناولة</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_142">
+    <ns0:num>142</ns0:num>
+    <ns0:paragraph eId="art_142_para_1">
+      <ns0:p><ns0:obligation eId="art_142_para_1_obligation_1">يجب على المناول الذي يتدخل في تنفيذ صفقة عمومية أن يعلن تواجده للمصلحة المتعاقدة</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_142_para_2">
+      <ns0:p><ns0:obligation eId="art_142_para_2_obligation_1">تلزم المصلحة المتعاقدة التي تعلم بتواجد مناول غير مصرح به في مكان تنفيذ الصفقة، بإعذار المتعامل المتعاقد بتدارك هذا الوضع، في أجل ثمانية (8) أيام، وإلا اتخذت ضده تدابير قسرية</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_143">
+    <ns0:num>143</ns0:num>
+    <ns0:intro eId="art_143_intro_1">
+      <ns0:p>يمكن اللجوء إلى المناولة ضمن الشروط الآتية :</ns0:p>
+    </ns0:intro>
+    <ns0:list eId="art_143_list_1">
+      <ns0:item eId="art_143_list_1_item_1">
+        <ns0:num>-</ns0:num>
+        <ns0:p><ns0:obligation eId="art_143_list_1_item_1_obligation_1">يجب أن يحدد صراحة المجال الرئيسي لتدخل المناولة، بالرجوع إلى بعض المهام الأساسية التي يجب أن تنفذ من طرف المتعامل المتعاقد، في دفتر الشروط إذا أمكن ذلك وفي الصفقة</ns0:obligation>. ويمكن التصريح بالمناول في العرض أو أثناء تنفيذ الصفقة. ويتم التصريح بالمناول أثناء تنفيذ الصفقة وقبول شروطه المتعلقة بالدفع طبقا للنموذج الذي يحدد بموجب قرار من الوزير المكلف بالمالية،</ns0:p>
+      </ns0:item>
+    </ns0:list>
+  </ns0:article>
+</ns0:subsection>

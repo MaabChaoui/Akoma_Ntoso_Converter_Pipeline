@@ -1,0 +1,23 @@
+{
+  "index": 111,
+  "type": "mixed",
+  "hierarchy": [
+    "book:إعلان",
+    "chapter:الثالث",
+    "section:الرابع"
+  ],
+  "articles": [
+    "959",
+    "960",
+    "961",
+    "962",
+    "963",
+    "964",
+    "965",
+    "966"
+  ],
+  "start_line": 2009,
+  "end_line": 2033,
+  "size": 2275,
+  "file": "chunk_111.txt"
+}

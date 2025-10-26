@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثامن > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 57
+
+**Text to Convert:**
+‫المادة 484 : (معدلة) يتعين على المستأجر، إخطار المؤجر بالدعوى المرفوعة من الغير الذي يدعي حقا على العين المؤجرة يتعارض مع حق المستأجر ومطالبته بالضمان. وفي هذه الحالة يمكن المستأجر طلب إخراجه من الخصام.
+إذا ترتب على هذه الدعوى حرمان المستأجر من الانتفاع بالشيء المستأجر كليا أو جزئيا، جاز له طلب فسخ الإيجار أو إنقاص بدل الإيجار دون الإخلال بحقه في التعويض. 
+المادة 485 : (معدلة) إذا تعدد المستأجرون لعين واحدة، تكون الأولوية لمن كان عقده سابقا في ثبوت التاريخ على العقود الأخرى.
+وإذا كان للعقود نفس التاريخ تكون الأولوية لمن حاز الأماكن.
+يجوز للمستأجر حسن النية، إذا حرم من هذه الأولوية مطالبة المؤجر بالتعويض. 
+المادة 486 : إذا ترتب على عمل قامت به السلطة الادارية بمقتضى القانون نقص كبير في الانتفاع بالعين المؤجرة جاز للمستأجر حسب الظروف أن يطلب فسخ الإيجار أو انقاص ثمنه وله أن يطالب بتعويضه إذا كان عمل السلطة الادارية قد صدر بسبب يكون المؤجر مسؤولا عنه كل هذا ما لم يوجد اتفاق يقضي بخلاف ذلك.
+المادة 487 : (معدلة) لا يضمن المؤجر للمستأجر التعرض المادي الصادر من الغير الذي لا يدعي حقا على العين المؤجرة، وللمستأجر أن يطالب شخصيا المتعرض بالتعويض عن الضرر الذي لحقه، وله أن يمارس ضده كل دعاوى الحيازة. 
+‫المادة 488 : (معدلة) يضمن المؤجر للمستأجر ، باستثناء العيوب التي جرى العرف على التسامح فيها، كل ما يوجد بالعين المؤجرة من عيوب تحول دون استعمالها أو تنقص من هذا الاستعمال نقصا محسوسا، ما لم يوجد اتفاق على خلاف ذلك.
+ويكون كذلك مسؤولا عن الصفات التي تعهد بها صراحة.
+غير أن المؤجر لا يضمن العيوب التي أعلم بها المستأجر أو كان يعلم بها هذا الأخير وقت التعاقد.
+المادة 489 : (معدلة) إذا وجد بالعين المؤجرة عيب يتحقق معه الضمان يجوز للمستأجر حسب الحالة أن يطلب فسخ الإيجار أو إنقاص بدل الإيجار. وله كذلك أن يطلب إصلاح العيب أو أن يقوم هو بإصلاحه على نفقة المؤجر إذا كان الإصلاح لا يشكل نفقة باهظة على المؤجر.
+فإذا لحق المستأجر ضرر من العيب التزم المؤجر بتعويضه ما لم يثبت أنه كان يجهل وجود العيب.
+المادة 490 : (معدلة) يبطل كل اتفاق يتضمن الإعفاء أو التحديد من الضمان بسبب التعرض القانوني.
+ويبطل كل اتفاق يتضمن الاعفاء أو التخفيف من ضمان العيوب إذا أخفاها المؤجر غشا.
+المادة 491 : يلتزم المستأجر بأن يستعمل العين المؤجرة حسبما وقع الاتفاق عليه، فإن لم يكن هناك اتفاق وجب على المستأجر أن يستعمل العين المؤجرة بحسب ما أعدت له.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

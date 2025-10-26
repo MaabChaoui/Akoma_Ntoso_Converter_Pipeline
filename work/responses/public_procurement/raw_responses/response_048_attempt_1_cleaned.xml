@@ -1,0 +1,92 @@
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_x_subsec_9">
+    <ns0:num>التاسع</ns0:num>
+    <ns0:heading>الاستلام</ns0:heading>
+    <ns0:article eId="art_148">
+      <ns0:num>148</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>عند انتهاء الخدمات، موضوع الصفقة، <ns0:obligation eId="art_148__obligation_1">يجب على المتعامل المتعاقد إعلام المصلحة المتعاقدة كتابيا بتاريخ انتهائها</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويتم عندئذ، القيام بالعمليات القبلية للاستلام التي يحدد أجلها في دفتر الشروط والصفقة. وتدون نتائج هذه العملية في محضر. وبناء على هذا المحضر، تقرر المصلحة المتعاقدة إما استلام الصفقة وإما عدم استلامها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا قررت المصلحة المتعاقدة عدم استلام الصفقة، <ns0:obligation eId="art_148__obligation_2">فعليها إصدار قرار عدم الاستلام وتبليغه للمتعامل المتعاقد</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا قررت المصلحة المتعاقدة استلام الصفقة بدون تحفظات <ns0:obligation eId="art_148__obligation_3">فعليها إعلام المتعامل المتعاقد معها بذلك وتحديد تاريخه</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويتم عندئذ استلام الصفقة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا قررت المصلحة المتعاقدة استلام الصفقة بتحفظات، فإن <ns0:obligation eId="art_148__obligation_4">محضر الاستلام يجب أن يتضمن جميع التحفظات مرفقا بأجل لرفعها ويبلغ للمتعامل المتعاقد</ns0:obligation>. ويعلم هذا الأخير كتابيا المصلحة المتعاقدة بالتاريخ الذي سيتم فيه رفع التحفظات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وتقوم المصلحة المتعاقدة بالتأكد من رفع التحفظات وتعلم المتعامل المتعاقد معها بذلك. وتعد المصلحة المتعاقدة مقرر رفع التحفظات أو إبقائها وتبلغه للمتعامل المتعاقد معها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في حالة الصفقات العمومية التي تتضمن مدة ضمان، فإنه <ns0:def eId="art_148__def_1">يتم إجراء استلام الصفقة على مرحلتين، استلام مؤقت واستلام نهائي</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>عندما يتم النص في الصفقة العمومية على أجل جزئي منفصل عن الأجل الكلي، فإنه يمكن اللجوء إلى استلام مؤقت جزئي للخدمات الموافقة لذلك الأجل. وفي هذه الحالة، يبدأ سريان أجل الضمان اعتبارا من تاريخ أول استلام جزئي. غير أنه، لا ترد كفالة أو اقتطاع الضمان إلا بعد انتهاء أجل ضمان جميع الخدمات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="sec_x_subsec_10">
+    <ns0:num>العاشر</ns0:num>
+    <ns0:heading>الفسخ</ns0:heading>
+    <ns0:article eId="art_149">
+      <ns0:num>149</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا لم ينفذ المتعاقد التزاماته، <ns0:obligation eId="art_149__obligation_1">توجه له المصلحة المتعاقدة إعذارا ليفي بالتزاماته التعاقدية في أجل محدد</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا لم يتدارك المتعاقد تقصيره في الأجل الذي حدده الإعذار المنصوص عليه أعلاه، <ns0:right eId="art_149__right_1">فإن المصلحة المتعاقدة يمكنها أن تقوم بفسخ الصفقة العمومية من جانب واحد</ns0:right>. ويمكنها كذلك القيام بفسخ جزئي للصفقة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يحدد الوزير المكلف بالمالية، بموجب قرار البيانات الواجب إدراجها في الإعذار ، وكذلك آجال نشره في شكل إعلانات قانونية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_150">
+      <ns0:num>150</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_150__right_1">يمكن المصلحة المتعاقدة القيام بفسخ الصفقة العمومية من جانب واحد</ns0:right>، عندما يكون مبررا بسبب المصلحة العامة، حتى بدون خطأ من المتعامل المتعاقد.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_151">
+      <ns0:num>151</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>زيادة على الفسخ من جانب واحد، المذكور في <ns0:ref href="#art_149">المادتين 149</ns0:ref> و <ns0:ref href="#art_150">150</ns0:ref> أعلاه، يمكن القيام بالفسخ التعاقدي للصفقة العمومية، عندما يكون مبررا بظروف خارجة عن إرادة المتعامل المتعاقد، حسب الشروط المنصوص عليها صراحة لهذا الغرض.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+</fragment>

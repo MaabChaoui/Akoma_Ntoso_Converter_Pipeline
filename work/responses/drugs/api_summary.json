@@ -1,0 +1,46 @@
+{
+  "timestamp": "2025-10-24T21:00:14.693223",
+  "prompts_dir": "/home/maab/Documents/pfe/gemini/work/prompts/drugs",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/responses/drugs",
+  "total_prompts": 5,
+  "responses_generated": 5,
+  "failed_prompts": [],
+  "dry_run": false,
+  "responses": [
+    {
+      "prompt_index": 0,
+      "status": "success",
+      "response_length": 9107,
+      "timestamp": "2025-10-24T20:55:23.257982",
+      "error": null
+    },
+    {
+      "prompt_index": 1,
+      "status": "success",
+      "response_length": 5422,
+      "timestamp": "2025-10-24T20:56:43.564573",
+      "error": null
+    },
+    {
+      "prompt_index": 2,
+      "status": "success",
+      "response_length": 5808,
+      "timestamp": "2025-10-24T20:57:56.900515",
+      "error": null
+    },
+    {
+      "prompt_index": 3,
+      "status": "success",
+      "response_length": 6390,
+      "timestamp": "2025-10-24T20:58:51.512006",
+      "error": null
+    },
+    {
+      "prompt_index": 4,
+      "status": "success",
+      "response_length": 2720,
+      "timestamp": "2025-10-24T21:00:14.692590",
+      "error": null
+    }
+  ]
+}

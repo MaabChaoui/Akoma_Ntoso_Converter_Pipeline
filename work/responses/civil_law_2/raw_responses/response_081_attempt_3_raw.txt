@@ -1,0 +1,121 @@
+# Prompt 81 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T15:43:52.078200
+# Response Time: 61.34 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="sec_1_subsec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>في قسمة المال الشائع</ns0:heading>
+  <ns0:article eId="art_721">
+    <ns0:num>721</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:right eId="art_721__para_1__right_1">للشريك في المنقول الشائع أو في المجموع من المال المنقول، أو العقار أن يسترد قبل القسمة الحصة الشائعة التي باعها شريك غيره لأجنبي عن طريق التراضي، وذلك خلال شهر من تاريخ علمه بالبيع أو من تاريخ إعلامه، ويتم الاسترداد بواسطة تصريح يبلغ إلى كل من البائع والمشتري</ns0:right>، <ns0:obligation eId="art_721__para_1__obligation_1">ويحل المسترد محل المشتري في جميع حقوقه والتزاماته إذا هو عوضه عن كل ما انفقه</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>وإذا تعدد المستردون فلكل منهم أن يسترد بنسبة حصته.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_722">
+    <ns0:num>722</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:right eId="art_722__para_1__right_1">لكل شريك أن يطالب بقسمة المال الشائع ما لم يكن مجبرا على البقاء في الشيوع بمقتضى نص أو اتفاق</ns0:right>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>ولا يجوز بمقتضى الاتفاق أن تمنح القسمة إلى أجل يجاوز خمس (5) سنوات فإذا لم تجاوز هذه المدة نفذ الاتفاق في حق الشريك وفي حق من يخلفه.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_723">
+    <ns0:num>723</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:right eId="art_723__para_1__right_1">يستطيع الشركاء إذا انعقد إجماعهم، أن يقتسموا المال الشائع بالطريقة التي يرونها</ns0:right>. <ns0:obligation eId="art_723__para_1__obligation_1">فإذا كان بينهم من هو ناقص وجبت مراعاة الاجراءات التي يفرضها القانون</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_724">
+    <ns0:num>724</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>إذا اختلف الشركاء في اقتسام المال الشائع <ns0:obligation eId="art_724__para_1__obligation_1">فعلى من يريد الخروج من الشيوع أن يرفع الدعوى على باقي الشركاء أمام المحكمة</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>وتعين المحكمة إن رأت وجها لذلك خبيرا أو أكثر لتقويم المال الشائع وقسمته حصصا إن كان المال يقبل القسمة عينا دون أن يلحقه نقص كبير في قيمته.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_725">
+    <ns0:num>725</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>يكون الخبير الحصص على أساس أصغر نصيب حتى ولو كانت القسمة جزئية.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>وإذا تعذر أن يأخذ أحد الشركاء كامل نصيبه عينا عوض بمعدل عما نقص من نصيبه.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_726">
+    <ns0:num>726</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>تفصل المحكمة في كل المنازعات وخاصة منها ما يتعلق بتكوين الحصص.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_727">
+    <ns0:num>727</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>تجري القسمة بطريق الاقتراع، و تثبت المحكمة ذلك في محضرها وتصدر حكما باعطاء كل شريك نصيبه المفرز.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_728">
+    <ns0:num>728</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>إذا تعذرت القسمة عينا ، أو كان من شأنها إحداث نقص كبير في قيمة المال المراد قسمته، بيع هذا المال بالمزاد بالطريقة المبينة في <ns0:ref href="#">قانون الاجراءات المدنية</ns0:ref>، وتقتصر المزايدة على الشركاء وحدهم إذا طلبوا هذا بالاجماع.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_729">
+    <ns0:num>729</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:right eId="art_729__para_1__right_1">لدائني كل شريك أن يعارضوا في أن تتم القسمة عينا أو أن يباع المال بالمزاد بغير تداخلهم</ns0:right>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>وتوجه المعارضة إلى كل الشركاء ويترتب عليها <ns0:obligation eId="art_729__para_2__obligation_1">الزامهم أن يدخلوا من عارض من الدائنين في جميع الاجراءات، وإلا كانت القسمة غير نافذة في حقهم</ns0:obligation> <ns0:obligation eId="art_729__para_2__obligation_2">ويجب على كل حال إدخال الدائنين المقيدة حقوقهم قبل رفع دعوى القسمة</ns0:obligation>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <p>أما إذا تمت القسمة فليس للدائنين الذين لم يتدخلوا فيها أن يطعنوا فيها الا في حالة الغش.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_730">
+    <ns0:num>730</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <p><ns0:right eId="art_730__para_1__right_1">يعتبر المتقاسم مالكا للحصة التي آلت إليه منذ أن أصبح مالكا في الشيوع، وأنه لم يكن مالكا على الاطلاق لباقي الحصص الأخرى</ns0:right>.</p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>
+```

@@ -1,0 +1,46 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:إعلان > chapter:الثالث > section:الخامس
+- Chunk Type: mixed
+- Chunk Index: 113
+
+**Text to Convert:**
+المادة 976 : يتم رهن السندات الاسمية أو السندات لأمر بالطريقة الخاصة المنصوص عليها قانونا بشرط أن يذكر أن الحوالة قد تمت على سبيل الرهن وبدون حاجة إلى إعلان.
+المادة 977 : إذا كان الدين غير قابل للحوالة أو للحجز فلا يجوز رهنه.
+المادة 978 : يحق للدائن المرتهن أن يستوفي الاستحقاقات الدورية على أن يخصم ما يستوفيه أولا من المصاريف ثم من أصل الدين المضمون بالرهن ما لم يتفق على غير ذلك.
+ويلتزم الدائن المرتهن بالمحافظة على الدين المرهون، فإذا كان له أن يحصل شيئا من هذا الدين دون تدخل الراهن، وجب عليه أن يحصله في الزمان والمكان المعينين للاستيفاء وأن يبادر بإخطار الراهن بذلك.
+المادة 979 : يجوز للمدين في الدين المرهون أن يتمسك تجاه الدائن المرتهن بأوجه الدفع المتعلقة بصحة الحق المضمون بالرهن، وكذلك بأوجه الدفع التي تكون له هو تجاه دائنه الأصلي، كل ذلك بالقدر الذي يجوز فيه للمدين في حالة الحوالة أن يمسك بهذه الدفوع تجاه المحال إليه.
+المادة 980 : إذا حل الدين المرهون قبل حلول الدين المضمون بالرهن، فلا يجوز للمدين أن يوفي الدين إلا للمرتهن والراهن معا، ويستطيع كل من هذين الأخيرين أن يطلب من المدين إيداع ما يؤديه، وينتقل حق الرهن إلى ما تم إيداعه.
+وعلى المرتهن والراهن أن يتعاونا على استغلال ما أداه المدين، وأن يكون ذلك على أنفع الوجوه للراهن دون أن يكون فيه ضرر للدائن المرتهن مع المبادرة إلى إنشاء رهن جديد لمصلحة هذا الدائن.
+المادة 981 : إذا أصبح كل من الدين المرهون والدين المضمون مستحق الأداء جاز للدائن المرتهن إذا لم يستوف حقه، أن يقبض من الدين المرهون ما يكون مستحقا له أو أن يطلب بيع هذا الدين أو تملكه وفقا للمادة 970 الفقرة الثانية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

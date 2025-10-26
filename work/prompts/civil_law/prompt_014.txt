@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الأول > section:الثاني > subsection:الرابع
+- Chunk Type: mixed
+- Chunk Index: 14
+
+**Text to Convert:**
+المادة 110 : إذا تم العقد بطريقة الاذعان ، وكان قد تضمن شروطا تعسفية، جاز للقاضي أن يعدل هذه الشروط أو أن يعفي الطرف المذعن منها، وذلك وفقا لما تقضي به العدالة ويقع باطلا كل اتفاق على خلاف ذلك.
+المادة 111 : إذا كانت عبارة العقد واضحة فلا يجوز الانحراف عنها من طريق تأويلها للتعرف على إرادة المتعاقدين.
+أما إذا كان هناك محل لتأويل العقد، فيجب البحث عن النية المشتركة للمتعاقدين دون الوقوف عند المعنى الحرفي للالفاظ، مع الاستهداء في ذلك بطبيعة التعامل، وبما ينبغي أن يتوافر من أمانة وثقة بين المتعاقدين، وفقا للعرف الجاري في المعاملات.
+المادة 112 : يؤول الشك في مصلحة المدين.
+غير أنه لا يجوز أن يكون تأويل العبارات الغامضة في عقود الاذعان ضارا بمصلحة الطرف المذعن.
+‫المادة 113 : لا يرتب العقد التزاما في ذمة الغير، و لكن يجوز أن يكسبه حقا.
+المادة 114 : إذا تعهد شخص عن الغير فلا يتقيد الغير بتعهده، فإن رفض الغير أن يلتزم، وجب على المتعهد أن يعوض من تعاقد معه ويجوز له مع ذلك أن يتخلص من التعويض بأن يقوم هو نفسه بتنفيذ ما التزم به.
+أما إذا قبل الغير هذا التعهد، فإن قبوله لا ينتج أثرا إلا من وقت صدوره، ما لم يتبين أنه قصد صراحة أو ضمنا أن يستند أثر هذا القبول إلى الوقت الذي صدر فيه التعهد.
+المادة 115 : (ملغاة)
+المادة 116 : يجوز للشخص أن يتعاقد باسمه على التزامات يشترطها لمصلحة الغير إذا كان له في تنفيذ هذه الالتزامات مصلحة شخصية مادية كانت أو أدبية.
+ويترتب على هذا الاشتراط أن يكسب الغير حقا مباشرا قبل المتعهد بتنفيذ الاشتراط يستطيع أن يطالبه بوفائه، ما لم يتفق على خلاف ذلك، ويكون لهذا المدين أن يحتج ضد المنتفع بما يعارض مضمون العقد.
+ويجوز كذلك للمشترط أن يطالب بتنفيذ ما اشترط لمصلحة المنتفع ، الا إذا تبين من العقد أن المنتفع وحده هو الذي يجوز له ذلك.
+المادة 117 : يجوز للمشترط دون دائنيه أو وارثيه أن ينقص المشارطة قبل أن يعلن المنتفع إلى المتعهد أو إلى المشترط رغبته في الاستفادة منها، ما لم يكن ذلك مخالفا لما يقتضيه العقد.
+ولا يترتب على نقض المشارطة أن تبرأ ذمة المتعهد قبل المشترط إلا إذا اتفق صراحة أو ضمنا على خلاف ذلك، وللمشترط، إحلال منتفع آخر محل المنتفع الأول، كما له أن يستأثر لنفسه بالانتفاع من عملية الاشتراط.
+المادة 118 : يجوز في الاشتراط لمصلحة الغير أن يكون المنتفع شخصا مستقبلا أو هيئة مستقبلة كما يجوز أن يكون شخصا أو هيئة لم يعينا وقت العقد متى كان تعيينهما مستطاعا في الوقت الذي يجب أن ينتج العقد فيه أثره طبقا للمشارطة.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

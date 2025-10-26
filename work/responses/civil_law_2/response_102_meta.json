@@ -1,0 +1,33 @@
+{
+  "prompt_index": 102,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 6058,
+  "timestamp": "2025-10-25T16:22:02.332289",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T16:18:09.953871",
+      "status": "xml_parse_error",
+      "api_response_time": 74.546417,
+      "error": "XML parsing error: not well-formed (invalid token): line 95, column 16",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T16:19:25.504671",
+      "status": "xml_parse_error",
+      "api_response_time": 81.274453,
+      "error": "XML parsing error: not well-formed (invalid token): line 95, column 16",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T16:20:48.783090",
+      "status": "success",
+      "api_response_time": 73.545882,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

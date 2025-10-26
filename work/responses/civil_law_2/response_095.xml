@@ -1,0 +1,115 @@
+<ns0:chapter eId="chp_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>تجزئة حق الملكية</ns0:heading>
+  <ns0:section eId="chp_2_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>حق الانتفاع وحق الاستعمال وحق السكن</ns0:heading>
+    <ns0:subsection eId="chp_2_sec_1_subsec_1">
+      <ns0:num>1 -</ns0:num>
+      <ns0:heading>حق الانتفاع</ns0:heading>
+      <ns0:article eId="art_844">
+        <ns0:num>844</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_844__para_1__def_1">يكسب حق الانتفاع بالتعاقد وبالشفعة وبالتقادم أو بمقتضى القانون.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجوز أن يوصى بحق الانتفاع لأشخاص متعاقدين إذا كانوا موجودين على قيد الحياة وقت الوصية كما يجوز أن یوصی به للحمل المستكن.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_845">
+        <ns0:num>845</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يراعى في حقوق المنتفع والتزاماته السند الذي أنشأ حق الانتفاع وكذلك الأحكام المقررة في <ns0:ref href="">المواد التالية</ns0:ref>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_846">
+        <ns0:num>846</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ثمار الشيء المنتفع به تكون للمنتفع بقدر مدة انتفاعه مع مراعاة أحكام <ns0:ref href="#art_839__para_2">الفقرة الثانية من المادة 839</ns0:ref>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_847">
+        <ns0:num>847</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>على المنتفع أن يستعمل الشيء بحالته التي تسلمه بها وبحسب ما أعد له وأن يديره إدارة حسنة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وللمالك أن يعترض على أي استعمال غير مشروع أو غير متفق مع طبيعة الشيء فإذا أثبت أن حقوقه في خطر جاز له أن يطالب بتقديم تأمينات فإن لم يقدمها المنتفع أو استمر على الرغم من اعتراض المالك في استعمال الشيء استعمالا غير مشروع أو غير متفق مع طبيعة الشيء فللقاضي أن ينزع العين من تحت يده وأن يسلمها إلى الغير ليتولى إدارتها بل له تبعا لخطورة الحال أن يقرر انتهاء حق الانتفاع دون إخلال بحقوق الغير.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_848">
+        <ns0:num>848</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يلزم المنتفع أثناء انتفاعه بكل ما يعرض على العين المنتفع بها من التكاليف المعتادة وبكل النفقات التي تقتضيها أعمال الصيانة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>أما التكاليف غير المعتادة والاصلاحات الجسيمة التي لم تنشأ عن خطأ المنتفع فانها تكون على المالك ويلتزم بأن يؤدي للمالك فوائد ما انفقه في ذلك، وإذا كان المنتفع هو الذي قام بالانفاق، كان له استرداد رأس المال عند انتهاء حق الانتفاع.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_849">
+        <ns0:num>849</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجب على المنتفع أن يبذل من العناية في المحافظة على الشيء ما يبذله الشخص العادي، وهو مسؤول عن هلاك الشيء ولو بسبب لا ينسب إليه أن تأخر عن رده إلى مالكه بعد انتهاء حق الانتفاع.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_850">
+        <ns0:num>850</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا هلك الشيء أو تلف أو احتاج إلى اصلاحات كبرى مما يجب على المالك أن يتحمل نفقاته أو احتاج إلى اتخاذ اجراء يقيه من خطر غير متوقع فعلى المنتفع أن يبادر باخطار المالك وعليه اخطاره أيضا إذا ادعى أجنبي بحق على الشيء نفسه.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_851">
+        <ns0:num>851</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا كان المال المقرر عليه حق الانتفاع منقولا وجب جرده ولزم المنتفع تقديم كفالة به فإن لم يقدمها بيع المال ووظف ثمنه في شراء سندات عامة يستولي المنتفع على أرباحها، وللمنتفع الذي قدم الكفالة أن يستعمل الأشياء القابلة للاستهلاك بشرط أن يرد بدلها عند انتهاء حقه في الانتفاع ، وله نتاج المواشي بعد أن يعرض منها ما هلك من الأصل بسبب حادث مفاجئ أو قوة قاهرة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_852">
+        <ns0:num>852</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ينتهي حق الانتفاع بانقضاء الأجل المعين، فإن لم يعين أجل عد مقرر ا لحياة المنتفع، وهو ينتهي على أي حال بموت المنتفع حتى قبل انقضاء الأجل المعين، وإذا كانت الأرض المنتفع بها مشغولة عند انقضاء الأجل أو عند موت المنتفع بزرع قائم أبقيت للمنتفع أو لورثته إلى حين إدراك الزرع بشرط أن يدفعوا أجرة إيجار الأرض عن هذه الفترة من الزمن.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

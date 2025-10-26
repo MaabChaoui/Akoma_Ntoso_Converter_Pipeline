@@ -1,0 +1,76 @@
+<ns0:book xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="book_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:heading>أحكام عامة</ns0:heading>
+  <ns0:chapter eId="chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>آثار القوانين وتطبيقها</ns0:heading>
+    <ns0:article eId="art_1">
+      <ns0:num>1</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يسري القانون على جميع المسائل التي تتناولها نصوصه في لفظها أو في فحواها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_1__obligation_1">وإذا لم يوجد نص تشريعي، حكم القاضي بمقتضى مبادئ الشريعة الإسلامية، فإذا لم يوجد فبمقتضى العرف.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_1__obligation_2">فإذا لم يوجد فبمقتضى مبادئ القانون الطبيعي وقواعد العدالة.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_2">
+      <ns0:num>2</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_2__obligation_1">لا يسري القانون إلا على ما يقع في المستقبل ولا يكون له أثر رجعي.</ns0:obligation>
+            <ns0:obligation eId="art_2__obligation_2"> ولا يجوز إلغاء القانون إلا بقانون لاحق ينص صراحة على هذا الإلغاء.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وقد يكون <ns0:def eId="art_2__def_1">الإلغاء ضمنيا إذا تضمن القانون الجديد نصا يتعارض مع نص القانون القديم أو نظم من جديد موضوعا سبق أن قرر قواعده ذلك القانون القديم</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_3">
+      <ns0:num>3</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_3__obligation_1">تحسب الآجال بالتقويم الميلادي ما لم ينص القانون على خلاف ذلك.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_4">
+      <ns0:num>4</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_4__obligation_1">تطبق القوانين في تراب الجمهورية الجزائرية الديمقراطية الشعبية ابتداء من يوم نشرها في الجريدة الرسمية.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_4__def_1">تكون نافذة المفعول بالجزائر العاصمة بعد مضي يوم كامل من تاريخ نشرها وفي النواحي الأخرى في نطاق كل دائرة بعد مضي يوم كامل من تاريخ وصول الجريدة الرسمية إلى مقر الدائرة ويشهد على ذلك تاريخ ختم الدائرة الموضوع على الجريدة</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_5">
+      <ns0:num>5</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_5__obligation_1

@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الأول > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 77
+
+**Text to Convert:**
+المادة 681 مكرر 3 : (جديدة) يعد تعسفيا كل استيلاء تم خارج نطاق الحالات والشروط المحددة قانونا وأحكام المادة 679 وما يليها أعلاه، ويمكن أن يترتب عليه، زيادة على العقوبات الأخرى المنصوص عليها في التشريع المعمول به دفع تعويض يصدر عن طريق القضاء.
+يتعلق هذا التعويض بإصلاح الضرر المتسبب ومكافأة العمل والرأسمال وكذا بتعويض كل نقص في الربح.
+القسم الثاني
+تقسيم الأشياء والأموال
+المادة 682 : كل شيء غير خارج عن التعامل بطبيعته أو بحكم القانون يصلح أن يكون محلا للحقوق المالية.
+والأشياء التي تخرج عن التعامل بطبيعتها هي التي لا يستطيع أحد أن يستأثر بحيازتها وأما الخارجة بحكم القانون فهي التي يجيز القانون أن تكون محلا للحقوق المالية.
+المادة 683 : كل شيء مستقر بحيزه وثابت فيه ولا يمكن نقله منه دون تلف فهو عقار، وكل ما عدا ذلك من شيء فهو منقول.
+غير أن المنقول الذي يضعه صاحبه في عقار يملكه، رصدا على خدمة هذا العقار أو استغلاله يعتبر عقارا بالتخصيص.
+المادة 684 : يعتبر مالا عقاريا كل حق عيني يقع على عقار، بما في ذلك حق الملكية، وكذلك كل دعوى تتعلق بحق عيني على عقار.
+‫المادة 685 : الأشياء القابلة للاستهلاك هي التي ينحصر استعمالها بحسب ما أعدت له، في استهلاكها أو انفاقها.
+ويعتبر قابلا للاستهلاك كل شيء يكون جزءا من المحل التجاري وهو معد للبيع.
+المادة 686 : الأشياء المثلية هي التي يقوم بعضها مقام بعض عند الوفاء والتي تقدر عادة في التعامل بين الناس بالعدد، أو المقياس أو الكيل، أو الوزن.
+المادة 687 : تنظم قوانين خاصة الحقوق التي ترد على أشياء غير مادية.
+المادة 688 : تعتبر أموالا للدولة العقارات والمنقولات التي تخصص بالفعل أو بمقتضى نص قانوني لمصلحة عامة، أو لادارة، أو لمؤسسة عمومية أو لهيئة لها طابع إداري، أو لمؤسسة اشتراكية، أو لوحدة مسيرة ذاتيا أو لتعاونية داخلة في نطاق الثورة الزراعية.
+المادة 689 : لا يجوز التصرف في أموال الدولة، أو حجزها ، أو تملكها بالتقادم غير أن القوانين التي تخصص هذه الأموال لاحدى المؤسسات المشار إليها في المادة 688 ، تحدد شروط إداراتها، وعند الاقتضاء شروط عدم التصرف فيها.
+القسم الثالث
+القيود التي تلحق حق الملكية
+المادة 690 : يجب على المالك أن يراعي في استعمال حقه ما تقضي به التشريعات الجاري بها العمل والمتعلقة بالمصلحة العامة، أو المصلحة الخاصة. وعليه أيضا مراعاة الأحكام الآتية.
+المادة 691 : يجب على المالك الا يتعسف في استعمال حقه إلى حد يضر بملك الجار.
+وليس للجار أن يرجع على جاره في مضار الجوار المألوفة غير أنه يجوز له أن يطلب إزالة هذه المضار إذا تجاوزت الحد المألوف وعلى القاضي أن يراعي في ذلك العرف وطبيعة العقارات وموقع كل منها بالنسبة إلى الآخرين والغرض الذي خصصت له.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

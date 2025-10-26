@@ -1,0 +1,23 @@
+{
+  "index": 80,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثالث",
+    "chapter:الأول",
+    "section:الأول",
+    "subsection:الرابع"
+  ],
+  "articles": [
+    "714",
+    "715",
+    "716",
+    "717",
+    "718",
+    "719",
+    "720"
+  ],
+  "start_line": 1512,
+  "end_line": 1522,
+  "size": 2161,
+  "file": "chunk_080.txt"
+}

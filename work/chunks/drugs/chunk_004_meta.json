@@ -1,0 +1,24 @@
+{
+  "index": 4,
+  "type": "mixed",
+  "hierarchy": [
+    "section:الأول",
+    "section:الثاني",
+    "section:الرابع"
+  ],
+  "articles": [
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39"
+  ],
+  "start_line": 107,
+  "end_line": 126,
+  "size": 2628,
+  "file": "chunk_004.txt"
+}

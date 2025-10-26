@@ -1,0 +1,23 @@
+{
+  "index": 63,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:التاسع",
+    "section:الأول",
+    "subsection:الرابع"
+  ],
+  "articles": [
+    "559",
+    "560",
+    "561",
+    "562",
+    "563",
+    "564",
+    "565"
+  ],
+  "start_line": 1194,
+  "end_line": 1211,
+  "size": 2488,
+  "file": "chunk_063.txt"
+}

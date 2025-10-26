@@ -1,0 +1,99 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_101">
+    <ns0:num>101</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يسقط <ns0:right eId="art_101__right_1">الحق في إبطال العقد</ns0:right> إذا لم يتمسك به صاحبه خلال خمس (5) سنوات.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويبدأ سريان هذه المدة، في حالة نقص الأهلية من اليوم الذي يزول فيه هذا السبب، وفي حالة الغلط أو التدليس من اليوم الذي يكشف فيه، وفي حالة الإكراه من يوم انقطاعه، غير أنه لا يجوز التمسك بحق الإبطال لغلط أو تدليس أو إكراه إذا انقضت عشرة (10) سنوات من وقت تمام العقد.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_102">
+    <ns0:num>102</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان العقد باطلا بطلانا مطلقا جاز لكل ذي مصلحة أن يتمسك بهذا البطلان، وللمحكمة أن تقضي به من تلقاء نفسها ولا يزول البطلان بالاجازة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وتسقط دعوى البطلان بمضي خمسة عشرة سنة من وقت إبرام العقد.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_103">
+    <ns0:num>103</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يعاد المتعاقدان إلى الحالة التي كانا عليها قبل العقد في حالة بطلان العقد أو إبطاله، فإن كان هذا مستحيلا جاز الحكم بتعويض معادل.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه لا يلزم ناقص الأهلية، إذا أبطل العقد لنقص أهليته، إلا برد ما عاد عليه من منفعة بسبب تنفيذ العقد.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>يحرم من الاسترداد في حالة بطلان العقد من تسبب في عدم مشروعيته أو كان عالما به.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_104">
+    <ns0:num>104</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان العقد في شق منه باطلا أو قابلا للابطال ، فهذا الشق وحده هو الذي يبطل، الا إذا تبين أن العقد ما كان ليتم بغير الشق الذي وقع باطلا، أو قابلا للابطال فيبطل العقد كله.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_105">
+    <ns0:num>105</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان العقد باطلا أو قابلا للابطال وتوفرت فيه أركان عقد آخر فإن العقد يكون صحيحا باعتباره العقد الذي توفرت أركانه، إذا تبين أن نية المتعاقدين كانت تنصرف إلى إبرام هذا العقد.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="chp_1__sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>آثار العقد</ns0:heading>
+    <ns0:article eId="art_106">
+      <ns0:num>106</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_106__def_1">العقد شريعة المتعاقدين</ns0:def>، فلا يجوز نقضه ولا تعديله الا باتفاق الطرفين، أو للاسباب التي يقررها القانون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_107">
+      <ns0:num>107</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_107__obligation_1">يجب تنفيذ العقد طبقا لما اشتمل عليه وبحسن نية</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ولا يقتصر العقد على الزام المتعاقد بما ورد فيه فحسب، بل يتناول أيضا ما هو من مستلزماته وفقا للقانون، والعرف، والعدالة، بحسب طبيعة الالتزام.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>غير أنه إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها وترتب على حدوثها أن تنفيذ الالتزام التعاقدي، وإن لم يصبح مستحيلا، صار مرهقا للمدين بحيث يهدده بخسارة فادحة جاز للقاضي تبعا للظروف وبعد مراعاة لمصلحة الطرفين أن يرد الالتزام المرهق إلى الحد المعقول، ويقع باطلا كل اتفاق على خلاف ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_108">
+      <ns0:num>108</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ينصرف العقد إلى المتعاقدين والخلف العام، ما لم يتبين من طبيعة التعامل، أو من نص القانون، أن هذا الأثر لا ينصرف إلى الخلف العام كل ذلك مع مراعاة القواعد المتعلقة بالميراث.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_109">
+      <ns0:num>109</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا أنشأ العقد <ns0:obligation eId="art_109__obligation_

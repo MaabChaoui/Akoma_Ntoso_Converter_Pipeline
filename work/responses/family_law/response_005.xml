@@ -1,0 +1,247 @@
+<ns0:chapter eId="chp_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>انحلال الزواج</ns0:heading>
+  <ns0:article eId="art_47">
+    <ns0:num>47</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_47__def_1">تنحل الرابطة الزوجية بالطلاق أو الوفاة.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="chp_2_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>الطلاق</ns0:heading>
+    <ns0:article eId="art_48">
+      <ns0:num>48</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>مع مراعاة أحكام <ns0:ref href="#art_49">المادة 49</ns0:ref> أدناه، يحل عقد الزواج بالطلاق الذي يتم بإرادة الزوج أو بتراضي الزوجين أو بطلب من الزوجة في حدود ما ورد في <ns0:ref href="#art_53">المادتين 53</ns0:ref> و <ns0:ref href="#art_54">54</ns0:ref> من هذا القانون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_49">
+      <ns0:num>49</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يثبت الطلاق إلا بحكم بعد عدة محاولات صلح يجريها القاضي دون أن تتجاوز مدته ثلاثة (3) أشهر ابتداء من تاريخ رفع الدعوى.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:obligation eId="art_49__para_2__obligation_1">
+            <ns0:p>يتعين على القاضي تحرير محضر يبين مساعي ونتائج محاولات الصلح ، يوقعه مع كاتب الضبط والطرفين.</ns0:p>
+          </ns0:obligation>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:obligation eId="art_49__para_3__obligation_1">
+            <ns0:p>تسجل أحكام الطلاق وجوبا في الحالة المدنية بسعي من النيابة العامة.</ns0:p>
+          </ns0:obligation>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_50">
+      <ns0:num>50</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>من راجع زوجته أثناء محاولة الصلح لا يحتاج إلى عقد جديد ومن راجعها بعد صدور الحكم بالطلاق يحتاج إلى عقد جديد.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_51">
+      <ns0:num>51</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يمكن أن يراجع الرجل من طلقها ثلاث مرات متتالية إلا بعد أن تتزوج غيره وتطلق منه أو يموت عنها بعد البناء.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_52">
+      <ns0:num>52</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:right eId="art_52__para_1__right_1">
+            <ns0:p>إذا تبين للقاضي تعسف الزوج في الطلاق حكم للمطلقة بالتعويض عن الضرر اللاحق بها.</ns0:p>
+          </ns0:right>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_53">
+      <ns0:num>53</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:right eId="art_53__para_1__right_1">
+            <ns0:p>يجوز للزوجة أن تطلب التطليق للأسباب الآتية :</ns0:p>
+          </ns0:right>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item eId="art_53__list_1__item_1">
+            <ns0:num>1 –</ns0:num>
+            <ns0:p>عدم الإنفاق بعد صدور الحكم بوجوبه ما لم تكن عالمة بإعساره وقت الزواج، مع مراعاة <ns0:ref href="#art_78">المواد 78</ns0:ref> و<ns0:ref href="#art_79">79</ns0:ref>و<ns0:ref href="#art_80">80</ns0:ref> من هذا القانون،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_2">
+            <ns0:num>2 -</ns0:num>
+            <ns0:p>العيوب التي تحول دون تحقيق الهدف من الزواج،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_3">
+            <ns0:num>3 -</ns0:num>
+            <ns0:p>الهجر في المضجع فوق أربعة أشهر،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_4">
+            <ns0:num>4 -</ns0:num>
+            <ns0:p>الحكم على الزوج عن جريمة فيها مساس بشرف الأسرة وتستحيل معها مواصلة العشرة والحياة الزوجية،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_5">
+            <ns0:num>5 -</ns0:num>
+            <ns0:p>الغيبة بعد مرور سنة بدون عذر ولا نفقة،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_6">
+            <ns0:num>6 -</ns0:num>
+            <ns0:p>مخالفة الأحكام الواردة في <ns0:ref href="#art_8">المادة 8</ns0:ref> أعلاه،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_7">
+            <ns0:num>7 -</ns0:num>
+            <ns0:p>ارتكاب فاحشة مبينة،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_8">
+            <ns0:num>8 -</ns0:num>
+            <ns0:p>الشقاق المستمر بين الزوجين،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_9">
+            <ns0:num>9 -</ns0:num>
+            <ns0:p>مخالفة الشروط المتفق عليها في عقد الزواج،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_53__list_1__item_10">
+            <ns0:num>10 -</ns0:num>
+            <ns0:p>كل ضرر معتبر شرعا.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_53__bis">
+      <ns0:num>53 مكرر</ns0:num>
+      <ns0:heading>
+        <ns0:status>جديدة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:right eId="art_53__bis__para_1__right_1">
+            <ns0:p>يجوز للقاضي في حالة الحكم بالتطليق أن يحكم للمطلقة بالتعويض عن الضرر اللاحق بها.</ns0:p>
+          </ns0:right>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_54">
+      <ns0:num>54</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:right eId="art_54__para_1__right_1">
+            <ns0:p>يجوز للزوجة دون موافقة الزوج أن تخالع نفسها بمقابل مالي.</ns0:p>
+          </ns0:right>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>إذا لم يتفق الزوجان على المقابل المالي للخلع، يحكم القاضي بما لا يتجاوز قيمة صداق المثل وقت صدور الحكم.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_55">
+      <ns0:num>55</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>عند نشوز أحد الزوجين يحكم القاضي بالطلاق وبالتعويض للطرف المتضرر.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_56">
+      <ns0:num>56</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا اشتد الخصام بين الزوجين ولم يثبت الضرر وجب تعيين حكمين للتوفيق بينهما.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>يعين القاضي الحكمين، حكما من أهل الزوج وحكما من أهل الزوجة، وعلى هذين الحكمين أن يقدما تقريرا عن مهمتهما في أجل شهرين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_57">
+      <ns0:num>57</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تكون الأحكام الصادرة في دعاوى الطلاق والتطليق والخلع غير قابلة للاستئناف فيما عدا جوانبها المادية.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>تكون الأحكام المتعلقة بالحضانة قابلة للاستئناف.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_57__bis">
+      <ns0:num>57 مكرر</ns0:num>
+      <ns0:heading>
+        <ns0:status>جديدة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز للقاضي الفصل على وجه الاستعجال بموجب أمر على عريضة في جميع التدابير المؤقتة ولا سيما ما تعلق منها بالنفقة والحضانة والزيارة والمسكن.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_2_sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>آثار الطلاق</ns0:heading>
+    <ns0:subsection eId="chp_2_sec_2_subsec_1">
+      <ns0:heading>العدة</ns0:heading>
+      <ns0:article eId="art_58">
+        <ns0:num>58</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>تعتد المطلقة المدخول بها غير الحامل بثلاثة قروء، واليائس من المحيض بثلاثة أشهر من تاريخ التصريح بالطلاق.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_59">
+        <ns0:num>59</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>تعتد المتوفى عنها زوجها بمضي أربعة أشهر وعشرة أيام، وكذا زوجة المفقود من تاريخ صدور الحكم.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_60">
+        <ns0:num>60</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>عدة الحامل وضع حملها، وأقصى مدة الحمل عشرة (10) أشهر من تاريخ الطلاق أو الوفاة.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_61">
+        <ns0:num>61</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا تخرج الزوجة المطلقة ولا المتوفى عنها زوجها من السكن العائلي ما دامت في عدة طلاقها أو وفاة زوجها إلا في حالة الفاحشة المبينة <ns0:right eId="art_61__para_1__right_1">ولها الحق في النفقة في عدة الطلاق</ns0:right>.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="chp_2_sec_2_subsec_2">
+      <ns0:heading>الحضانة</ns0:heading>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: subsection:الأول > chapter:الثاني > section:الرابع
+- Chunk Type: mixed
+- Chunk Index: 32
+
+**Text to Convert:**
+المادة 96 : يساهم المجلس الشعبي الولائي بالتنسيق مع البلدية في كل نشاط اجتماعي يهدف إلى ضمان :
+- تنفيذ البرنامج الوطني للتحكم في النمو الديمغرافي،
+- حماية الأم والطفل،
+- مساعدة الطفولة،
+- مساعدة المسنين والأشخاص ذوي الاحتياجات الخاصة،
+مساعدة الأشخاص في وضع صعب والمحتاجين،
+- التكفل بالمشردين والمختلين عقليا.
+تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.
+المادة 97 : يساهم المجلس الشعبي الولائي في إنشاء الهياكل القاعدية الثقافية والرياضية والترفيهية والخاصة بالشباب وحماية التراث التاريخي والحفاظ عليه، بالتشاور مع البلديات وكل الهيئات الأخرى المكلفة بترقية هذه النشاطات أو الجمعيات التي تنشط في هذا الميدان.
+ويقدم مساعدته و ومساهمته في برامج النشاطات الرياضية والثقافية والخاصة بالشباب.
+المادة 98 : يساهم المجلس الشعبي الولائي في حماية التراث الثقافي والفني والتاريخي والحفاظ عليه بمساهمة المصالح التقنية المؤهلة وبالتنسيق مع البلديات وكل هيئة وجمعية معنية.
+ويطور كل عمل يرمي إلى ترقية التراث الثقافي والفني والتاريخي بالاتصال مع المؤسسات والجمعيات المعنية ويقترح كل التدابير الضرورية لتثمينه والحفاظ عليه.
+المادة 99 : يسهر المجلس الشعبي الولائي على حماية القدرات السياحية للولاية وتثمينها ويشجع كل استثمار متعلق بذلك.
+الفرع 7
+السكن
+المادة 100 : يمكن المجلس الشعبي الولائي أن يساهم في إنجاز برامج السكن.
+المادة 101 : يساهم المجلس الشعبي الولائي في عمليات تجديد وإعادة تأهيل الحظيرة العقارية المبنية وكذا الحفاظ على الطابع المعماري.
+كما يساهم المجلس الشعبي الولائي، بالتنسيق مع البلديات والمصالح التقنية المعنية في برنامج القضاء على السكن الهش وغير الصحي ومحاربته.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

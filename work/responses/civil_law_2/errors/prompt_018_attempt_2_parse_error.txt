@@ -1,0 +1,354 @@
+# XML Parsing Error - Prompt 18, Attempt 2
+# Error: XML parsing error: unbound prefix: line 36, column 8
+# Timestamp: 2025-10-25T14:03:09.910027
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_147">
+    <ns0:num>147</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا كان من تسلم غير مستحق حسن النية فلا يلزم أن يرد إلا ما تسلم.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>أما إذا كان سيئ النية فإنه يلزم أيضا برد الأرباح التي جناها، أو التي قصر في جنيها من الشيء الذي تسلمه بغير حق، وذلك من يوم الوفاء، أو من اليوم الذي أصبح فيه سيئ النية.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>وعلى أي حال يلزم من تسلم غير المستحق برد الثمرات من يوم رفع الدعوى.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_148">
+    <ns0:num>148</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا لم تتوافر أهلية التعاقد فيمن تسلم غير المستحق فلا يكون ملزما إلا بالقدر الذي أثرى به.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_149">
+    <ns0:num>149</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0s:content>
+          <p>تسقط دعوى استرداد ما دفع بغير حق بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه من دفع غير المستحق بحقه في الاسترداد وتسقط الدعوى في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</p>
+        </ns0s:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="sec_4_subsec_4">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>الفضالة</ns0:heading>
+    <ns0:article eId="art_150">
+      <ns0:num>150</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>
+              <ns0:def eId="art_150__def_1">الفضالة هي أن يتولى شخص عن قصد القيام بالشأن لحساب شخص آخر، دون أن يكون ملزما بذلك.</ns0:def>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_151">
+      <ns0:num>151</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تتحقق الفضالة ولو كان الفضولي، أثناء توليه شأنا لنفسه، قد تولى شأن غيره لما بين الأمرين من ارتباط لا يمكن معه القيام بأحدهما منفصلا عن الآخر.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_152">
+      <ns0:num>152</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تسري قواعد الوكالة إذا أجاز رب العمل ما قام به الفضولي.</p>ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_153">
+      <ns0:num>153</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يجب على الفضولي أن يمضي في العمل الذي بدأه إلى أن يتمكن رب العمل من مباشرته بنفسه كما يجب عليه أن يخطر بتدخله رب العمل متى استطاع ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_154">
+      <ns0:num>154</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يجب على الفضولي أن يبذل في القيام بالعمل عناية الشخص العادي، ويكون مسؤولا عن خطئه.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>ومع ذلك فللقاضي أن ينقص مبلغ التعويض المترتب على هذا الخطأ، إذا كانت الظروف تبرر ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا عهد الفضولي إلى غيره، بكل العمل الذي تكلف به أو ببعضه كان مسؤولا عن تصرفات نائبه، دون إخلال بما لرب العمل من الرجوع مباشرة على هذا النائب.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا تعدد الفضوليون في القيام بعمل واحد كانوا متضامنين في المسؤولية.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_155">
+      <ns0:num>155</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يلزم الفضولي بما يلزم به الوكيل من رد ما تسلمه بسبب الفضالة، وتقديم حساب ما قام به.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_156">
+      <ns0:num>156</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا مات الفضولي التزم ورثته بما يلزم به ورثة الوكيل طبقا لاحكام <ns0:ref href="#art_589__para_2">المادة 589 فقرة 2</ns0:ref>.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا مات رب العمل بقي الفضولي ملتزما نحو الورثة بما كان ملزما به نحو مورثهم.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_157">
+      <ns0:num>157</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يعتبر الفضولي نائبا عن رب العمل، متى كان قد بذل في إدارته عناية الشخص العادي، ولو لم تتحقق النتيجة المقصودة وفي هذه الحالة يكون رب العمل ملزma بتنفيذ التعهدات التي عقدها الفضولي لحسابه، وبتعويضه عن التعهدات التي التزم بها، وبرد النفقات الضرورية أو النافعة التي سوغتها الظروف، وبتعويضه عن الضرر الذي لحقه بسبب قيامه بالعمل، ولا يستحق الفضولي أجرا على عمله إلا إذا كان هذا العمل من أعمال مهنته.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_158">
+      <ns0:num>158</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا لم تتوافر في الفضولي أهلية التعاقد فلا يكون مسؤولا عن ادارته الا بالقدر الذي أثرى به، ما لم تكن مسئوليته ناشئة عن عمل غير مشروع.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>أما رب العمل فتبقى مسئوليته كاملة، ولو لم تتوافر فيه أهلية التعاقد.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_159">
+      <ns0:num>159</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تسقط الدعوى الناشئة عن الفضالة بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه كل طرف بحقه، وتسقط في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>
+```
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_147">
+    <ns0:num>147</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا كان من تسلم غير مستحق حسن النية فلا يلزم أن يرد إلا ما تسلم.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>أما إذا كان سيئ النية فإنه يلزم أيضا برد الأرباح التي جناها، أو التي قصر في جنيها من الشيء الذي تسلمه بغير حق، وذلك من يوم الوفاء، أو من اليوم الذي أصبح فيه سيئ النية.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>وعلى أي حال يلزم من تسلم غير المستحق برد الثمرات من يوم رفع الدعوى.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_148">
+    <ns0:num>148</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا لم تتوافر أهلية التعاقد فيمن تسلم غير المستحق فلا يكون ملزما إلا بالقدر الذي أثرى به.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_149">
+    <ns0:num>149</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0s:content>
+          <p>تسقط دعوى استرداد ما دفع بغير حق بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه من دفع غير المستحق بحقه في الاسترداد وتسقط الدعوى في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</p>
+        </ns0s:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="sec_4_subsec_4">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>الفضالة</ns0:heading>
+    <ns0:article eId="art_150">
+      <ns0:num>150</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>
+              <ns0:def eId="art_150__def_1">الفضالة هي أن يتولى شخص عن قصد القيام بالشأن لحساب شخص آخر، دون أن يكون ملزما بذلك.</ns0:def>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_151">
+      <ns0:num>151</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تتحقق الفضالة ولو كان الفضولي، أثناء توليه شأنا لنفسه، قد تولى شأن غيره لما بين الأمرين من ارتباط لا يمكن معه القيام بأحدهما منفصلا عن الآخر.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_152">
+      <ns0:num>152</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تسري قواعد الوكالة إذا أجاز رب العمل ما قام به الفضولي.</p>ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_153">
+      <ns0:num>153</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يجب على الفضولي أن يمضي في العمل الذي بدأه إلى أن يتمكن رب العمل من مباشرته بنفسه كما يجب عليه أن يخطر بتدخله رب العمل متى استطاع ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_154">
+      <ns0:num>154</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يجب على الفضولي أن يبذل في القيام بالعمل عناية الشخص العادي، ويكون مسؤولا عن خطئه.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>ومع ذلك فللقاضي أن ينقص مبلغ التعويض المترتب على هذا الخطأ، إذا كانت الظروف تبرر ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا عهد الفضولي إلى غيره، بكل العمل الذي تكلف به أو ببعضه كان مسؤولا عن تصرفات نائبه، دون إخلال بما لرب العمل من الرجوع مباشرة على هذا النائب.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا تعدد الفضوليون في القيام بعمل واحد كانوا متضامنين في المسؤولية.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_155">
+      <ns0:num>155</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يلزم الفضولي بما يلزم به الوكيل من رد ما تسلمه بسبب الفضالة، وتقديم حساب ما قام به.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_156">
+      <ns0:num>156</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا مات الفضولي التزم ورثته بما يلزم به ورثة الوكيل طبقا لاحكام <ns0:ref href="#art_589__para_2">المادة 589 فقرة 2</ns0:ref>.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>وإذا مات رب العمل بقي الفضولي ملتزما نحو الورثة بما كان ملزما به نحو مورثهم.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_157">
+      <ns0:num>157</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>يعتبر الفضولي نائبا عن رب العمل، متى كان قد بذل في إدارته عناية الشخص العادي، ولو لم تتحقق النتيجة المقصودة وفي هذه الحالة يكون رب العمل ملزma بتنفيذ التعهدات التي عقدها الفضولي لحسابه، وبتعويضه عن التعهدات التي التزم بها، وبرد النفقات الضرورية أو النافعة التي سوغتها الظروف، وبتعويضه عن الضرر الذي لحقه بسبب قيامه بالعمل، ولا يستحق الفضولي أجرا على عمله إلا إذا كان هذا العمل من أعمال مهنته.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_158">
+      <ns0:num>158</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا لم تتوافر في الفضولي أهلية التعاقد فلا يكون مسؤولا عن ادارته الا بالقدر الذي أثرى به، ما لم تكن مسئوليته ناشئة عن عمل غير مشروع.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>أما رب العمل فتبقى مسئوليته كاملة، ولو لم تتوافر فيه أهلية التعاقد.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_159">
+      <ns0:num>159</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تسقط الدعوى الناشئة عن الفضالة بانقضاء عشر (10) سنوات من اليوم الذي يعلم فيه كل طرف بحقه، وتسقط في جميع الأحوال بانقضاء خمسة عشرة (15) سنة من اليوم الذي ينشأ فيه هذا الحق.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>

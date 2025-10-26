@@ -1,0 +1,98 @@
+# XML Parsing Error - Prompt 59, Attempt 1
+# Error: XML parsing error: mismatched tag: line 44, column 22
+# Timestamp: 2025-10-25T15:10:52.133560
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:subsection eId="sec_1_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_501">
+    <ns0:num>501</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يحق للمؤجر ، ضمانا لحقوقه الناشئة عن الإيجار، أن يحبس جميع المنقولات القابلة للحجز الموجودة في العين المؤجرة مادامت مثقلة بامتياز المؤجر ، ولو لم تكن مملوكة للمستأجر .</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجوز للمؤجر أن يعترض على نقلها، وإذا نقلت رغم اعتراضه أو دون علمه، جاز له استردادها من الحائز ولو كان حسن النية، ولهذا الأخير المطالبة بحقوقه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ولا يجوز للمؤجر استعمال حقه في الحبس أو في الاسترداد إذا كان نقل هذه المنقولات تقتضيه حرفة المستأجر، أو تقتضيه شؤون الحياة العادية، أو كانت المنقولات التي أبقيت في العين المؤجرة أو التي طلب استردادها تفي ببدل الإيجار.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_502">
+    <ns0:num>502</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة عند انتهاء مدة الإيجار فإذا أبقاها تحت يده دون حق وجب عليه أن يدفع للمؤجر تعويضا باعتبار القيمة الإيجارية للعين وباعتبار ما لحق المؤجر من ضرر.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_503">
+    <ns0:num>503</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة بالحالة التي كانت عليها وقت تسلمها، ويحرر وجاهيا محضر أو بيان وصفي بذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تم رد العين المؤجرة دون تحرير محضر أو دون بيان وصفها، يفترض في المؤجر أنه استردها في حالة حسنة ما لم يثبت العكس.</ns0:p>
+      </ns0:content>
+    
+
+## Cleaned Response:
+<ns0:subsection eId="sec_1_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_501">
+    <ns0:num>501</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يحق للمؤجر ، ضمانا لحقوقه الناشئة عن الإيجار، أن يحبس جميع المنقولات القابلة للحجز الموجودة في العين المؤجرة مادامت مثقلة بامتياز المؤجر ، ولو لم تكن مملوكة للمستأجر .</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجوز للمؤجر أن يعترض على نقلها، وإذا نقلت رغم اعتراضه أو دون علمه، جاز له استردادها من الحائز ولو كان حسن النية، ولهذا الأخير المطالبة بحقوقه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ولا يجوز للمؤجر استعمال حقه في الحبس أو في الاسترداد إذا كان نقل هذه المنقولات تقتضيه حرفة المستأجر، أو تقتضيه شؤون الحياة العادية، أو كانت المنقولات التي أبقيت في العين المؤجرة أو التي طلب استردادها تفي ببدل الإيجار.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_502">
+    <ns0:num>502</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة عند انتهاء مدة الإيجار فإذا أبقاها تحت يده دون حق وجب عليه أن يدفع للمؤجر تعويضا باعتبار القيمة الإيجارية للعين وباعتبار ما لحق المؤجر من ضرر.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_503">
+    <ns0:num>503</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يجب على المستأجر أن يرد العين المؤجرة بالحالة التي كانت عليها وقت تسلمها، ويحرر وجاهيا محضر أو بيان وصفي بذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تم رد العين المؤجرة دون تحرير محضر أو دون بيان وصفها، يفترض في المؤجر أنه استردها في حالة حسنة ما لم يثبت العكس.</ns0:p>
+      </ns0:content>

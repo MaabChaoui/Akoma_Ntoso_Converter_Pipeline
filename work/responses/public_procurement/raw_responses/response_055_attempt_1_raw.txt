@@ -1,0 +1,155 @@
+# Prompt 55 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:00:11.007523
+# Response Time: 43.12 seconds
+# ============================================================
+
+```xml
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_177">
+    <ns0:num>177</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_177__obligation_1">يجب أن تعتمد لجنة صفقات المصلحة المتعاقدة النظام الداخلي النموذجي الموافق عليه وفق الشروط المنصوص عليها في <ns0:ref href="#">المادة 183</ns0:ref> أدناه.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_178">
+    <ns0:num>178</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تتوج الرقابة التي تمارسها لجنة صفقات المصلحة المتعاقدة بمقرر منح التأشيرة أو رفضها خلال أجل أقصاه عشرون (20) يوما، ابتداء من تاريخ إيداع الملف كاملا لدى كتابة هذه اللجنة. ويسير أجل دراسة الطعون بموجب أحكام <ns0:ref href="#">المادة 82 من هذا المرسوم</ns0:ref>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="sec_5_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>اختصاص اللجنة القطاعية للصفقات العمومية وتشكيلها</ns0:heading>
+    <ns0:article eId="art_179">
+      <ns0:num>179</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تحدث لدى كل دائرة وزارية لجنة قطاعية للصفقات تكون مختصة في حدود المستويات المحددة في <ns0:ref href="#">المادة 184</ns0:ref> أدناه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_180">
+      <ns0:num>180</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تتمثل صلاحيات اللجنة القطاعية للصفقات فيما يأتي :</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- مراقبة صحة إجراءات إبرام الصفقات العمومية،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- مساعدة المصالح المتعاقدة التابعة لها في مجال تحضير الصفقات العمومية وإتمام تراتيبها،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- المساهمة في تحسين ظروف مراقبة صحة إجراءات إبرام الصفقات العمومية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+      </ns0:list>
+    </ns0:article>
+    <ns0:article eId="art_181">
+      <ns0:num>181</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تختص اللجنة القطاعية للصفقات بدراسة الملفات التابعة لقطاع آخر، عندما تتصرف الدائرة الوزارية المعنية، في إطار صلاحياتها، لحساب دائرة وزارية أخرى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_182">
+      <ns0:num>182</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تختص اللجنة القطاعية للصفقات في مجال الرقابة بدراسة مشاريع دفاتر الشروط والصفقات والملاحق والطعون المنصوص عليها في <ns0:ref href="#">المادة 82 من هذا المرسوم</ns0:ref> المتعلقة بكل المصالح المتعاقدة التابعة للقطاع المعني.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_183">
+      <ns0:num>183</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تتولى اللجنة القطاعية للصفقات في مجال التنظيم، ما يأتي:</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- تقترح أي تدبير من شأنه تحسين ظروف مراقبة صحة إبرام الصفقات العمومية،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- تقترح النظام الداخلي النموذجي الذي يحكم عمل لجان الصفقات المذكور في <ns0:ref href="#">المادتين 177</ns0:ref> و<ns0:ref href="#">190 من هذا المرسوم</ns0:ref>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+      </ns0:list>
+    </ns0:article>
+    <ns0:article eId="art_184">
+      <ns0:num>184</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تفصل اللجنة القطاعية للصفقات في مجال الرقابة، في كل مشروع :</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- دفتر شروط أو صفقة أشغال يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مليار دينار (1.000.000.000 دج)، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في <ns0:ref href="#">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- دفتر شروط أو صفقة لوازم يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، ثلاثمائة مليون دينار (300.000.000 دج) وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في <ns0:ref href="#">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- دفتر شروط أو صفقة خدمات يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مائتي مليون دينار (200.000.000 دج) وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في <ns0:ref href="#">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- دفتر شروط أو صفقة دراسات يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مائة مليون دينار(100.000.000 دج)، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في <ns0:ref href="#">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- دفتر شروط أو صفقة أشغال أو لوازم للإدارة المركزية، يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، اثني عشر</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+      </ns0:list>
+    </ns0:article>
+  </ns0:subsection>
+</fragment>
+```

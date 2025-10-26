@@ -1,0 +1,19 @@
+{
+  "index": 50,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الخامس",
+    "subsection:التمهيدي"
+  ],
+  "articles": [
+    "155",
+    "213",
+    "156"
+  ],
+  "start_line": 859,
+  "end_line": 891,
+  "size": 2467,
+  "file": "chunk_050.txt"
+}

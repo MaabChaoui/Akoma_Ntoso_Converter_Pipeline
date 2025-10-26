@@ -1,0 +1,12 @@
+<ns0:article eId="art_212" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>212</ns0:num>
+  <ns0:paragraph>
+    <ns0:content>
+      <ns0:p>إذا كان الالتزام مقترنا بأجل ،واقف، فإنه لا يكون نافذا الا في الوقت الذي ينقضي فيه الأجل على انه <ns0:right refersTo="#creditor">يجوز للدائن، حتى قبل انقضاء الأجل، أن يتخذ من الاجراءات ما يحافظ به على حقوقه</ns0:right>، <ns0:right refersTo="#creditor">وله بوجه خاص أن يطالب بتأمين إذا خشى افلاس المدين، أو عسره واستند في ذلك إلى سبب معقول</ns0:right>.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+  <ns0:paragraph>
+    <ns0:content>
+      <ns0:p>ويترتب على انقضاء الأجل الفاسخ <ns0:obligation refersTo="#debtor">زوال الالتزام</ns0:obligation> ، دون أن يكون لهذا الزوال أثر رجعي.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>

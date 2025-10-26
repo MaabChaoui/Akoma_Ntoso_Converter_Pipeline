@@ -1,0 +1,14 @@
+# Prompt 96 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T16:09:10.618338
+# Response Time: 75.18 seconds
+# ============================================================
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../schemas/akomantoso30.xsd">
+  <ns0:fragment eId="chp_2_sec_1_to_sec_2_fragment">
+    <ns0:article eId="art_853">
+      <ns0:num>853</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ينتهي <ns0:term refersTo="#right">حق الانتفاع</ns0:term> بهلاك الشيء الا أنه ينتقل من شيء الهالك إلى ما قد يقابل قيمته، وإذا لم يكن الهلاك راجعا إلى خطأ المالك فلا يجبر المالك على إعادة الشيء إلى أصله ولكنه إذا أعاده رجع <ns0:term refersTo="#right">حق الانتفاع</ns0:term> إلى المنتفع إذا لم يكن الهلاك بسببه وفي هذه الحالة تطبق <ns0:ref href="#art_848

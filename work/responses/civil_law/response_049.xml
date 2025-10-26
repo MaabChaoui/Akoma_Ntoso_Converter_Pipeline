@@ -1,0 +1,144 @@
+<ns0:fragment eId="sec_1_subsec_2__ch_49" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_400">
+    <ns0:num>400</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تنازل شخص عن حق متنازع فيه فللمتنازل ضده أن يتخلص من هذا الشخص برد ثمن البيع الحقيقي له والمصاريف الواجبة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:def eId="art_400__para_2__def_1">ويعتبر الحق متنازعا فيه إذا رفعت من أجله دعوى أو كان محل نزاع جوهري.</ns0:def>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_401">
+    <ns0:num>401</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا تسري أحكام <ns0:ref href="#art_400">المادة 400</ns0:ref> في الأموال الآتية :</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list>
+      <ns0:item>
+        <ns0:p>- إذا كان الحق المتنازع فيه داخلا ضمن مجموعة أموال بيعت جزافا بثمن واحد،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- إذا كان الحق المتنازع فيه مشاعا بين ورثة أو شركاء وباع أحدهم نصيبه للآخر،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- إذا تنازل المدين لدائنه عن حق متنازع فيه وفاء للدين الثابت في ذمته،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>- إذا كان الحق المتنازع فيه يكون دينا مترتبا على عقار وبيع الحق لحائز العقار.</ns0:p>
+      </ns0:item>
+    </ns0:list>
+  </ns0:article>
+  <ns0:article eId="art_402">
+    <ns0:num>402</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يجوز للقضاة، ولا للمدافعين القضائيين، ولا للمحامين ولا للموثقين ولا لكتاب الضبط، أن يشتروا بانفسهم مباشرة ولا بواسطة اسم مستعار الحق المتنازع فيه كله أو بعضه إذا كان النظر في النزاع يدخل في اختصاص المحكمة التي يباشرون أعمالهم في دائرتها والا كان البيع باطلا.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_403">
+    <ns0:num>403</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يجوز للمحامين ولا للمدافعين القضائيين أن يتعاملوا مع موكليهم في الحقوق المتنازع فيها سواء كان التعامل بأسمائهم أو بأسماء مستعارة إذا كانوا هم الذين تولوا الدفاع عنها والا كانت المعاملة باطلة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subdivision eId="sec_1_subsec_2_subdiv_3">
+    <ns0:num>3 -</ns0:num>
+    <ns0:heading>بيع التركة</ns0:heading>
+    <ns0:article eId="art_404">
+      <ns0:num>404</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>من باع تركة دون أن يفصل مشتملاتها، لا يضمن الا صفته كوارث ما لم يقع اتفاق يخالف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_405">
+      <ns0:num>405</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا بيعت تركة فلا يسري البيع في حق الغير الا إذا قام المشتري بالاجراءات الواجبة لنقل كل حق اشتملت عليه التركة فإذا نص القانون على اجراءات لنقل الحقوق المذكورة بين المتعاقدين وجب أيضا أن تتم هذه الاجراءات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_406">
+      <ns0:num>406</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان البائع قد استوفي ما للتركة من ديون أو باع شيئا منها وجب أن يرد للمشتري ماقبضه، ما لم يكن قد اشترط صراحة عدم الرد وقت انعقاد البيع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_407">
+      <ns0:num>407</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يرد المشتري للبائع وقت انعقاد البيع ما قد وفاه هذا الأخير من ديون التركة ويحسب للبائع كل ما يكون دائنا به للتركة ما لم يوجد اتفاق يقضي بخلاف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subdivision>
+  <ns0:subdivision eId="sec_1_subsec_2_subdiv_4">
+    <ns0:num>4 -</ns0:num>
+    <ns0:heading>البيع في مرض الموت</ns0:heading>
+    <ns0:article eId="art_408">
+      <ns0:num>408</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا باع المريض مرض الموت لوارث فإن البيع لا يكون ناجزا الا إذا أقره باقي الورثة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أما إذا تم البيع للغير في نفس الظروف فإنه يعتبر غير مصادق عليه ومن أجل ذلك يكون قابلا للابطال.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_409">
+      <ns0:num>409</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا تسري أحكام <ns0:ref href="#art_408">المادة 408</ns0:ref> على الغير الحسن النية إذا كان الغير قد كسب بعوض حقا عينيا على الشيء المبيع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subdivision>
+  <ns0:subdivision eId="sec_1_subsec_2_subdiv_5">
+    <ns0:num>5 -</ns0:num>
+    <ns0:heading>بيع النائب لنفسه</ns0:heading>
+    <ns0:article eId="art_410">
+      <ns0:num>410</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز لمن ينوب عن غيره بمقتضى اتفاق أو نص قانوني أو أمر من السلطة المختصة أن يشتري باسمه مباشرة أو باسم مستعار ولو بطريق المزاد العلني ما كلف ببيعه بموجب النيابة كل ذلك ما لم تاذن به السلطة القضائية مع مراعاة الأحكام الخاصة والواردة في نصوص قانونية أخرى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_411">
+      <ns0:num>411</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز للسماسرة، ولا للخبراء أن يشتروا الأموال المعهودة إليهم ببيعها أو تقدير قيمتها، سواء بانفسهم مباشرة أو باسم مستعار.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_412">
+      <ns0:num>412</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يصح البيع في الأحوال المشار إليها في <ns0:ref href="#art_410">المادتين 410</ns0:ref> و <ns0:ref href="#art_411">411</ns0:ref> إذا أجازه من تم البيع لحسابه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subdivision>
+</ns0:fragment>

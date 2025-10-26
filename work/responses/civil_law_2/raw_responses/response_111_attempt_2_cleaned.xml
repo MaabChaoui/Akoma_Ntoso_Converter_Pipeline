@@ -1,0 +1,11 @@
+<ns0:fragment eId="chunk_111" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_958">
+    <ns0:num>958</ns0:num>
+    <ns0:paragraph>
+      <ns0:obligation eId="art_958__para_1__obligation_1">يتولى الدائن المرتهن إدارة الشيء المرهون وعليه أن يبذل في ذلك من العناية ما يبذله الرجل المعتاد، وليس له أن يغير من طريقة استغلال الشيء المرهون إلا برضاء الراهن، ويجب عليه أن يبادر بإخطار الراهن عن كل أمر بمقتضى تدخله.</ns0:obligation>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>فإذا أساء الدائن استعمال هذا الحق أو أدار الشيء إدارة سيئة أو ارتكب في ذلك إهمالا جسيما، <ns0:right eId="art_958__para_2__right_1">كان للراهن الحق في أن يطلب وضع الشيء تحت الحراسة أو أن يسترده مقابل دفع ما عليه.</ns0:right></ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art

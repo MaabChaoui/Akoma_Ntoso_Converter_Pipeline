@@ -1,0 +1,106 @@
+{
+  "timestamp": "2025-10-24T21:23:31.029068",
+  "input_file": "/home/maab/Documents/pfe/gemini/laws/family_law.txt",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/chunks/family_law",
+  "total_lines": 599,
+  "total_chunks": 16,
+  "max_chunk_size": 3000,
+  "chunks": [
+    {
+      "index": 0,
+      "type": "mixed",
+      "articles_count": 3,
+      "size": 762
+    },
+    {
+      "index": 2,
+      "type": "mixed",
+      "articles_count": 17,
+      "size": 2932
+    },
+    {
+      "index": 3,
+      "type": "mixed",
+      "articles_count": 21,
+      "size": 2570
+    },
+    {
+      "index": 4,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 1746
+    },
+    {
+      "index": 5,
+      "type": "mixed",
+      "articles_count": 17,
+      "size": 2926
+    },
+    {
+      "index": 6,
+      "type": "mixed",
+      "articles_count": 19,
+      "size": 2611
+    },
+    {
+      "index": 7,
+      "type": "mixed",
+      "articles_count": 17,
+      "size": 2700
+    },
+    {
+      "index": 8,
+      "type": "mixed",
+      "articles_count": 22,
+      "size": 2912
+    },
+    {
+      "index": 9,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 944
+    },
+    {
+      "index": 10,
+      "type": "mixed",
+      "articles_count": 23,
+      "size": 2964
+    },
+    {
+      "index": 11,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2627
+    },
+    {
+      "index": 12,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2989
+    },
+    {
+      "index": 13,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2016
+    },
+    {
+      "index": 14,
+      "type": "mixed",
+      "articles_count": 29,
+      "size": 2929
+    },
+    {
+      "index": 15,
+      "type": "mixed",
+      "articles_count": 20,
+      "size": 2689
+    },
+    {
+      "index": 16,
+      "type": "article",
+      "articles_count": 1,
+      "size": 492
+    }
+  ]
+}

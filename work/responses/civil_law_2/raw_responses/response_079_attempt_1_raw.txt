@@ -1,0 +1,113 @@
+# Prompt 79 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:40:49.729273
+# Response Time: 39.80 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="sec_1_subsec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:article eId="art_704">
+    <ns0:num>704</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_704__para_1__content__right_1">لمالك الحائط المشترك أن يستعمله بحسب الغرض الذي أعد له وأن يضع فوقه عوارض ليسند عليها السقف دون أن يحمل الحائط فوق طاقته.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_704__para_2__content__obligation_1">فإذا لم يعد الحائط المشترك صالحا للغرض الذي خصص له فإن نفقة ترميمه، وإعادة بنائه تكون على الشركاء كل بنسبة حصته فيه.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_705">
+    <ns0:num>705</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_705__para_1__content__right_1">للمالك إذا كانت له مصلحة جدية في تعلية الحائط المشترك أن يعليه بشرط أن لا يلحق بشريكه ضررا بليغا</ns0:right>، <ns0:obligation eId="art_705__para_1__content__obligation_1">وعليه أن يتحمل وحده نفقة التعلية وصيانة الجزء المعلى وأن يقوم بالأعمال اللازمة لجعل الحائط قادرا على حمل زيادة العبء الناشئ عن التعلية دون أن يفقد شيئا من متانته.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_705__para_2__content__obligation_1">فإذا لم يكن الحائط المشترك صالحا لتحمل التعلية فعلى من يرغب فيها من الشركاء أن يعيد بناء الحائط كله على نفقته بحيث يقع ما زاد من سمكه في ناحيته هو بقدر الاستطاعة، ويظل الحائط المجدد في غير الجزء المعلى مشتركا دون أن يكون للجار الذي أحدث التعلية حق في التعويض.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_706">
+    <ns0:num>706</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_706__para_1__content__right_1">يمكن للجار الذي لم يسهم في نفقات التعلية أن يصبح شريكا في الجزء المعلي إذا هو دفع نصف ما انفق عليه وقيمة نصف الأرض التي تقوم عليها زيادة السمك إن كانت هناك زيادة.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_707">
+    <ns0:num>707</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_707__para_1__content__def_1">يعد الحائط الذي يكون في وقت إنشائه فاصلا بين بنائين مشتركا حتى مفرقهما ما لم يقم الدليل على عكس ذلك.</ns0:def>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_708">
+    <ns0:num>708</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>ليس لجار أن يجبر جاره على تحويط ملكه ولا على التنازل عن جزء من حائط أو من الأرض التي يقوم عليها الحائط الا في الحالة المذكورة في <ns0:ref href="#art_697">المادة 697</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه ليس لمالك الحائط أن يهدمه مختارا دون عذر قانوني إن كان هذا يضر الجار الذي يستتر ملكه بالحائط.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_709">
+    <ns0:num>709</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يجوز للجار أن يكون له على جاره له مطل مواجه على مسافة تقل عن مترين، وتقاس المسافة من ظهر الحائط الذي يوجد له المطل أو من الحافة الخارجية للشرفة، أو من النتؤ.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا كسب أحد بالتقادم الحق في مطل مواجه لملك الجار على مسافة تقل عن مترين، فلا يجوز لهذا الجار أن يبني على مسافة تقل عن مترين تقاس بالطريقة السابق بيانها أعلاه، وذلك على طول البناء الذي فتح فيه المطل.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_710">
+    <ns0:num>710</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يجوز أن يكون لجار على جاره مطل منحرف على مسافة تقل عن ستين (60) سنتيمترا من حرف المطل على أن هذا التحريم يبطل إذا كان هذا المطل المنحرف على العقار المجاور هو في الوقت ذاته مطل مواجه للطريق العام.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_711">
+    <ns0:num>711</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا تشترك أية مسافة لفتح المناور، التي تقام من ارتفاع مترين من أرض الغرفة التي يراد إنارتها.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_711__para_2__content__def_1">ولا يقصد بها الا مرور الهواء ونفاذ النور، دون أن يمكن الاطلاع منها على العقار المجاور.</ns0:def>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_712">
+    <ns0:num>712</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_712__para_1__content__obligation_1">يجب أن تنشأ المصانع، والآبار، والآلات البخارية وجميع المؤسسات المضرة بالجيران على المسافات المبينة في اللوائح وبالشروط التي تفرضها.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>
+```

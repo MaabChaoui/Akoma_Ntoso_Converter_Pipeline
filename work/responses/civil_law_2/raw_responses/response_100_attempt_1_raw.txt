@@ -1,0 +1,103 @@
+# Prompt 100 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:15:09.711460
+# Response Time: 49.34 seconds
+# ============================================================
+
+```xml
+<ns0:book eId="book_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>الحقوق العينية التبعية أو التأمينات العينية</ns0:heading>
+  <ns0:chapter eId="book_4__chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>الرهن الرسمي</ns0:heading>
+    <ns0:article eId="art_882">
+      <ns0:num>882</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:def eId="art_882__para_1__def_1">الرهن الرسمي عقد يكسب به الدائن حقا عينيا، على عقار لوفاء دينه</ns0:def>، <ns0:right eId="art_882__para_1__right_1">يكون له بمقتضاه أن يتقدم على الدائنين التالين له في المرتبة في استيفاء حقه من ثمن ذلك العقار في أي يد كان</ns0:right>.
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:section eId="book_4__chp_1__sec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>انشاء الرهن</ns0:heading>
+      <ns0:article eId="art_883">
+        <ns0:num>883</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            لا ينعقد الرهن إلا بعقد رسمي أو حكم أو بمقتضى القانون.
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:obligation eId="art_883__para_2__obligation_1">وتكون مصاريف العقد على الراهن إلا إذا اتفق على غير ذلك.</ns0:obligation>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_884">
+        <ns0:num>884</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            يجوز أن يكون الراهن هو المدين نفسه أو شخصا آخر يقدم رهنا لمصلحة المدين.
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:obligation eId="art_884__para_2__obligation_1">وفي كلتا الحالتين يجب أن يكون الراهن مالكا للعقار المرهون وأهلا للتصرف فيه.</ns0:obligation>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_885">
+        <ns0:num>885</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:right eId="art_885__para_1__right_1">يبقى صحيحا لمصلحة الدائن المرتهن الرهن الصادر من المالك الذي تقرر إبطال سند ملكيته، أو فسخه، أو إلغاؤه أو زواله لأي سبب آخر، إذا ثبت أن الدائن كان حسن النية وقت إبرام عقد الرهن.</ns0:right>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_886">
+        <ns0:num>886</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            لا يجوز أن ينعقد الرهن إلا على عقار ما لم يوجد نص يقضي بغير ذلك.
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:obligation eId="art_886__para_2__obligation_1">ويجب أن يكون العقار المرهون مما يصح التعامل فيه وبيعه بالمزاد العلني، وأن يكون معينا بالذات تعيينا دقيقا من حيث طبيعته وموقعه، وأن يرد هذا التعيين إما في عقد الرهن ذاته أو في عقد رسمي لاحق، وإلا كان الرهن باطلا.</ns0:obligation>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_887">
+        <ns0:num>887</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            يشمل الرهن ملحقات العقار المرهون التي تعتبر عقارا، ويشمل بوجه خاص حقوق الارتفاق والعقارات بالتخصيص وكافة التحسينات والانشاءات التي تعود بالمنفعة على المالك، ما لم يتفق على غير ذلك، مع عدم الاخلال بامتياز المبالغ المستحقة للمقاولين والمهندسين المعماريين المنصوص عليه في <ns0:ref href="#art_997">المادة 997</ns0:ref>.
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_888">
+        <ns0:num>888</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            توقف وتوزع ثمار العقار المرهون وإيراده مثلما يوقف ويوزع ثمن العقار ابتداءا من تسجيل نزع الملكية الذي هو بمثابة الحجز العقاري.
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_889">
+        <ns0:num>889</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            يجوز لمالك المباني القائمة على أرض الغير أن يرهنها وفي هذه الحالة <ns0:right eId="art_889__para_1__right_1">يكون للدائن حق التقدم في استيفاء الدين من ثمن الانقاض إذا هدمت المباني، ومن التعويض الذي يدفعه مالك الأرض إذا استبقى المباني وفقا للأحكام الخاصة بالالتصاق</ns0:right>.
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_890">
+        <ns0:num>890</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            يبقى نافذا الرهن الصادر من جميع الملاكين لعقار شائع، أيا كانت النتيجة التي تترتب على قسمة العقار فيما بعد أو على بيعه لعدم إمكان قسمته.
+          </ns0:paragraph>
+          <ns0:paragraph>
+            وإذا رهن أحد الشركاء حصته الشائعة في العقار أو جزءا مفرزا من هذا العقار، ثم وقع في نصيبه عند القسمة أعيان غير التي رهنها انتقل الرهن بمرتبته إلى الأعيان المخصصة له بقدر يعادل قيمة العقار الذي كان مرهونا في الأصل، ويبين هذا القدر بأمر على عريضة. <ns0:obligation eId="art_890__para_2__obligation_1">ويقوم الدائن المرتهن بإجراء قيد جديد يبين فيه القدر الذي انتقل إليه الرهن خلال تسعين يوما من الوقت الذي يخطره فيه أي ذي شأن بتسجيل القسمة</ns0:obligation> ولا يضر انتقال الرهن على هذا الوجه برهن صدر من جميع الشركاء ولا بامتياز المتقاسمين.
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:book>
+```

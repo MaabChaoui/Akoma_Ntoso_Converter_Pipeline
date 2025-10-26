@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:السادس > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 60
+
+**Text to Convert:**
+- متابعة رفع التحفظات المنصوص عليها في المادة 195 من هذا المرسوم بالاتصال مع المقرر.
+المادة 200 : يترتب، في حالة رفض لجنة صفقات المصلحة المتعاقدة منح التأشيرة، ما يأتي :
+- يمكن الوزير أو مسؤول الهيئة العمومية المعني، بناء على تقرير من المصلحة المتعاقدة، أن يتجاوز ذلك بمقرر معلل،
+- يمكن الوالي، في حدود صلاحياته وبناء على تقرير من المصلحة المتعاقدة، أن يتجاوز ذلك بمقرر معلل ويعلم وزير الداخلية والجماعات المحلية بذلك،
+- يمكن رئيس المجلس الشعبي البلدي، في حدود صلاحياته وبناء على تقرير من المصلحة المتعاقدة، أن يتجاوز ذلك بمقرر معلل ويعلم الوالي المختص بذلك.
+وفي جميع الحالات ترسل نسخة من مقرر التجاوز المعد حسب الشروط المنصوص عليها في التشريع والتنظيم المعمول بهما، إلى مجلس المحاسبة وإلى الوزير المكلف بالمالية سلطة ضبط الصفقات العمومية وتفويضات المرفق العام والمفتشية العامة للمالية وإلى لجنة الصفقات المعنية.
+المادة 201 : إذا رفضت لجنة الصفقات للهيئة العمومية أو اللجنة القطاعية للصفقات منح التأشيرة، يمكن مسؤول الهيئة العمومية أو الوزير المعني، حسب الحالة، بناء على تقرير من المصلحة المتعاقدة أن يتجاوز ذلك بمقرر معلل.
+ترسل نسخة من مقرر التجاوز ، المعد حسب الشروط المنصوص عليها في التشريع والتنظيم المعمول بهما، إلى مجلس المحاسبة وإلى الوزير المكلف بالمالية سلطة ضبط الصفقات العمومية وتفويضات المرفق العام والمفتشية العامة للمالية) وإلى لجنة الصفقات المعنية.
+المادة 202 : لا يمكن اتخاذ مقرر التجاوز، في حالة رفض التأشيرة المعلل لعدم مطابقة الأحكام التشريعية. وفي حالة
+رفض التأشيرة المعلل لعدم مطابقة الأحكام التنظيمية، فإن مقرر التجاوز يفرض على المراقب المالي والمحاسب العمومي المكلف.
+ومهما يكن من أمر، فإنه لا يمكن اتخاذ مقرر التجاوز بعد أجل تسعين (90) يوما، ابتداء من تاريخ تبليغ رفض التأشيرة.
+الفصل السادس
+الاتصال وتبادل المعلومات بالطريقة الإلكترونية
+القسم الأول
+الاتصال بالطريقة الإلكترونية
+المادة 203 : تؤسس بوابة إلكترونية للصفقات العمومية، تسير من طرف الوزارة المكلفة بالمالية والوزارة المكلفة بتكنولوجيات الإعلام والاتصال، كل فيما يخصه، ويحدد في هذا المجال، قرار مشترك بين الوزير المكلف بالمالية والوزير المكلف بتكنولوجيات الإعلام والاتصال صلاحيات كل دائرة وزارية.
+يحدد محتوى البوابة وكيفيات تسييرها بموجب قرار من الوزير المكلف بالمالية.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

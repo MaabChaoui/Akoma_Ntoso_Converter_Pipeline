@@ -1,0 +1,49 @@
+# XML Parsing Error - Prompt 12, Attempt 3
+# Error: XML parsing error: mismatched tag: line 20, column 94
+# Timestamp: 2025-10-25T13:53:39.975993
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_89">
+    <ns0:num>89</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا صدر الاكراه من غير المتعاقدين، <ns0:right eId="art_89__right_1">فليس للمتعاقد المكره أن يطلب إبطال العقد</ns0:right> الا إذا اثبت أن المتعاقد الآخر كان يعلم أو كان من المفروض حتما أن يعلم بهذا الاكراه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_90">
+    <ns0:num>90</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كانت التزامات أحد المتعاقدين متفاوتة كثيرا في النسبة مع ما حصل عليه هذا
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_89">
+    <ns0:num>89</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا صدر الاكراه من غير المتعاقدين، <ns0:right eId="art_89__right_1">فليس للمتعاقد المكره أن يطلب إبطال العقد</ns0:right> الا إذا اثبت أن المتعاقد الآخر كان يعلم أو كان من المفروض حتما أن يعلم بهذا الاكراه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_90">
+    <ns0:num>90</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كانت التزامات أحد المتعاقدين متفاوتة كثيرا في النسبة مع ما حصل عليه هذا

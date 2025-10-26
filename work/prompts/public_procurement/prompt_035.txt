@@ -1,0 +1,51 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 35
+
+**Text to Convert:**
+المادة 102 : يجب أن تراعى في صيغ مراجعة الأسعار الأهمية المتعلقة بطبيعة كل خدمة في الصفقة من خلال تطبيق معاملات وأرقام استدلالية تخص "المواد" و"الأجور" و"العتاد".
+وتتمثل المعاملات التي يجب مراعاتها في صيغ مراجعة الأسعار، فيما يأتي :
+- المعاملات المحددة مسبقا والواردة في الوثائق المتعلقة باستشارة المؤسسات، باستثناء الحالات المبررة كما ينبغي، المعاملات المحددة باتفاق مشترك بين الأطراف المتعاقدة عندما يتعلق الأمر بصفقة عمومية مبرمة حسب إجراء التراضي البسيط.
+ويجب أن تشتمل صيغ مراجعة الأسعار على ما يأتي :
+- جزء ثابت لا يمكن أن يقل عن النسبة المنصوص عليها في العقد فيما يخص التسبيق الجزافي. ومهما يكن من أمر، لا يمكن أن يقل هذا الجزء عن خمسة عشر في المائة (15%)،
+- حد استقرار التغيير في الأجور قدره خمسة في المائة (5%)،
+- الأرقام الاستدلالية "الأجور" و"المواد" المطبقة ومعامل التكاليف الاجتماعية.
+المادة 103 : الأرقام الاستدلالية المعمول بها في صيغ مراجعة الأسعار، هي الأرقام التي تنشر في الجريدة الرسمية وفي النشرة الرسمية لصفقات المتعامل العمومي وفي كل نشرية أخرى مؤهلة لاستقبال الإعلانات القانونية والرسمية.
+وتطبق المصالح المتعاقدة هذه الأرقام الاستدلالية ابتداء من تاريخ التصديق والموافقة عليها بقرار من الوزير المكلف بالسكن، بالنسبة لقطاع البناء والأشغال العمومية والري.
+أما بالنسبة للأرقام الاستدلالية الأخرى، فتطبق المصالح المتعاقدة الأرقام الاستدلالية التي تعدها الهيئات المخولة. وفي هذه الحالة، تطبق هذه الأرقام الاستدلالية ابتداء من تاريخ التصديق والموافقة عليها بقرار من الوزير الذي تتبعه الهيئة المعنية.
+غير أنه فيما يخص صيغ مراجعة الأسعار المرتبطة بالخدمات التي تؤديها المؤسسات الأجنبية وتدفع مبالغها بالعملة الصعبة، فإنه يمكن استعمال الأرقام الاستدلالية الرسمية لبلد المتعامل المتعاقد أو أرقام استدلالية رسمية أخرى .
+في إطار صفقات الأشغال، يمكن استعمال مؤشرات تجمع عددا معينا من الأرقام الاستدلالية، حسب موضوع الصفقة.
+يمكن المصلحة المتعاقدة ، إذا لم يتم نشر الأرقام الاستدلالية أو المؤشرات عند تاريخ إعداد الحساب العام النهائي، استثناء، مراجعة الأسعار المعنية عندما يتم نشر هذه الأرقام الاستدلالية أو المؤشرات.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,19 @@
+{
+  "index": 74,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الحادي",
+    "section:الثاني",
+    "subsection:الثاني"
+  ],
+  "articles": [
+    "671",
+    "672",
+    "673"
+  ],
+  "start_line": 1427,
+  "end_line": 1431,
+  "size": 559,
+  "file": "chunk_074.txt"
+}

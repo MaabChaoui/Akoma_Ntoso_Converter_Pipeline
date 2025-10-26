@@ -1,0 +1,131 @@
+<ns0:chapter eId="chp_5" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب الخامس</ns0:num>
+  <ns0:heading>انقضاء الالتزام</ns0:heading>
+  <ns0:section eId="chp_5_sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الوفاء</ns0:heading>
+    <ns0:subsection eId="sec_1_subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>طرفا الوفاء</ns0:heading>
+      <ns0:article eId="art_258">
+        <ns0:num>المادة 258</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يصح الوفاء من المدين أو من نائبه أو من أي شخص له مصلحة في الوفاء وذلك مع مراعاة <ns0:ref href="#art_170">ما جاء في المادة 170</ns0:ref>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>كما يصح الوفاء أيضا مع التحفظ السابق ممن ليست له مصلحة في الوفاء ولو كان ذلك دون علم المدين أو رغم إرادته غير انه <ns0:right eId="art_258__right_1">يجوز للدائن رفض الوفاء من الغير إذا اعترض المدين على ذلك وأبلغ الدائن بهذا الاعتراض</ns0:right>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_259">
+        <ns0:num>المادة 259</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا قام الغير بوفاء الدين، <ns0:right eId="art_259__right_1">كان له حق الرجوع على المدين بقدر ما دفع</ns0:right>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه <ns0:right eId="art_259__right_2">يجوز للمدين الذي حصل الوفاء بغير إرادته، منع رجوع الموفي بما وفاه عنه كلا أو بعضا إذا أثبت أنله أية مصلحة في الاعتراض على الوفاء</ns0:right>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_260">
+        <ns0:num>المادة 260</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:obligation eId="art_260__obligation_1">يشترط لصحة الوفاء أن يكون الموفي مالكا للشيء الذي وفي به، وان يكون ذا أهلية للتصرف فيه</ns0:obligation>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_261">
+        <ns0:num>المادة 261</ns0:num>
+        <ns0:intro>
+          <ns0:p>إذا قام بالوفاء شخص غير المدين، حل الموفي محل الدائن الذي استوفي حقه في الأحوال الآتية :</ns0:p>
+        </ns0:intro>
+        <ns0:list>
+          <ns0:point eId="art_261__point_1">
+            <ns0:num>-</ns0:num>
+            <ns0:content>
+              <ns0:p>إذا كان الموفي ملزما بالدين مع المدين، أو ملزما بوفائه عنه،</ns0:p>
+            </ns0:content>
+          </ns0:point>
+          <ns0:point eId="art_261__point_2">
+            <ns0:num>-</ns0:num>
+            <ns0:content>
+              <ns0:p>إذا كان الموفي دائنا ووفي دائنا آخر مقدما عليه بما له من تأمين عيني ولو لم يكن للموفي أي تأمين،</ns0:p>
+            </ns0:content>
+          </ns0:point>
+          <ns0:point eId="art_261__point_3">
+            <ns0:num>-</ns0:num>
+            <ns0:content>
+              <ns0:p>إذا كان الموفي اشترى عقارا ودفع ثمنه وفاء لدائنين، خصص العقار لضمان حقوقهم،</ns0:p>
+            </ns0:content>
+          </ns0:point>
+          <ns0:point eId="art_261__point_4">
+            <ns0:num>-</ns0:num>
+            <ns0:content>
+              <ns0:p>إذا كان هناك نص خاص يقرر للموفي حق الحلول.</ns0:p>
+            </ns0:content>
+          </ns0:point>
+        </ns0:list>
+      </ns0:article>
+      <ns0:article eId="art_262">
+        <ns0:num>المادة 262</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يتفق الدائن الذي استوفي حقه من غير المدين مع هذا الغير على أن يحل محله ولو لم يقبل المدين ذلك، ولا يصح أن يتأخر هذا الاتفاق عن وقت الوفاء.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_263">
+        <ns0:num>المادة 263</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:right eId="art_263__right_1">يجوز أيضا للمدين إذا اقترض مالا وفي به الدين أن يحل المقرض محل الدائن الذي استوفي حقه، ولو دون رضا هذا الأخير</ns0:right>، على أن يذكر في عقد القرض أن المال قد خصص للوفاء، وفي المخالصة أن الوفاء كان من هذا المال الذي اقرضه الدائن الجديد.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_264">
+        <ns0:num>المادة 264</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:right eId="art_264__right_1">من حل محل الدائن قانونا أو اتفاقا كان له حقه بما لهذا الحق من خصائص وما يلحقه من توابع، وما يكلفه من تأمينات وما يرد عليه من دفوع</ns0:right> ويكون هذا الحلول بالقدر الذي أداه من ماله من حل محل الدائن.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_265">
+        <ns0:num>المادة 265</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا وفي الغير الدائن جزءا من حقه وحل محله فيه، فلا يضار الدائن بهذا الوفاء، ويكون في استيفاء ما بقي له من حق مقدما على من وفاه، ما لم يوجد اتفاق يقضي بغير ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>فإذا حل شخص آخر محل الدائن فيما بقي له من حق رجع من حل أخيرا هو ومن تقدمه في الحلول كل بقدر ما هو مستحق له وتقاسما قسمة الغرماء.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_266">
+        <ns0:num>المادة 266</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا وفي الغير الحائز للعقار المرهون كل الدين وحل محل الدائنين فلا يكون له بمقتضى هذا الحلول الرجوع على حائز لعقار آخر مرهون في ذات الدين الا بقدر حصة هذا الحائز بحسب قيمة العقار المحوز.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_267">
+        <ns0:num>المادة 267</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:obligation eId="art_267__obligation_1">يكون الوفاء للدائن، أو لنائبه</ns0:obligation>، و<ns0:def eId="art_267__def_1">يعتبر ذا صفة في استيفاء الدين من يقدم للمدين مخالصة صادرة من الدائن</ns0:def>، الا إذا كان متفقا على أن الوفاء يكون للدائن شخصيا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

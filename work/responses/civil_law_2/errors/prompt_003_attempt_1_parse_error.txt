@@ -1,0 +1,43 @@
+# XML Parsing Error - Prompt 3, Attempt 1
+# Error: XML parsing error: XML or text declaration not at start of entity: line 1, column 6
+# Timestamp: 2025-10-25T13:36:07.612129
+# ============================================================
+
+## Raw Response:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="sec_2">
+    <ns0:article eId="art_10">
+      <ns0:num>10</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يسري على الحالة المدنية للأشخاص وأهليتهم قانون الدولة التي ينتمون إليها بجنسيتهم.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ومع ذلك ففي التصرفات المالية التي تعقد في الجزائر وتنتج آثارها فيها إذا كان أحد الطرفين أجنبيا ناقص الأهلية، وكان نقص أهليته يرجع إلى سبب فيه خفاء لا يسهل تبينه على الطرف الآخر، فإن هذا السبب لا يؤثر في أهليته وفي صحة المعاملة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما <ns0:def refersTo="#legal_person">الأش
+
+## Cleaned Response:
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="sec_2">
+    <ns0:article eId="art_10">
+      <ns0:num>10</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يسري على الحالة المدنية للأشخاص وأهليتهم قانون الدولة التي ينتمون إليها بجنسيتهم.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ومع ذلك ففي التصرفات المالية التي تعقد في الجزائر وتنتج آثارها فيها إذا كان أحد الطرفين أجنبيا ناقص الأهلية، وكان نقص أهليته يرجع إلى سبب فيه خفاء لا يسهل تبينه على الطرف الآخر، فإن هذا السبب لا يؤثر في أهليته وفي صحة المعاملة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما <ns0:def refersTo="#legal_person">الأش

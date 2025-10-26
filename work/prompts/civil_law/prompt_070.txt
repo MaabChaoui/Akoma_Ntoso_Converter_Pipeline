@@ -1,0 +1,70 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:العاشر > section:الثالث > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 70
+
+**Text to Convert:**
+الباب العاشر
+عقود الغرر
+الفصل الأول
+القمار والرهان
+المادة 612 : يحظر القمار والرهان.
+غير أن الأحكام الواردة في الفقرة السابقة لا تطبق على الرهان الخاص بالمسابقة والرهان الرياضي الجزائري.
+الفصل الثاني
+المرتب مدى الحياة
+المادة 613 : يجوز للشخص أن يلتزم بأن يؤدي إلى شخص آخر مرتبا دوريا مدى الحياة بعوض أو بغير عوض.
+ويكون هذا الالتزام بعقد أو بوصية.
+المادة 614 : يجوز أن يكون المرتب مقررا مدى حياة الملتزم له أو مدى حياة شخص آخر.
+ويعتبر المرتب مقررا مدى حياة الملتزم له إذا لم يوجد اتفاق يقضي بغير ذلك.
+‫المادة 615 : العقد الذي يقرر المرتب لا يكون صحيحا الا إذا كان مكتوبا وهذا دون إخلال بما يتطلبه القانون من شكل خاص لعقود التبرع.
+المادة 616 : لا يصح أن يشترط عدم جواز الحجز على المرتب الا إذا كان قد قرر على سبيل التبرع.
+المادة 617 : لا يكون للمستحق حق في المرتب الا عن الأيام التي عاشها منذ قرر المرتب مدى حياته.
+على أنه اشترط الدفع مقدما كان للمستحق حق في القسط الذي حل أجله.
+المادة 618 : إذا لم يقم المدين بتنفيذ التزامه كان للمستحق أن يطلب تنفيذ العقد. فإن كان العقد بعوض جاز له أيضا أن يطلب فسخه مع إصلاح الضرر إن كان له محل.
+الفصل الثالث
+عقد التأمين
+القسم الأول
+أحكام عامة
+المادة 619 : التأمين عقد يلتزم المؤمن بمقتضاه أن يؤدي إلى المؤمن له أو إلى المستفيد الذي اشترط التأمين لصالحه مبلغا من المال أو ايرادا أو أي عوض مالي آخر في حالة وقوع الحادث أو تحقق الخطر المبين بالعقد وذلك مقابل قسط أو أية دفعة مالية أخرى يؤديها المؤمن له للمؤمن.
+معين.
+المادة 620 : تنظم القوانين الخاصة عقد التأمين بالاضافة إلى الأحكام التي يتضمنها هذا القانون.
+المادة 621 : تكون محلا للتأمين كل مصلحة اقتصادية مشروعة تعود على الشخص من دون وقوع خطر
+المادة 622 : يكون باطلا ما يرد في وثيقة التأمين من الشروط الآتية :
+- الشرط الذي يقضي بسقوط الحق في التعويض بسبب خرق القوانين أو النظم الا إذا كان ذلك الخرق جناية أو جنحة عمدية،
+- الشرط الذي يقضي بسقوط حق المؤمن له بسبب تأخره في إعلان الحادث المؤمن منه إلى السلطات أو تقديم المستند إذا تبين من الظروف أن التأخر كان لعذر مقبول،
+- كل شرط مطبوع لم يبرز بشكل ظاهر وكان متعلقا بحالة من الأحوال التي تؤدي إلى البطلان أو السقوط،
+- شرط التحكيم إذا ورد في الوثيقة بين شروطها العامة المطبوعة لا في صورة اتفاق خاص منفصل عن الشروط العامة،
+- كل شرط تعسفي آخر يتبين أنه لم يكن لمخالفته أثر في وقوع الحادث المؤمن منه.
+‫المادة 623 : لا يلتزم المؤمن في تعويض المؤمن له الا عن الضرر الناتج من وقوع الخطر المؤمن منه بشرط الا يجاوز ذلك قيمة التأمين.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

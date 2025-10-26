@@ -1,0 +1,47 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:السابع
+- Chunk Type: mixed
+- Chunk Index: 30
+
+**Text to Convert:**
+المادة 85 : عندما يكون الإنتاج الوطني أو أداة الإنتاج الوطني قادرين على الاستجابة للحاجات الواجب تلبيتها للمصلحة المتعاقدة، فإن على هذه الأخيرة أن تصدر دعوة للمنافسة وطنية، مع مراعاة حالات الاستثناء المنصوص عليها في أحكام هذا المرسوم.
+وعندما تصدر المصلحة المتعاقدة دعوة للمنافسة وطنية و/أو دولية، مع مراعاة حالات الاستثناء المنصوص عليها في أحكام هذا المرسوم، فإنه يجب عليها، حسب الحالة، أن :
+- تأخذ بعين الاعتبار، عند إعداد شروط التأهيل ونظام تقييم العروض، إمكانيات المؤسسات الخاضعة للقانون الجزائري، ولا سيما منها المؤسسات الصغيرة والمتوسطة، للسماح لها بالمشاركة في إجراءات إبرام الصفقات العمومية، في ظل احترام الشروط المثلى المتعلقة بالجودة والكلفة وأجال الإنجاز،
+- تعطي الأفضلية للاندماج في الاقتصاد الوطني وأهمية الحصص أو المنتجات التي تكون محل مناولة أو اقتناء في السوق الجزائرية،
+- تدرج في دفتر الشروط أحكاما تسمح بضمان تكوين ونقل المعرفة ذوي صلة بموضوع الصفقة،
+- تنص في دفتر الشروط، في حالة المؤسسات الأجنبية التي تتعهد لوحدها، إلا إذا استحال ذلك وكان مبررا كما ينبغي، بوجوب مناولة ثلاثين في المائة (30) على الأقل من مبلغ الصفقة الأصلي للمؤسسات الخاضعة للقانون الجزائري.
+ومهما يكن الإجراء المختار، فإنه يجب على المصلحة المتعاقدة أن تدرج في دفتر الشروط تدابير لا تسمح باللجوء للمنتوج المستورد إلا إذا كان المنتوج المحلي الذي يعادله غير متوفر أو كانت نوعيته غير مطابقة للمعايير التقنية المطلوبة. وبالإضافة إلى ذلك، لا تسمح المصلحة المتعاقدة باللجوء للمناولة الأجنبية إلا إذا لم يكن في استطاعة المؤسسات الخاضعة للقانون الجزائري تلبية حاجاتها.
+المادة 86 : تخصص الخدمات المرتبطة بالنشاطات الحرفية الفنية للحرفيين، كما هم معرفين في التشريع والتنظيم المعمول بهما، ماعدا في حالة الاستحالة المبررة قانونا من المصلحة المتعاقدة، باستثناء الخدمات المسيرة بقواعد خاصة.
+تحدد كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

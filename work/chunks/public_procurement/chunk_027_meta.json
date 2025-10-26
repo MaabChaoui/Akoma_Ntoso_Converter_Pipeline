@@ -1,0 +1,17 @@
+{
+  "index": 27,
+  "type": "article",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الخامس",
+    "subsection:السادس"
+  ],
+  "articles": [
+    "82"
+  ],
+  "start_line": 484,
+  "end_line": 495,
+  "size": 1674,
+  "file": "chunk_027.txt"
+}

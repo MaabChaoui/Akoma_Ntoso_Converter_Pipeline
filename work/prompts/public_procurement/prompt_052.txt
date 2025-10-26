@@ -1,0 +1,59 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:الفرعي
+- Chunk Type: mixed
+- Chunk Index: 52
+
+**Text to Convert:**
+القسم الفرعي الثاني
+الرقابة الخارجية
+المادة 163 : تتمثل غاية الرقابة الخارجية، في مفهوم هذا المرسوم وفي إطار العمل الحكومي، في التحقق من مطابقة الصفقات العمومية المعروضة على الهيئات الخارجية المذكورة في القسم الثاني من هذا الفصل، للتشريع والتنظيم المعمول بهما. وترمي الرقابة الخارجية أيضا إلى التحقق من مطابقة التزام المصلحة المتعاقدة للعمل المبرمج بكيفية نظامية.
+وتخضع الملفات التي تدخل في اختصاص لجان الصفقات للرقابة البعدية، طبقا للأحكام التشريعية والتنظيمية المعمول بها.
+القسم الفرعي الثالث
+رقابة الوصاية
+المادة 164 : تتمثل غاية رقابة الوصاية التي تمارسها السلطة الوصية في مفهوم هذا المرسوم، في التحقق من مطابقة الصفقات التي تبرمها المصلحة المتعاقدة لأهداف الفعالية والاقتصاد والتأكد من كون العملية التي هي موضوع الصفقة تدخل فعلا في إطار البرامج والأسبقيات المرسومة للقطاع.
+وتعد المصلحة المتعاقدة، عند الاستلام النهائي للمشروع، تقريرا تقييميا عن ظروف إنجازه وكلفته الإجمالية مقارنة بالهدف المسطر أصلا.
+ويرسل هذا التقرير، حسب طبيعة النفقة الملتزم بها إلى مسؤول الهيئة العمومية أو الوزير أو الوالي أو رئيس المجلس الشعبي البلدي المعني، وكذلك إلى هيئة الرقابة الخارجية المختصة.
+وترسل نسخة من هذا التقرير إلى سلطة ضبط الصفقات العمومية وتفويضات المرفق العام المنشأة بموجب أحكام المادة 213 من هذا المرسوم.
+القسم الثاني
+هيئات الرقابة الخارجية القبلية للصفقات العمومية
+المادة 165 : تحدث لدى كل مصلحة متعاقدة مذكورة في المادة 6 من هذا المرسوم، لجنة للصفقات تكلف بالرقابة القبلية الخارجية للصفقات العمومية في حدود مستويات الاختصاص المحددة في المادتين 173 و 184 من هذا المرسوم.
+المادة 166 : يعين أعضاء اللجان المنشأة بموجب أحكام المواد 171 و 173 و 174 أدناه، بموجب مقرر من رئيس اللجنة.
+ويعين أعضاء اللجان المنشأة، بموجب أحكام المادتين 172 و 175 أدناه، بموجب مقرر من السلطة الوصية على المؤسسة العمومية.
+المادة 167 : يحدد مسؤول الهيئة العمومية المنصوص عليها في المادة 4 أعلاه، تشكيلة لجنة الصفقات الموضوعة لدى المؤسسة المعنية. وتكون اختصاصات هذه اللجنة وقواعد عملها هي تلك المنصوص عليها بخصوص اللجنة القطاعية للصفقات.
+تمارس الرقابة على الصفقات العمومية لمجلس الأمة والمجلس الشعبي الوطني وفق القواعد التي يسنها النظام الداخلي لكل منهما.
+المادة 168 : تختص بالرقابة الخارجية القبلية للصفقات العمومية التي تبرمها وزارة الدفاع الوطني، حصريا، لجنة أو لجان موضوعة لدى وزارة الدفاع الوطني التي تحدد تشكيلتها وصلاحياتها.
+القسم الفرعي الأول
+اختصاص لجنة الصفقات العمومية للمصلحة المتعاقدة وتشكيلها
+المادة 169 : تختص لجنة الصفقات بتقديم مساعدتها في مجال تحضير الصفقات العمومية وإتمام تراتيبها، ودراسة دفاتر الشروط والصفقات والملاحق ومعالجة الطعون التي يقدمها المتعهدون حسب الشروط المحددة في المادة 82 من هذا المرسوم.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

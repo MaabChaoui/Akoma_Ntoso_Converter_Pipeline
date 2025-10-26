@@ -1,0 +1,123 @@
+# XML Parsing Error - Prompt 117, Attempt 1
+# Error: XML parsing error: mismatched tag: line 57, column 23
+# Timestamp: 2025-10-25T16:39:34.581341
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>حقوق الامتياز الخاصة الواقعة على عقار</ns0:heading>
+    <ns0:article eId="art_999">
+      <ns0:num>999</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_999__para_1__right_1">ما يستحق لبائع العقار من الثمن وملحقاته، يكون له امتياز على العقار المبيع.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_999__para_2__obligation_1">ويجب أن يقيد الامتياز ولو كان البيع مسجلا ، وتكون مرتبته من تاريخ البيع إذا وقع التقييد في ظرف شهرين من تاريخ البيع.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا انقضى هذا الأجل أصبح الامتياز رهنا رسميا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1000">
+      <ns0:num>1000</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_1000__para_1__right_1">المبالغ المستحقة للمقاولين والمهندسين المعماريين الذين عهد إليهم بتشييد أبنية أو منشآت أخرى في إعادة تشييدها أو في ترميمها أو في صيانتها، يكون لها امتياز على هذه المنشآت، ولكن بقدر ما يكون زائدا بسبب هذه الأعمال في قيمة العقار وقت بيعه.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_1000__para_2__obligation_1">ويجب أن يقيد الامتياز، وتكون مرتبته من وقت القيد.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1001">
+      <ns0:num>1001</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_1001__para_1__right_1">أن للشركاء الذين اقتسموا عقارا، حق امتياز عليه تأمينا لما تخوله القسمة من حق في رجوع كل منهم على الآخرين، بما في ذلك حق المطالبة بمعدل القسمة،</ns0:right> <ns0:obligation eId="art_1001__para_1__obligation_1">ويجب أن يقيد هذا الامتياز وتكون مرتبته مماثلة لشروط امتياز البائع المشار إليه في <ns0:ref href="#art_999">المادة 999</ns0:ref>.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1002">
+      <ns0:num>1002</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>حقوق الامتياز الخاصة الواقعة على عقار</ns0:heading>
+    <ns0:article eId="art_999">
+      <ns0:num>999</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_999__para_1__right_1">ما يستحق لبائع العقار من الثمن وملحقاته، يكون له امتياز على العقار المبيع.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_999__para_2__obligation_1">ويجب أن يقيد الامتياز ولو كان البيع مسجلا ، وتكون مرتبته من تاريخ البيع إذا وقع التقييد في ظرف شهرين من تاريخ البيع.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا انقضى هذا الأجل أصبح الامتياز رهنا رسميا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1000">
+      <ns0:num>1000</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_1000__para_1__right_1">المبالغ المستحقة للمقاولين والمهندسين المعماريين الذين عهد إليهم بتشييد أبنية أو منشآت أخرى في إعادة تشييدها أو في ترميمها أو في صيانتها، يكون لها امتياز على هذه المنشآت، ولكن بقدر ما يكون زائدا بسبب هذه الأعمال في قيمة العقار وقت بيعه.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_1000__para_2__obligation_1">ويجب أن يقيد الامتياز، وتكون مرتبته من وقت القيد.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1001">
+      <ns0:num>1001</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_1001__para_1__right_1">أن للشركاء الذين اقتسموا عقارا، حق امتياز عليه تأمينا لما تخوله القسمة من حق في رجوع كل منهم على الآخرين، بما في ذلك حق المطالبة بمعدل القسمة،</ns0:right> <ns0:obligation eId="art_1001__para_1__obligation_1">ويجب أن يقيد هذا الامتياز وتكون مرتبته مماثلة لشروط امتياز البائع المشار إليه في <ns0:ref href="#art_999">المادة 999</ns0:ref>.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1002">
+      <ns0:num>1002</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>

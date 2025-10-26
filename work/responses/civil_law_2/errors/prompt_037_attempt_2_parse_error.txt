@@ -1,0 +1,87 @@
+# XML Parsing Error - Prompt 37, Attempt 2
+# Error: XML parsing error: mismatched tag: line 39, column 85
+# Timestamp: 2025-10-25T14:39:19.342270
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:chapter eId="book_2__chp_5">
+      <ns0:num>الخامس</ns0:num>
+      <ns0:section eId="book_2__chp_5__sec_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:subsection eId="book_2__chp_5__sec_3__subsec_3">
+          <ns0:num>الثالث</ns0:num>
+          <ns0:article eId="art_313">
+            <ns0:num>313</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يبدأ سريان التقادم في الحقوق المذكورة في المادتين <ns0:ref href="#art_309">309</ns0:ref> و <ns0:ref href="#art_311">311</ns0:ref> من الوقت الذي يتم فيه الدائنون تقديم خدماتهم ولو استمروا في أداء خدمات أخرى.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا حرر سند بحق من هذه الحقوق فلا يتقادم الحق الا بانقضاء خمسة (15) عشرة سنة.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_314">
+            <ns0:num>314</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>تحسب مدة التقادم بالايام لا بالساعات، ولا يحسب اليوم الأول وتكمل المدة بانقضاء آخر يوم منها.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_315">
+            <ns0:num>315</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>لا يبدأ سريان التقادم فيما لم يرد فيه نص خاص الا من اليوم الذي يصبح فيه الدين مستحق الأداء.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وخصوصا لا يسري التقادم بالنسبة إلى دين معلق على شرط واقف الا من اليوم الذي يتحقق فيه الشرط وبالنسبة إلى ضمان الاستحقاق الا من الوقت الذي يثبت فيه الاستحقاق، وبالنسبة إلى الدين المؤجل الا من الوقت الذي ينقضي فيه الأجل.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا كان تحديد ميعاد الوفاء متوقفا على إرادة الدائن سرى التق
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:chapter eId="book_2__chp_5">
+      <ns0:num>الخامس</ns0:num>
+      <ns0:section eId="book_2__chp_5__sec_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:subsection eId="book_2__chp_5__sec_3__subsec_3">
+          <ns0:num>الثالث</ns0:num>
+          <ns0:article eId="art_313">
+            <ns0:num>313</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يبدأ سريان التقادم في الحقوق المذكورة في المادتين <ns0:ref href="#art_309">309</ns0:ref> و <ns0:ref href="#art_311">311</ns0:ref> من الوقت الذي يتم فيه الدائنون تقديم خدماتهم ولو استمروا في أداء خدمات أخرى.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا حرر سند بحق من هذه الحقوق فلا يتقادم الحق الا بانقضاء خمسة (15) عشرة سنة.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_314">
+            <ns0:num>314</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>تحسب مدة التقادم بالايام لا بالساعات، ولا يحسب اليوم الأول وتكمل المدة بانقضاء آخر يوم منها.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_315">
+            <ns0:num>315</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>لا يبدأ سريان التقادم فيما لم يرد فيه نص خاص الا من اليوم الذي يصبح فيه الدين مستحق الأداء.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وخصوصا لا يسري التقادم بالنسبة إلى دين معلق على شرط واقف الا من اليوم الذي يتحقق فيه الشرط وبالنسبة إلى ضمان الاستحقاق الا من الوقت الذي يثبت فيه الاستحقاق، وبالنسبة إلى الدين المؤجل الا من الوقت الذي ينقضي فيه الأجل.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا كان تحديد ميعاد الوفاء متوقفا على إرادة الدائن سرى التق

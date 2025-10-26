@@ -1,0 +1,70 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السابع > section:الخامس > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 54
+
+**Text to Convert:**
+الفصل الرابع
+القرض الاستهلاكي
+المادة 450 : قرض الاستهلاك هو عقد يلتزم به المقرض أن ينقل إلى المقترض ملكية مبلغ من النقود أو أي شيء مثلي آخر، على أن يرد إليه المقترض عند نهاية القرض نظيره في النوع، والقدر، والصفة.
+المادة 451 : يجب على المقرض أن يسلم إلى المقترض الشيء الذي يشتمل عليه العقد ولا يجوز له أن يطالبه برد نظيره الا عند انتهاء القرض.
+وإذا تلف الشيء قبل تسليمه إلى المقترض كان الاتلاف على المقرض.
+‫المادة 452 : إذا استحق الشيء فإن أحكام المادة 538 وما بعدها والخاصة بالعارية هي التي تطبق.
+المادة 453 : إذا ظهر في الشيء عيب خفي واختار المقترض استيفاء الشيء فلا يلزمه أن يرد الا قيمة الشيء المعيب.
+أما إذا كان المقرض قد تعمد اخفاء العيب، فللمقترض أن يطلب إما اصلاح العيب واما استبدال الشيء المعيب بشيء خال من العيوب.
+المادة 454 : القرض بين الافراد يكون دائما بدون أجر ويقع باطلا كل نص يخالف ذلك.
+المادة 455 : (معدلة) يجوز لمؤسسات القرض في حالة إيداع أموال لديها أن تمنح فائدة يحدد قدرها بموجب قرار من الوزير المكلف بالمالية لتشجيع الادخار.
+المادة 456 : (معدلة) يجوز لمؤسسات القرض التي تمنح قروضا قصد تشجيع النشاط الاقتصادي الوطني أن تأخذ فائدة يحدد قدرها بموجب قرار من الوزير المكلف بالمالية.
+المادة 457 : ينتهي قرض الاستهلاك بانتهاء الأجل المتفق عليه.
+المادة 458 : يجوز للمدين إذا انقضت ستة (6) أشهر على القرض أن يعلن رغبته في إلغاء العقد، ورد ما اقترضه على أن يتم ذلك في أجل لا يجاوز ستة (6) أشهر من تاريخ الاعلان.
+أما حق المقترض في الرد فإنه لا يجوز اسقاطه أو تحديده بمقتضى الاتفاق.
+‫الفصل الخامس
+الصلح
+القسم الأول
+أركان الصلح
+المادة 459 : الصلح عقد ينهي به الطرفان نزاعا قائما أو يتوقيان به نزاعا محتملا، وذلك بأن يتنازل كل منهما على وجه التبادل عن حقه.
+المادة 460 : يشترط فيمن يصالح أن يكون أهلا للتصرف بعوض في الحقوق التي يشملها عقد الصلح.
+المادة 461 : لا يجوز الصلح في المسائل المتعلقة بالحالة الشخصية أو بالنظام العام ولكن يجوز الصلح على المصالح المالية الناجمة عن الحالة الشخصية.
+المادة 462 : ينهي الصلح النزاعات التي يتناولها.
+القسم الثاني
+آثار الصلح
+ويترتب عليه إسقاط الحقوق والادعاءات التي تنازل عنها أحد الطرفين بصفة نهائية.
+المادة 463 : للصلح أثر كاشف بالنسبة لما اشتمل عليه من الحقوق ويقتصر هذا الاثر على الحقوق المتنازع فيها دون غيرها.
+المادة 464 : يجب أن تفسر عبارات التنازل التي يتضمنها الصلح تفسيرا ضيقا أيا كانت تلك العبارات فإن التنازل لا يشمل الا الحقوق التي كانت بصفة جلية محلا للنزاع الذي حسمه الصلح.
+القسم الثالث
+بطلان الصلح
+المادة 465 : لا يجوز الطعن في الصلح بسبب غلط في القانون.
+المادة 466 : الصلح لا يتجزأ فبطلان جزء منه يقتضي بطلان العقد كله.
+على أن هذا الحكم لا يسري إذا تبين من عبارات العقد أو من قرائن الأحوال أن المتعاقدين قد اتفقا على أن أجزاء العقد مستقلة بعضها عن بعض.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

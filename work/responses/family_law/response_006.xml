@@ -1,0 +1,145 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="book_1__chp_2__sec_2__subsec_1">
+    <ns0:heading>الحضانة</ns0:heading>
+    <ns0:article eId="art_62">
+      <ns0:num>62</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:def eId="art_62__def_1">الحضانة هي رعاية الولد وتعليمه والقيام بتربيته على دين أبيه والسهر على حمايته وحفظه صحة وخلقا.</ns0:def>
+        </ns0:paragraph>
+        <ns0:paragraph>ويشترط في الحاضن أن يكون أهلا للقيام بذلك.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_63">
+      <ns0:num>63</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_64">
+      <ns0:num>64</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>الأم أولى بحضانة ولدها، ثم الأب، ثم الجدة لأم، ثم الجدة لأب، ثم الخالة، ثم العمة، ثم الأقربون درجة مع مراعاة مصلحة المحضون في كل ذلك، وعلى القاضي عندما يحكم بإسناد الحضانة أن يحكم بحق الزيارة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_65">
+      <ns0:num>65</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تنقضي مدة حضانة الذكر ببلوغه (10) سنوات، والأنثى ببلوغها سن الزواج، وللقاضي أن يمدد الحضانة بالنسبة للذكر إلى (16) سنة إذا كانت الحاضنة أما لم تتزوج ثانية.</ns0:paragraph>
+        <ns0:paragraph>على أن يراعى في الحكم بانتهائها مصلحة المحضون.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_66">
+      <ns0:num>66</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يسقط حق الحاضنة بالتزوج بغير قريب محرم، وبالتنازل ما لم يضر بمصلحة المحضون.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_67">
+      <ns0:num>67</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>تسقط الحضانة باختلال أحد الشروط المنصوص عليها في <ns0:ref href="#art_62">المادة 62 أعلاه</ns0:ref>.</ns0:paragraph>
+        <ns0:paragraph>ولا يمكن لعمل المرأة أن يشكل سببا من أسباب سقوط الحق عنها في ممارسة الحضانة.</ns0:paragraph>
+        <ns0:paragraph>غير أنه يجب في جميع الحالات مراعاة مصلحة المحضون.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_68">
+      <ns0:num>68</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>إذا لم يطلب من له الحق في الحضانة مدة تزيد عن سنة بدون عذر سقط حقه فيها.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_69">
+      <ns0:num>69</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>إذا أراد الشخص الموكول له حق الحضانة أن يستوطن في بلد أجنبي رجع الأمر للقاضي في إثبات الحضانة له أو إسقاطها عنه، مع مراعاة مصلحة المحضون.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_70">
+      <ns0:num>70</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تسقط حضانة الجدة أو الخالة إذا سكنت بمحضونها مع أم المحضون المتزوجة بغير قريب .</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_71">
+      <ns0:num>71</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يعود الحق في الحضانة إذا زال سبب سقوطه غير الاختياري.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_72">
+      <ns0:num>72</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>في حالة الطلاق، يجب على الأب أن يوفر ، لممارسة الحضانة، سكنا ملائما للحاضنة، وإن تعذر ذلك فعليه دفع بدل الإيجار.</ns0:paragraph>
+        <ns0:paragraph>وتبقى الحاضنة في بيت الزوجية حتى تنفيذ الأب للحكم القضائي المتعلق بالسكن.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="book_1__chp_2__sec_2__subsec_2">
+    <ns0:heading>النزاع في متاع البيت</ns0:heading>
+    <ns0:article eId="art_73">
+      <ns0:num>73</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>إذا وقع النزاع بين الزوجين أو ورثتهما في متاع البيت وليس لأحدهما بينة فالقول للزوجة أو ورثتها مع اليمين في المعتاد للنساء والقول للزوج أو ورثته مع اليمين في المعتاد للرجال.</ns0:paragraph>
+        <ns0:paragraph>والمشتركات بينهما يتقسمانها مع اليمين.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="book_1__chp_2__sec_3">
+    <ns0:num>الفصل الثالث</ns0:num>
+    <ns0:heading>النفقة</ns0:heading>
+    <ns0:article eId="art_74">
+      <ns0:num>74</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تجب نفقة الزوجة على زوجها بالدخول بها أو دعوتها إليه ببينة مع مراعاة أحكام <ns0:ref href="#art_78">المواد 78</ns0:ref> و<ns0:ref href="#art_79">79</ns0:ref> و<ns0:ref href="#art_80">80 من هذا القانون</ns0:ref>.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_75">
+      <ns0:num>75</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تجب نفقة الولد على الأب ما لم يكن له مال، فبالنسبة للذكور إلى سن الرشد والإناث إلى الدخول وتستمر في حالة ما إذا كان الولد عاجزا لآفة عقلية أو بدنية أو مزاولا للدراسة وتسقط بالاستغناء عنها بالكسب.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_76">
+      <ns0:num>76</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>في حالة عجز الأب تجب نفقة الأولاد على الأم إذا كانت قادرة على ذلك.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_77">
+      <ns0:num>77</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تجب نفقة الأصول على الفروع والفروع على الأصول حسب القدرة والاحتياج ودرجة القرابة في الإرث.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_78">
+      <ns0:num>78</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تشمل النفقة : الغذاء والكسوة والعلاج، والسكن أو أجرته، وما يعتبر من الضروريات في العرف والعادة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_79">
+      <ns0:num>79</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يراعي القاضي في تقدير النفقة حال الطرفين وظروف المعاش ولا يراجع تقديره قبل مضى سنة من الحكم.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_80">
+      <ns0:num>80</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>تستحق النفقة من تاريخ رفع الدعوى وللقاضي أن يحكم باستحقاقها بناء على بينة لمدة لا تتجاوز سنة قبل رفع الدعوى.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>

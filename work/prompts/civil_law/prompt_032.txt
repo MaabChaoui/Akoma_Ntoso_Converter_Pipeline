@@ -1,0 +1,46 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الخامس > section:الأول > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 32
+
+**Text to Convert:**
+المادة 275 : إذا عرض المدين على الدائن وأتبع هذا العرض بايداع أو باجراء مماثل جاز له الرجوع في عرضه ما دام الدائن لم يقبله أو لم يصدر حكم نهائي بصحته، وفي هذه الحالة لا تبرأ ذمة الشركاء في الدين ولا ذمة الضامنين.
+ولكن إذا رجع المدين في عرضه بعد قبوله من الدائن أو بعد صحته بعد الحكم، وقبل الدائن منه هذا الرجوع، لم يكن لهذا الدائن أن يتمسك بما يكفل حظه من تأمينات وتبرأ ذمة الشركاء في الدين، وذمة الضامنين.
+القسم الثاني
+محل الوفاء
+المادة 276 : الشيء المستحق أصلا هو الذي يكون به الوفاء، فلا يجبر الدائن على قبول شيء غيره ولو كان هذا الشيء مساويا له في القيمة أو كانت له قيمة أعلى.
+المادة 277 : لا يجبر المدين الدائن على قبول وفاء جزئى لحقه ما لم يوجد اتفاق أو نص يقضي بغير ذلك.
+فإذا كان الدين متنازعا في جزء منه وقبل الدائن استيفاء الجزء المعترف به فليس للمدين رفض الوفاء بهذا الجزء.
+المادة 278 : إذا كان المدين ملزما بالوفاء بالمصاريف زيادة على الدائن الأصلي وكان ما أداه لا يفي بالدين مع هذه الملحقات، خصم ما أدى من حساب المصاريف ثم من أصل الدين ما لم يتفق على غير ذلك.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الثاني > subsection:السادس
+- Chunk Type: mixed
+- Chunk Index: 92
+
+**Text to Convert:**
+‫المادة 821 : يجوز لمن حاز عقارا واستمر حائزا له مدة سنة كاملة وخشي لأسباب معقولة التعرض له من جراء أعمال جديدة تهدد حيازته أن يرفع الأمر إلى القاضي طالبا وقف هذه الأعمال بشرط أن لا تكون قد تمت ولم ينقض عام واحد على البدء في العمل الذي يكون من شأنه أن يحدث الضرر.
+وللقاضي أن يمنع استمرار الأعمال أو أن يأذن في استمرارها وفي كلتا الحالتين يجوز للقاضي أن يأمر بتقديم كفالة مناسبة تكون في حالة صدور الحكم بالوقف ضمانا لإصلاح الضرر الناشئ من هذا الوقف إذا تبين بحكم نهائي أن الاعتراض على استمرار الأعمال كان على غير أساس وتكون في حالة الحكم باستمرار الأعمال ضمانا لازالة هذه الأعمال كلها أو بعضها للتعويض عن الضرر الذي يصيب الحائز إذا حصل على حكم نهائي في مصلحته.
+المادة 822 : إذا تنازع أشخاص متعددون في حيازة حق واحد اعتبر بصفة مؤقتة أن حائزه هو من كانت له الحيازة المادية الا إذا كان قد اكتسب هذه الحيازة عن طريق التدليس.
+المادة 823 : الحائز لحق يفرض أنه صاحب لهذا الحق حتى يتبين خلاف ذلك.
+المادة 824 : يفرض حسن النية لمن يحوز حقا وهو يجهل انه يتعدى على حق الغير الا إذا كان هذا الجهل ناشئا عن خطأ جسيم.
+وإذا كان الحائز شخصا معنويا فالعبرة بنية من يمثله.
+ويفترض حسن النية دائما حتى يقوم الدليل على العكس.
+المادة 825 : لا تزول صفة حسن النية من الحائز الا من الوقت الذي يعلم فيه أن حيازته اعتداء على حق الغير.
+ويزول حسن النية من وقت إعلان الحائز بعيوب حيازته بعريضة افتتاح الدعوى، ويعد سيئ النية من اغتصب حيازة الغير بالاكراه.
+المادة 826 : تبقى الحيازة محتفظة على الصفة التي كانت عليها وقت كسبها ما لم يقم الدليل على خلاف ذلك.
+3 - آثار الحيازة والتقادم المكسب
+المادة 827 : من حاز منقولا أو عقارا أو حقا عينيا منقولا كان أو عقارا دون أن يكون مالكا له أو خاصا به صار له ذلك ملكا إذا استمرت حيازته له مدة خمسة عشرة (15) سنة بدون انقطاع.
+المادة 828 : إذا وقعت الحيازة على عقار أو على حق عيني عقاري وكانت مقترنة بحسن النية ومستندة في الوقت نفسه إلى سند صحيح فإن مدة التقادم المكسب تكون عشر(10) سنوات.
+‫ولا يشترط توافر حسن النية الا وقت تلقي الحق.
+والسند الصحيح هو تصرف يصدر عن شخص لا يكون مالكا للشيء أو صاحبا للحق المراد كسبه بالتقادم.
+ويجب إشهار السند.
+المادة 829 : لا تكسب بالتقادم في جميع الأحوال الحقوق الميراثية الا إذا دامت الحيازة ثلاثا وثلاثين (33) سنة.
+المادة 830 : إذا ثبت قيام الحيازة في وقت سابق معين وكانت قائمة في الحال فإن ذلك يكون قرينة على قيامها في المدة ما بين الزمنين ما لم يقم دليل على خلاف ذلك.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

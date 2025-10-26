@@ -1,0 +1,34 @@
+{
+  "prompt_index": 23,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 4259,
+  "timestamp": "2025-10-25T15:07:27.382161",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:03:46.240913",
+      "status": "xml_parse_error",
+      "api_response_time": 73.107075,
+      "error": "XML parsing error: not well-formed (invalid token): line 29, column 3",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:05:00.349147",
+      "status": "xml_parse_error",
+      "api_response_time": 78.291592,
+      "error": "XML parsing error: not well-formed (invalid token): line 29, column 3",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T15:06:20.652071",
+      "status": "xml_parse_error",
+      "api_response_time": 66.727155,
+      "error": "XML parsing error: unbound prefix: line 1, column 6",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: unbound prefix: line 1, column 6"
+}

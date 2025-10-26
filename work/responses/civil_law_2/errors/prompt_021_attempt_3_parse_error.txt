@@ -1,0 +1,205 @@
+# XML Parsing Error - Prompt 21, Attempt 3
+# Error: XML parsing error: mismatched tag: line 98, column 153
+# Timestamp: 2025-10-25T14:08:45.192514
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:article eId="art_174" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>174</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>إذا كان تنفيذ الالتزام عينا غير ممكن أو غير ملائم الا إذا قام به المدين نفسه، <ns0:right eId="art_174__right_1">جاز للدائن أن يحصل على حكم بالزام المدين بهذا التنفيذ وبدفع غرامة اجبارية إن امتنع عن ذلك</ns0:right>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وإذا رأى القاضي أن مقدار الغرامة ليس كافيا لاكراه المدين الممتنع عن التنفيذ جاز له أن يزيد في الغرامة كلما رأى داعيا للزيادة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_175" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>175</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>إذا تم التنفيذ العيني، أو أصر المدين على رفض التنفيذ <ns0:obligation eId="art_175__obligation_1">حدد القاضي مقدار التعويض الذي يلزم به المدين مراعيا في ذلك الضرر الذي أصاب الدائن والعنت الذي بدأ من المدين</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:section eId="book_2__chp_2__sec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>التنفيذ بطريقة التعويض</ns0:heading>
+  <ns0:article eId="art_176">
+    <ns0:num>176</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_176__obligation_1">إذا استحال على المدين أن ينفذ الالتزام عينا حكم عليه بتعويض الضرر الناجم عن عدم تنفيذ التزامه</ns0:obligation>، ما لم يثبت أن استحالة التنفيذ نشأت عن سبب لا يد له فيه، ويكون الحكم كذلك إذا تأخر المدين في تنفيذ التزامه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_177">
+    <ns0:num>177</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز للقاضي أن ينقص مقدار التعويض، أو لا يحكم بالتعويض إذا كان الدائن بخطئه قد اشترك في إحداث الضرر أو زاد فيه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_178">
+    <ns0:num>178</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز الاتفاق على أن يتحمل المدين تبعية الحادث المفاجئ أو القوة القاهرة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وكذلك يجوز الاتفاق على إعفاء المدين من أية مسؤولية تترتب على عدم تنفيذ التزامه التعاقدي، إلا ما ينشأ عن غشه، أو عن خطئه الجسيم غير أنه يجوز للمدين أن يشترط إعفاءه من المسؤولية الناجمة عن الغش، أو الخطأ الجسيم الذي يقع من أشخاص يستخدمهم في تنفيذ التزامه.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويبطل كل شرط يقضي بالاعفاء من المسؤولية الناجمة عن العمل الاجرامي.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_179">
+    <ns0:num>179</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يستحق التعويض إلا بعد اعذار المدين ما لم يوجد نص مخالف لذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_180">
+    <ns0:num>180</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:def eId="art_180__def_1">يكون اعذار المدين بانذاره، أو بما يقوم مقام الانذار</ns0:def>، ويجوز أن يتم الاعذار عن طريق البريد على الوجه المبين في <ns0:ref href="#">هذا القانون</ns0:ref>، كما يجوز أن يكون مترتبا على اتفاق يقضي بأن يكون المدين معذرا بمجرد حلول الأجل دون حاجة إلى أي إجراء آخر.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_181">
+    <ns0:num>181</ns0:num>
+    <ns0:content>
+      <ns0:intro>
+        <ns0:p>لا ضرورة لاعذار المدين في الحالات الآتية :</ns0:p>
+      </ns0:intro>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- إذا تعذر تنفيذ الالتزام أو أصبح غير مجد بفعل المدين،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا كان محل الالتزام تعويضا ترتب عن عمل مضر،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا كان محل الالتزام رد شيء يعلم المدين انه مسروق، أو شيء تسلمه دون حق وهو عالم بذلك،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا صرح المدين كتابة أنه لا ينوي تنفيذ التزامه.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_182">
+    <ns0:num>182</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا لم يكن التعويض مقدرا في العقد، أو في القانون فالقاضي هو الذي يقدره، و<ns0:def eId="art_182__def_1">يشمل التعويض ما لحق الدائن من خسارة وما فاته من كسب</ns0:def>، بشرط أن يكون هذا نتيجة طبيعية لعدم الوفاء بالالتزام أو للتأخر في الوفاء به. و<ns0:def eId="art_182__def_2">يعتبر الضرر نتيجة طبيعية إذا لم يكن في استطاعة الدائن أن يتوقاه ببذل جهد معقول</ns0:def>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه إذا كان الالتزام مصدره العقد، فلا يلتزم المدين الذي لم يرتكب غشا أو خطأ جسيما إلا بتعويض الضرر الذي كان يمكن توقعه عادة وقت التع
+
+## Cleaned Response:
+<ns0:article eId="art_174" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>174</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>إذا كان تنفيذ الالتزام عينا غير ممكن أو غير ملائم الا إذا قام به المدين نفسه، <ns0:right eId="art_174__right_1">جاز للدائن أن يحصل على حكم بالزام المدين بهذا التنفيذ وبدفع غرامة اجبارية إن امتنع عن ذلك</ns0:right>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وإذا رأى القاضي أن مقدار الغرامة ليس كافيا لاكراه المدين الممتنع عن التنفيذ جاز له أن يزيد في الغرامة كلما رأى داعيا للزيادة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_175" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>175</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>إذا تم التنفيذ العيني، أو أصر المدين على رفض التنفيذ <ns0:obligation eId="art_175__obligation_1">حدد القاضي مقدار التعويض الذي يلزم به المدين مراعيا في ذلك الضرر الذي أصاب الدائن والعنت الذي بدأ من المدين</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:section eId="book_2__chp_2__sec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>التنفيذ بطريقة التعويض</ns0:heading>
+  <ns0:article eId="art_176">
+    <ns0:num>176</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_176__obligation_1">إذا استحال على المدين أن ينفذ الالتزام عينا حكم عليه بتعويض الضرر الناجم عن عدم تنفيذ التزامه</ns0:obligation>، ما لم يثبت أن استحالة التنفيذ نشأت عن سبب لا يد له فيه، ويكون الحكم كذلك إذا تأخر المدين في تنفيذ التزامه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_177">
+    <ns0:num>177</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز للقاضي أن ينقص مقدار التعويض، أو لا يحكم بالتعويض إذا كان الدائن بخطئه قد اشترك في إحداث الضرر أو زاد فيه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_178">
+    <ns0:num>178</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز الاتفاق على أن يتحمل المدين تبعية الحادث المفاجئ أو القوة القاهرة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وكذلك يجوز الاتفاق على إعفاء المدين من أية مسؤولية تترتب على عدم تنفيذ التزامه التعاقدي، إلا ما ينشأ عن غشه، أو عن خطئه الجسيم غير أنه يجوز للمدين أن يشترط إعفاءه من المسؤولية الناجمة عن الغش، أو الخطأ الجسيم الذي يقع من أشخاص يستخدمهم في تنفيذ التزامه.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويبطل كل شرط يقضي بالاعفاء من المسؤولية الناجمة عن العمل الاجرامي.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_179">
+    <ns0:num>179</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يستحق التعويض إلا بعد اعذار المدين ما لم يوجد نص مخالف لذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_180">
+    <ns0:num>180</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:def eId="art_180__def_1">يكون اعذار المدين بانذاره، أو بما يقوم مقام الانذار</ns0:def>، ويجوز أن يتم الاعذار عن طريق البريد على الوجه المبين في <ns0:ref href="#">هذا القانون</ns0:ref>، كما يجوز أن يكون مترتبا على اتفاق يقضي بأن يكون المدين معذرا بمجرد حلول الأجل دون حاجة إلى أي إجراء آخر.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_181">
+    <ns0:num>181</ns0:num>
+    <ns0:content>
+      <ns0:intro>
+        <ns0:p>لا ضرورة لاعذار المدين في الحالات الآتية :</ns0:p>
+      </ns0:intro>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- إذا تعذر تنفيذ الالتزام أو أصبح غير مجد بفعل المدين،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا كان محل الالتزام تعويضا ترتب عن عمل مضر،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا كان محل الالتزام رد شيء يعلم المدين انه مسروق، أو شيء تسلمه دون حق وهو عالم بذلك،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا صرح المدين كتابة أنه لا ينوي تنفيذ التزامه.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_182">
+    <ns0:num>182</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا لم يكن التعويض مقدرا في العقد، أو في القانون فالقاضي هو الذي يقدره، و<ns0:def eId="art_182__def_1">يشمل التعويض ما لحق الدائن من خسارة وما فاته من كسب</ns0:def>، بشرط أن يكون هذا نتيجة طبيعية لعدم الوفاء بالالتزام أو للتأخر في الوفاء به. و<ns0:def eId="art_182__def_2">يعتبر الضرر نتيجة طبيعية إذا لم يكن في استطاعة الدائن أن يتوقاه ببذل جهد معقول</ns0:def>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه إذا كان الالتزام مصدره العقد، فلا يلتزم المدين الذي لم يرتكب غشا أو خطأ جسيما إلا بتعويض الضرر الذي كان يمكن توقعه عادة وقت التع

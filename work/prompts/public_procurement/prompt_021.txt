@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 21
+
+**Text to Convert:**
+المادة 67 : يجب أن تشتمل العروض على ملف الترشح وعرض تقني وعرض مالي.
+يوضع ملف الترشح والعرض التقني والعرض المالي في أظرفة منفصلة ومقفلة بإحكام، يبين كل منها تسمية المؤسسة ومرجع طلب العروض وموضوعه، وتتضمن عبارة "ملف الترشح" أو "عرض تقني" أو "عرض مالي"، حسب الحالة.
+وتوضع هذه الأظرفة في ظرف آخر مقفل بإحكام ومغفل ويحمل عبارة "لا يفتح إلا من طرف لجنة فتح الأظرفة وتقييم العروض - طلب العروض رقم..... - موضوع طلب العروض ".
+1 - يتضمن ملف الترشح ما يأتي :
+- تصريح بالترشح،
+يشهد المتعهد أو المرشح في التصريح بالترشح أنه :
+* غير مقصي أو ممنوع من المشاركة في الصفقات العمومية طبقا لأحكام المادتين 75 و 89 من هذا المرسوم،
+* ليس في حالة تسوية قضائية وأن صحيفة سوابقه القضائية الصادرة منذ أقل من ثلاثة (3) أشهر تحتوي على الإشارة "لا شيء ". وفي خلاف ذلك، فإنه يجب أن يرفق العرض بنسخة من الحكم القضائي وصحيفة السوابق القضائية. وتتعلق صحيفة السوابق القضائية بالمرشح أو المتعهد عندما يتعلق الأمر بشخص طبيعي، والمسيّر أو المدير العام للمؤسسة عندما يتعلق الأمر بشركة،
+* استوفى واجباته الجبائية وشبه الجبائية وتجاه الهيئة المكلفة بالعطل المدفوعة الأجر والبطالة الناجمة عن الأحوال الجوية لقطاعات البناء والأشغال العمومية والري، عند الاقتضاء، بالنسبة للمؤسسات الخاضعة للقانون الجزائري والمؤسسات الأجنبية التي سبق لها العمل بالجزائر،
+* مسجل في السجل التجاري أو سجل الصناعة التقليدية والحرف فيما يخص الحرفيين الفنيين أو له البطاقة المهنية للحرفي، فيما يخص موضوع الصفقة،
+* يستوفي الإيداع القانوني لحساب شركته، فيما يخص الشركات الخاضعة للقانون الجزائري،
+* حاصل على رقم التعريف الجبائي، بالنسبة للمؤسسات الجزائرية والمؤسسات الأجنبية التي سبق لها العمل بالجزائر،
+- تصريح بالنزاهة،
+- القانون الأساسي للشركات،
+- الوثائق التي تتعلق بالتفويضات التي تسمح للأشخاص بإلزام المؤسسة،
+- كل وثيقة تسمح بتقييم قدرات المرشحين أو المتعهدين ،أو ، عند الاقتضاء، المناولين :
+أ- قدرات مهنية : شهادة التأهيل والتصنيف، اعتماد وشهادة الجودة، عند الاقتضاء.
+ب- قدرات مالية : وسائل مالية مبررة بالحصائل المالية والمراجع المصرفية.
+ج- قدرات تقنية : الوسائل البشرية والمادية والمراجع المهنية.
+2 - يتضمن العرض التقني ما يأتي :
+- تصريح بالاكتتاب،
+- كل وثيقة تسمح بتقييم العرض التقني: مذكرة تقنية تبريرية وكل وثيقة مطلوبة تطبيقا لأحكام المادة 78 من هذا المرسوم،
+- كفالة تعهد تعد حسب الشروط المنصوص عليها في المادة 125 من هذا المرسوم،
+- دفتر الشروط يحتوي في آخر صفحته على العبارة " قرئ وقبل " مكتوبة بخط اليد.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

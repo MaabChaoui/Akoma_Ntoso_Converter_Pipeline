@@ -1,0 +1,22 @@
+{
+  "index": 53,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الخامس",
+    "subsection:الفرعي"
+  ],
+  "articles": [
+    "170",
+    "171",
+    "172",
+    "173",
+    "172",
+    "139"
+  ],
+  "start_line": 932,
+  "end_line": 951,
+  "size": 2059,
+  "file": "chunk_053.txt"
+}

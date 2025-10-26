@@ -1,0 +1,34 @@
+{
+  "prompt_index": 21,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 4856,
+  "timestamp": "2025-10-25T14:08:45.192658",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:05:06.243397",
+      "status": "xml_parse_error",
+      "api_response_time": 75.570745,
+      "error": "XML parsing error: not well-formed (invalid token): line 14, column 85",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:06:22.816063",
+      "status": "xml_parse_error",
+      "api_response_time": 69.980094,
+      "error": "XML parsing error: mismatched tag: line 98, column 153",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:07:34.801158",
+      "status": "xml_parse_error",
+      "api_response_time": 70.390264,
+      "error": "XML parsing error: mismatched tag: line 98, column 153",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: mismatched tag: line 98, column 153"
+}

@@ -1,0 +1,117 @@
+# Prompt 52 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:59:45.927705
+# Response Time: 73.18 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_433">
+    <ns0:num>433</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا أخذ الشريك أو احتجز مبلغا من مال الشركة <ns0:obligation eId="art_433__obligation_1">وجب عليه إذا اقتضى الحال ذلك تعويض الشركة عن الضرر الذي لحقها</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_434">
+    <ns0:num>434</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا استغرقت الديون أموال الشركة، <ns0:obligation eId="art_434__obligation_1">كان الشركاء مسؤولين عن هذه الديون في أموالهم الخاصة، كل منهم بنسبة نصيبه في خسائر الشركة</ns0:obligation>، ما لم يوجد اتفاق يقضي بنسبة أخرى ويقع باطلا كل اتفاق يعفي الشريك من المسؤولية عن ديون الشركة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وعلى كل حال <ns0:right eId="art_434__right_1">يكون لدائني الشركة الحق في مطالبة الشركاء كل بقدر الحصة التي تخصصت له في أرباح الشركة</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_435">
+    <ns0:num>435</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا تضامن بين الشركاء فيما هم مسؤولون عنه من ديون الشركة، الا إذا وجد اتفاق يقضي بخلاف ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير انه إذا أعسر أحد الشركاء، وزعت حصته في الدين على الآخرين كل بقدر نصيبه في تحمل الخسارة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_436">
+    <ns0:num>436</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا كان لأحد الشركاء دائنون شخصيون، فليس لهم أثناء قيام الشركة أن يتقاضوا ديونهم الا من نصيب ذلك الشريك في الارباح دون نصيبه في رأس المال، ولكن <ns0:right eId="art_436__right_1">لهم أن يتقاضوا ديونهم من نصيب مدينهم في أموال الشركة بعد تصفيتها وطرح ديونها</ns0:right> على انه <ns0:right eId="art_436__right_2">يجوز لهم قبل التصفية توقيع الحجز التحفظي على نصيب مدينهم</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="chp_7_sec_3_subsec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>انقضاء الشركة</ns0:heading>
+    <ns0:article eId="art_437">
+      <ns0:num>437</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنتهي الشركة بانقضاء الميعاد الذي عين لها أو بتحقيق الغاية التي انشئت لأجلها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا انقضت المدة المعينة أو تحققت الغاية التي انشئت لأجلها ثم استمر الشركاء يقومون بعمل من نوع الأعمال التي تكونت من أجلها الشركة أمتد العقد سنة فسنة بالشروط ذاتها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_437__right_1">ويجوز لدائن أحد الشركاء أن يعترض على هذا الامتداد</ns0:right> ويترتب على اعتراضه وقف أثره في حقه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_438">
+      <ns0:num>438</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنتهي الشركة بهلاك جميع مالها أو جزء كبير منه بحيث لا تبقى فائدة في استمرارها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا كان أحد الشركاء قد تعهد بأن يقدم حصته شيئا معينا بالذات وهلك هذا الشيء قبل تقديمه أصبحت الشركة منحلة في حق جميع الشركاء.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_439">
+      <ns0:num>439</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنتهي الشركة بموت أحد الشركاء أو الحجر عليه أو باعساره أو بافلاسه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إلا أنه يجوز الاتفاق في حالة ما إذا مات أحد الشركاء أن تستمر الشركة مع ورثته ولو كانوا قصرا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجوز أيضا الاتفاق على انه إذا مات أحد الشركاء أو حجر عليه أو أفلس أو انسحب من الشركة وفقا ل<ns0:ref href="#art_440">لمادة 440</ns0:ref>، أن تستمر الشركة بين الشركاء الباقين وفي هذه الحالة لا يكون لهذا الشريك أو لورثته الا نصيبه في أموال الشركة، ويقدر هذا النصيب بحسب قيمته يوم وقوع الحادث الذي أدى إلى خروجه من الشركة ويدفع له نقدا ولا يكون له نصيب فيما يستجد بعد ذلك من حقوق الا بقدر الحقوق الناتجة من أعمال سابقة على ذلك الحادث.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_440">
+      <ns0:num>440</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنتهي الشركة بانسحاب أحد الشركاء، إذا كانت مدتها غير معينة، على شرط أن <ns0:obligation eId="art_440__obligation_1">يعلن الشريك سلفا عن إرادته في الانسحاب قبل حصوله إلى جميع الشركاء</ns0:obligation> وان لا يكون صادرا عن غش أو في وقت غير لائق.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وتنتهي الشركة أيضا بإجماع الشركاء على حلها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>
+```

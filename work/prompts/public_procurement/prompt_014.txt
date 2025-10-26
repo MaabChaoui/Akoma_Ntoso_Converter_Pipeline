@@ -1,0 +1,55 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 14
+
+**Text to Convert:**
+ومهما يكن من أمر، يتم تعيين لجنة التحكيم كما هي معرفة في المادة 48 أدناه، لتبدي رأيها في اختيار المخطط أو المشروع.
+توضح كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+المادة 48 : تكون المسابقة محدودة أو مفتوحة مع اشتراط قدرات دنيا.
+وتكون مسابقة الإشراف على الإنجاز محدودة وجوبا.
+يجب أن يشتمل دفتر شروط المسابقة على برنامج ونظام للمسابقة. وبالإضافة إلى ذلك، يجب أن ينص دفتر الشروط على كيفيات الانتقاء الأولي، عند الاقتضاء، وتنظيم المسابقة.
+يجب أن يحدد دفتر الشروط المتعلق بمسابقة تخص مشروع إنجاز أشغال الغلاف المالي التقديري للأشغال.
+في إطار مسابقة محدودة، يدعى المرشحون في مرحلة أولى إلى تقديم أظرفة ملفات الترشيحات فقط. وبعد فتح أظرفة ملفات الترشيحات وتقييمها، لا يدعى إلى تقديم أظرفة العرض التقنـ والخدمات والعرض المالي إلا المرشحون الذين جرى انتقاؤهم الأولي .
+يمكن المصلحة المتعاقدة أن تحدد في دفتر الشروط العدد الأقصى للمرشحين الذين ستتم دعوتهم لتقديم تعهد، بعد انتقاء أولي، بخمسة (5) منهم.
+ويتم إعلان عدم جدوى المسابقة، حسب الشروط المنصوص عليها في المادة 40 من هذا المرسوم. وفي هذه الحالة، يمكن المصلحة المتعاقدة اللجوء إلى التراضي، بعد الاستشارة في ظل احترام أحكام هذه المادة.
+يتم تقييم خدمات المسابقة من طرف لجنة تحكيم تتكون من أعضاء مؤهلين في الميدان المعني ومستقلين عن المرشحين.
+تحدد تشكيلة لجنة التحكيم بموجب مقرر من مسؤول الهيئة العمومية أو الوزير أو الوالي أو رئيس المجلس الشعبي البلدي المعني.
+يمنح أعضاء لجان تحكيم المسابقات ،تعويضات، حسب نسب وكيفيات تحدد بموجب مرسوم تنفيذي.
+يتعين على المصلحة المتعاقدة ضمان إغفال أظرفة خدمات المسابقة قبل إرسالها إلى رئيس لجنة التحكيم. ويجب ضمان إغفال هذه الأظرفة إلى غاية التوقيع على محضر لجنة التحكيم.
+ويرسل رئيس لجنة التحكيم محضر الجلسة مرف فقا برأي معلل يبرز عند الاحتمال ضرورة توضيح بعض الجوانب المرتبطة بالخدمات إلى المصلحة المتعاقدة.
+وفي حالة ما إذا أبرزت لجنة التحكيم ضرورة توضيح بعض جوانب الخدمات، فإنه يتعين على المصلحة المتعاقدة أن تخطر الفائز أو الفائزين المعنيين كتابيا، لتقديم التوضيحات المطلوبة وتكون الأجوبة المكتوبة جزءا لا يتجزأ من عروضهم.
+يجب ألا ترد أي معلومة تتعلق بمبلغ العرض المالي في أظرفة الخدمات، ولا في أظرفة العروض التقنية، تحت طائلة رفض هذه العروض.
+يمكن أن تدفع المصلحة المتعاقدة منحا للفائز أو الفائزين في المسابقة طبقا لاقتراحات لجنة التحكيم، حسب نسب وكيفيات تحدد بموجب قرار مشترك بين الوزير المكلف بالسكن والوزير المكلف بالمالية بالنسبة لمشاريع إنجاز المباني، أما بالنسبة للمشاريع الأخرى، فتحدد نسب وكيفيات دفع المنح بموجب قرار مشترك بين مسؤول الهيئة العمومية أو الوزير المعني والوزير المكلف بالمالية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

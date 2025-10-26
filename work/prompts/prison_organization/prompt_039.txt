@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: subsection:الأول > chapter:السادس > section:الأول
+- Chunk Type: mixed
+- Chunk Index: 39
+
+**Text to Convert:**
+الباب السادس
+التضامن
+الفصل الأول
+التضامن المالي
+المادة 176 : تتوفر الولايات قصد تجسيد التضامن المالي بينها وضمان المداخيل الجبائية، على صندوقين :
+- صندوق تضامن الجماعات المحلية،
+- صندوق ضمان الجماعات المحلية.
+تحدد شروط تنظيم هذين الصندوقين وتسييرهما عن طريق التنظيم.
+المادة 177 : يدفع صندوق تضامن الجماعات المحلية المذكور في المادة 176 أعلاه، للولايات :
+- تخصيص سنوي للمعادلة، موجه لقسم تسيير ميزانية الولاية،
+- إعانات تجهيز موجهة لقسم التجهيز والاستثمار في ميزانية الولاية،
+- إعانات استثنائية للولايات التي تواجه على الخصوص وضعية مالية صعبة، أو التي تواجه أحداثا كارثية أو غير متوقعة،
+- إعانات تشجيع خاصة بالبحث والتكوين والاتصال،
+- إعانات موجهة إلى تنمية المناطق الواجب ترقيتها.
+تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.
+المادة 178 : يخصص صندوق ضمان الجماعات المحلية المذكور في المادة 176 أعلاه لتعويض نواقص القيمة على تقديرات الإيرادات الجبائية في مجال الجباية المحلية المقيدة في ميزانية الولاية.
+تتكون إيرادات صندوق ضمان الجماعات المحلية من مساهمات الولايات وتحدد نسبة هذه المساهمة عن طريق التنظيم.
+يدفع الرصيد الدائن لصندوق ضمان الجماعات المحلية المستخلص من كل سنة مالية إلى صندوق ضمان الجماعات المحلية.
+المادة 179 : تحدد موارد الصندوقين المذكورين في المادة 176 أعلاه بموجب القانون.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

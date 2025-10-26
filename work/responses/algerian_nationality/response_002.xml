@@ -1,0 +1,20 @@
+<container xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" name="lawTextChunk">
+  <article eId="art_19" status="repealed">
+    <num>المادة 19 :</num>
+    <content>
+      <p>(ملغاة)</p>
+    </content>
+  </article>
+  <article eId="art_20" status="modified">
+    <num>المادة 20 :</num>
+    <content>
+      <paragraph>
+        <intro>يبدأ أثر فقدان الجنسية الجزائرية :</intro>
+        <list>
+          <item>
+            <num>1-</num>
+            <p>في الحالات المنصوص عليها في <ref href="#art_18">الفقرات 1 و 2 و 3 من المادة 18 أعلاه</ref>، ابتداء من نشر المرسوم الذي يأذن للمعني بالأمر في التنازل عن الجنسية الجزائرية في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</p>
+          </item>
+          <item>
+            <num>2-</num>
+            <p>في الحالة المنصوص عليها في <ref href="#art_18__para_4">الفقرة 4 من المادة 18 أعلاه</ref>، ابتداء من

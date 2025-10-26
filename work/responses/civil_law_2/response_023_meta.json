@@ -1,0 +1,34 @@
+{
+  "prompt_index": 23,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 810,
+  "timestamp": "2025-10-25T14:13:16.273142",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:09:46.777174",
+      "status": "xml_parse_error",
+      "api_response_time": 68.68166,
+      "error": "XML parsing error: mismatched tag: line 16, column 101",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:10:56.469169",
+      "status": "xml_parse_error",
+      "api_response_time": 68.119557,
+      "error": "XML parsing error: mismatched tag: line 16, column 101",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:12:06.592072",
+      "status": "xml_parse_error",
+      "api_response_time": 69.678725,
+      "error": "XML parsing error: mismatched tag: line 16, column 101",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: mismatched tag: line 16, column 101"
+}

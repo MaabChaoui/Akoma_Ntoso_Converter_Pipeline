@@ -1,0 +1,77 @@
+<ns0:container name="mixed_9" eId="container_9" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_120">
+    <ns0:num>120</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_120__obligation_1">يجب أن يحتفظ الولد المكفول بنسبه الأصلي إن كان معلوم النسب</ns0:obligation> وإن كان مجهول النسب تطبق عليه <ns0:ref href="/akn/dz/law/1970-02-20/70-20/!main#art_64">المادة 64 من قانون الحالة المدنية</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_121">
+    <ns0:num>121</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_121__right_1">تخول الكفالة الكافل الولاية القانونية وجميع المنح العائلية والدراسية التي يتمتع بها الولد الأصلي</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_122">
+    <ns0:num>122</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_122__obligation_1">يدير الكافل أموال الولد المكفول المكتسبة من الإرث والوصية، أو الهبة لصالح الولد المكفول</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_123">
+    <ns0:num>123</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_123__right_1">يجوز للكافل أن يوصي أو يتبرع للمكفول بماله في حدود الثلث</ns0:right>، وإن أوصى أو تبرع بأكثر من ذلك، بطل ما زاد على الثلث إلا إذا أجازه الورثة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_124">
+    <ns0:num>124</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا طلب الأبوان أو أحدهما عودة الولد المكفول إلى ولايتهما <ns0:right eId="art_124__right_1">يخير الولد في الالتحاق بهما إذا بلغ سن التمييز</ns0:right> وإن لم يكن مميزا لا يسلم إلا بإذن من القاضي مع مراعاة مصلحة المكفول.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_125">
+    <ns0:num>125</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>التخلي عن الكفالة يتم أمام الجهة التي أقرت الكفالة ، وأن يكون بعلم النيابة العامة وفي حالة الوفاة تنتقل الكفالة إلى الورثة إن التزموا بذلك وإلا فعلى القاضي أن يسند أمر القاصر إلى الجهة المختصة بالرعاية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_126">
+    <ns0:num>126</ns0:num>
+    <ns0:heading>أسباب الإرث</ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>القرابة، والزوجية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:container>

@@ -1,0 +1,10 @@
+> section:الثاني > subsection:الثاني". This means the `eId`s should probably reflect this.
+- Chapter 5: `chp_5`
+- Section 2: `chp_5-sec_2`
+- Subsection 2: `chp_5-sec_2-subsec_2`
+- Article 125: `chp_5-sec_2-subsec_2-art_125`
+- New Section: The heading is "القسم الثاني". This is the problem. Let's assume it's a typo and it should be "القسم الثالث". So `eId` would be `chp_5-sec_3`.
+- Article 126: `chp_5-sec_3-art_126`
+- Ref to 126: `href="#chp_5-sec_3-art_126"`
+
+This is a more robust `eId` strategy. However, the prompt just says `eId="art_125"`. I will stick to the simpler `eId`s as they are more common in examples and less verbose, unless the full document context is available. The prompt's example `eId`s are simple. I will follow that. `art_125`, `art_126`, etc. For the section, I'll use `sec_3` to denote it's the next section after `sec_2`. This

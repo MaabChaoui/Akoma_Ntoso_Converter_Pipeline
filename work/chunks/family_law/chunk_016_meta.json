@@ -1,0 +1,16 @@
+{
+  "index": 16,
+  "type": "article",
+  "hierarchy": [
+    "book:الرابع",
+    "section:الأول",
+    "section:الرابع"
+  ],
+  "articles": [
+    "8"
+  ],
+  "start_line": 592,
+  "end_line": 598,
+  "size": 492,
+  "file": "chunk_016.txt"
+}

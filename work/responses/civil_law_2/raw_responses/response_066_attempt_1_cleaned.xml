@@ -1,0 +1,69 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="chp_9__sec_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>آثار الوكالة</ns0:heading>
+    <ns0:article eId="art_575">
+      <ns0:num>575</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_575__para_1__obligation_1">الوكيل ملزم بتنفيذ الوكالة دون أن يجاوز الحدود المرسومة.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_575__para_2__right_1">لكن يسوغ له أن يتجاوز الحدود إذا تعذر عليه إخطار الموكل سلفا وكانت الظروف يغلب معها الظن بأنه ما كان يسع الموكل الا الموافقة على هذا التصرف</ns0:right>
+            <ns0:obligation eId="art_575__para_2__obligation_1">وعلى الوكيل في هذه الحالة أن يخبر الموكل حالا بتجاوزه حدود الوكالة.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_576">
+      <ns0:num>576</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_576__para_1__obligation_1">يجب دائما على الوكيل أن يبذل في تنفيذه للوكالة عناية الرجل العادي.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_577">
+      <ns0:num>577</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_577__para_1__obligation_1">على الوكيل أن يوافي الموكل بالمعلومات الضرورية عما وصل إليه في تنفيذ الوكالة وأن يقدم له حسابا عنها.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_578">
+      <ns0:num>578</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_578__para_1__obligation_1">لا يجوز للوكيل أن يستعمل مال الموكل لصالح نفسه.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_579">
+      <ns0:num>579</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_579__para_1__obligation_1">إذا تعدد الوكلاء كانوا مسؤولين بالتضامن متى كانت الوكالة غير قابلة للانقسام أو كان الضرر الذي أصاب الموكل نتيجة خطا مشترك على أن الوكلاء ولو كانوا متضامنين لا يسألون عما فعله أحدهم متجاوزا حدود الوكالة أو متعسفا في تنفيذها.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_579__para_2__obligation_1">وإذا عين الوكلاء في عقد واحد دون أن يرخص في انفرادهم في العمل كان عليهم أن يعملوا مجتمعين الا إذا كان العمل مما لا يحتاج فيه إلى تبادل الرأي كقبض الدين أو وفائه.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>

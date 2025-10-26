@@ -1,0 +1,65 @@
+# XML Parsing Error - Prompt 32, Attempt 2
+# Error: XML parsing error: mismatched tag: line 28, column 21
+# Timestamp: 2025-10-25T14:27:56.780664
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment eId="chunk_32" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_268">
+    <ns0:num>268</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>الوفاء لشخص غير الدائن، أو نائبه لا يبرئ ذمة المدين الا إذا أقر الدائن هذا الوفاء، أو عادت عليه منفعة منه، وبقدر هذه المنفعة، أو تم الوفاء بحسن نية للشخص كان الدين في حيازته.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_269">
+    <ns0:num>269</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا رفض الدائن دون مبرر قبول الوفاء المعروض عليه عرضا صحيحا أو رفض القيام بالاعمال التي لا يتم الوفاء الا بها، أو أعلن انه لن يقبل الوفاء، اعتبر انه قد تم اعذاره من الوقت الذي يسجل المدين عليه هذا الرفض باعلان رسمي.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_270">
+    <ns0:num>270</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا تم اعذار الدائن فإنه يتحمل تبعة هلاك الشيء، أو تلفه ويصبح للمدين الحق في ايداع الشيء على نفقة الدائن، والمطالبة بتعويض، ما أصابه من ضرر.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_271">
+    <ns0:num>271</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا كان محل الوفاء شيئا معينا بالذات جاز للمدين أن يحصل على ترخيص من القضاء في ايداعه، فإذا كان هذا الشيء عقارا أو ما هو معد للبقاء حيث وجد جاز للمدين أن يطلب وضعه تحت الحراسة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_272">
+    <ns0:num>272</ns0:num>
+    <ns0:paragraph>
+
+## Cleaned Response:
+<ns0:fragment eId="chunk_32" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_268">
+    <ns0:num>268</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>الوفاء لشخص غير الدائن، أو نائبه لا يبرئ ذمة المدين الا إذا أقر الدائن هذا الوفاء، أو عادت عليه منفعة منه، وبقدر هذه المنفعة، أو تم الوفاء بحسن نية للشخص كان الدين في حيازته.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_269">
+    <ns0:num>269</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا رفض الدائن دون مبرر قبول الوفاء المعروض عليه عرضا صحيحا أو رفض القيام بالاعمال التي لا يتم الوفاء الا بها، أو أعلن انه لن يقبل الوفاء، اعتبر انه قد تم اعذاره من الوقت الذي يسجل المدين عليه هذا الرفض باعلان رسمي.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_270">
+    <ns0:num>270</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا تم اعذار الدائن فإنه يتحمل تبعة هلاك الشيء، أو تلفه ويصبح للمدين الحق في ايداع الشيء على نفقة الدائن، والمطالبة بتعويض، ما أصابه من ضرر.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_271">
+    <ns0:num>271</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا كان محل الوفاء شيئا معينا بالذات جاز للمدين أن يحصل على ترخيص من القضاء في ايداعه، فإذا كان هذا الشيء عقارا أو ما هو معد للبقاء حيث وجد جاز للمدين أن يطلب وضعه تحت الحراسة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_272">
+    <ns0:num>272</ns0:num>
+    <ns0:paragraph>

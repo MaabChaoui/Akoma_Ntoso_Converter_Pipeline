@@ -1,0 +1,320 @@
+# XML Parsing Error - Prompt 7, Attempt 3
+# Error: XML parsing error: mismatched tag: line 155, column 24
+# Timestamp: 2025-10-25T13:47:29.093075
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_42">
+    <ns0:num>42</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_1__def_1">لا يكون أهلا لمباشرة حقوقه المدنية من كان فاقد التمييز لصغر في السن، أو عته، أو جنون.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_2__def_1">يعتبر غير مميز من لم يبلغ ثلاث عشرة سنة.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_43">
+    <ns0:num>43</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_43__para_1__def_1">كل من بلغ سن التمييز ولم يبلغ سن الرشد وكل من بلغ سن الرشد وكان سفيها أو ذا غفلة، يكون ناقص الأهلية وفقا <ns0:ref href="">لما يقرره القانون</ns0:ref>.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_44">
+    <ns0:num>44</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_44__para_1__obligation_1">يخضع فاقد الأهلية، وناقصوها، بحسب الأحوال لأحكام الولاية، أو الوصاية، أو القوامة، ضمن الشروط ووفقا للقواعد المقررة في <ns0:ref href="">القانون</ns0:ref>.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_45">
+    <ns0:num>45</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_45__para_1__obligation_1">ليس لأحد التنازل عن أهليته ولا لتغيير أحكامها.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_46">
+    <ns0:num>46</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_46__para_1__obligation_1">ليس لأحد التنازل عن حريته الشخصية.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_47">
+    <ns0:num>47</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_47__para_1__right_1">لكل من وقع عليه اعتداء غير مشروع في حق من الحقوق الملازمة لشخصيته أن يطلب وقف هذا الاعتداء والتعويض عما يكون قد لحقه من ضرر.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_48">
+    <ns0:num>48</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_48__para_1__right_1">لكل من نازعه الغير في استعمال اسمه دون مبرر، ومن انتحل الغير اسمه أن يطلب وقف هذا الاعتداء والتعويض، عما يكون قد لحقه من ضرر.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:fragment>
+<ns0:section xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="chp_2_sec_2">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>الأشخاص الاعتبارية</ns0:heading>
+  <ns0:article eId="art_49">
+    <ns0:num>49</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:def eId="art_49__content__def_1">
+        <ns0:paragraph>
+          <ns0:intro>الأشخاص الاعتبارية هي :</ns0:intro>
+          <ns0:list>
+            <ns0:item eId="art_49__content__def_1__list_1__item_1">
+              <ns0:p>- الدولة، الولاية البلدية،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_2">
+              <ns0:p>- المؤسسات العمومية ذات الطابع الإداري،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_3">
+              <ns0:p>- الشركات المدنية والتجارية</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_4">
+              <ns0:p>- الجمعيات والمؤسسات،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_5">
+              <ns0:p>- الوقف،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_6">
+              <ns0:p>- كل مجموعة من أشخاص أو أموال يمنحها <ns0:ref href="">القانون</ns0:ref> شخصية قانونية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:paragraph>
+      </ns0:def>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_50">
+    <ns0:num>50</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_50__para_1__right_1">يتمتع الشخص الاعتباري بجميع الحقوق الا ما كان منها ملازما لصفة الانسان، وذلك في الحدود التي <ns0:ref href="">يقررها القانون</ns0:ref>.</ns0:right>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:intro>- يكون لها خصوصا :</ns0:intro>
+        <ns0:item eId="art_50__list_1__item_1">
+          <ns0:p>- ذمة مالية،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_2">
+          <ns0:p>- أهلية في الحدود التي يعينها عقد انشائها أو التي <ns0:ref href="">يقررها القانون</ns0:ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_3">
+          <ns0:p>
+            <ns0:def eId="art_50__list_1__item_3__def_1">- موطن وهو المكان الذي يوجد فيه مركز إدارتها،</ns0:def>
+          </ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_4">
+          <ns0:p>
+            <ns0:def eId="art_50__list_1__item_4__def_1">- الشركات التي يكون مركزها الرئيسي في الخارج ولها نشاط في الجزائر يعتبر مركزها، في نظر <ns0:ref href="">القانون الداخلي</ns0:ref> في الجزائر،</ns0:def>
+          </ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_5">
+          <ns0:p>- نائب يعبر عن إرادتها،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_6">
+          <ns0:p>
+            <ns0:right eId="art_50__list_1__item_6__right_1">- حق التقاضي</ns0:right>
+          </ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_51">
+    <ns0:num>51</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_51__para_1__obligation_1">يعين <ns0:ref href="">القانون</ns0:ref> الشروط التي يجب توافرها لتأسيس مؤسسات الدولة والمنشآت الاقتصادية، والاجتماعية والمجموعات مثل الجمعيات والتعاونيات واكتسابها الشخصية القانونية أو فقدها.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_52">
+    <ns0:num>52</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_52__para_1__obligation_1">يمثل وزير المالية الدولة في حالة المشاركة المباشرة في العلاقات التابعة <ns0:ref href="">للقانون المدني</ns0:ref>، وذلك مع مراعاة <ns0:ref href="">الأحكام الخاصة المطبقة على المؤسسات ذات الطابع الإداري</ns0:ref>.</ns0:obligation>
+      </ns0:paragraph>
+
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_42">
+    <ns0:num>42</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_1__def_1">لا يكون أهلا لمباشرة حقوقه المدنية من كان فاقد التمييز لصغر في السن، أو عته، أو جنون.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_2__def_1">يعتبر غير مميز من لم يبلغ ثلاث عشرة سنة.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_43">
+    <ns0:num>43</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_43__para_1__def_1">كل من بلغ سن التمييز ولم يبلغ سن الرشد وكل من بلغ سن الرشد وكان سفيها أو ذا غفلة، يكون ناقص الأهلية وفقا <ns0:ref href="">لما يقرره القانون</ns0:ref>.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_44">
+    <ns0:num>44</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_44__para_1__obligation_1">يخضع فاقد الأهلية، وناقصوها، بحسب الأحوال لأحكام الولاية، أو الوصاية، أو القوامة، ضمن الشروط ووفقا للقواعد المقررة في <ns0:ref href="">القانون</ns0:ref>.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_45">
+    <ns0:num>45</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_45__para_1__obligation_1">ليس لأحد التنازل عن أهليته ولا لتغيير أحكامها.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_46">
+    <ns0:num>46</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_46__para_1__obligation_1">ليس لأحد التنازل عن حريته الشخصية.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_47">
+    <ns0:num>47</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_47__para_1__right_1">لكل من وقع عليه اعتداء غير مشروع في حق من الحقوق الملازمة لشخصيته أن يطلب وقف هذا الاعتداء والتعويض عما يكون قد لحقه من ضرر.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_48">
+    <ns0:num>48</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_48__para_1__right_1">لكل من نازعه الغير في استعمال اسمه دون مبرر، ومن انتحل الغير اسمه أن يطلب وقف هذا الاعتداء والتعويض، عما يكون قد لحقه من ضرر.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:fragment>
+<ns0:section xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="chp_2_sec_2">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>الأشخاص الاعتبارية</ns0:heading>
+  <ns0:article eId="art_49">
+    <ns0:num>49</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:def eId="art_49__content__def_1">
+        <ns0:paragraph>
+          <ns0:intro>الأشخاص الاعتبارية هي :</ns0:intro>
+          <ns0:list>
+            <ns0:item eId="art_49__content__def_1__list_1__item_1">
+              <ns0:p>- الدولة، الولاية البلدية،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_2">
+              <ns0:p>- المؤسسات العمومية ذات الطابع الإداري،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_3">
+              <ns0:p>- الشركات المدنية والتجارية</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_4">
+              <ns0:p>- الجمعيات والمؤسسات،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_5">
+              <ns0:p>- الوقف،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_49__content__def_1__list_1__item_6">
+              <ns0:p>- كل مجموعة من أشخاص أو أموال يمنحها <ns0:ref href="">القانون</ns0:ref> شخصية قانونية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:paragraph>
+      </ns0:def>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_50">
+    <ns0:num>50</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_50__para_1__right_1">يتمتع الشخص الاعتباري بجميع الحقوق الا ما كان منها ملازما لصفة الانسان، وذلك في الحدود التي <ns0:ref href="">يقررها القانون</ns0:ref>.</ns0:right>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:intro>- يكون لها خصوصا :</ns0:intro>
+        <ns0:item eId="art_50__list_1__item_1">
+          <ns0:p>- ذمة مالية،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_2">
+          <ns0:p>- أهلية في الحدود التي يعينها عقد انشائها أو التي <ns0:ref href="">يقررها القانون</ns0:ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_3">
+          <ns0:p>
+            <ns0:def eId="art_50__list_1__item_3__def_1">- موطن وهو المكان الذي يوجد فيه مركز إدارتها،</ns0:def>
+          </ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_4">
+          <ns0:p>
+            <ns0:def eId="art_50__list_1__item_4__def_1">- الشركات التي يكون مركزها الرئيسي في الخارج ولها نشاط في الجزائر يعتبر مركزها، في نظر <ns0:ref href="">القانون الداخلي</ns0:ref> في الجزائر،</ns0:def>
+          </ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_5">
+          <ns0:p>- نائب يعبر عن إرادتها،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_50__list_1__item_6">
+          <ns0:p>
+            <ns0:right eId="art_50__list_1__item_6__right_1">- حق التقاضي</ns0:right>
+          </ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_51">
+    <ns0:num>51</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_51__para_1__obligation_1">يعين <ns0:ref href="">القانون</ns0:ref> الشروط التي يجب توافرها لتأسيس مؤسسات الدولة والمنشآت الاقتصادية، والاجتماعية والمجموعات مثل الجمعيات والتعاونيات واكتسابها الشخصية القانونية أو فقدها.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_52">
+    <ns0:num>52</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_52__para_1__obligation_1">يمثل وزير المالية الدولة في حالة المشاركة المباشرة في العلاقات التابعة <ns0:ref href="">للقانون المدني</ns0:ref>، وذلك مع مراعاة <ns0:ref href="">الأحكام الخاصة المطبقة على المؤسسات ذات الطابع الإداري</ns0:ref>.</ns0:obligation>
+      </ns0:paragraph>

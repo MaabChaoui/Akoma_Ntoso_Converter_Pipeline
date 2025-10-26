@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 36
+
+**Text to Convert:**
+المادة 104 : تطبق بنود مراجعة الأسعار مرة واحدة كل ثلاثة (3) أشهر ماعدا في حالة اتفاق مشترك بين الأطراف على تحديد فترة تطبيق أطول.
+الأرقام الاستدلالية القاعدية (10) المطلوب أخذها بعين الاعتبار هي الآتية :
+- أرقام الشهر الذي أعطي فيه أمر الخدمة بالشروع في الأشغال عندما يكون الأمر بالخدمة قد صدر بعد انقضاء فترة صلاحية العرض أو الأسعار،
+- أرقام الشهر الذي انتهت فيه صلاحية العرض عندما يكون أمر الخدمة بالشروع في الأشغال قد أعطي قبل انتهاء فترة صلاحية العرض أو الأسعار.
+عندما تسدد حصة من تسبيق على التموين من دفع على حساب أو تسوية على رصيد حساب، فإنها تخصم بعد تطبيق مراجعة الأسعار، ، من مبلغ الدفع على الحساب أو التسوية على رصيد الحساب.
+عندما تسدد حصة من تسبيق جزافي من دفع على حساب أو تسوية على رصيد حساب، فإنها تخصم قبل تطبيق مراجعة الأسعار من مبلغ الدفع على الحساب أو التسوية على رصيد الحساب.
+المادة 105: يدفع مقابل الخدمات المنجزة بعد الأجل التعاقدي للتنفيذ المتفق عليه، على أساس الأسعار المطبقة اعتمادا على السعر الذي يحتمل أن يكون قد تم تحيينه أو مراجعته محسوبا في نهاية الأجل التعاقدي، في حالة ما إذا تسبب المتعاقد في تأخير تنفيذ الصفقة.
+المادة 106 : يجب أن تبين الصفقة التي تؤخذ خدماتها في شكل نفقات مراقبة ، طبيعة مختلف العناصر التي تساعد على تحديد السعر الواجب دفعه، وكيفية حسابها وقيمتها.
+المادة 107 : يجب على المصلحة المتعاقدة أن تدرج في دفتر الشروط و / أو في الصفقة، بندا يلزم صاحب صفقة عمومية بإبلاغها بكل معلومة أو وثيقة تسمح بمراقبة أسعار تكلفة الخدمات موضوع الصفقة و / أو ملاحقها، حسب الشروط المحددة في هذه المادة.
+يكون قرار إخضاع الصفقة أو الملحق لمراقبة سعر التكلفة عندما يكون ذلك ضروريا من اختصاص المصلحة المتعاقدة.
+كما يجب أن يتضمن دفتر الشروط و/ أو الصفقة العقوبات التي يمكن أن يتعرض لها حائز الصفقة الذي يرفض الإبلاغ بالمعلومات أو الوثائق المذكورة في الفقرة الأولى من هذه المادة.
+يعين الأعوان المؤهلون للقيام بالمراقبة المذكورة أعلاه، بموجب مقرر من مسؤول الهيئة العمومية أو الوزير أو الوالي المعني، الذين يمكنهم الاستعانة بمستخدمين لا يخضعون إلى سلطتهم.
+يلزم الأعوان المكلفون بالمراقبة بالسر المهني.
+لا يمكن أن تستعمل المعلومات التي تم الحصول عليها، في إطار هذه المراقبة، إلا للغاية التي استدعت جمعها.
+توضح كيفيات تطبيق أحكام هذه المادة بموجب قرار من الوزير المكلف بالمالية.
+القسم الثالث
+كيفيات الدفع
+المادة 108 : تتم التسوية المالية للصفقة بدفع التسبيقات و / أو الدفع على الحساب، وبالتسويات على رصيد الحساب.
+لا يترتب على دفع ما يحتمل من تسبيقات و / أو دفع على الحساب أي أثر من شأنه أن يخفف مسؤولية المتعامل المتعاقد من حيث التنفيذ الكامل والمطابق والوفي للخدمات المتعاقد عليها.
+وبهذه الصفة، فإن هذه الدفعات لا تمثل تسديدا نهائيا.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

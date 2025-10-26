@@ -1,0 +1,25 @@
+{
+  "prompt_index": 57,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 6088,
+  "timestamp": "2025-10-25T15:08:47.396510",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:06:53.969287",
+      "status": "xml_parse_error",
+      "api_response_time": 55.653841,
+      "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:07:50.627085",
+      "status": "success",
+      "api_response_time": 56.766449,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,97 @@
+<ns0:subsection eId="sec_2_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:article eId="art_908">
+    <ns0:num>908</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تحسب مرتبة الرهن من وقت تقييده، ولو كان الدين المضمون بالرهن معلقا على شرط أو كان دينا مستقبلا أو احتماليا.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_909">
+    <ns0:num>909</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_909__para_1__obligation_1">يترتب على قيد الرهن إدخال مصاريف العقد والقيد والتجديد إدخالا ضمنيا في التوزيع وفي مرتبة الرهن نفسها.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا سجل أحد الدائنين تنبيه نزع العقار، <ns0:right eId="art_909__para_2__right_1">انتفع سائر الدائنين بهذا التسجيل.</ns0:right></ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_910">
+    <ns0:num>910</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_910__para_1__right_1">يمكن للدائن المرتهن أن ينزل عن مرتبة رهنه في حدود الدين المضمون بهذا الرهن لمصلحة دائن آخر له رهن مقيد على نفس العقار</ns0:right>
+          <ns0:right eId="art_910__para_1__right_2">ويجوز التمسك تجاه هذا الدائن الآخر بجميع أوجه الدفع التي يجوز التمسك بها تجاه الدائن الأول عدا ما كان منها متعلقا بانقضاء حق هذا الدائن الأول إذا كان هذا الانقضاء لاحقا للتنازل عن المرتبة.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_911">
+    <ns0:num>911</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_911__para_1__right_1">يجوز للدائن المرتهن عند حلول أجل الدين أن يقوم بنزع ملكية العقار المرهون من يد الحائز لهذا العقار،</ns0:right> إلا إذا <ns0:right eId="art_911__para_1__right_2">اختار الحائز أن يقضي الدين أو يطهر العقار من الرهن أو يتخلى عنه.</ns0:right></ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_911__para_2__def_1">ويعتبر حائزا للعقار المرهون كل من انتقلت إليه بأي سبب من الأسباب ملكية هذا العقار أو أي حق عيني آخر قابل للرهن، دون أن يكون مسؤولا مسؤولية شخصية عن الدين المضمون بالرهن.</ns0:def>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_912">
+    <ns0:num>912</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_912__para_1__right_1">يجوز للحائز عند حلول الدين المضمون بالرهن أن يقضيه هو وملحقاته بما في ذلك مصاريف الاجراءات من وقت انذاره.</ns0:right>
+          <ns0:right eId="art_912__para_1__right_2">ويبقى حقه هذا قائما إلى رسو المزاد.</ns0:right>
+          <ns0:right eId="art_912__para_1__right_3">وله في هذه الحالة أن يرجع بكل ما يوفيه على المدين وعلى المالك السابق للعقار المرهون،</ns0:right>
+          <ns0:right eId="art_912__para_1__right_4">كما يجوز له أن يحل محل الدائن الذي استوفي الدين فيما له من حقوق إلا ما كان منها متعلقا بتأمينات قدمها شخص آخر غير المدين.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_913">
+    <ns0:num>913</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_913__para_1__obligation_1">يجب على الحائز أن يحتفظ بقيد الرهن الذي حل فيه محل الدائن وأن يجدده عند الاقتضاء،</ns0:obligation> وذلك إلى أن تشطب القيود التي كانت موجودة على العقار وقت تسجيل سند هذا الحائز.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_914">
+    <ns0:num>914</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان في ذمة الحائز بسبب امتلاك العقار المرهون مبلغ مستحق الأداء حالا يكفي لوفاء جميع الدائنين المقيدة حقوقهم على العقار، <ns0:right eId="art_914__para_1__right_1">فلكل من هؤلاء الدائنين أن يجبره على الوفاء بحقه بشرط أن يكون سند ملكيته قد سجل.</ns0:right></ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا كان الدين الذي في ذمة الحائز غير مستحق الأداء حالا ، أو كان أقل من الديون المستحقة للدائنين، أو مغايرا لها، <ns0:right eId="art_914__para_2__right_1">جاز للدائنين إذا اتفقوا جميعا أن يطالبوا الحائز بدفع ما في ذمته بقدر ما هو مستحق لهم،</ns0:right> ويكون الدفع طبقا للشروط التي التزم الحائز في أصل تعهده أن يدفع بمقتضاها وفي الأجل المتفق على الدفع فيه .</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي كلتا الحالتين لا يجوز للحائز أن يتخلص من التزامه بالوفاء للدائنين بتخليه عن العقار، ولكن أن وفي لهم فإن العقار يعتبر خالصا من كل رهن <ns0:right eId="art_914__para_3__right_1">ويكون للحائز الحق في طلب شطب ما على العقار من القيود.</ns0:right></ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_915">
+    <ns0:num>915</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_915__para_1__right_1">يجوز للحائز إذا سجل سند ملكيته أن يطهر العقار من كل رهن تم قيده قبل تسجيل هذا السند.</ns0:right>
+          <ns0:right eId="art_915__para_1__right_2">وللحائز أن يستعمل هذا الحق حتى قبل أن يوجه الدائنون المرتهنون التنبيه إلى الدائن أو الانذار إلى هذا الحائز،</ns0:right>
+          <ns0:right eId="art_915__para_1__right_3">ويبقى هذا الحق قائما إلى يوم إيداع قائمة شروط البيع.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

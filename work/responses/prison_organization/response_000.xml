@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13/akomantoso30.xsd">
+  <act eId="act_2005-02-06_05-04" name="law">
+    <meta>
+      <identification source="#ai">
+        <FRBRWork>
+          <FRBRthis value="/dz/act/2005-02-06/05-04/main"/>
+          <FRBRuri value="/dz/act/2005-02-06/05-04"/>
+          <FRBRdate date="2005-02-06" name="publication"/>
+          <FRBRauthor href="#ch_algeria" as="#author"/>
+          <FRBRcountry value="dz"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/dz/act/2005-02-06/05-04/ara@/main"/>
+          <FRBRuri value="/dz/act/2005-02-06/05-04/ara@"/>
+          <FRBRdate date="2005-02-06" name="publication"/>
+          <FRBRauthor href="#ch_algeria" as="#author"/>
+          <FRBRlanguage lang="ara"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/dz/act/2005-02-06/05-04/ara@/main.xml"/>
+          <FRBRuri value="/dz/act/2005-02-06/05-04/ara@.akn"/>
+          <FRBRdate date="2024-05-21" name="generation"/>
+          <FRBRauthor href="#ai" as="#editor"/>
+        </FRBRManifestation>
+      </identification>
+      <publication name="OfficialGazette" num="12" date="2005-02-09"/>
+      <classification>
+        <keyword value="قانون" showAs="قانون" dictionary="original"/>
+        <keyword value="قانون تنظيم السجون وإعادة الإدماج الاجتماعي للمحبوسين" showAs="قانون تنظيم السجون وإعادة الإدماج الاجتماعي للمحبوسين" dictionary="original"/>
+      </classification>
+      <references source="#ai">
+        <TLCOrganization eId="ch_algeria" href="/ontology/organization/akn/ch_algeria" showAs="الجمهورية الجزائرية الديمقراطية الشعبية"/>
+        <TLCRole eId="author" href="/ontology/role/akn/author" showAs="Author"/>
+        <TLCRole eId="editor" href="/ontology/role/akn/editor" showAs="Editor"/>
+        <TLCProcess eId="ai" href="/ontology/process/akn/ai" showAs="Artificial Intelligence"/>
+      </references>
+    </meta>
+    <preface>
+      <p>الجمهورية الجزائرية الديمقراطية الشعبية</p>
+      <p>رئاسة الجمهورية</p>
+      <p>الأمانة العامة للحكومة</p>
+      <docTitle>قانون تنظيم السجون
+وإعادة الإدماج
+الاجتماعي المحبوسين</docTitle>
+      <p>سنة 2007</p>
+    </preface>
+    <preamble>
+      <p>القانون رقم 05-2004 المؤرخ في 27 ذي الحجة عام 1425 الموافق 6 فبراير سنة 2005،
+المتضمن قانون تنظيم السجون وإعادة الإدماج الاجتماعي للمحبوسين.</p>
+    </preamble>
+    <formula name="enactingFormula">
+      <p>إن رئيس الجمهورية،</p>
+      <p>- وبعد مصادقة البرلمان</p>
+      <p>يصدر القانون الآتي نصه :</p>
+    </formula>
+    <body/>
+  </act>
+</akomaNtoso>

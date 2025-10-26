@@ -1,0 +1,139 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_36">
+    <ns0:num>36</ns0:num>
+    <ns0:heading>
+      <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>يجب على الزوجين :</ns0:paragraph>
+      <ns0:list>
+        <ns0:item eId="art_36__item_1">
+          <ns0:num>1-</ns0:num>
+          <ns0:p>المحافظة على الروابط الزوجية وواجبات الحياة المشتركة،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_2">
+          <ns0:num>2 -</ns0:num>
+          <ns0:p>المعاشرة بالمعروف، وتبادل الاحترام والمودة والرحمة،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_3">
+          <ns0:num>3 -</ns0:num>
+          <ns0:p>التعاون على مصلحة الأسرة ورعاية الأولاد وحسن تربيتهم،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_4">
+          <ns0:num>4 -</ns0:num>
+          <ns0:p>التشاور في تسيير شؤون الأسرة وتباعد الولادات،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_5">
+          <ns0:num>5 -</ns0:num>
+          <ns0:p>حسن معاملة كل منهما لأبوي الآخر وأقاربه واحترامهم وزيارتهم،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_6">
+          <ns0:num>6 –</ns0:num>
+          <ns0:p>المحافظة على روابط القرابة والتعامل مع الوالدين الأقربين بالحسنى والمعروف،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="art_36__item_7">
+          <ns0:num>7 -</ns0:num>
+          <ns0:p>زيارة كل منهما لأبويه وأقاربه واستضافتهم بالمعروف.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_37">
+    <ns0:num>37</ns0:num>
+    <ns0:heading>
+      <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>لكل واحد من الزوجين ذمة مالية مستقلة عن ذمة الآخر.</ns0:paragraph>
+      <ns0:paragraph>غير أنه يجوز للزوجين أن يتفقا في عقد الزواج أو في عقد رسمي لاحق، حول الأموال المشتركة بينهما، التي يكتسبانها خلال الحياة الزوجية وتحديد النسب التي تؤول إلى كل واحد منها.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_38">
+    <ns0:num>38</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_39">
+    <ns0:num>39</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="book_1__chp_5">
+    <ns0:num>الفصل الخامس</ns0:num>
+    <ns0:heading>النسب</ns0:heading>
+    <ns0:article eId="art_40">
+      <ns0:num>40</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يثبت النسب بالزواج الصحيح أو بالإقرار أو بالبينة أو بنكاح الشبهة أو بكل زواج تم فسخه بعد الدخول طبقا <ns0:ref href="#art_32">للمواد 32</ns0:ref> و <ns0:ref href="#art_33">33</ns0:ref> و <ns0:ref href="#art_34">34 من هذا القانون</ns0:ref>.</ns0:paragraph>
+        <ns0:paragraph>يجوز للقاضي اللجوء إلى الطرق العلمية لإثبات النسب.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_41">
+      <ns0:num>41</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>ينسب الولد لأبيه متى كان الزواج شرعيا وأمكن الاتصال ولم ينفه بالطرق المشروعة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_42">
+      <ns0:num>42</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>أقل مدة الحمل ستة أشهر وأقصاها عشر (10) أشهر.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_43">
+      <ns0:num>43</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>ينسب الولد لأبيه إذا وضع الحمل خلال عشرة (10) أشهر من تاريخ الانفصال أو الوفاة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_44">
+      <ns0:num>44</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يثبت النسب بالإقرار بالبنوة، أو الأبوة أو الأمومة، لمجهول النسب ولو في مرض الموت متى صدقه العقل أو العادة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_45">
+      <ns0:num>45</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>الإقرار بالنسب في غير البنوة، والأبوة، والأمومة لا يسري على غير المقر إلا بتصديقه.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_45_bis">
+      <ns0:num>45 مكرر</ns0:num>
+      <ns0:heading>
+        <ns0:status refersTo="#new">(جديدة)</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>يجوز للزوجين اللجوء إلى التلقيح الاصطناعي.</ns0:paragraph>
+        <ns0:paragraph>يخضع التلقيح الاصطناعي للشروط الآتية :</ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- أن يكون الزواج شرعيا،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أن يكون التلقيح برضا الزوجين وأثناء حياتهما،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- أن يتم بمني الزوج وبويضة رحم الزوجة دون غيرهما.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>لا يجوز اللجوء إلى التلقيح الاصطناعي باستعمال الأم البديلة.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_46">
+      <ns0:num>46</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>يمنع التبني شرعا وقانونا.</ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>

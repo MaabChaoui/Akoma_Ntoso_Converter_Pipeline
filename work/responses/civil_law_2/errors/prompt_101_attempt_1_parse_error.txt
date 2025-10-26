@@ -1,0 +1,37 @@
+# XML Parsing Error - Prompt 101, Attempt 1
+# Error: XML parsing error: mismatched tag: line 14, column 175
+# Timestamp: 2025-10-25T16:17:00.035236
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment eId="chunk_101" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_891">
+    <ns0:num>891</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز أن يترتب الرهن ضمانا لدين معلق على شرط أو دين مستقبل أو دين احتمالي كما يجوز أن يترتب ضمانا لاعتماد مفتوح أو لفتح حساب جار على أن <ns0:obligation eId="art_891__obligation_1">يتحدد في عقد الرهن مبلغ الدين المضمون أو الحد الاقصى الذي ينتهي إليه هذا الدين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_892">
+    <ns0:num>892</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:def eId="art_892__def_1">كل جزء من العقار أو العقارات المرهونة ضامن لكل دين وكل جزء من الدين مضمون بالعقار أو العقارات المرهونة كلها</ns0:def>، ما لم ينص
+
+## Cleaned Response:
+<ns0:fragment eId="chunk_101" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_891">
+    <ns0:num>891</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز أن يترتب الرهن ضمانا لدين معلق على شرط أو دين مستقبل أو دين احتمالي كما يجوز أن يترتب ضمانا لاعتماد مفتوح أو لفتح حساب جار على أن <ns0:obligation eId="art_891__obligation_1">يتحدد في عقد الرهن مبلغ الدين المضمون أو الحد الاقصى الذي ينتهي إليه هذا الدين</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_892">
+    <ns0:num>892</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:def eId="art_892__def_1">كل جزء من العقار أو العقارات المرهونة ضامن لكل دين وكل جزء من الدين مضمون بالعقار أو العقارات المرهونة كلها</ns0:def>، ما لم ينص

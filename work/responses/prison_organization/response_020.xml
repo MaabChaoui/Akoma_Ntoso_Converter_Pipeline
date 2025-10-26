@@ -1,0 +1,77 @@
+<chapter eId="chap_7" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <num>السابع</num>
+  <heading>الأحكام الخاصة بالمحكوم عليهم بالإعدام</heading>
+  <article eId="art_151">
+    <num>151</num>
+    <paragraph>
+      <content>
+        <p>يقصد ب<def eId="art_151__def_1">المحبوس المحكوم عليه بالإعدام</def> في مفهوم <ref href="#!main">هذا القانون</ref> :</p>
+      </content>
+    </paragraph>
+    <list>
+      <item eId="art_151__list__item_1">
+        <num>1-</num>
+        <p>المحبوس المحكوم عليه نهائيا بعقوبة الإعدام،</p>
+      </item>
+      <item eId="art_151__list__item_2">
+        <num>2-</num>
+        <p>المحبوس المحكوم عليه بالإعدام ولم يصبح الحكم نهائيا في حقه.</p>
+      </item>
+    </list>
+  </article>
+  <article eId="art_152">
+    <num>152</num>
+    <paragraph>
+      <content>
+        <p><obligation eId="art_152__obligation_1">يحول كل محكوم عليه بالإعدام إلى إحدى المؤسسات العقابية المحددة بقرار من وزير العدل، حافظ الأختام، ويودع بها في جناح مدعم أمنيا.</obligation></p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_153">
+    <num>153</num>
+    <paragraph>
+      <content>
+        <p>يخضع المحكوم عليه بالإعدام إلى نظام الحبس الانفرادي ليلا ونهارا.</p>
+      </content>
+    </paragraph>
+    <paragraph>
+      <content>
+        <p>غير أنه بعد قضاء المحكوم عليه بالإعدام مدة خمس (5) سنوات في نظام الحبس الانفرادي، يمكن أن يطبق علیه نظام الحبس الجماعي نهارا مع محبوسين من نفس الفئة، لا يقل عددهم عن ثلاثة (3) ولا يزيد على خمس(5).</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_154">
+    <num>154</num>
+    <paragraph>
+      <content>
+        <p><right eId="art_154__right_1">يستفيد المحكوم عليه بالإعدام من فترة راحة وفسحة يقضيها منفردا أو مع محبوسين آخرين في جناح مخصص لذلك، وفقا لنظام الداخلي للمؤسسة العقابية.</right></p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_155">
+    <num>155</num>
+    <paragraph>
+      <content>
+        <p>لا تنفذ عقوبة الإعدام إلا بعد رفض طلب العفو.</p>
+      </content>
+    </paragraph>
+    <paragraph>
+      <content>
+        <p>كما لا تنفذ عقوبة الإعدام على الحامل أو المرضعة لطفل دون أربعة وعشرين (24) شهرا، ولا على المحكوم عليه المصاب بجنون أو بمرض خطير.</p>
+      </content>
+    </paragraph>
+    <paragraph>
+      <content>
+        <p>لا تنفذ عقوبة الإعدام أيام الأعياد الوطنية والدينية، ولا يوم الجمعة، أو خلال شهر رمضان.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_156">
+    <num>156</num>
+    <paragraph>
+      <content>
+        <p>لا يبلغ المحكوم عليه بالإعدام برفض العفو عنه إلا عند تنفيذ العقوبة.</p>
+      </content>
+    </paragraph>
+  </article>
+</chapter>

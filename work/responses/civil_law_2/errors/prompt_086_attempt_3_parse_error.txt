@@ -1,0 +1,345 @@
+# XML Parsing Error - Prompt 86, Attempt 3
+# Error: XML parsing error: mismatched tag: line 168, column 36
+# Timestamp: 2025-10-25T15:53:35.930474
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:act name="law">
+    <ns0:body>
+      <ns0:book eId="book_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:chapter eId="chp_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:section eId="sec_1">
+            <ns0:num>الأول</ns0:num>
+            <ns0:subsection eId="subsec_5">
+              <ns0:num>الخامس</ns0:num>
+              <ns0:article eId="art_756-bis-3">
+                <ns0:num>756 مكرر 3</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>ينتخب المتصرف من طرف الجمعية التي يجوز لها أن تفصله عند الاقتضاء.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>وفي حالة التقصير يعين المتصرف تلقائيا من طرف رئيس المجلس الشعبي البلدي للمكان الذي يوجد فيه العقار.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_757">
+                <ns0:num>757</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_758">
+                <ns0:num>758</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_759">
+                <ns0:num>759</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_760">
+                <ns0:num>760</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_761">
+                <ns0:num>761</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_762">
+                <ns0:num>762</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_763">
+                <ns0:num>763</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>معدلة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>تعقد الجمعية اجتماعا عاديا وجوبا مرة في السنة خلال الثلاثة (3) أشهر التي تلي نشاط نهاية السنة باستدعاء من طرف المتصرف.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>كما تعقد الاجتماعات استثنائيا عند الاقتضاء باستدعاء من طرف المتصرف بناءا على مبادرة منه أو بطلب من الشركاء في الملكية أو الشاغلين لها.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>
+                        <ns0:obligation eId="art_763__obligation_1">ولا يجوز للجمعية أن تناقش قانونا الا القضايا المقيدة في جدول الأعمال والتي تتم بشأنها الاستدعاءات والاخطارات المثبتة بصورة نظامية.</ns0:obligation>
+                      </ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_763-bis">
+                <ns0:num>763 مكرر</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>‫تعين الجمعية في مستهل كل اجتماع لها رئيسا للجلسة عن طريق التصويت برفع اليد، وإن تعذر ذلك، يعين تلقائيا الشريك في الملكية أو الشاغل، لها، الأكبر سنا.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يقوم المتصرف بدور كاتب الجلسة، غير أنه لا يسوغ للمتصرف أو زوجه ولو كانا مالكين أن يرأسا الجلسة.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_764">
+                <ns0:num>764</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>معدلة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>تتخذ قرارات الجمعية عن طريق الاقتراع بالأغلبية البسيطة أو الأغلبية المحددة، ويتكفل بتنفيذ هذه القرارات متصرف العقار، الذي يوضع مباشرة تحت مراقبة الجمعية.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يعد هذا المتصرف، <ns0:def eId="art_764__def_1">وكيلا للجمعية</ns0:def>، ويمثلها لدى القضاء.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_764-bis">
+                <ns0:num>764 مكرر</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يساهم الشريك في الملكية في أعمال الجمعية <ns0:right eId="art_764-bis__right_1">وله الحق في التصويت على جميع المسائل التي تخص الملكية المشتركة</ns0:right>.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>كما ي
+
+## Cleaned Response:
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:act name="law">
+    <ns0:body>
+      <ns0:book eId="book_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:chapter eId="chp_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:section eId="sec_1">
+            <ns0:num>الأول</ns0:num>
+            <ns0:subsection eId="subsec_5">
+              <ns0:num>الخامس</ns0:num>
+              <ns0:article eId="art_756-bis-3">
+                <ns0:num>756 مكرر 3</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>ينتخب المتصرف من طرف الجمعية التي يجوز لها أن تفصله عند الاقتضاء.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>وفي حالة التقصير يعين المتصرف تلقائيا من طرف رئيس المجلس الشعبي البلدي للمكان الذي يوجد فيه العقار.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_757">
+                <ns0:num>757</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_758">
+                <ns0:num>758</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_759">
+                <ns0:num>759</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_760">
+                <ns0:num>760</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_761">
+                <ns0:num>761</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_762">
+                <ns0:num>762</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>ملغاة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content/>
+              </ns0:article>
+              <ns0:article eId="art_763">
+                <ns0:num>763</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>معدلة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>تعقد الجمعية اجتماعا عاديا وجوبا مرة في السنة خلال الثلاثة (3) أشهر التي تلي نشاط نهاية السنة باستدعاء من طرف المتصرف.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>كما تعقد الاجتماعات استثنائيا عند الاقتضاء باستدعاء من طرف المتصرف بناءا على مبادرة منه أو بطلب من الشركاء في الملكية أو الشاغلين لها.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>
+                        <ns0:obligation eId="art_763__obligation_1">ولا يجوز للجمعية أن تناقش قانونا الا القضايا المقيدة في جدول الأعمال والتي تتم بشأنها الاستدعاءات والاخطارات المثبتة بصورة نظامية.</ns0:obligation>
+                      </ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_763-bis">
+                <ns0:num>763 مكرر</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>‫تعين الجمعية في مستهل كل اجتماع لها رئيسا للجلسة عن طريق التصويت برفع اليد، وإن تعذر ذلك، يعين تلقائيا الشريك في الملكية أو الشاغل، لها، الأكبر سنا.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يقوم المتصرف بدور كاتب الجلسة، غير أنه لا يسوغ للمتصرف أو زوجه ولو كانا مالكين أن يرأسا الجلسة.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_764">
+                <ns0:num>764</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>معدلة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>تتخذ قرارات الجمعية عن طريق الاقتراع بالأغلبية البسيطة أو الأغلبية المحددة، ويتكفل بتنفيذ هذه القرارات متصرف العقار، الذي يوضع مباشرة تحت مراقبة الجمعية.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يعد هذا المتصرف، <ns0:def eId="art_764__def_1">وكيلا للجمعية</ns0:def>، ويمثلها لدى القضاء.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_764-bis">
+                <ns0:num>764 مكرر</ns0:num>
+                <ns0:preamble>
+                  <ns0:p>
+                    <ns0:status>جديدة</ns0:status>
+                  </ns0:p>
+                </ns0:preamble>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>يساهم الشريك في الملكية في أعمال الجمعية <ns0:right eId="art_764-bis__right_1">وله الحق في التصويت على جميع المسائل التي تخص الملكية المشتركة</ns0:right>.</ns0:p>
+                    </ns0:content>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:content>
+                      <ns0:p>كما ي

@@ -1,0 +1,28 @@
+{
+  "index": 49,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السابع",
+    "section:الأول",
+    "subsection:الثاني"
+  ],
+  "articles": [
+    "400",
+    "401",
+    "402",
+    "403",
+    "404",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410",
+    "411"
+  ],
+  "start_line": 884,
+  "end_line": 905,
+  "size": 2427,
+  "file": "chunk_049.txt"
+}

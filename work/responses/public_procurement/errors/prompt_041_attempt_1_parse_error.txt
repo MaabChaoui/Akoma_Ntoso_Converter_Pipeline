@@ -1,0 +1,45 @@
+# XML Parsing Error - Prompt 41, Attempt 1
+# Error: XML parsing error: mismatched tag: line 18, column 39
+# Timestamp: 2025-10-25T15:35:43.928422
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:subsection eId="sec_الرابع_subsec_الرابع" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:article eId="art_127">
+        <ns0:num>127</ns0:num>
+        <ns0:content>
+            <ns0:list>
+                <ns0:intro>
+                    <ns0:p><ns0:def eId="art_127__def_1">الضمانات ذات الصيغة الحكومية التي تهم المؤسسات الأجنبية</ns0:def> هي :</ns0:p>
+                </ns0:intro>
+                <ns0:item>
+                    <ns0:p>- استعمال القرض الناتج عن عقود حكومية مشتركة،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- الضمانات التي تستخدم مساهمة الهيئات المصرفية أو هيئات التأمينات ذات الصبغة العمومية أو شبه العمومية.</ns0:p>
+                </ns0:item>
+            </ns0:list>
+            <ns0:paragraph>
+                <ns0:p>يحظى بالأسبقية
+
+## Cleaned Response:
+<ns0:subsection eId="sec_الرابع_subsec_الرابع" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:article eId="art_127">
+        <ns0:num>127</ns0:num>
+        <ns0:content>
+            <ns0:list>
+                <ns0:intro>
+                    <ns0:p><ns0:def eId="art_127__def_1">الضمانات ذات الصيغة الحكومية التي تهم المؤسسات الأجنبية</ns0:def> هي :</ns0:p>
+                </ns0:intro>
+                <ns0:item>
+                    <ns0:p>- استعمال القرض الناتج عن عقود حكومية مشتركة،</ns0:p>
+                </ns0:item>
+                <ns0:item>
+                    <ns0:p>- الضمانات التي تستخدم مساهمة الهيئات المصرفية أو هيئات التأمينات ذات الصبغة العمومية أو شبه العمومية.</ns0:p>
+                </ns0:item>
+            </ns0:list>
+            <ns0:paragraph>
+                <ns0:p>يحظى بالأسبقية

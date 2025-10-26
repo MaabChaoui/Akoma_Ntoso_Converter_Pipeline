@@ -1,0 +1,59 @@
+<ns0:subsection eId="sec_x_subsec_7" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:num>السابع</ns0:num>
+    <ns0:fragment eId="sec_x_subsec_7_frag_45">
+        <ns0:paragraph eId="sec_x_subsec_7_frag_45_para_1">
+            <ns0:p>
+                <ns0:obligation eId="obligation_1">ينبغي أن يحظى اختيار المناول وشروطه المتعلقة بالدفع من طرف المتعامل المتعاقد، وجوبا، بموافقة المصلحة المتعاقدة مقدما وكتابيا</ns0:obligation>، مع مراعاة أحكام <ns0:ref href="#art_75">المادة 75 من هذا المرسوم</ns0:ref>، وذلك بعد التأكد من قدراته المهنية والتقنية والمالية.
+            </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph eId="sec_x_subsec_7_frag_45_para_2">
+            <ns0:p>
+                <ns0:right eId="right_1">ويقبض المناول المعتمد وفق الشروط المذكورة سابقا، مستحقاته مباشرة من المصلحة المتعاقدة</ns0:right>، بعنوان الخدمات المنصوص عليها في الصفقة التي تكفل بتنفيذها، حسب كيفيات تحدد بموجب قرار من الوزير المكلف بالمالية،
+            </ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="sec_x_subsec_7_frag_45_list_1">
+            <ns0:item eId="sec_x_subsec_7_frag_45_list_1_item_1">
+                <ns0:p>- <ns0:obligation eId="obligation_2">تسلم وجوبا نسخة من عقد المناولة للمصلحة المتعاقدة من طرف المتعامل المتعاقد</ns0:obligation>،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="sec_x_subsec_7_frag_45_list_1_item_2">
+                <ns0:p>- <ns0:obligation eId="obligation_3">يجب أن يحدد في عرض المتعهد المعني مبلغ الحصة القابلة للتحويل الموافق للخدمات التي تقدمها المؤسسات الخاضعة للقانون الجزائري في إطار المناولة</ns0:obligation>.</ns0:p>
+            </ns0:item>
+        </ns0:list>
+    </ns0:fragment>
+    <ns0:article eId="art_144">
+        <ns0:num>144</ns0:num>
+        <ns0:content>
+            <ns0:paragraph eId="art_144_para_1">
+                <ns0:p>
+                    <ns0:obligation eId="obligation_4">يجب أن يحتوي عقد المناولة، وجوبا، على المعلومات الآتية</ns0:obligation> :
+                </ns0:p>
+            </ns0:paragraph>
+            <ns0:list eId="art_144_list_1">
+                <ns0:item eId="art_144_list_1_item_1">
+                    <ns0:p>- اسم ولقب وجنسية الشخص الذي يلزم مؤسسة المناولة،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_2">
+                    <ns0:p>- اسم ومقر مؤسسة المناولة، عند الاقتضاء،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_3">
+                    <ns0:p>- موضوع ومبلغ الخدمات محل المناولة،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_4">
+                    <ns0:p>- الأجل والجدول الزمني لإنجاز الخدمات محل مناولة وكيفيات تطبيق العقوبات المالية، عند الاقتضاء،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_5">
+                    <ns0:p>- طبيعة الأسعار وكيفيات الدفع وتحيين الأسعار ومراجعتها، عند الاقتضاء،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_6">
+                    <ns0:p>- كيفيات استلام الخدمات</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_7">
+                    <ns0:p>- تقديم الكفالات والمسؤوليات والتأمينات،</ns0:p>
+                </ns0:item>
+                <ns0:item eId="art_144_list_1_item_8">
+                    <ns0:p>- تسوية النزاعات.</ns0:p>
+                </ns0:item>
+            </ns0:list>
+        </ns0:content>
+    </ns0:article>
+</ns0:subsection>

@@ -1,0 +1,59 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السابع > section:الثالث > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 50
+
+**Text to Convert:**
+الفصل الثاني
+عقد المقايضة
+المادة 413 : المقايضة عقد يلتزم به كل من المتعاقدين أن ينقل إلى الآخر على سبيل التبادل ملكية مال غير النقود.
+المادة 414 : إذا كانت الأشياء المتقايض فيها مختلفة القيم في تقدير المتعاقدين جاز تعويض الفرق بمبلغ من النقود.
+المادة 415 : تسري على المقايضة أحكام البيع بالقدر الذي تسمح به طبيعة المقايضة، ويعتبر كل من المتقايضين بائعا للشيء ومشتريا للشيء الذي قايض عليه.
+الفصل الثالث
+عقد الشركة
+المادة 416 : (معدلة) الشركة عقد بمقضاه يلتزم شخصان طبيعيان أو اعتباريان أو أكثر على المساهمة في نشاط مشترك بتقديم حصة من عمل أو مال أو نقد، بهدف اقتسام الربح الذي قد ينتج أو تحقيق اقتصاد أو بلوغ هدف اقتصادي ذي منفعة مشتركة.
+كما يتحملون الخسائر التي قد تنجر عن ذلك.
+المادة 417 : تعتبر الشركة بمجرد تكوينها شخصا معنويا غير أن هذه الشخصية لا تكون حجة على الغير الا بعد استيفاء اجراءات الشهر التي ينص عليها القانون ومع ذلك إذا لم تقم الشركة بالاجراءات المنصوص عليها في القانون فإنه يجوز للغير بأن يتمسك بتلك الشخصية.
+‫القسم الأول
+أركان الشركة
+المادة 418 : يجب أن يكون عقد الشركة مكتوبا والا كان باطلا، وكذلك يكون باطلا كل ما يدخل على العقد من تعديلات إذا لم يكن له نفس الشكل الذي يكتسبه ذلك العقد.
+غير أنه لا يجوز أن يحتج الشركاء بهذا البطلان قبل الغير ولا يكون له أثر فيما بينهم الا من اليوم الذي يقوم فيه أحدهم بطلب البطلان.
+المادة 419 : تعتبر حصص الشركاء متساوية القيمة وانها تخص ملكية المال لا مجرد الانتفاع به، ما لم يوجد اتفاق أو عرف يخالف ذلك.
+المادة 420 : لا يجوز أن تقتصر حصة الشريك على ما يكون له من نفوذ، أو على ما يتمتع به من ثقة مالية.
+المادة 421 : إذا كانت حصة الشريك مبلغا من النقود يقدمها للشركة ولم يقدم هذا المبلغ ففي هذه الحالة يلزمه التعويض.
+المادة 422 : إذا كانت حصة الشريك حق ملكية أو حق منفعة أو أي حق عيني آخر فإن أحكام البيع هي التي تسري فيما يخص ضمان الحصة إذا هلكت أو استحقت أو ظهر فيها عيب أو نقص اما إذا كانت الحصة مجرد انتفاع بالمال فإن أحكام الإيجار هي التي تسري في ذلك.
+المادة 423 : إذا كانت حصة الشريك عملا يقدمه للشركة وجب عليه أن يقوم بالخدمات التي تعهد بها وان يقدم حسابا عما يكون قد كسبه من وقت قيام الشركة بمزاولته العمل الذي قدم كحصة لها.
+غير أنه لا يكون ملزما بأن يقدم للشركة ما يكون قد حصل عليه من حق اختراع الا إذا وجد اتفاق يقضي بخلاف ذلك.
+المادة 424 : إذا كانت الحصة التي قدمها الشريك هي ديون له في ذمة الغير فلا ينقض التزامه للشركة الا إذا استوفيت هذه الديون ومع ذلك يبقى الشريك مسؤولا عن تعويض الضرر إذا لم توف الديون عند حلول أجلها.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

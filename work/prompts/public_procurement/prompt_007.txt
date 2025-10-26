@@ -1,0 +1,61 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الثاني
+- Chunk Type: article
+- Chunk Index: 7
+
+**Text to Convert:**
+المادة 27 : تحدد حاجات المصالح المتعاقدة الواجب تلبيتها مسبقا، قبل الشروع في أي إجراء لإبرام صفقة عمومية.
+يحدد مبلغ حاجات المصالح المتعاقدة استنادا إلى تقدير إداري صادق وعقلاني، حسب الشروط المحددة في هذه المادة.
+تخضع حاجات المصالح المتعاقدة، مهما تكن مبالغها، لأحكام هذه المادة، إلا في الحالات الاستثنائية المنصوص عليها في هذا المرسوم.
+ويجب إعداد الحاجات من حيث طبيعتها ومداها بدقة، استنادا إلى موا اصفات تقنية مفصلة تعد على أساس مقاييس و/أو نجاعة يتعين بلوغها أو متطلبات وظيفية. ويجب ألا تكون هذه المواصفات التقنية موجهة نحو منتوج أو متعامل اقتصادي محدد.
+عندما ترخص المصلحة المتعاقدة، فيما يخص الخدمات المعقدة تقنيا وفق الشروط المحددة والمضبوطة في دفتر الشروط، فإنه يمكن المتعهدين تقديم بديل أو عدة بدائل للمواصفات التقنية.
+يجب النص على كيفية تقييم وتقديم بدائل المواصفات التقنية في دفتر الشروط، كما يجب تقييم كل البدائل المقترحة.
+لا يلزم المتعهدون الذين يقترحون بدائل للمواصفات التقنية بتقديم عرض أصلي استنادا إلى المواصفات التقنية المنصوص عليها في دفتر الشروط.
+ويمكن المصلحة المتعاقدة كذلك إدراج أسعار اختيارية في دفتر الشروط. غير أنه يجب عليها تقييم هذه الأسعار واتخاذ قرار بشأن اختيارها قبل منح الصفقة.
+تضبط المصلحة المتعاقدة، لتحديد حدود اختصاص لجان الصفقات، المبلغ الإجمالي للحاجات مع أخذ ما يأتي وجوبا
+بعين الاعتبار:
+- القيمة الإجمالية للحاجات المتعلقة بنفس عملية الأشغال فيما يخص صفقات الأشغال.
+وتتميز عملية الأشغال التي تخص منشأة واحدة أو عدة منشآت بوحدتها الوظيفية أو التقنية أو الاقتصادية.
+وتقابل عملية الأشغال مجموعة أشغال مرتبطة بموضوعها وتنفذ في إقليم محدد وبنفس الطرق التقنية وتقيد في تمويل يرصد لهذا الغرض، والتي قررت المصلحة المتعاقدة إنجازها في آن واحد أو في تواريخ متقاربة.
+- تجانس الحاجات، فيما يخص صفقات اللوازم والدراسات والخدمات وتحدد إما بتجانس الحاجات المتعلقة بالدراسات أو الخدمات أو اللوازم لخصوصياتها الذاتية وإما بالرجوع لوحدة وظيفية.
+وفي حالة تخصيص ،الحاجات، فإنه يؤخذ في الحسبان لتحديد حدود اختصاص لجان الصفقات والإجراءات الواجب اتباعها، المبلغ الإجمالي لجميع الحصص المنفصلة، بغض النظر عن إمكان المصلحة المتعاقدة إطلاق إجراء واحد لكل الحصص أو إجراء لكل حصة.
+في حالة حاجات جديدة يمكن المصلحة المتعاقدة إما إبرام ملحق، طبقا لأحكام المواد من 135 إلى 139 من هذا المرسوم وإما إطلاق إجراء جديد.
+يمنع تجزئة الحاجات بهدف تفادي الإجراءات الواجب اتباعها وحدود اختصاص لجان الصفقات المنصوص عليها في هذا الباب.
+توضح كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+القسم الثاني
+شكل وموضوع الصفقات العمومية
+المادة 28 : يمكن المصلحة المتعاقدة أن تبرم صفقة عمومية واحدة أو أكثر بهدف تلبية حاجة معينة خاصة بالتسيير أو الاستثمار.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.
+
+Focus on detailed article structure including all paragraphs, lists, and sub-items.

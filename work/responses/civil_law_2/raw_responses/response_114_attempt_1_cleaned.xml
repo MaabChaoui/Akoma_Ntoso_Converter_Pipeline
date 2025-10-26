@@ -1,0 +1,132 @@
+<ns0:chapter eId="chp_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>حقوق الامتياز</ns0:heading>
+  <ns0:section eId="chp_4_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>أحكام عامة</ns0:heading>
+    <ns0:article eId="art_982">
+      <ns0:num>982</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_982__para_1__def_1">الامتياز أولوية يقررها القانون لدين معين مراعاة منه لصفته.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا يكون للدين امتياز الا بمقتضى نص قانوني.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_983">
+      <ns0:num>983</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>مرتبة الامتياز يحددها القانون، فإذا لم يوجد نص خاص يعين مرتبة الامتياز يأتي هذا الامتياز بعد الامتيازات المنصوص عنها في <ns0:ref eId="art_983__para_1__ref_1" href="#chp_4">هذا الباب</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا كانت الحقوق الممتازة في مرتبة واحدة ، فانها تستوفي عن طريق التسابق، ما لم يوجد نص قانوني يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_984">
+      <ns0:num>984</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ترد حقوق الامتياز العامة على جميع أموال المدين من منقول وعقار.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أما حقوق الامتياز الخاصة فتكون مقصورة على منقول أو عقار معين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_985">
+      <ns0:num>985</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يحتج بحق الامتياز على من حاز المنقول بحسن نية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_985__para_2__def_1">ويعتبر حائزا بحكم هذه المادة مؤجر العقار بالنسبة إلى المنقولات الموجودة في العين المؤجرة، وصاحب الفندق بالنسبة إلى الأمتعة التي يودعها النزلاء في فندقه.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا خشي الدائن لأسباب معقولة، تبديد المنقول المترتب عليه حق امتياز لمصلحته جاز له أن يطلب وضعه تحت الحراسة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_986">
+      <ns0:num>986</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تسري على حقوق الامتياز العقارية، أحكام الرهن الرسمي بالقدر الذي لا تتعارض فيه مع طبيعة هذه الحقوق.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وتسري بنوع خاص أحكام التطهير والقيد وما يترتب على القيد من آثار وما يتصل به من تجديد وشطب.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أن حقوق الامتياز العامة ولو كانت مترتبة على عقار لا يجب فيها الاشهار ولا حق التتبع. ولا حاجة للإشهار أيضا في حقوق الامتياز العقارية الضامنة، بمبلغ مستحقه للخزينة العامة، وهذه الحقوق الممتازة جميعا تكون أسبق في المرتبة على أي حق امتياز عقاري آخر أو حق رهن رسمي مهما كان تاريخ قيده. أما فيما بينهما فالامتياز الضامن للمبالغ المستحقة للخزينة يتقدم على حقوق الامتياز العامة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_987">
+      <ns0:num>987</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يسري على الامتياز ما يسري على الرهن الرسمي من أحكام متعلقة لهلاك الشيء أو تلفه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_988">
+      <ns0:num>988</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ينقضي حق الامتياز بنفس الطرق التي ينقضي بها حق الرهن الرسمي وحق رهن الحيازة، ووفقا لأحكام انقضاء هذين الحقين، ما لم يوجد نص يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_4_sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>أنواع الحقوق الممتازة</ns0:heading>
+    <ns0:article eId="art_989">
+      <ns0:num>989</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تكون الحقوق المبينة في المواد التالية ممتازة إلى جانب حقوق الامتياز المقررة بنصوص خاصة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:subsection eId="chp_4_sec_2_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>حقوق الامتياز العامة وحقوق الامتياز الخاصة الواقعة على منقول</ns0:heading>
+      <ns0:article eId="art_990">
+        <ns0:num>990</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>المصاريف القضائية التي انفقت لمصلحة جميع الدائنين في حفظ أموال المدين وبيعها، لها امتياز على ثمن هذه الأموال.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وتستوفى هذه المصاريف قبل أي حق آخر ولو كان ممتازا أو مضمونا برهان رسمي بما في ذلك حقوق الدائنين الذين انفقت المصاريف في مصلحتهم. وتتقدم المصاريف التي انفقت في بيع الأموال على تلك التي أنفقت في اجراءات التوزيع.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

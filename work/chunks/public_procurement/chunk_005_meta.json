@@ -1,0 +1,21 @@
+{
+  "index": 5,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الثاني"
+  ],
+  "articles": [
+    "22",
+    "23",
+    "24",
+    "13",
+    "25",
+    "26"
+  ],
+  "start_line": 81,
+  "end_line": 97,
+  "size": 1916,
+  "file": "chunk_005.txt"
+}

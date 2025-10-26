@@ -1,0 +1,64 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الثاني > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 96
+
+**Text to Convert:**
+المادة 853 : ينتهي حق الانتفاع بهلاك الشيء الا أنه ينتقل من شيء الهالك إلى ما قد يقابل قيمته، وإذا لم يكن الهلاك راجعا إلى خطأ المالك فلا يجبر المالك على إعادة الشيء إلى أصله ولكنه إذا أعاده رجع حق الانتفاع إلى المنتفع إذا لم يكن الهلاك بسببه وفي هذه الحالة تطبق الفقرة الثانية من المادة 848.
+المادة 854 : ينتهي حق الانتفاع بعدم الاستعمال مدة خمسة عشرة (15) سنة.
+‫حق الاستعمال وحق السكن
+المادة 855 : نطاق حق الاستعمال وحق السكن يتحدد بقدر ما يحتاج إليه صاحب الحق وأسرته لخاصة أنفسهم وذلك دون الاخلال بالأحكام التي يقررها السند المنشئ للحق.
+المادة 856 : لا يجوز التنازل للغير عن حق الاستعمال وحق السكن الا بناء على شرط صريح أو مبرر قوي.
+المادة 857 : تسري القواعد الخاصة بحق الانتفاع على حق الاستعمال وحق السكن متى كانت لا تتعارض مع طبيعة هذين الحقين وذلك مع مراعاة الأحكام المتقدمة.
+3 - استغلال الأراضي التي تمنحها الدولة
+المادة 858 : (ملغاة) 
+المادة 859 : (ملغاة) 
+المادة 860 : (ملغاة) 
+المادة 861 : (ملغاة) 
+‫حق استعمال الأراضي الممنوحة لأعضاء المجموعات
+المادة 862 : (ملغاة) 
+المادة 863 : (ملغاة) 
+المادة 864 : (ملغاة) 
+المادة 865 : (ملغاة) 
+المادة 866 : (ملغاة) 
+‫الفصل الثاني
+حق الارتفاق
+المادة 867 : الارتفاق حق يجعل حدا لمنفعة عقار لفائدة عقار آخر لشخص آخر ويجوز أن يترتب الارتفاق على مال أن كان لا يتعارض مع الاستعمال الذي خصص له هذا المال.
+المادة 868 : ينشأ حق الارتفاق عن الموقع الطبيعي للأمكنة، أو يكسب بعقد شرعي أو بالميراث الا أنه لا تكسب بالتقادم الا الارتفاقات الظاهرة بما فيها حق المرور.
+المادة 869 : يجوز أيضا في الارتفاقات الظاهرة أن ترتب بالتخصيص من المالك الأصلي.
+ويكون التخصيص من المالك الأصلي إذا تبين بأي طريقة من طرق الاثبات أن المالك العقارين منفصلين قد أقام بينهما علامة ظاهرة فانشأ بذلك علاقة تبعية بينهما من شأنها أن تدل على وجود ارفاق لو أن العقارين كانا مملوكين لمالكين مختلفين. ففي هذه الحالة إذا انتقل العقاران إلى ملاك مختلفين دون تغيير في حالتهما عد الارتفاق مرتبا بين العقارين لهما وعليهما ما لم يكن ثمة شرط صريح يخالف ذلك.
+المادة 870 : إذا فرضت قيود معينة تحد من حق مالك العقار في البناء عليه كيف شاء كان يمنع من تجاوز حد معين في الارتفاق بالبناء أو في مساحة رقعته فإن هذه القيود تكون حقوق ارفاق على هذا العقار لفائدة العقارات المجاورة التي فرضت لمصلحتها هذه القيود هذا ما لم يكن هناك اتفاق يخالف ذلك.
+وكل مخالفة لهذه القيود قد تجعل محلا للمطالبة بإصلاحها عينا الا انه يجوز الاقتصار على الحكم بالتعويض إذا اقتضى رأي المحكمة اختيار هذه الطريقة للتعويض.
+المادة 871 : تخضع حقوق الارتفاق للقواعد المقررة في سند تأسيسها ولما جرى به عرف الجهة، وللأحكام التالية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

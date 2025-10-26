@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 34
+
+**Text to Convert:**
+لا يمكن أن تكون محل تحيين ومراجعة أسعار الصفقات العمومية التي تقل مبالغها عن الحدود المنصوص عليها في الفقرة الأولى من المادة 13 من هذا المرسوم وتلك التي يقل أجلها عن ثلاثة (3) أشهر.
+المادة 98 : يمكن قبول تحيين الأسعار التي يحدد مبلغها طبقا للمادة 100 من هذا المرسوم ، إذا كان يفصل بين التاريخ المحدد لإيداع العروض وتاريخ الأمر بالشروع في تنفيذ الخدمة، أجل يفوق مدة تحضير العرض زائد ثلاثة (3) أشهر، وكذلك إذا تطلبت الظروف الاقتصادية ذلك.
+الصفقات العمومية المبرمة عن طريق التراضي البسيط غير قابلة للتحيين.
+
+
+المادة 99 : يجب على المصلحة المتعاقدة تبليغ الصفقة للمتعهد المقبول قبل انقضاء آجال صلاحية العروض.
+يمكن المصلحة المتعاقدة في حالة ما إذا لم يكن في استطاعتها منح الصفقة وتبليغها قبل انقضاء آجال صلاحية العروض، تمديدها بعد موافقة المتعهدين المعنيين.
+وفي حالة المؤسسة الحائزة صفقة عمومية، تمدد أجال صلاحية العروض تلقائيا بشهر إضافي.
+ومهما يكن من أمر، فإن تجاوز مدة صلاحية العروض يعطي للمتعهد المعني الحق في تحيين الأسعار حسب الشروط المنصوص عليها في المادة 100 أدناه.
+المادة 100 : إذا ورد في الصفقة بند ينص على تحيين الأسعار، فإن تطبيق هذا البند يتوقف على الشروط الآتية :
+- يحدد مبلغ التحيين بتطبيق صيغة مراجعة الأسعار دون الجزء الثابت التي ينبغي أن تستعمل كمرجع، باستثناء الحالات المبررة كما ينبغي، حتى وإن كانت الأسعار غير قابلة للمراجعة،
+- لا يمكن تطبيق تحيين الأسعار إلا على الفترة التي تتراوح بين تاريخ آخر أجل لصلاحية العرض وتاريخ تبليغ الأمر بالشروع في الخدمات التعاقدية.
+الأرقام الاستدلالية القاعدية (I) التي يجب مراعاتها هي أرقام شهر نهاية صلاحية العرض.
+غير أنه، يمكن السماح بتحيين الأسعار في حالة التأخر في بداية تنفيذ الصفقة إذا لم يتسبب في ذلك المتعامل المتعاقد.
+وتطبق هذه الأحكام كذلك على الصفقات المبرمة بأسعار ثابتة وغير قابلة للمراجعة.
+المادة 101 : عندما يكون السعر قابلا للمراجعة، فإنه لا يمكن العمل ببند مراجعة الأسعار، في الحالات الآتية :
+- في الفترة التي تغطيها صلاحية العرض،
+- في الفترة التي يغطيها بند تحيين الأسعار، عند الاقتضاء،
+- أكثر من مرة واحدة كل ثلاثة (3) أشهر.
+لا يمكن العمل ببند مراجعة الأسعار إلا بعنوان الخدمات المنفذة فعلا دون سواها حسب شروط الصفقة. والصفقات التي لا يمكن أن تتضمن صيغا لمراجعة الأسعار هي الصفقات المبرمة بأسعار ثابتة وغير قابلة للمراجعة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

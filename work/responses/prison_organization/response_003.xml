@@ -1,0 +1,47 @@
+<container name="mixed_3" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+  <article eId="art_18">
+    <num>18</num>
+    <content>
+      <paragraph>
+        <content>
+          <p>يتخذ النائب العام لدى المجلس القضائي التابع له محل التنفيذ مقرر التأجيل، إذا كانت مدة العقوبة لا تزيد عن ستة (6) أشهر.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>لا يمكن منح التأجيل، إذا كانت العقوبة تفوق ستة (6) أشهر وتقل عن أربعة (24) وعشرين شهرا، وكذا في الحالات المنصوص عليها في <ref href="#art_17">المادة 17 أعلاه</ref>، إلا من وزير العدل حافظ الأختام.</p>
+        </content>
+      </paragraph>
+    </content>
+  </article>
+  <article eId="art_19">
+    <num>19</num>
+    <content>
+      <paragraph>
+        <content>
+          <p>يقدم طلب التأجيل، حسب الحالة، لوزير العدل حافظ الأختام، أو للنائب العام لمكان تنفيذ العقوبة، مرفقا بالوثائق التي تثبت الوقائع والوضعية المحتج بها.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>يعد سكوت النائب العام رفضا منه لطلب التأجيل، بعد انقضاء خمسة عشر (15) يوما من تاريخ استلامه الطلب.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>في الحالة التي يرجع فيها الاختصاص لوزير العدل حافظ الأختام، يعد سكوته لأكثر من ثلاثين (30) يوما من تاريخ استلامه الطلب رفضا للتأجيل.</p>
+        </content>
+      </paragraph>
+    </content>
+  </article>
+  <article eId="art_20">
+    <num>20</num>
+    <content>
+      <paragraph>
+        <content>
+          <p>يقصد ب<def>العائلة</def> في مفهوم هذا القانون الزوج والأولاد والأب والأم والإخوة والأخوات والمكفولون.</p>
+        </content>
+      </paragraph>
+    </content>
+  </article>
+</container>

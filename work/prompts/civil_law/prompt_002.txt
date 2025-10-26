@@ -1,0 +1,63 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الأول > chapter:الأول > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 2
+
+**Text to Convert:**
+الكتاب الأول
+أحكام عامة
+الباب الأول
+آثار القوانين وتطبيقها
+المادة الأولى : يسري القانون على جميع المسائل التي تتناولها نصوصه في لفظها أو في فحواها.
+وإذا لم يوجد نص تشريعي، حكم القاضي بمقتضى مبادئ الشريعة الإسلامية، فإذا لم يوجد فبمقتضى العرف.
+فإذا لم يوجد فبمقتضى مبادئ القانون الطبيعي وقواعد العدالة.
+المادة 2 : لا يسري القانون إلا على ما يقع في المستقبل ولا يكون له أثر رجعي. ولا يجوز إلغاء القانون إلا بقانون لاحق ينص صراحة على هذا الإلغاء.
+وقد يكون الإلغاء ضمنيا إذا تضمن القانون الجديد نصا يتعارض مع نص القانون القديم أو نظم من جديد موضوعا سبق أن قرر قواعده ذلك القانون القديم.
+المادة 3 : تحسب الآجال بالتقويم الميلادي ما لم ينص القانون على خلاف ذلك.
+المادة 4 : تطبق القوانين في تراب الجمهورية الجزائرية الديمقراطية الشعبية ابتداء من يوم نشرها في الجريدة الرسمية.
+تكون نافذة المفعول بالجزائر العاصمة بعد مضي يوم كامل من تاريخ نشرها وفي النواحي الأخرى في نطاق كل دائرة بعد مضي يوم كامل من تاريخ وصول الجريدة الرسمية إلى مقر الدائرة ويشهد على ذلك تاريخ ختم الدائرة الموضوع على الجريدة.
+المادة 5 : يخضع كل سكان القطر الجزائري لقوانين الشرطة والأمن.
+‫الفصل الأول
+تنازع القوانين من حيث الزمان
+المادة 6 : (معدلة) تسري القوانين المتعلقة بالأهلية على جميع الأشخاص الذين تتوفر فيهم الشروط المنصوص عليها.
+وإذا صار شخص توفرت فيه الأهلية بحسب النص القديم ناقص الأهلية طبقا للنص الجديد، فلا يؤثر ذلك على تصرفاته السابقة.
+المادة 7 : (معدلة) تطبق النصوص الجديدة المتعلقة بالاجراءات .حالا غير أن النصوص القديمة هي التي تسري على المسائل الخاصة ببدء التقادم ووقفه وانقطاعة فيما يخص المدة السابقة على العمل بالنصوص الجديدة.
+إذا قررت الأحكام الجديدة مدة تقادم أقصر مما قرره النص القديم تسري المدة الجديدة من وقت العمل بالأحكام الجديدة، ولو كانت المدة القديمة قد بدأت قبل ذلك.
+أما إذا كان الباقي من المدة التي نصت عليها الأحكام القديمة أقصر من المدة التي تقررها الأحكام الجديدة فإن التقادم يتم بانقضاء هذا الباقي.
+وكذلك الحال فيما يخص أجال الاجراءات.
+المادة 8 : (معدلة) تخضع الأدلة المعدة مقدما للنصوص المعمول بها في الوقت الذي أعد فيه الدليل، أو في الوقت الذي كان ينبغي فيه إعداده.
+الفصل الثاني
+تنازع القوانين من حيث المكان
+المادة 9 : يكون القانون الجزائري هو المرجع في تكييف العلاقات المطلوب تحديد نوعها عند تنازع القوانين لمعرفة القانون الواجب تطبيقه.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

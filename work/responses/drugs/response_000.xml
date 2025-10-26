@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13/AkomaNtoso30-CSD13.xsd">
+  <ns0:act contains="originalVersion" name="law">
+    <ns0:meta>
+      <ns0:identification source="#this">
+        <ns0:FRBRWork>
+          <ns0:FRBRthis value="/dz/law/2004-12-25/04-18/main"/>
+          <ns0:FRBRuri value="/dz/law/2004-12-25/04-18"/>
+          <ns0:FRBRdate date="2004-12-25" name="publication"/>
+          <ns0:FRBRauthor href="#parliament" as="#author"/>
+          <ns0:FRBRcountry value="dz"/>
+          <ns0:FRBRnumber value="04-18"/>
+          <ns0:FRBRname value="قانون رقم 04-18 مؤرخ في 13 ذي القعدة عام 1425 الموافق 25 ديسمبر سنة 2004، يتعلق بالوقاية من المخدرات والمؤثرات العقلية وقمع الاستعمال والاتجار غير المشروعين بها."/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRthis value="/dz/law/2004-12-25/04-18/ara@/main"/>
+          <ns0:FRBRuri value="/dz/law/2004-12-25/04-18/ara@"/>
+          <ns0:FRBRdate date="2004-12-25" name="publication"/>
+          <ns0:FRBRauthor href="#parliament" as="#author"/>
+          <ns0:FRBRlanguage language="ara"/>
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRthis value="/dz/law/2004-12-25/04-18/ara@/main.xml"/>
+          <ns0:FRBRuri value="/dz/law/2004-12-25/04-18/ara@.akn"/>
+          <ns0:FRBRdate date="2024-05-24" name="generation"/>
+          <ns0:FRBRauthor href="#expert" as="#editor"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+      <ns0:references source="#this">
+        <ns0:TLCOrganization eId="parliament" href="/ontology/organizations/dz/parliament" showAs="البرلمان"/>
+        <ns0:TLCOrganization eId="ministryOfJustice" href="/ontology/organizations/dz/ministryOfJustice" showAs="وزارة العدل"/>
+      </ns0:references>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:p>
+        <ns0:docTitle>الجمهورية الجزائرية الديمقراطية الشعبية</ns0:docTitle>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docOrganization eId="preface_docOrganization_1">وزارة العدل</ns0:docOrganization>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docTitle>قانون يتعلق بالوقاية من المخدرات والمؤثرات العقلية وقمع الاستعمال والاتجار غير المشروعين بها</ns0:docTitle>
+      </ns0:p>
+      <ns0:p>
+        <ns0:docNumber>رقم الإيداع القانوني 577 – 2005</ns0:docNumber>
+      </ns0:p>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:p>
+        <ns0:docTitle>قانون رقم 04-18 مؤرخ في 13 ذي القعدة عام 1425 الموافق 25 ديسمبر سنة 2004، يتعلق بالوقاية من المخدرات والمؤثرات العقلية وقمع الاستعمال والاتجار غير المشروعين بها.</ns0:docTitle>
+      </ns0:p>
+      <ns0:formula name="enactingFormula">
+        <ns0:p>إن رئيس الجمهورية،</ns0:p>
+        <ns0:p>- وبعد مصادقة البرلمان</ns0:p>
+        <ns0:p>يصدر القانون الآتي نصه:</ns0:p>
+      </ns0:formula>
+    </ns0:preamble>
+    <ns0:body>
+      <ns0:chapter eId="chp_1">
+        <ns0:num>الفصل الأول</ns0:num>
+        <ns0:heading>أحكام عامة</ns0:heading>
+        <ns0:article eId="art_1">
+          <ns0:num>المادة الأولى</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يهدف هذا القانون إلى الوقاية من المخدرات والمؤثرات العقلية وقمع الاستعمال والاتجار غير المشروعين بها.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_2">
+          <ns0:num>2</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يقصد في مفهوم هذا القانون بما يأتي:</ns0:p>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item eId="art_2__list_1__item_1">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_1__def_1">المخدر</ns0:def>: كل مادة طبيعية كانت أم اصطناعية، مـن المـواد الواردة في الجدولين الأول والثاني من <ref href="#convention1961">الاتفاقية الوحيدة للمخدرات لسنة 1961</ref> بصيغتها المعدلة بموجب بروتوكول سنة 1972.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_2">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_2__def_1">المؤثرات العقلية</ns0:def> : كل مادة طبيعية كانت أم اصطناعية، أو كل منتوج طبيعي مدرج في الجدول الأول أو الثاني أو الثالث أو الرابع من <ref href="#convention1971">اتفاقية المؤثرات العقلية لسنة 1971</ref>.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_3">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_3__def_1">السلائف</ns0:def>: جميع المنتجات الكيماوية التي تستخدم في عمليات صنع المواد المخدرة والمؤثرات العقلية.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_4">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_4__def_1">المستحضر</ns0:def>: كل مزيج جامد أو سائل به مخدر ومؤثر عقلي.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_5">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_5__def_1">القنب</ns0:def>: الأطراف المزهرة أو المثمرة من نبتة القنب ولا يشمل البذور والأوراق غير المصحوبة بأطراف التي لم يستخرج الراتينج منها، أيا كان استخدامها.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_6">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_6__def_1">نبات القنب</ns0:def>: أي نبات من جنس القنب.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_7">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_7__def_1">خشخاش الأفيون</ns0:def>: كل شجيرة من فصيلة الخشخاش المنوم.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_8">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_8__def_1">شجيرة الكوكا</ns0:def>: كل نوع من أنواع الشجيرات من جنس إريتروكسيلون.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_9">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_9__def_1">الاستعمال غير المشروع</ns0:def> : الاستعمال الشخصي للمخدرات أو المؤثرات العقلية الموضوعة تحت الرقابة بدون وصفة طبية.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_10">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_10__def_1">الإدمان</ns0:def>: حالة تبعية نفسانية أو تبعية نفسية جسمانية تجاه مخدر أو مؤثر عقلي.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_11">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_11__def_1">العلاج من الإدمان</ns0:def>: العلاج الذي يهدف إلى إزالة التبعية النفسانية أو التبعية النفسية الجسمانية تجاه مخدر أو مؤثر عقلي.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_12">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_12__def_1">الزراعة</ns0:def>: يقصد بها زراعة خشخاش الأفيون، وجنبة الكوكا، ونبتة القنب.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_13">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_13__def_1">الإنتاج</ns0:def>: عملية تتمثل في فصل الأفيون وأوراق الكوكا والقنب وراتينج القنب عن نباتاتها.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_14">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_14__def_1">الصنع</ns0:def>: جميع العمليات غير الإنتاج التي يتم الحصول بها على المخدرات والمؤثرات العقلية وتشمل التنقية وتحويل المخدرات إلى مخدرات أخرى.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_15">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_15__def_1">التصدير والاستيراد</ns0:def>: النقل المادي للمخدرات و/أو المؤثرات العقلية من دولة إلى دولة أخرى.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_16">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_16__def_1">النقل</ns0:def>: نقل المواد الموضوعة تحت المراقبة داخل الإقليم الجزائري من مكان إلى آخر أو عن طريق العبور.</ns0:p>
+              </ns0:item>
+              <ns0:item eId="art_2__list_1__item_17">
+                <ns0:p>- <ns0:def eId="art_2__list_1__item_17__def_1">دولة العبور</ns0:def> : الدولة التي يجري عبر إقليمها نقل المواد غير المشروعة والمخدرات والمؤثرات العقلية والمواد الواردة في الجدول الأول والجدول الثاني غير المشروعة والتي ليست مكان منشئها الأصلي ولا مكان مقصدها النهائي.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_3">
+          <ns0:num>3</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>ترتب جميع النباتات والمواد المصنفة كمخدرات أو مؤثرات عقلية أو سلائف بقرار من الوزير المكلف بالصحة في أربعة (4) جداول تبعا لخطورتها وفائدتها الطبية ويخضع كل تعديل لهذه الجداول إلى الأشكال نفسها.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>تسجل النباتات والمواد بتسميتها الدولية، وإذا تعذر ذلك بتسميتها العلمية أو التسمية المتعارف عليها.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:chapter>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

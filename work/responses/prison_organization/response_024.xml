@@ -1,0 +1,44 @@
+<chapter xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="chp_10">
+  <num>الباب العاشر</num>
+  <heading>أحكام مختلفة وختامية</heading>
+  <article eId="art_171">
+    <num>المادة 171 :</num>
+    <paragraph>
+      <content>
+        <p><obligation eId="art_171__obligation_1">يمارس مديرو وضباط إدارة السجون صلاحيات ضباط الشرطة القضائية</obligation> بالنسبة للجرائم التي ترتكب داخل المؤسسة العقابية أو خارجها بمناسبة تطبيق أحد الأنظمة العقابية المنصوص عليها في <ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ref>.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_172">
+    <num>المادة 172 :</num>
+    <paragraph>
+      <content>
+        <p>دون الإخلال بأحكام <ref href="#">قانون القضاء العسكري</ref>، تلغى جميع الأحكام المخالفة ل<ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ref>، ولا سيما <ref href="/akn/dz/act/1972-02-10/72-02/!main">الأمر رقم 72-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972 والمتضمن قانون تنظيم السجون وإعادة تربية المساجين</ref>.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_173">
+    <num>المادة 173 :</num>
+    <paragraph>
+      <content>
+        <p>بصفة انتقالية، وفي انتظار صدور النصوص التطبيقية ل<ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ref>، تبقى النصوص التنظيمية المتخذة تطبيقا ل<ref href="/akn/dz/act/1972-02-10/22-02/!main">الأمر رقم 22-02 المؤرخ في 25 ذي الحجة عام 1391 الموافق 10 فبراير سنة 1972</ref> سارية المفعول.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_174">
+    <num>المادة 174 :</num>
+    <paragraph>
+      <content>
+        <p>ينشر <ref href="/akn/dz/act/2005-02-06/!main">هذا القانون</ref> في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</p>
+      </content>
+    </paragraph>
+  </article>
+  <conclusions>
+    <formula name="finalFormula">
+      <p>حرر بالجزائر في 27 ذي الحجة عام 1425 الموافق 6 فبراير سنة 2005.</p>
+    </formula>
+    <signature>
+      <person refersTo="#BouteflikaAbdelaziz">عبد العزيز بوتفليقة</person>
+    </signature>
+  </conclusions>
+</chapter>

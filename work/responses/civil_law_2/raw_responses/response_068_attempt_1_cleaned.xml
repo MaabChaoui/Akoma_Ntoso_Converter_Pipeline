@@ -1,0 +1,139 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="chp_9_sec_3_subsec_3">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>أنواع الوديعة</ns0:heading>
+    <ns0:article eId="art_598">
+      <ns0:num>598</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_598_def_1">إذا كانت الوديعة مبلغا من النقود أو أي شيء آخر مما يستهلك وكان المودع لديه مأذونا له في استعماله اعتبر العقد قرضا.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_599">
+      <ns0:num>599</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_599_para_1_obligation_1">يكون أصحاب الفنادق والنزل ومن يماثلهم من الأشخاص مسؤولين عن الأشياء التي يودعها عندهم المسافرون والنزلاء الذين ينزلون عندهم مع وجوب المحافظة عليها،</ns0:obligation> الا إذا أثبتوا أن أسباب الضياع كانت طارئة، أو حصلت في ظروف قاهرة أو بسبب خطأ المودع ، أو لعيب في الشيء المودع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_599_para_2_obligation_1">وكذلك يكونون مسؤولين سواء عن السرقة أو الضرر الذي لحق أمتعة المسافرين والنزلاء أو السرقة التي تقع بسبب تابعيهم أو بسبب المترددين على الفندق.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أنهم لا يكونون مسؤولين فيما يتعلق بالنقود والأوراق المالية والأشياء الثمينة عن تعويض يجاوز خمسمائة دينار جزائري، ما لم يكونوا قد أخذوا على عاتقهم حفظ هذه الأشياء وهم يعرفون قيمتها أو يكونوا قد رفضوا دون مسوغ أن يتسلموها عهدة في ذمتهم أو يكونوا قد تسببوا في وقوع ضرر بخطا جسيم أو من أحد تابعيهم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_600">
+      <ns0:num>600</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يكون أصحاب الفنادق والنزل ومن يماثلهم من الأشخاص مسؤولين عن السرقات التي ترتكب اما بالتهديد بالسلاح أو كانت ناتجة عن ظروف أخرى طارئة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_601">
+      <ns0:num>601</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_601_para_1_obligation_1">يجب على المسافر أن يخطر صاحب الفندق أو النزل بسرقة الشيء أو ضياعه أو تلفه بمجرد علمه بوقوع شيء من ذلك</ns0:obligation> فإن أبطأ في الاخطار دون مسوغ سقطت حقوقه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وتسقط بالتقادم دعوى المسافر تجاه صاحب الفندق أو النزل بانقضاء ستة (6) أشهر من اليوم الذي يغادر فيه الفندق أو النزل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="chp_9_sec_4">
+    <ns0:num>الفصل الرابع</ns0:num>
+    <ns0:heading>الحراسة</ns0:heading>
+    <ns0:article eId="art_602">
+      <ns0:num>602</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_602_def_1">الحراسة الاتفاقية هو إيداع شيء متنازع فيه من طرف شخص أو عدة أشخاص بين أيدي شخص آخر يلتزم بإعادته بعد فض المنازعة إلى الشخص الذي يثبت له الحق فيه.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_603">
+      <ns0:num>603</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز للقاضي أن يأمر بالحراسة :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- في الأحوال المشار إليها في <ns0:ref href="#art_602">المادة 602</ns0:ref> إذا لم يتفق ذوو الشأن على الحراسة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- إذا كان صاحب المصلحة في منقول أو عقار قد تجمع لديه من الأسباب المعقولة ما يخشى معه خطرا عاجلا من بقاء المال تحت يد حائزه</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- في الأحوال الأخرى المنصوص عليها في القانون.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_604">
+      <ns0:num>604</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تجوز الحراسة القضائية على الأموال المشتركة في حالة شغور الادارة أو قيام نزاع بين الشركاء، إذا تبين أن الحراسة هي الوسيلة الضرورية لحفظ حقوق ذوي الشأن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تنتهي الحراسة في هذه الأحوال إذا عين مسؤول إداري بصفة مؤقتة أو نهائية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_605">
+      <ns0:num>605</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يعين الفريقان الحارس باتفاقهما. فإذا لم يحصل الاتفاق فالقاضي هو الذي يعين الحارس.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_606">
+      <ns0:num>606</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يحدد الاتفاق أو الحكم القاضي بالحراسة ما على الحارس من التزامات وما له من حقوق وسلطة، والا فتطبق أحكام الوديعة والوكالة بالقدر الذي لا تتعارض فيه مع الأحكام الآتية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_607">
+      <ns0:num>607</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_607_para_1_obligation_1">يلتزم الحارس بالمحافظة على الأموال المعهودة إليه حراستها، وبإدارة هذه الأموال مع القيام بها قيام الرجل المعتاد.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا يجوز له بطريقة مباشرة أو غير مباشرة أن يحل محله في أداء مهمته كلها أو بعضها أحد من ذوي الشأن دون رضاء الآخرين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_608">
+      <ns0:num>608</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز للحارس في غير أعمال الادارة أن يتصرف الا برضاء ذوي الشأن جميعا أو بترخيص من القضاء.</

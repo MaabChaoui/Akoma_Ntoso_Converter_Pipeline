@@ -1,0 +1,169 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>الالتزامات والعقود</ns0:heading>
+    <ns0:chapter eId="chp_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>مصادر الالتزام</ns0:heading>
+      <ns0:section eId="sec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>القانون</ns0:heading>
+        <ns0:article eId="art_53">
+          <ns0:num>53</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تسري على الالتزامات الناجمة مباشرة عن القانون دون غيرها النصوص القانونية التي قررتها.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:section>
+      <ns0:section eId="sec_2">
+        <ns0:num>الثاني</ns0:num>
+        <ns0:heading>العقد</ns0:heading>
+        <ns0:subsection eId="sec_2_subsec_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:heading>أحكام تمهيدية</ns0:heading>
+          <ns0:article eId="art_54">
+            <ns0:num>54</ns0:num>
+            <ns0:heading>
+              <ns0:status>modified</ns0:status>
+            </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_54__def_1">العقد اتفاق <ns0:obligation eId="art_54__obligation_1">يلتزم بموجبه شخص أو عدة أشخاص نحو شخص أو عدة أشخاص آخرين بمنح أو فعل أو عدم فعل شيء ما</ns0:obligation>.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_55">
+            <ns0:num>55</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_55__def_1">يكون العقد ملزما للطرفين، متى <ns0:obligation eId="art_55__obligation_1">تبادل المتعاقدان الالتزام بعضهما بعضا</ns0:obligation>.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_56">
+            <ns0:num>56</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_56__def_1">يكون العقد ملزما لشخص، أو لعدة أشخاص، إذا <ns0:obligation eId="art_56__obligation_1">تعاقد فيه شخص نحو شخص، أو عدة أشخاص آخرين دون التزام من هؤلاء الآخرين</ns0:obligation>.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_57">
+            <ns0:num>57</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_57__def_1">يكون العقد تبادليا متى <ns0:obligation eId="art_57__obligation_1">التزم أحد الطرفين بمنح ، أو فعل شيء، يعتبر معادلا لما يمنح، أو يفعل له</ns0:obligation>.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_57__def_2">إذا كان الشيء المعادل محتويا على حظ ربح، أو خسارة لكل واحد من الطرفين على حسب حادث غير محقق فإن العقد يعتبر عقد غرر.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_58">
+            <ns0:num>58</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:def eId="art_58__def_1">العقد بعوض هو الذي <ns0:obligation eId="art_58__obligation_1">يلزم كل واحد من الطرفين إعطاء، أو فعل شيء ما</ns0:obligation>.</ns0:def>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+        <ns0:subsection eId="sec_2_subsec_2">
+          <ns0:num>الثاني</ns0:num>
+          <ns0:heading>شروط العقد</ns0:heading>
+          <ns0:subdivision eId="sec_2_subsec_2_subdiv_1">
+            <ns0:num>1 -</ns0:num>
+            <ns0:heading>الرضاء</ns0:heading>
+            <ns0:article eId="art_59">
+              <ns0:num>59</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>يتم العقد بمجرد أن يتبادل الطرفان التعبير عن إرادتهما المتطابقتين دون الاخلال بالنصوص القانونية.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_60">
+              <ns0:num>60</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>التعبير عن الارادة يكون باللفظ وبالكتابة، أو بالاشارة المتداولة عرفا كما يكون باتخاذ موقف لا يدع أي شك في دلالته على مقصود صاحبه.</ns0:p>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>ويجوز أن يكون التعبير عن الارادة ضمنيا إذا لم ينص القانون أو يتفق الطرفان على أن يكون صريحا.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_61">
+              <ns0:num>61</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>ينتج التعبير عن الارادة أثره في الوقت الذي يتصل فيه، بعلم من وجه إليه، ويعتبر وصول التعبير قرينة على العلم به ما لم يقم الدليل على عكس ذلك.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_62">
+              <ns0:num>62</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>إذا مات من صدر منه التعبير عن الارادة أو فقد أهليته قبل أن ينتج التعبير أثره، فإن ذلك لا يمنع من ترتب هذا الأثر عند اتصال التعبير بعلم من وجه اليه، هذا ما لم يتبين العكس من التعبير أو من طبيعة التعامل.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_63">
+              <ns0:num>63</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>إذا عين أجل للقبول <ns0:obligation eId="art_63__obligation_1">التزم الموجب بالبقاء على ايجابه إلى انقضاء هذا الأجل</ns0:obligation>.</ns0:p>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>وقد يستخلص الأجل من ظروف الحال، أو من طبيعة المعاملة.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_64">
+              <ns0:num>64</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>إذا صدر الايجاب في مجلس العقد لشخص حاضر دون تحديد أجل القبول فإن الموجب يتحلل من ايجابه إذا لم يصدر القبول فورا وكذلك إذا صدر الايجاب من شخص إلى آخر بطريق الهاتف أو بأي طريق مماثل.</ns0:p>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>غير أن العقد يتم، ولو لم يصدر القبول فورا، إذا لم يوجد ما يدل على أن الموجب قد عدل عن ايجابه في الفترة ما بين الايجاب والقبول، وكان القبول صدر قبل أن ينفض مجلس العقد.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_65">
+              <ns0:num>65</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>إذا اتفق الطرفان على جميع المسائل الجوهرية في العقد واحتفظا بمسائل تفصيلية يتفقان عليها فيما بعد ولم يشترطا أن لا أثر للعقد عند عدم الاتفاق عليها ، اعتبر العقد منبرما وإذا قام خلاف على المسائل التي لم يتم الاتفاق عليها، فإن المحكمة تقضي فيها طبقا لطبيعة المعاملة ولأحكام القانون، والعرف، والعدالة.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_66">
+              <ns0:num>66</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>لا يعتبر القبول الذي يغير الايجاب إلا ايجابا جديدا.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+          </ns0:subdivision>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

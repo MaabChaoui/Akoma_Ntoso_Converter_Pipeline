@@ -1,0 +1,60 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:التاسع > section:الثالث > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 67
+
+**Text to Convert:**
+المادة 587 : يجوز للموكل في أي وقت أن ينهي الوكالة أو يقيدها ولو وجد اتفاق يخالف ذلك فإذا كانت الوكالة بأجر فإن الموكل يكون ملزما بتعويض الوكيل عن الضرر الذي لحقه من جراء عزله في وقت غير مناسب بغير عذر مقبول.
+المادة 588 : يجوز للوكيل أن يتنازل في أي وقت عن الوكالة ولو وجد اتفاق يخالف ذلك، ويتم التنازل بإعلانه للموكل فإذا كانت الوكالة بأجر فإن الوكيل يكون ملزما بتعويض الموكل عن الضرر الذي لحقه من جراء التنازل في وقت غير مناسب أو بعذر غير مقبول.
+غير أنه لا يجوز للوكيل أن يتنازل عن الوكالة متى كانت صادرة لصالح أجنبي بهذا التنازل وان يمهله وقتا كافيا ليتخذ ما يلزم لصيانة مصالحه.
+المادة 589 : يجب على الوكيل أن يصل بالأعمال التي بدأها بحيث لا تتعرض للتلف وذلك على أي وجه وتنتهي به الوكالة.
+وفي حالة انتهاء الوكالة بموت الوكيل يجب على ورثته، إذا توفرت فيهم الأهلية وكانوا على علم بالوكالة، أن يبادروا إلى إخطار الموكل بموت مورثه وان يتخذوا من التدابير ما تقتضيه الحال لصالح الموكل.
+الفصل الثالث
+الوديعة
+المادة 590 : الوديعة عقد يسلم بمقتضاه المودع شيئا منقولا إلى المودع لديه على أن يحافظ عليه لمدة وعلى أن يرده عينا.
+القسم الأول
+التزامات المودع لديه
+المادة 591 : على المودع لديه أن يتسلم الوديعة.
+وليس له أن يستعملها دون أن يأذن له المودع في ذلك صراحة أو ضمنيا.
+‫المادة 592 : إذا كانت الوديعة بغير أجر وجب على المودع لديه أن يبذل من العناية في حفظ الشيء ما يبذله في حفظ ماله.
+وإذا كانت الوديعة بأجر فيجب دوما أن يبذل في حفظها عناية الرجل المعتاد.
+المادة 593 : ليس للمودع لديه أن يحل غيره محله في حفظ الوديعة دون إذن صريح من المودع الا أن يكون مضطرا إلى ذلك بسبب ضرورة ملحة وعاجلة.
+المادة 594 : يجب على المودع لديه أن يسلم الشيء إلى المودع بمجرد طلبه الا إذا ظهر من العقد أن الأجل عين لمصلحة المودع لديه. وللمودع لديه أن يلزم المودع بتسليم الشيء في أي وقت، الا إذا ظهر من العقد أن الأجل عين لمصلحة المودع.
+المادة 595 : إذا باع وارث المودع لديه الشيء المودع وهو عن حسن نية فليس عليه الا رد ما قبضه من الثمن لمالكه أو التنازل له عن حقوقه تجاه المشتري واما إذا تصرف فيه فإنه يلتزم بقيمته وقت التبرع.
+القسم الثاني
+التزامات المودع
+المادة 596 : الأصل في الوديعة أن تكون بغير أجر فإذا اتفق على أجر وجب على المودع أن يؤديه وقت انتهاء الوديعة ما لم يوجد اتفاق يقضي بغير ذلك.
+المادة 597 : على المودع أن يرد إلى المودع لديه ما أنفقه في حفظ الشيء وعليه أن يعوضه عن كل ما لحقه من خسارة بسبب الوديعة.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

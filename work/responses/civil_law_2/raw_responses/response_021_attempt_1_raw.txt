@@ -1,0 +1,20 @@
+# Prompt 21 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:06:21.814523
+# Response Time: 75.57 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_174">
+    <ns0:num>174</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا كان تنفيذ الالتزام عينا غير ممكن أو غير ملائم الا إذا قام به المدين نفسه، <ns0:right eId="art_174__right_1">جاز للدائن أن يحصل على حكم بالزام المدين بهذا التنفيذ وبدفع غرامة اجبارية إن امتنع عن ذلك</ns0:right>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وإذا رأى القاضي أن مقدار الغرامة ليس كافيا لاكراه المدين الممتنع عن التنفيذ جاز له أن يزيد في الغرامة كلما رأى داعيا للزيادة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_175">
+    <ns0:num>175</ns0:num>
+    <ns0:paragraph>
+      <ns0:p>إذا تم التنفيذ العيني، أو أصر المدين على رفض التنفيذ <ns0:obligation eId

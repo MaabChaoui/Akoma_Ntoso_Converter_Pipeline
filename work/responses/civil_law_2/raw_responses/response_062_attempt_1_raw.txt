@@ -1,0 +1,136 @@
+# Prompt 62 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:14:24.486890
+# Response Time: 59.87 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_9" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>التاسع</ns0:num>
+  <ns0:heading>العقود الواردة على العمل</ns0:heading>
+  <ns0:section eId="chp_9_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>عقد المقاولة</ns0:heading>
+    <ns0:article eId="art_549">
+      <ns0:num>549</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_549__def_1">المقاولة عقد يتعهد بمقتضاه أحد المتعاقدين أن يصنع شيئا أو أن يؤدي عملا مقابل أجر يتعهد به المتعاقد الآخر.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:subsection eId="chp_9_sec_1_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>التزامات المقاول</ns0:heading>
+      <ns0:article eId="art_550">
+        <ns0:num>550</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجوز للمقاول أن يقتصر على التعهد بتقديم عمله فحسب على أن يقدم رب العمل المادة التي يستخدمها أو يستعين بها في القيام بعمله.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>كما يجوز أن يتعهد المقاول بتقديم العمل والمادة معا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_551">
+        <ns0:num>551</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا تعهد المقاول بتقديم مادة العمل كلها أو بعضها كان مسؤولا عن جودتها وعليه ضمانها لرب العمل.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_552">
+        <ns0:num>552</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كان رب العمل هو الذي قدم المادة فعلى المقاول أن يحرص عليها ويراعي أصول الفن في استخدامه لها وأن يؤدي حسابا لرب العمل عما استعملها فيه ويرد إليه ما بقي منها فإذا صار شيء من هذه المادة غير صالح للاستعمال بسبب إهماله أو قصور كفايته الفنية فهو ملزم برد قيمة هذا الشيء لرب العمل.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وعلى المقاول أن يأتي بما يحتاج إليه في انجاز العمل من آلات وأدوات إضافية ويكون ذلك على نفقته، هذا ما لم يقض الاتفاق أو عرف الحرفة بغير ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_553">
+        <ns0:num>553</ns0:num>
+        <ns0:meta>
+          <ns0:proprietary source="#jornal" as="#modification">معدلة</ns0:proprietary>
+        </ns0:meta>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا ثبت أثناء سير العمل أن المقاول يقوم به على وجه معيب أو مناف لشروط العقد جاز لرب العمل أن ينذره بأن يصحح من طريقة التنفيذ خلال أجل معقول يعينه له، فإذا انقضى هذا الأجل دون أن يرجع المقاول إلى الطريقة الصحيحة جاز لرب العمل أن يطلب إما فسخ العقد وإما أن يعهد إلى مقاول آخر بإنجاز العمل على نفقة المقاول الأول طبقا لأحكام <ns0:ref href="#art_170">المادة 170 أعلاه</ns0:ref>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه يجوز طلب فسخ العقد في الحال دون حاجة إلى تعيين أجل إذا كان إصلاح ما في طريقة التنفيذ من عيب مستحيلا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_554">
+        <ns0:num>554</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يضمن المهندس المعماري والمقاول متضامنين ما يحدث خلال عشر سنوات من تهدم كلي أو جزئي فيما شيداه من مبان أو أقاماه من منشآت ثابتة أخرى ولو كان التهدم ناشئا عن عيب في الأرض ويشمل الضمان المنصوص عليه في الفقرة السابقة ما يوجد في المباني والمنشآت من عيوب يترتب عليها تهديد متانة البناء وسلامته.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وتبدأ مدة السنوات (10) العشر من وقت تسلم العمل نهائيا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ولا تسري هذه المادة على ما قد يكون للمقاول من حق الرجوع على المقاولين الفرعيين.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_555">
+        <ns0:num>555</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا اقتصر المهندس المعماري على وضع التصميم دون أن يكلف بالرقابة على التنفيذ لم يكن مسؤولا إلا عن العيوب التي أتت من التصميم.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_556">
+        <ns0:num>556</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يكون باطلا كل شرط يقصد به إعفاء المهندس المعماري والمقاول من الضمان أو الحد منه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_557">
+        <ns0:num>557</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تتقادم دعاوى الضمان المذكورة أعلاه بانقضاء ثلاث (3) سنوات من وقت حصول التهدم أو اكتشاف العيب.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="chp_9_sec_1_subsec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>التزامات رب العمل</ns0:heading>
+      <ns0:article eId="art_558">
+        <ns0:num>558</ns0:num>
+        <ns0:meta>
+          <ns0:proprietary source="#jornal" as="#modification">معدلة</ns0:proprietary>
+        </ns0:meta>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>عندما يتم المقاول العمل ويضعه تحت تصرف رب العمل، وجب على هذا الأخير أن يبادر إلى تسلمه في أقرب وقت ممكن بحسب ما هو جار في المعاملات، فإذا امتنع دون سبب مشروع عن التسلم رغم دعوته إلى ذلك بإنذار رسمي اعتبر أن العمل قد سلم إليه، ويتحمل كل ما يترتب على ذلك من آثار.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>
+```

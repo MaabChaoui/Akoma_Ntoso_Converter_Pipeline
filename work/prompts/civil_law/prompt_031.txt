@@ -1,0 +1,61 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الخامس > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 31
+
+**Text to Convert:**
+الباب الخامس
+انقضاء الالتزام
+الفصل الأول
+الوفاء
+القسم الأول
+طرفا الوفاء
+المادة 258 : يصح الوفاء من المدين أو من نائبه أو من أي شخص له مصلحة في الوفاء وذلك مع مراعاة ما جاء في المادة 170.
+كما يصح الوفاء أيضا مع التحفظ السابق ممن ليست له مصلحة في الوفاء ولو كان ذلك دون علم المدين أو رغم إرادته غير انه يجوز للدائن رفض الوفاء من الغير إذا اعترض المدين على ذلك وأبلغ الدائن بهذا الاعتراض.
+المادة 259 : إذا قام الغير بوفاء الدين، كان له حق الرجوع على المدين بقدر ما دفع.
+غير أنه يجوز للمدين الذي حصل الوفاء بغير إرادته، منع رجوع الموفي بما وفاه عنه كلا أو بعضا إذا أثبت أنله أية مصلحة في الاعتراض على الوفاء.
+المادة 260 : يشترط لصحة الوفاء أن يكون الموفي مالكا للشيء الذي وفي به، وان يكون ذا أهلية للتصرف فيه.
+المادة 261 : إذا قام بالوفاء شخص غير المدين، حل الموفي محل الدائن الذي استوفي حقه في الأحوال الآتية :
+- إذا كان الموفي ملزما بالدين مع المدين، أو ملزما بوفائه عنه،
+- إذا كان الموفي دائنا ووفي دائنا آخر مقدما عليه بما له من تأمين عيني ولو لم يكن للموفي أي تأمين،
+- إذا كان الموفي اشترى عقارا ودفع ثمنه وفاء لدائنين، خصص العقار لضمان حقوقهم،
+- إذا كان هناك نص خاص يقرر للموفي حق الحلول.
+المادة 262 : يتفق الدائن الذي استوفي حقه من غير المدين مع هذا الغير على أن يحل محله ولو لم يقبل المدين ذلك، ولا يصح أن يتأخر هذا الاتفاق عن وقت الوفاء.
+‫المادة 263 : يجوز أيضا للمدين إذا اقترض مالا وفي به الدين أن يحل المقرض محل الدائن الذي استوفي حقه، ولو دون رضا هذا الأخير، على أن يذكر في عقد القرض أن المال قد خصص للوفاء، وفي المخالصة أن الوفاء كان من هذا المال الذي اقرضه الدائن الجديد.
+المادة 264 : من حل محل الدائن قانونا أو اتفاقا كان له حقه بما لهذا الحق من خصائص وما يلحقه من توابع، وما يكلفه من تأمينات وما يرد عليه من دفوع ويكون هذا الحلول بالقدر الذي أداه من ماله من حل محل الدائن.
+المادة 265 : إذا وفي الغير الدائن جزءا من حقه وحل محله فيه، فلا يضار الدائن بهذا الوفاء، ويكون في استيفاء ما بقي له من حق مقدما على من وفاه، ما لم يوجد اتفاق يقضي بغير ذلك.
+فإذا حل شخص آخر محل الدائن فيما بقي له من حق رجع من حل أخيرا هو ومن تقدمه في الحلول كل بقدر ما هو مستحق له وتقاسما قسمة الغرماء.
+المادة 266 : إذا وفي الغير الحائز للعقار المرهون كل الدين وحل محل الدائنين فلا يكون له بمقتضى هذا الحلول الرجوع على حائز لعقار آخر مرهون في ذات الدين الا بقدر حصة هذا الحائز بحسب قيمة العقار المحوز.
+المادة 267 : يكون الوفاء للدائن، أو لنائبه، ويعتبر ذا صفة في استيفاء الدين من يقدم للمدين مخالصة صادرة من الدائن، الا إذا كان متفقا على أن الوفاء يكون للدائن شخصيا.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

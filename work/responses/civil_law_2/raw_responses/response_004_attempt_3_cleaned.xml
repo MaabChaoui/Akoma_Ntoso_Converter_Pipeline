@@ -1,0 +1,162 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book xml:lang="ar" eId="book_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:chapter xml:lang="ar" eId="chp_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:section xml:lang="ar" eId="sec_2">
+        <ns0:num>الثاني</ns0:num>
+        <ns0:article eId="art_17-bis">
+          <ns0:num>17 مكرر</ns0:num>
+          <ns0:heading> (<ns0:status>جديدة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يسري على الأموال المعنوية قانون محل وجودها وقت تحقق السبب الذي ترتب عليه كسب الحيازة أو الملكية أو الحقوق العينية الأخرى أو فقدها.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:def eId="art_17-bis__def_1">يعد محل وجود الملكية الأدبية والفنية</ns0:def> مكان النشر الأول للمصنف أو إنجازه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:def eId="art_17-bis__def_2">ويعد محل وجود براءة الاختراع</ns0:def> البلد الذي منحها.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:def eId="art_17-bis__def_3">ويعد محل وجود الرسم والنموذج الصناعيين</ns0:def> البلد الذي سجلا أو أودعا فيه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:def eId="art_17-bis__def_4">ويعد محل وجود العلامة التجارية</ns0:def> منشأة الاستغلال.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p><ns0:def eId="art_17-bis__def_5">ويعد محل وجود الاسم التجاري</ns0:def> بلد المقر الرئيسي للمحل التجاري.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_18">
+          <ns0:num>18</ns0:num>
+          <ns0:heading> (<ns0:status>معدلة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يسري على الالتزامات التعاقدية القانون المختار من المتعاقدين إذا كانت له صلة حقيقية بالمتعاقدين أو بالعقد.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>وفي حالة عدم إمكان ذلك، يطبق قانون الموطن المشترك أو الجنسية المشتركة.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>وفي حالة إمكان ذلك، يطبق قانون محل إبرام العقد.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>غير أنه يسري على العقود المتعلقة بالعقار قانون موقعة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_19">
+          <ns0:num>19</ns0:num>
+          <ns0:heading> (<ns0:status>معدلة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تخضع التصرفات القانونية في جانبها الشكلي لقانون المكان الذي تمت فيه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>ويجوز أيضا أن تخضع لقانون الموطن المشترك للمتقاعدين أو لقانونهما الوطني المشترك أو للقانون الذي يسري على أحكامها الموضوعية.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_20">
+          <ns0:num>20</ns0:num>
+          <ns0:content>
+            <ns0:paragraph eId="art_20__para_1">
+              <ns0:p>يسري على الالتزامات غير التعاقدية، قانون البلد الذي وقع فيه الفعل المنشئ للالتزام.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>غير أنه فيما يتعلق بالالتزامات الناشئة عن الفعل الضار ، لا تسري <ns0:ref href="#art_20__para_1">أحكام الفقرة السابقة</ns0:ref> على الوقائع التي تحدث في الخارج وتكون مشروعة في الجزائر وإن كانت تعد غير مشروعة في البلد الذي وقعت فيه.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_21">
+          <ns0:num>21</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>لا تسري <ns0:ref href="#">أحكام المواد السابقة</ns0:ref> الا حيث لا يوجد نص على خلاف ذلك، في قانون خاص، أو معاهدة دولية نافذة في الجزائر.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_21-bis">
+          <ns0:num>21 مكرر</ns0:num>
+          <ns0:heading> (<ns0:status>جديدة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يسري على قواعد الاختصاص والاجراءات قانون الدولة التي ترفع فيها الدعوى أو تباشر فيها الاجراءات.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_22">
+          <ns0:num>22</ns0:num>
+          <ns0:heading> (<ns0:status>معدلة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>في حالة تعدد الجنسيات يطبق القاضي الجنسية الحقيقية.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>غير أن القانون الجزائري هو الذي يطبق إذا كانت للشخص في وقت واحد، بالنسبة إلى الجزائر الجنسية الجزائرية، وبالنسبة إلى دولة أو عدة دول أجنبية جنسية تلك الدول.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>وفي حالة انعدام الجنسية يطبق القاضي قانون المواطن أو قانون محل الإقامة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_23">
+          <ns0:num>23</ns0:num>
+          <ns0:heading> (<ns0:status>معدلة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>متى ظهر من <ns0:ref href="#">الأحكام الواردة في المواد المتقدمة</ns0:ref> أن القانون الواجب التطبيق هو قانون دولة معينة تتعدد فيها التشريعات، فإن القانون الداخلي لتلك الدولة هو الذي يقرر أي تشريع منها يجب تطبيقه.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>إذا لم يوجد في القانون المختص نص في هذا الشأن، طبق التشريع الغالب في البلد في حالة التعدد الطائفي، أو التشريع المطبق في عاصمة ذلك البلد في حالة التعدد الإقليمي.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_23-bis">
+          <ns0:num>23 مكرر</ns0:num>
+          <ns0:heading> (<ns0:status>جديدة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يطبق القانون الجزائري إذا تعذر إثبات القانون الأجنبي الواجب تطبيقه.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_23-bis-1">
+          <ns0:num>23 مكرر 1</ns0:num>
+          <ns0:heading> (<ns0:status>جديدة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>إذا تقرر أن قانونا أجنبيا هو الواجب التطبيق فلا تطبق منه إلا أحكامه الداخلية دون تلك الخاصة بتنازع القوانين من حيث المكان.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>غير أنه يطبق القانون الجزائري إذا أحالت عليه قواعد تنازع القوانين في القانون الأجنبي المختص.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_23-bis-2">
+          <ns0:num>23 مكرر 2</ns0:num>
+          <ns0:heading> (<ns0:status>جديدة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>تطبق المبادئ العامة للقانون الدولي الخاص فيما لم يرد بشأنه نص في <ns0:ref href="#">المواد الخاصة بتنازع القوانين</ns0:ref>.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_24">
+          <ns0:num>24</ns0:num>
+          <ns0:heading> (<ns0:status>معدلة</ns0:status>) </ns0:heading>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>لا يجوز تطبيق القانون الأجنبي بموجب <ns0:ref href="#">النصوص السابقة</ns0:ref> إذا كان مخالفا للنظام العام أو الآداب العامة في الجزائر، أو ثبت له الاختصاص بواسطة الغش نحو القانون.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>يطبق القانون الجزائري محل القانون الأجنبي المخالف للنظام العام أو الآداب العامة.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

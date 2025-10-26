@@ -1,0 +1,28 @@
+<chapter eId="chapter_7" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <num>الفصل السابع</num>
+  <heading>أحكام خاصة</heading>
+  <article eId="article_41">
+    <num>المادة 41</num>
+    <paragraph>
+      <content>
+        <p>يلغى <ref href="/dz/act/1963-03-27/63-96/!main">القانون رقم 63-96 المؤرخ في 27 مارس سنة 1963 والمتضمن قانون الجنسية الجزائرية</ref>.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="article_42">
+    <num>المادة 42</num>
+    <paragraph>
+      <content>
+        <p>ينشر هذا الأمر في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</p>
+      </content>
+    </paragraph>
+  </article>
+  <conclusions>
+    <formula name="formula_1">
+      <p>وحرر بالجزائر في 17 شوال 1390 الموافق 15 ديسمبر سنة 1970.</p>
+    </formula>
+    <signature>
+      <person eId="person_1">هواري بومدين</person>
+    </signature>
+  </conclusions>
+</chapter>

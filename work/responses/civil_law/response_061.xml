@@ -1,0 +1,47 @@
+<ns0:subsection eId="sec_2_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>القسم الثالث</ns0:num>
+  <ns0:heading>انتهاء العارية</ns0:heading>
+  <ns0:article eId="art_546">
+    <ns0:num>546</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_546__para_1__def_1" refersTo="#borrowing">تنتهي العارية</ns0:def> بانقضاء الأجل المتفق عليه، فإذا لم يعين لها أجل انتهت باستعمال الشيء الذي أعير من أجله.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإن لم يكن هناك سبيل لتعيين مدة العارية <ns0:ref eId="art_546__para_2__ref_1" role="right">جاز للمعير أن يطلب إنهاءها في أي وقت</ns0:ref> وفي كل حال <ns0:ref eId="art_546__para_2__ref_2" role="right">يجوز للمستعير أن يرد الشيء المعار قبل انتهاء العارية</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه إذا كان هذا الرد يضر المعير <ns0:ref eId="art_546__para_3__ref_1" role="right">فلا يرغم على قبوله</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_547">
+    <ns0:num>547</ns0:num>
+    <ns0:content>
+      <ns0:intro>
+        <ns0:p><ns0:ref eId="art_547__intro__ref_1" role="right">يجوز للمعير أن يطلب في أي وقت إنهاء العارية</ns0:ref> في الأحوال الآتية :</ns0:p>
+      </ns0:intro>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- إذا عرضت له حاجة عاجلة للشيء لم تكن متوقعة،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا أساء المستعير استعمال الشيء أو قصر في الاحتياط الواجب للمحافظة عليه،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إذا أعسر المستعير بعد انعقاد العارية أو كان معسرا قبل ذلك دون علم من المعير.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_548">
+    <ns0:num>548</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_548__para_1__def_1" refersTo="#borrowing">تنتهي العارية</ns0:def> بموت أحد الطرفين ما لم يوجد اتفاق يقضي بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

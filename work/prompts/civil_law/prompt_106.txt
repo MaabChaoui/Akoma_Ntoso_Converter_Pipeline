@@ -1,0 +1,49 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > chapter:الأول > section:الثالث
+- Chunk Type: mixed
+- Chunk Index: 106
+
+**Text to Convert:**
+المادة 931 : يرجع الحائز بدعوى الضمان على المالك السابق في الحدود التي يرجع بها الخلف على من تلقى منه الملكية معاوضة أو تبرعا.
+ويرجع الحائز أيضا على المدين بما دفعه زيادة على ما هو مستحق في ذمته بمقتضى سند ملكية أيا كان السبب في دفع هذه الزيادة، ويحل محل الدائنين الذين وفاهم حقوقهم، وبوجه خاص فيما لهم من تأمينات قدمها المدين دون التأمينات التي قدمها شخص آخر غير المدين.
+المادة 932 : الحائز مسؤول شخصيا تجاه الدائنين عما يصيب العقار من تلف بخطئه.
+‫الفصل الثالث
+انقضاء الرهن
+المادة 933 : ينقضي حق الرهن الرسمي بانقضاء الدين المضمون ويعود معه إذا زال السبب الذي انقضى به الدين، دون إخلال بالحقوق التي يكون الغير حسن النية كسبها في الفترة ما بين انقضاء الحق وعودته.
+المادة 934 : إذا تمت اجراءات التطهير انقضى حق الرهن الرسمي نهائيا، ولو زالت لأي سبب من الأسباب ملكية الحائز الذي طهر العقار.
+المادة 935 : لا يترتب على بيع عقار مرهون انتقال الدين إلى المشتري إلا إذا وجد اتفاق صريح على ذلك.
+وإذا اتفق البائع والمشتري على تحويل الدين وكان عقد البيع مقيدا، وجب على الدائن، بعد الاعلان الموجه إليه بذلك بطريقة قانونية، أن يوافق على التحويل أو يرفضه في أجل لا يتجاوز ستة (6) أشهر وإذا سكت إلى انقضاء الأجل، كان سكوته بمثابة تصديق.
+المادة 936 : إذا بيع العقار المرهون بيعا جبريا بالمزاد العلني سواء كان ذلك في مواجهة مالك العقار أو الحائز أو الحارس الذي سلم إليه العقار عند التخلية، فإن حقوق الرهن على هذا العقار تنقضي بإيداع الثمن الذي رسا به
+المزاد، أو بدفعه إلى الدائنين المقيدين الذين تسمح مرتبتهم باستيفاء حقوقهم من هذا الثمن.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,30 @@
+{
+  "index": 7,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:الثالث",
+    "section:الثاني",
+    "subsection:الثاني"
+  ],
+  "articles": [
+    "44",
+    "45",
+    "46",
+    "155",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56"
+  ],
+  "start_line": 168,
+  "end_line": 198,
+  "size": 2952,
+  "file": "chunk_007.txt"
+}

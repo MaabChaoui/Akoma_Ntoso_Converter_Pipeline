@@ -1,0 +1,275 @@
+<book eId="book_5" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+  <num>الباب الخامس</num>
+  <heading>مالية الولاية</heading>
+  <chapter eId="book_5__chapter_1">
+    <num>الفصل الأول</num>
+    <heading>أحكام عامة</heading>
+    <article eId="art_151">
+      <num>المادة 151 :</num>
+      <paragraph>
+        <content>
+          <p>تتكون موارد الميزانية والمالية للولاية بصفة خاصة مما يأتي :</p>
+        </content>
+      </paragraph>
+      <list>
+        <item>
+          <p>- التخصيصات،</p>
+        </item>
+        <item>
+          <p>- ناتج الجباية والرسوم،</p>
+        </item>
+        <item>
+          <p>- الإعانات وناتج الهبات والوصايا،</p>
+        </item>
+        <item>
+          <p>- مداخيل ممتلكاتها،</p>
+        </item>
+        <item>
+          <p>- مداخيل أملاك الولاية،</p>
+        </item>
+        <item>
+          <p>- القروض،</p>
+        </item>
+        <item>
+          <p>- ناتج مقابل الخدمات الخاصة التي تؤديها الولاية،</p>
+        </item>
+        <item>
+          <p>- جزء من ناتج حق الامتياز للفضاءات العمومية بما فيما الفضاءات الإشهارية التابعة للأملاك الخاصة للدولة،</p>
+        </item>
+        <item>
+          <p>- الناتج المحصل مقابل مختلف الخدمات.</p>
+        </item>
+      </list>
+      <paragraph>
+        <content>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_152">
+      <num>المادة 152 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_152__obligation_1">الولاية مسؤولة عن تسيير مواردها المالية الخاصة. وهي مسؤولة أيضا عن تعبئة مواردها.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_153">
+      <num>المادة 153 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <right eId="art_153__right_1">يمكن الولاية في إطار تسيير أملاكها وسير المصالح العمومية المحلية أن تحدد بموجب مداولة المجلس الشعبي الولائي مساهمة مالية للمرتفقين تتناسب مع طبيعة الخدمات المقدمة ونوعيتها .</right>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_154">
+      <num>المادة 154 :</num>
+      <paragraph>
+        <content>
+          <p>تتلقى الولاية من الدولة إعانات ومخصصات تسيير بالنظر على الخصوص لما يأتي:</p>
+        </content>
+      </paragraph>
+      <list>
+        <item>
+          <p>- عدم مساواة مداخيل الولايات</p>
+        </item>
+        <item>
+          <p>- عدم كفاية مداخيلها مقارنة بمهامها وصلاحياتها كما هو محدد في هذا القانون،</p>
+        </item>
+        <item>
+          <p>- عدم كفاية التغطية المالية للنفقات الإجبارية،</p>
+        </item>
+        <item>
+          <p>- التبعات الناجمة عن التكفل بحالات القوة القاهرة ولاسيما منها الكوارث الطبيعية أو الأضرار كما هي محددة في القانون،</p>
+        </item>
+        <item>
+          <p>- الأهداف الرامية إلى تلبية الاحتياجات المخولة لها قانونا،</p>
+        </item>
+        <item>
+          <p>- نقص القيمة للإيرادات الجبائية الولائية ولا سيما في إطار التشجيع على الاستثمار المنصوص عليه في قانون المالية.</p>
+        </item>
+      </list>
+      <paragraph>
+        <content>
+          <p>وتخصص إعانات الدولة الممنوحة للولاية للغرض الذي منحت من أجله.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_155">
+      <num>المادة 155 :</num>
+      <paragraph>
+        <content>
+          <p>تقيد بتخصيص خاص الاعتمادات المالية للتجهيز بعنوان مساهمة الدولة في ميزانية الولاية أو الصندوق المشترك للجماعات المحلية وكل الإعانات الأخرى.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_156">
+      <num>المادة 156 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <right eId="art_156__right_1">يمكن المجلس الشعبي الولائي اللجوء إلى القرض لإنجاز مشاريع منتجة للمداخيل.</right>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+  </chapter>
+  <chapter eId="book_5__chapter_2">
+    <num>الفصل الثاني</num>
+    <heading>ميزانية الولاية</heading>
+    <article eId="art_157">
+      <num>المادة 157 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <def eId="art_157__def_1">ميزانية الولاية هي جدول تقديرات الإيرادات والنفقات السنوية الخاصة بالولاية ، وكما هي عقد ترخيص وإدارة يسمح بسير مصالح الولاية وتنفيذ برنامجها للتجهيز والاستثمار.</def>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_158">
+      <num>المادة 158 :</num>
+      <paragraph>
+        <content>
+          <p>تشتمل ميزانية الولاية على قسمين متوازنين في الإيرادات والنفقات وهما :</p>
+        </content>
+      </paragraph>
+      <list>
+        <item>
+          <p>- قسم التسيير،</p>
+        </item>
+        <item>
+          <p>- قسم التجهيز والاستثمار.</p>
+        </item>
+      </list>
+      <paragraph>
+        <content>
+          <p>ينقسم كل قسم إلى إيرادات ونفقات متوازنة وجوبا.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>يقتطع من إيرادات التسيير مبلغ يخصص لتغطية نفقات قسم التجهيز والاستثمار وفقا للشروط التي يحددها التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_159">
+      <num>المادة 159 :</num>
+      <paragraph>
+        <content>
+          <p>ترتب الإيرادات والنفقات في آن واحد حسب الطبيعة أو المصلحة أو البرنامج أو العملية خارج البرنامج.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>يحدد شكل ميزانية الولاية ومحتواها عن طريق التنظيم .</p>
+        </content>
+      </paragraph>
+    </article>
+  </chapter>
+  <chapter eId="book_5__chapter_3">
+    <num>الفصل الثالث</num>
+    <heading>التصويت على الميزانية وضبطها</heading>
+    <article eId="art_160">
+      <num>المادة 160 :</num>
+      <paragraph>
+        <content>
+          <p>يتولى الوالي إعداد مشروع ميزانية الولاية وعرضه على المجلس الشعبي الولائي الذي يصوت ويصادق عليه وفق الشروط المنصوص عليها في هذا القانون.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>ويوافق عليه الوزير المكلف بالداخلية وفقا لأحكام <ref href="#art_55">المادة 55 أعلاه</ref>.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_161">
+      <num>المادة 161 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_161__obligation_1">يصوت المجلس الشعبي الولائي على مشروع ميزانية الولاية بالتوازن وجوبا.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_162">
+      <num>المادة 162 :</num>
+      <paragraph>
+        <content>
+          <p>يصوت على مشروع ميزانية الولاية بابًا بابًا.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>ويشمل فضلا عن ذلك توزيعا للنفقات والإيرادات في شكل فصول وفصول فرعية ومواد.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_163">
+      <num>المادة 163 :</num>
+      <paragraph>
+        <content>
+          <p>تسجل السلطة المكلفة بضبط ميزانية الولاية تلقائيا النفقات الإجبارية التي لم يصوت عليها المجلس الشعبي الولائي وفقا للتنظيم المعمول به.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_164">
+      <num>المادة 164 :</num>
+      <paragraph>
+        <content>
+          <p>يعد مشروع ميزانية أولية قبل بدء السنة المالية. وتتم موازنة النفقات والإيرادات خلال السنة المالية بناء على نتائج السنة المالية السابقة بواسطة ميزانية إضافية.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>تأخذ الاعتمادات المصوت عليها بصفة منفردة في حالة الضرورة وبصفة استثنائية اسم "الاعتمادات المفتوحة مسبقا" قبل التصويت على الميزانية الإضافية واسم "الترخيصات الخاصة " بعد التصويت على هذه الميزانية . وتكون هذه الاعتمادات محددة بشرط توفر موارد جديدة.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_165">
+      <num>المادة 165 :</num>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_165__obligation_1">يجب أن يصوت على مشروع الميزانية الأولية قبل 31 أكتوبر من السنة المالية التي تسبق سنة تنفيذها.</obligation>
+          </p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>
+            <obligation eId="art_165__obligation_2">ويجب أن يصوت على الميزانية الإضافية قبل 15 يونيو من السنة المالية التي تطبق فيها.</obligation>
+          </p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="art_166">
+      <num>المادة 166 :</num>
+      <paragraph>
+        <content>
+          <p>عند غلق السنة المالية المعنية بتاريخ 31 مارس، يعد الوالي الحساب الإداري للولاية ويعرضه على المجلس الشعبي الولائي للمصادقة عليه.</p>
+        </content>
+      </paragraph>
+      <paragraph>
+        <content>
+          <p>تتم المصادقة على الحساب الإداري وإعداد حساب التسيير وكذا التقارب الدوري للحسابات طبقا للقوانين والتنظيمات المعمول بها.</p>
+        </content>
+      </paragraph>
+    </article>
+  </chapter>
+</book>

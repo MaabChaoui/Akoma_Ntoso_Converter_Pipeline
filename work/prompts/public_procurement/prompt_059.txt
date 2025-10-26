@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:الفرعي
+- Chunk Type: mixed
+- Chunk Index: 59
+
+**Text to Convert:**
+المادة 196 : يجب على المصلحة المتعاقدة أن تطلب إجباريا التأشيرة وتفرض التأشيرة الشاملة التي تسلمها لجنة الصفقات العمومية على المصلحة المتعاقدة والمراقب المالي والمحاسب المكلف، إلا في حالة معاينة عدم مطابقة ذلك لأحكام تشريعية.
+وفي حالة معاينة عدم المطابقة لأحكام تشريعية تتعلق بالصفقات العمومية، فإنه يجب على المراقب المالي والمحاسب المكلف، فقط أن يعلما كتابيا، لجنة الصفقات العمومية المختصة. ويمكن هذه الأخيرة، بعد إخطارها من المراقب المالي أو المحاسب، سحب تأشيرتها، مهما يكن من أمر ، قبل تبليغ الصفقة للمتعهد المختار.
+وإذا عدلت المصلحة المتعاقدة عن إبرام إحدى الصفقات التي كانت موضوع تأشيرة، فإنها يجب أن تعلم بذلك لجنة الصفقات العمومية المختصة.
+تودع المصلحة المتعاقدة نسخة من مقرر التأشيرة على الصفقة أو على الملحق، وجوبا مقابل وصل استلام، في غضون الخمسة عشر (15) يوما الموالية لإصدارها لدى المصالح المختصة إقليميا في الإدارة الجبائية والضمان الاجتماعي التي تتبعها المصلحة المتعاقدة.
+وترسل المصالح المختصة إقليميا في الإدارة الجبائية والضمان الاجتماعي المذكورة في الفقرة السابقة هذه المقررات كل ثلاثة (3) أشهر على التوالي، إلى الوزارة المكلفة بالمالية (المديرية العامة للضرائب وإلى الوزارة المكلفة بالضمان الاجتماعي (المديرية العامة للضمان الاجتماعي)، لجمعها واستغلالها.
+المادة 197 : يبلغ أعضاء اللجنة بطاقة تحليلية وتقريرا تقديميا عن كل مشروع صفقة يشملان العناصر الأساسية لممارسة مهامهم وتتولى المصلحة المتعاقدة إعداد هذه المذكرة التحليلية المرفقة بالتقرير التقديمي، طبقا لنموذج يحدده النظام الداخلي وترسلها في أجل لا يقل عن ثمانية (8) أيام قبل انعقاد اجتماع اللجنة.
+المادة 198 : إذا لم تصدر التأشيرة في الآجال المحددة، تخطر المصلحة المتعاقدة الرئيس الذي يجمع لجنة الصفقات المختصة في غضون الثمانية (8) أيام الموالية لهذا الإخطار. ويجب على هذه اللجنة أن تبت في الأمر حال انعقاد الجلسة بالأغلبية البسيطة للأعضاء الحاضرين.
+المادة 199 : تتولى الكتابة الدائمة للجنة الموضوعة تحت سلطة رئيس اللجنة القيام بمجموع المهام المادية التي يقتضيها عملها، لا سيما منها ما يأتي :
+- التأكد من أن الملف المقدم كامل بالاستناد إلى أحكام هذا المرسوم وحسب ما هو مبين في النظام الداخلي،
+- تسجيل ملفات مشاريع الصفقات ومشاريع الملاحق، وكذلك أية وثيقة تكميلية، وإعطاء إشعار بالتسليم مقابل ذلك،
+- إعداد جدول الأعمال،
+- إعداد استدعاءات أعضاء اللجنة وممثلي المصلحة المتعاقدة والمستشارين المحتملين،
+- إرسال الملفات إلى المقررين
+- إرسال المذكرة التحليلية لمشروع الصفقة أو الملحق والتقرير التقديمي إلى أعضاء اللجنة،
+- إرسال ملفات مشاريع دفاتر الشروط والطعون إلى أعضاء اللجنة،
+- تحرير التأشيرات والمذكرات ومحاضر الجلسات،
+- إعداد التقارير الفصلية عن النشاط،
+- تمكين أعضاء اللجنة من الاطلاع على المعلومات والوثائق الموجودة لديها،
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

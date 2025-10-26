@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:الرابع
+- Chunk Type: mixed
+- Chunk Index: 41
+
+**Text to Convert:**
+المادة 127 : الضمانات ذات الصيغة الحكومية التي تهم المؤسسات الأجنبية هي :
+- استعمال القرض الناتج عن عقود حكومية مشتركة،
+- الضمانات التي تستخدم مساهمة الهيئات المصرفية أو هيئات التأمينات ذات الصبغة العمومية أو شبه العمومية.
+يحظى بالأسبقية في اختيار المتعاملين المتعاقدين الأجانب من يقدم الضمانات المذكورة أعلاه.
+المادة 128 : الضمانات الملائمة لحسن التنفيذ ومنها الضمانات التي تحصل عليها المصلحة المتعاقدة من المتعاملين المتعاقدين الأجانب، لا سيما في الميدان المالي، هي الضمانات النقدية التي تغطيها كفالة مصرفية يصدرها بنك خاضع للقانون الجزائري يشملها ضمان مقابل صادر عن بنك أجنبي من الدرجة الأولى.
+المادة 129 : يلزم المتعاملون المتعاقدون الأجانب، المستفيدون من هامش الأفضلية المنصوص عليه في المادة 83 من هذا المرسوم، باستعمال المواد والخدمات المنتجة محليا.
+ويجب على المصلحة المتعاقدة أن تتأكد من تنفيذ الالتزامات المتعهد بها في هذا الشأن.
+المادة 130 : زيادة على كفالة رد التسبيقات المنصوص عليها في المادة 110 أعلاه، يتعين على المتعامل المتعاقد أن يقدم، حسب نفس الشروط، كفالة حسن تنفيذ الصفقة.
+بالنسبة لبعض صفقات الدراسات والخدمات التي يمكن المصلحة المتعاقدة أن تتأكد من حسن تنفيذ الخدمات، قبل دفع مستحقاتها، يعفى المتعامل المتعاقد من كفالة حسن تنفيذ الصفقة. وتكون صفقات الإشراف على إنجاز الأشغال غير معنية بهذا الإعفاء.
+يمكن المصلحة المتعاقدة أن تعفي المتعامل معها من كفالة حسن التنفيذ، إذا لم يتعد أجل تنفيذ الصفقة ثلاثة (3) أشهر.
+ويمكن المصلحة المتعاقدة أن تعفي المتعامل المتعاقد من تقديم كفالة حسن التنفيذ، بالنسبة للصفقات المبرمة مع المتعاملين بالتراضي البسيط وبالنسبة للصفقات المبرمة مع المؤسسات العمومية.
+يجب تأسيس كفالة حسن التنفيذ في أجل لا يتجاوز تاريخ تقديم أول طلب دفع على الحساب من المتعامل المتعاقد.
+ويجب أن تتم هذه الكفالة بنفس الشروط في حالة وجود ملحق.
+المادة 131 : عندما تنص الصفقة على أجل ضمان تتحول كفالة حسن التنفيذ المنصوص عليها في المادة 130 أعلاه، عند التسليم المؤقت، إلى كفالة ضمان.
+المادة 231 : يمكن تعويض كفالة حسن التنفيذ باقتطاعات حسن التنفيذ فيما يخص صفقات الدراسات والخدمات المذكورة في الفقرة 2 من المادة 130 أعلاه، عندما ينص دفتر شروط الدعوة للمنافسة على ذلك.
+وعندما يكون أجل الضمان منصوصا عليه في صفقات الدراسات أو الخدمات المذكورة في الفقرة أعلاه، فإن الرصيد المكون من مجموع الاقتطاعات يحول إلى اقتطاع ،ضمان، عند الاستلام المؤقت.
+المادة 133 : يحدد مبلغ كفالة حسن التنفيذ بنسبة تتراوح بين خمسة في المائة (5) وعشرة في المائة (10%) من
+مبلغ الصفقة حسب طبيعة وأهمية الخدمات الواجب تنفيذها.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

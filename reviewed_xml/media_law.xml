@@ -1,0 +1,2218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ns0:act>
+    <ns0:meta>
+      <ns0:references source="#this">
+        <ns0:TLCOrganization eId="algerianParliament"
+          href="/ontology/organizations/dz/algerianParliament" showAs="Algerian Parliament" />
+        <ns0:TLCOrganization eId="councilOfState" href="/ontology/organizations/dz/councilOfState"
+          showAs="Council of State" />
+        <ns0:TLCOrganization eId="constitutionalCouncil"
+          href="/ontology/organizations/dz/constitutionalCouncil" showAs="Constitutional Council" />
+        <ns0:TLCPerson eId="aknConverter" href="/ontology/persons/some/aknConverter"
+          showAs="Akoma Ntoso Converter" />
+      </ns0:references>
+      <ns0:identification>
+        <ns0:FRBRWork>
+          <ns0:FRBRuri value="/akn/dz/act/12_2015" />
+          <ns0:FRBRdate date="2012-01-12" name="enactment" />
+          <ns0:FRBRauthor href="#algerianParliament" />
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRuri value="/akn/dz/act/12_2015/ara@" />
+          <ns0:FRBRdate date="2012-01-12" name="publication" />
+          <ns0:FRBRauthor href="#algerianParliament" />
+          <ns0:FRBRlanguage language="ara" />
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRuri value="/akn/dz/act/12_2015/ara@.xml" />
+          <ns0:FRBRdate date="2025-10-23" name="generation" />
+          <ns0:FRBRauthor href="#aknConverter" />
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:container name="header" eId="header">
+        <ns0:p>الجمهورية الجزائرية الديمقراطية الشعبية</ns0:p>
+        <ns0:p>رئاسة الجمهورية</ns0:p>
+        <ns0:p>الأمانة العامة للحكومة</ns0:p>
+      </ns0:container>
+      <ns0:docTitle eId="main-title">قانون الإعلام</ns0:docTitle>
+      <ns0:docYear eId="year">2012</ns0:docYear>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:longTitle eId="long-title">
+        <ns0:p>قانون عضوي رقم 12-05 المؤرخ في 18 صفر عام 1433 الموافق 12 يناير سنة 2012، يتعلق
+          بالإعلام.</ns0:p>
+      </ns0:longTitle>
+      <ns0:formula name="enactingFormula" eId="formula_1">
+        <ns0:p>إن رئيس الجمهورية،</ns0:p>
+      </ns0:formula>
+      <ns0:recitals eId="recitals">
+        <ns0:recital eId="recital_1">
+          <ns0:p>- وبعد رأي <ns0:ref href="#councilOfState">مجلس الدولة</ns0:ref>،</ns0:p>
+        </ns0:recital>
+        <ns0:recital eId="recital_2">
+          <ns0:p>- وبعد مصادقة <ns0:ref href="#parliament">البرلمان</ns0:ref>،</ns0:p>
+        </ns0:recital>
+        <ns0:recital eId="recital_3">
+          <ns0:p>- وبعد الأخذ برأي <ns0:ref href="#constitutionalCouncil">المجلس الدستوري</ns0:ref>،</ns0:p>
+        </ns0:recital>
+      </ns0:recitals>
+      <ns0:enactingFormula eId="enactingFormula_1">
+        <ns0:p>يصدر القانون العضوي الآتي نصه :</ns0:p>
+      </ns0:enactingFormula>
+    </ns0:preamble>
+    <ns0:body>
+      <ns0:chapter eId="chp_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>أحكام عامة</ns0:heading>
+        <ns0:article eId="art_1">
+          <ns0:num>الأولى</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يهدف هذا القانون العضوي إلى تحديد المبادئ والقواعد التي تحكم ممارسة الحق في
+                الإعلام وحرية الصحافة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_2">
+          <ns0:num>2</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> يمارس نشاط الإعلام بحرية في إطار أحكام <ns0:ref href="#main">هذا القانون
+                  العضوي</ns0:ref> والتشريع والتنظيم المعمول بهما، وفي ظل احترام : </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>الدستور وقوانين الجمهورية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>الدين الإسلامي وباقي الأديان،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>الهوية الوطنية والقيم الثقافية للمجتمع،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>السيادة الوطنية والوحدة الوطنية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>متطلبات أمن الدولة والدفاع الوطني،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>متطلبات النظام العام،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>المصالح الاقتصادية للبلاد،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>مهام والتزامات الخدمة العمومية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>حق المواطن في إعلام كامل وموضوعي،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>سرية التحقيق القضائي،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>الطابع التعددي للآراء والأفكار،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>كرامة الإنسان والحريات الفردية والجماعية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+        <ns0:article eId="art_3">
+          <ns0:num>3</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> يقصد ب <ns0:def eId="def_1">أنشطة الإعلام</ns0:def> ، في مفهوم <ns0:ref
+                  href="#main">هذا القانون العضوي</ns0:ref> ، كل نشر أو بث لوقائع أحداث أو رسائل أو
+                آراء أو أفكار أو معارف عبر أية وسيلة مكتوبة أو مسموعة أو متلفزة أو إلكترونية، وتكون
+                موجهة للجمهور أو لفئة منه. </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_4">
+          <ns0:num>4</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تضمن أنشطة الإعلام على وجه الخصوص عن طريق:</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>وسائل الإعلام التابعة للقطاع العمومي،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>وسائل الإعلام التي تنشئها هيئات عمومية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>وسائل الإعلام التي تملكها أو تنشئها أحزاب سياسية أو جمعيات معتمدة،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>وسائل الإعلام التي يملكها أو ينشئها أشخاص معنويون يخضعون للقانون الجزائري
+                ويمتلك رأسمالها أشخاص طبيعيون أو معنويون يتمتعون بالجنسية الجزائرية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+        <ns0:article eId="art_5">
+          <ns0:num>5</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تساهم ممارسة أنشطة الإعلام على الخصوص فيما يأتي :</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>الاستجابة لحاجات المواطن في مجال الإعلام والثقافة والتربية والترفيه والمعارف
+                العلمية والتقنية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>ترقية مبادئ النظام الجمهوري وقيم الديمقراطية وحقوق الإنسان والتسامح ونبذ العنف
+                والعنصرية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>ترقية روح المواطنة وثقافة الحوار،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>ترقية الثقافة الوطنية وإشعاعها، في ظل احترام التنوع اللغوي والثقافي الذي يميز
+                المجتمع الجزائري،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>المساهمة في الحوار بين ثقافات العالم القائمة على مبادئ الرقي والعدالة والسلم.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:article>
+      </ns0:chapter>
+
+      <ns0:chapter eId="chp_2">
+        <num>الثاني</num>
+        <heading>نشاط الإعلام عن طريق الصحافة المكتوبة</heading>
+        <section eId="chp_2_sec_1">
+          <num>الأول</num>
+          <heading>إصدار النشريات الدورية</heading>
+          <article eId="art_6">
+            <num>6</num>
+            <paragraph>
+              <content>
+                <p> تعتبر <def eId="art_6__def_1">نشريات دورية</def> ، في مفهوم هذا القانون العضوي
+                  الصحف والمجلات بجميع أنواعها التي تصدر في فترات منتظمة. </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وتصنف النشريات الدورية في صنفين :</p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- النشريات الدورية للإعلام العام،</p>
+              </item>
+              <item>
+                <p>- النشريات الدورية المتخصصة.</p>
+              </item>
+            </list>
+          </article>
+          <article eId="art_7">
+            <num>7</num>
+            <paragraph>
+              <content>
+                <p> يقصد ب <def eId="art_7__def_1">النشرية الدورية للإعلام العام</def> ، في مفهوم
+                  هذا القانون العضوي، كل نشرية تتناول خبرا حول وقائع لأحداث وطنية ودولية، وتكون
+                  موجهة للجمهور. </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_8">
+            <num>8</num>
+            <paragraph>
+              <content>
+                <p> يقصد ب <def eId="art_8__def_1">النشرية الدورية المتخصصة</def> في مفهوم هذا
+                  القانون العضوي، كل نشرية تتناول خبرا له علاقة بميادين خاصة، وتكون موجهة لفئات من
+                  الجمهور. </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_9">
+            <num>9</num>
+            <paragraph>
+              <content>
+                <p>يعتبر كل ملحق في نشرية دورية جزءا لا يتجزأ منها، ولا يمكن أن يباع منفردا.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_10">
+            <num>10</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_10__obligation_1">يجب على كل نشرية دورية للإعلام العام جهوية
+                    أو محلية، أن تخصص نسبة خمسين في المائة (50) على الأقل من مساحتها التحريرية إلى
+                    مضامين تتعلق بالمنطقة الجغرافية التي تغطيها.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_11">
+            <num>11</num>
+            <paragraph>
+              <content>
+                <p>
+                  <right eId="art_11__right_1">إصدار كل نشرية دورية يتم بحرية.</right>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_11__obligation_1">يخضع إصدار كل نشرية دورية لإجراءات التسجيل
+                    ومراقبة صحة المعلومات، بإيداع تصريح مسبق موقع من طرف المدير مسؤول النشرية، لدى
+                    سلطة ضبط الصحافة المكتوبة المنصوص عليها في هذا القانون العضوي، ويسلم له فورا وصل
+                    بذلك.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_12">
+            <num>12</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_12__obligation_1"> يجب أن يتضمن التصريح المذكور في <ref
+                      href="#art_11">المادة 11 أعلاه</ref> ، ما يأتي: </obligation>
+                </p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- عنوان النشرية وتوقيت صدورها،</p>
+              </item>
+              <item>
+                <p>- موضوع النشرية،</p>
+              </item>
+              <item>
+                <p>- مكان صدورها،</p>
+              </item>
+              <item>
+                <p>- لغة أو لغات النشرية،</p>
+              </item>
+              <item>
+                <p>- اسم ولقب وعنوان ومؤهل المدير مسؤول النشرية،</p>
+              </item>
+              <item>
+                <p>- الطبيعة القانونية لشركة نشر النشرية،</p>
+              </item>
+              <item>
+                <p>- أسماء وعناوين المالك أو الملاك،</p>
+              </item>
+              <item>
+                <p>- مكونات رأسمال الشركة أو المؤسسة المالكة لعنوان النشرية،</p>
+              </item>
+              <item>
+                <p>- المقاس والسعر.</p>
+              </item>
+            </list>
+          </article>
+          <article eId="art_13">
+            <num>13</num>
+            <paragraph>
+              <content>
+                <p> بعد إيداع التصريح المذكور في <ref href="#art_11">المادتين 11</ref> و <ref
+                    href="#art_12">12 أعلاه</ref> وتسليم الوصل، تمنح سلطة ضبط الصحافة المكتوبة
+                  الاعتماد في أجل ستين (60) يوما ابتداء من تاريخ إيداع التصريح. </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يمنح الاعتماد إلى المؤسسة الناشرة.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يعتبر الاعتماد بمثابة الموافقة على الصدور.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_14">
+            <num>14</num>
+            <paragraph>
+              <content>
+                <p> في حالة رفض منح الاعتماد تبلغ سلطة ضبط الصحافة المكتوبة صاحب الطلب بالقرار
+                  مبررا، قبل انتهاء الآجال المحددة في <ref href="#art_13">المادة 13 أعلاه</ref> ،
+                  ويكون هذا القرار قابلا للطعن أمام الجهة القضائية المختصة. </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_15">
+            <num>15</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_15__obligation_1"> يجب أن يتضمن الاعتماد المعلومات المتعلقة
+                    بتعريف الناشر وخصائص النشرية كما هو منصوص عليها في <ref href="#art_12">المادة 12
+                    أعلاه</ref> . </obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_16">
+            <num>16</num>
+            <paragraph>
+              <content>
+                <p>الاعتماد غير قابل للتنازل بأي شكل من الأشكال.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>دون المساس بالمتابعات القضائية، فإن كل خرق لهذا الحكم يترتب عنه سحب الاعتماد.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_17">
+            <num>17</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_17__obligation_1"> في حالة بيع النشرية الدورية أو التنازل
+                    عنها، يجب على المالك الجديد طلب الاعتماد وفق الكيفيات المنصوص عليها في المواد <ref
+                      href="#art_11">11</ref> و <ref href="#art_12">12</ref> و <ref href="#art_13">13
+                    من هذا القانون العضوي</ref> . </obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_18">
+            <num>18</num>
+            <paragraph>
+              <content>
+                <p>يسحب الاعتماد في حالة عدم صدور النشرية الدورية في مدة سنة، ابتداء من تاريخ
+                  تسليمه.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p> ويترتب عن توقف كل نشرية دورية عن الصدور طيلة تسعين (90) يوما، تجديد الإجراءات
+                  المنصوص عليها في <ref href="#art_11">المادتين 11</ref> و <ref href="#art_12">12
+                  أعلاه</ref> . </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_19">
+            <num>19</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_19__obligation_1"> كل تغيير مهما يكن نوعه يدخل على العناصر
+                    المكونة للتصريح المذكور في <ref href="#art_12">المادة 12 أعلاه</ref> ، يجب أن
+                    تبلغ به كتابيا سلطة ضبط الصحافة المكتوبة خلال الأيام العشرة (10) الموالية لإدراج
+                    هذا التغيير. </obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تسلم سلطة ضبط الصحافة المكتوبة وثيقة التصحيح خلال الثلاثين (30) يوما الموالية
+                  لتاريخ التبليغ.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_20">
+            <num>20 :</num>
+            <paragraph>
+              <content>
+                <p>تصدر النشريات الدورية للإعلام العام التي تنشأ ابتداء من تاريخ صدور هذا القانون
+                  العضوي بإحدى اللغتين الوطنيتين أو كليهما.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p> غير أن النشريات الدورية الموجهة للنشر والتوزيع وطنيا أو دوليا، والنشريات الدورية
+                  المتخصصة، <permission eId="art_20__para_2__permission_1">يمكن أن تصدر باللغات
+                  الأجنبية بعد موافقة سلطة ضبط الصحافة المكتوبة</permission> . </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_21">
+            <num>21 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_21__para_1__obligation_1">يجب على مسؤول الطبع أن يطلب من
+                    الناشر
+                    نسخة من الاعتماد مصادقا عليها ، قبل طبع العدد الأول من أية نشرية دورية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_21__para_2__obligation_1">ويمنع الطبع في غياب ذلك.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_22">
+            <num>22 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_22__para_1__obligation_1">يخضع طبع أي عنوان مملوك لشركة
+                    أجنبية
+                    إلى ترخيص من الوزارة المكلفة بالاتصال.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_23">
+            <num>23 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_23__para_1__obligation_1">يجب أن تتوفر في المدير مسؤول أية
+                    نشرية دورية الشروط الآتية :</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- أن يحوز شهادة جامعية،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- أن يتمتع بخبرة لا تقل عن عشر (10) سنوات في ميدان الإعلام بالنسبة للنشريات
+                      الدورية للإعلام العام، وخمس (5) سنوات خبرة في ميدان التخصص العلمي أو التقني أو
+                      التكنولوجي بالنسبة للنشريات الدورية المتخصصة،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- أن يكون جزائري الجنسية،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- أن يتمتع بحقوقه المدنية،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- ألا يكون قد حكم عليه بعقوبة مخلة بالشرف،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- ألا يكون قد قام بسلوك معاد لثورة أول نوفمبر 1954 بالنسبة للأشخاص المولودين
+                      قبل يوليو سنة 1942.</p>
+                  </content>
+                </paragraph>
+              </item>
+            </list>
+          </article>
+          <article eId="art_24">
+            <num>24 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_24__para_1__obligation_1">يجب على المدير مسؤول كل نشرية موجهة
+                    للأطفال و / أو الشباب، أن يستعين بهيئة تربوية استشارية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_25">
+            <num>25 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <permission eId="art_25__para_1__permission_1">يمكن نفس الشخص المعنوي الخاضع
+                    للقانون
+                    الجزائري أن يملك أو يراقب أو يسير نشرية واحدة فقط للإعلام العام تصدر بالجزائر
+                    بنفس
+                    الدورية.</permission>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_26">
+            <num>26 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_26__para_1__obligation_1">يجب أن يبين في كل عدد من النشرية
+                    الدورية ما يأتي:</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- اسم ولقب المدير مسؤول النشر،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- عنوان التحرير والإدارة،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- الغرض التجاري للطابع وعنوانه،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- دورية صدور النشرية وسعرها،</p>
+                  </content>
+                </paragraph>
+              </item>
+              <item>
+                <paragraph>
+                  <content>
+                    <p>- عدد نسخ السحب السابق.</p>
+                  </content>
+                </paragraph>
+              </item>
+            </list>
+          </article>
+          <article eId="art_27">
+            <num>27 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_27__para_1__obligation_1"> لا يمكن القيام بالطبع في حالة عدم
+                  الالتزام بأحكام <ref href="#art_26">المادة 26 أعلاه</ref>
+                  </obligation>
+                  ، <obligation
+                    eId="art_27__para_1__obligation_2">ويجب على مسؤول الطبع إشعار سلطة ضبط
+                    الصحافة المكتوبة بذلك كتابيا</obligation> . </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <permission eId="art_27__para_2__permission_1">يمكن سلطة ضبط الصحافة المكتوبة أن
+                    تقرر وقف صدور النشرية إلى غاية مطابقتها.</permission>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_28">
+            <num>28 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_28__para_1__obligation_1">لا يمكن أية نشرية دورية للإعلام
+                    العام
+                    أن تخصص أكثر من ثلث (3/1) مساحتها الإجمالية للإشهار والاستطلاعات الإشهارية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_29">
+            <num>29 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_29__para_1__obligation_1">يجب على النشريات الدورية أن تصرح
+                    وتبرر مصدر الأموال المكونة لرأسمالها والأموال الضرورية لتسييرها، طبقا للتشريع
+                    والتنظيم المعمول بهما.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_29__para_2__obligation_1">يجب على كل نشرية دورية تستفيد من
+                    دعم
+                    مادي مهما كانت طبيعته أن يكون لها ارتباط عضوي بالهيئة المانحة للدعم</obligation>
+                  ، <obligation
+                    eId="art_29__para_2__obligation_2">ويجب بيان هذه العلاقة</obligation> . </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_29__para_3__obligation_1">يمنع الدعم المادي المباشر وغير
+                    المباشر الصادر عن أية جهة أجنبية.</obligation>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_30">
+            <num>30 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_30__para_1__obligation_1">يجب أن تنشر النشريات الدورية سنويا
+                    عبر صفحاتها حصيلة الحسابات مصدقا عليها عن السنة الفارطة.</obligation>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>وفي حالة عدم القيام بذلك، توجه سلطة ضبط الصحافة المكتوبة إعذارا إلى النشرية
+                  الدورية
+                  لنشر حصيلة حساباتها في أجل ثلاثين (30) يوما.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p> وفي حالة عدم نشر الحصيلة في الأجل المذكور أعلاه، <permission
+                    eId="art_30__para_3__permission_1">يمكن سلطة ضبط الصحافة المكتوبة أن تقرر وقف
+                  صدور
+                    النشرية إلى غاية تسوية وضعيتها.</permission>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_31">
+            <num>31 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_31__para_1__obligation_1">تمنع إعارة الاسم لكل شخص سواء
+                  بالتظاهر باكتتاب الأسهم أو الحصص أو امتلاك أو تأجير بالوكالة لمحل تجاري أو سند.</obligation>
+                  دون المساس بالمتابعات القضائية ذات الصلة، يترتب على خرق هذا الحكم إلغاء العملية. </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_32">
+            <ns0:num>المادة 32</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:obligation eId="art_32__para_1__obligation_1"> زيادة على الأحكام المتعلقة
+                      بالإيداع القانوني المنصوص عليها في التشريع المعمول به، <ns0:marker>يجب أن تودع
+                      نسختان (2) من كل نشرية دورية لدى سلطة ضبط الصحافة المكتوبة</ns0:marker> . </ns0:obligation>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </article>
+        </section>
+        <ns0:section eId="chp_2_sec_2">
+          <ns0:num>الفصل الثاني</ns0:num>
+          <ns0:heading>التوزيع والبيع في الطريق العام</ns0:heading>
+          <ns0:article eId="art_33">
+            <ns0:num>المادة 33</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>توزع النشريات الدورية مجانا أو بالبيع بالعدد أو بالاشتراك، توزيعا عموميا أو
+                    بالمساكن.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_34">
+            <ns0:num>المادة 34</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:right eId="art_34__para_1__right_1"> مع مراعاة أحكام <ns0:ref
+                        href="#art_37">المادة
+                        37 من هذا القانون العضوي</ns0:ref> ، <ns0:marker>يمارس نشاط توزيع النشريات
+                      الدورية بما فيها الأجنبية بحرية</ns0:marker> ، ووفقا للتشريع والتنظيم المعمول
+                      بهما، لا سيما ما تعلق بحماية الطفولة والآداب العامة. </ns0:right>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_35">
+            <ns0:num>المادة 35</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:obligation eId="art_35__para_1__obligation_1">
+                      <ns0:marker>يخضع بيع النشريات الدورية بالتجول و/أو في الطريق العام أو في مكان
+                      عمومي آخر إلى تصريح مسبق لدى رئيس المجلس الشعبي البلدي</ns0:marker> . </ns0:obligation>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_36">
+            <ns0:num>المادة 36</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:obligation eId="art_36__para_1__obligation_1">
+                      <ns0:marker>تسهر الدولة على ضمان ترقية توزيع الصحافة المكتوبة عبر كامل التراب
+                      الوطني</ns0:marker> ، بهدف تمكين كل المواطنين من الوصول إلى الخبر. </ns0:obligation>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_37">
+            <ns0:num>المادة 37</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:obligation eId="art_37__para_1__obligation_1"> مع مراعاة التشريع والتنظيم
+                      المعمول بهما، <ns0:marker>يخضع استيراد النشريات الدورية الأجنبية إلى ترخيص
+                        مسبق
+                        من سلطة ضبط الصحافة المكتوبة</ns0:marker> . </ns0:obligation>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>تحدد شروط وكيفيات تسليم الترخيص عن طريق التنظيم.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_38">
+            <ns0:num>المادة 38</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>
+                    <ns0:obligation eId="art_38__para_1__obligation_1">
+                      <ns0:marker>يخضع إصدار و/أو استيراد النشريات الدورية من قبل الهيئات الأجنبية
+                      والبعثات الدبلوماسية، والموجهة للتوزيع المجاني إلى ترخيص من الوزارة المكلفة
+                      بالشؤون الخارجية</ns0:marker> . </ns0:obligation>
+                  </ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_39">
+            <ns0:num>المادة 39</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>ينشأ جهاز يكلف بإثبات التوزيع.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:content>
+                  <ns0:p>تحدد كيفيات تنظيم هذا الجهاز وعمله عن طريق التنظيم.</ns0:p>
+                </ns0:content>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:section>
+      </ns0:chapter>
+
+      <ns0:chapter eId="chp_3">
+        <num>الباب الثالث</num>
+        <heading>سلطة ضبط الصحافة المكتوبة</heading>
+        <article eId="art_40">
+          <num>40 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p> تنشأ <def eId="def_1">سلطة ضبط الصحافة المكتوبة</def> ، وهي سلطة مستقلة تتمتع
+                  بالشخصية المعنوية والاستقلال المالي. وتتولى بهذه الصفة، على الخصوص ما يأتي : </p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- تشجيع التعددية الإعلامية،</p>
+              </item>
+              <item>
+                <p>- السهر على نشر وتوزيع الإعلام المكتوب عبر كامل التراب الوطني،</p>
+              </item>
+              <item>
+                <p>- السهر على جودة الرسائل الإعلامية وترقية الثقافة الوطنية وإبرازها بجميع أشكالها،</p>
+              </item>
+              <item>
+                <p>- السهر على تشجيع وتدعيم النشر والتوزيع باللغتين الوطنيتين بكل الوسائل الملائمة،</p>
+              </item>
+              <item>
+                <p>- السهر على شفافية القواعد الاقتصادية في سير المؤسسات الناشرة،</p>
+              </item>
+              <item>
+                <p>- السهر على منع تمركز العناوين والأجهزة تحت التأثير المالي والسياسي والإيديولوجي
+                  لمالك واحد،</p>
+              </item>
+              <item>
+                <p>- تحديد قواعد وشروط الإعانات والمساعدات التي تمنحها الدولة لأجهزة الإعلام، والسهر
+                  على توزيعها،</p>
+              </item>
+              <item>
+                <p>.-السهر على احترام المقاييس في مجال الإشهار ومراقبة هدفه ومضمونه،</p>
+              </item>
+              <item>
+                <p>- استلام تصريح الحسابات المالية للنشريات الدورية من غير تلك الناتجة عن الاستغلال،</p>
+              </item>
+              <item>
+                <p>- جمع كل المعلومات الضرورية من الإدارات والمؤسسات الصحفية للتأكد من ضمان احترام
+                  التزامات كل منها.</p>
+              </item>
+            </list>
+            <paragraph>
+              <content>
+                <p>لا يمكن أن تستعمل هذه المعلومات التي تجمعها سلطة ضبط الصحافة المكتوبة لأغراض أخرى
+                  غير أداء المهام التي يسندها إليها هذا القانون العضوي.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_41">
+          <num>41 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تمتد مهام وصلاحيات سلطة ضبط الصحافة المكتوبة إلى نشاط الإعلام المكتوب عن طريق
+                  الاتصال الإلكتروني.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_42">
+          <num>42 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>في حالة الإخلال بالالتزامات المنصوص عليها في هذا القانون العضوي، توجه سلطة ضبط
+                  الصحافة المكتوبة ملاحظاتها وتوصياتها إلى جهاز الإعلام المعني، وتحدد شروط وأجال
+                  التكفل بها.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تنشر هذه الملاحظات والتوصيات وجوبا من طرف جهاز الإعلام المعني.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_43">
+          <num>43 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>ترفع سلطة ضبط الصحافة المكتوبة سنويا تقريرا إلى رئيس الجمهورية والبرلمان تبين فيه
+                  نشاطها. وينشر هذا التقرير.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_44">
+          <num>44 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يمكن كل هيئة تابعة للدولة أو جهاز صحافة إخطار سلطة ضبط الصحافة المكتوبة وطلب
+                  الرأي المتعلق بمجال اختصاصها.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_45">
+          <num>45 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يحدد سير سلطة ضبط الصحافة المكتوبة وتنظيمها بموجب أحكام داخلية تنشر في الجريدة
+                  الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_46">
+          <num>46 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>يمنع على أعضاء سلطة ضبط الصحافة المكتوبة خلال فترة قيامهم بمهامهم اتخاذ موقف علني
+                  من المسائل التي كانت أو يحتمل أن تكون موضوع إجراءات أو قرارات أو توصيات تصدرها
+                  سلطة ضبط الصحافة المكتوبة، أو الاستشارة في المسائل نفسها.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_47">
+          <num>47 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>
+                  <obligation eId="art_47__obligation_1">يلتزم أعضاء سلطة ضبط الصحافة المكتوبة
+                  وأعوانها بالسر المهني بشأن الوقائع والأعمال والمعلومات التي قد يطلعون عليها بحكم
+                  مهامهم</obligation> ، طبقا لأحكام <ref href="#ref_penal_code_art_301">المادة 301
+                    من قانون العقوبات</ref> . </p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_48">
+          <num>48 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تضم سلطة ضبط الصحافة المكتوبة هياكل توضع تحت سلطة رئيسها.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>ولا يمكن أن يشارك مستخدمو هذه الهياكل بصفة مباشرة أو غير مباشرة في مؤسسة متصلة
+                  بقطاعات الصحافة المكتوبة والصحافة الإلكترونية ومؤسسات النشر والإشهار.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_49">
+          <num>49 :</num>
+          <content>
+            <paragraph>
+              <content>
+                <p>تقيّد الاعتمادات الضرورية لقيام سلطة ضبط الصحافة المكتوبة بمهامها في الميزانية
+                  العامة للدولة.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>الأمر بالصرف هو رئيس سلطة ضبط الصحافة المكتوبة.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تمسك محاسبة سلطة ضبط الصحافة المكتوبة طبقا لقواعد المحاسبة العمومية، من قبل عون
+                  محاسب يعينه الوزير المكلف بالمالية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تمارس مراقبة نفقات سلطة ضبط الصحافة المكتوبة طبقا لإجراءات المحاسبة العمومية.</p>
+              </content>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_50">
+          <ns1:num>المادة 50</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تتشكل سلطة ضبط الصحافة المكتوبة من أربعة عشر (14) عضوا يعينون بمرسوم رئاسي
+                على النحو الآتي:</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:list>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- ثلاثة (3) أعضاء يعينهم رئيس الجمهورية ومن بينهم رئيس سلطة الضبط،</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- عضوان (2) غير برلمانيين يقترحهما رئيس المجلس الشعبي الوطني،</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- عضوان (2) غير برلمانيين يقترحهما رئيس مجلس الأمة،</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+            <ns1:item>
+              <ns1:paragraph>
+                <ns1:content>
+                  <ns1:p>- سبعة (7) أعضاء ينتخبون بالأغلبية المطلقة من بين الصحفيين المحترفين
+                    الذين يثبتون خمس عشرة (15) سنة على الأقل من الخبرة في المهنة.</ns1:p>
+                </ns1:content>
+              </ns1:paragraph>
+            </ns1:item>
+          </ns1:list>
+        </article>
+        <article eId="art_51">
+          <ns1:num>المادة 51</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>مدة عضوية أعضاء سلطة ضبط الصحافة المكتوبة ست (6) سنوات غير قابلة للتجديد.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+        <article eId="art_52">
+          <ns1:num>المادة 52</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p> في حالة إخلال عضو سلطة ضبط الصحافة المكتوبة بالتزاماته المحددة في هذا القانون
+                العضوي، يصرح رئيس سلطة ضبط الصحافة المكتوبة بعد مداولة طبقا <ns1:ref
+                  href="#art_54">للمادة 54 أدناه</ns1:ref> ، بالاستقالة التلقائية للعضو المعني. </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>ويصرح رئيس سلطة ضبط الصحافة المكتوبة أيضا بالاستقالة التلقائية لكل عضو يصدر
+                في حقه حكم قضائي نهائي بعقوبة مشينة أو مخلة بالشرف.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+        <article eId="art_53">
+          <ns1:num>المادة 53</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p> في حالة شغور منصب عضو سلطة ضبط الصحافة المكتوبة لأي سبب كان، يتم الاستخلاف
+                بتعيين عضو جديد لاستكمال الفترة المتبقية، حسب الشروط والكيفيات المنصوص عليها في <ns1:ref
+                  href="#art_50">المادة 50 أعلاه</ns1:ref> . </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p> وعند انقضاء هذه الفترة المتبقية، يمكن تعيينه من جديد عضوا في سلطة ضبط الصحافة
+                المكتوبة إذا لم تتجاوز هذه الفترة المتبقية السنتين، وبحسب الشروط والكيفيات المنصوص
+                عليها في <ns1:ref href="#art_50">المادة 50 أعلاه</ns1:ref> . </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+        <article eId="art_54">
+          <ns1:num>المادة 54</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>لا تصح مداولات سلطة ضبط الصحافة المكتوبة إلا إذا حضرها عشرة (10) أعضاء وتكون
+                المداولة بأغلبية الأعضاء الحاضرين.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>في حالة تساوي عدد الأصوات يكون صوت الرئيس مرجحا.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+        <article eId="art_55">
+        <ns1:num>المادة 55</ns1:num>
+        <ns1:paragraph>
+          <ns1:content>
+            <ns1:p>تكون مداولات سلطة ضبط الصحافة المكتوبة وقراراتها باللغة الوطنية الرسمية.</ns1:p>
+          </ns1:content>
+        </ns1:paragraph>
+        </ns1:article>
+        <article eId="art_56">
+          <ns1:num>المادة 56</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تتنافى مهام أعضاء سلطة ضبط الصحافة المكتوبة مع كل عهدة انتخابية أو وظيفة
+                عمومية أو أي نشاط مهني.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>تحدد تعويضات أعضاء سلطة ضبط الصحافة المكتوبة بموجب مرسوم.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+        <article eId="art_57">
+          <ns1:num>المادة 57</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>لا يمكن أعضاء سلطة ضبط الصحافة المكتوبة، وكذا أفراد أسرهم وأصولهم وفروعهم من
+                الدرجة الأولى، أن يمارسوا بصفة مباشرة أو غير مباشرة مسؤوليات أو يحوزوا مساهمة في
+                مؤسسة مرتبطة بقطاع الإعلام.</ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </article>
+      </ns0:chapter>
+
+      <ns1:chapter eId="chp_4">
+        <ns1:num>الباب الرابع</ns1:num>
+        <ns1:heading>النشاط السمعي البصري</ns1:heading>
+        <ns1:section eId="chp_4_sec_1">
+          <ns1:num>الفصل الأول</ns1:num>
+          <ns1:heading>ممارسة النشاط السمعي البصري</ns1:heading>
+          <ns1:article eId="art_58">
+            <ns1:num>المادة 58</ns1:num>
+            <ns1:content>
+              <ns1:p> يقصد <ns1:def eId="art_58__def_1">بالنشاط السمعي البصري</ns1:def> في مفهوم <ns1:ref
+                  href="#">هذا القانون العضوي</ns1:ref> ، كل ما يوضع تحت تصرف الجمهور أو فئة منه عن
+                طريق الاتصال اللاسلكي، أو بث إشارات أو علامات أو أشكال مرسومة أو صور أو أصوات أو
+                رسائل مختلفة لا يكون لها طابع المراسلة الخاصة. </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_59">
+            <ns1:num>المادة 59</ns1:num>
+            <ns1:content>
+              <ns1:p>النشاط السمعي البصري مهمة ذات خدمة تحدد كيفيات الخدمة العمومية عن طريق
+                التنظيم.</ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_60">
+            <ns1:num>المادة 60</ns1:num>
+            <ns1:content>
+              <ns1:p> يقصد <ns1:def eId="art_60__def_1">بخدمة الاتصال السمعي البصري</ns1:def> في
+                مفهوم <ns1:ref
+                  href="#">هذا القانون العضوي</ns1:ref> كل خدمة اتصال موجهة للجمهور لاستقبالها في آن
+                واحد من قبل الجمهور كله أو فئة منه، يتضمن برنامجها الأساسي حصصا متتابعة ومنتظمة
+                تحتوي على صور و/أو أصوات. </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_61">
+            <ns1:num>المادة 61</ns1:num>
+            <ns1:paragraph eId="art_61__para_1">
+              <ns1:content>
+                <ns1:p>يمارس النشاط السمعي البصري من قبل :</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:list eId="art_61__list_1">
+              <ns1:item eId="art_61__list_1__item_1">
+                <ns1:p>- هيئات عمومية،</ns1:p>
+              </ns1:item>
+              <ns1:item eId="art_61__list_1__item_2">
+                <ns1:p>- مؤسسات وأجهزة القطاع العمومي،</ns1:p>
+              </ns1:item>
+              <ns1:item eId="art_61__list_1__item_3">
+                <ns1:p>- المؤسسات أو الشركات التي تخضع للقانون الجزائري.</ns1:p>
+              </ns1:item>
+            </ns1:list>
+            <ns1:paragraph eId="art_61__para_2">
+              <ns1:content>
+                <ns1:p> ويمارس هذا النشاط طبقا لأحكام <ns1:ref href="#">هذا القانون العضوي</ns1:ref>
+                  والتشريع المعمول به. </ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+          <ns1:article eId="art_62">
+            <ns1:num>المادة 62</ns1:num>
+            <ns1:content>
+              <ns1:p>يعهد إلى الهيئة المكلفة بالبث الإذاعي والتلفزي تخصيص الترددات الموجهة
+                لخدمات الاتصال السمعي البصري المرخص بها بعد أن يمنح خط الترددات من قبل الجهاز
+                الوطني المكلف بضمان تسيير استخدام مجال الترددات الإذاعية الكهربائية.</ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_63">
+            <ns1:num>المادة 63</ns1:num>
+            <ns1:paragraph eId="art_63__para_1">
+              <ns1:content>
+                <ns1:p>يخضع إنشاء كل خدمة موضوعاتية للاتصال السمعي البصري، والتوزيع عبر خط
+                  الإرسال الإذاعي المسموع أو التلفزي، وكذا استخدام الترددات الإذاعية
+                  الكهربائية إلى ترخيص يمنح بموجب مرسوم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="art_63__para_2">
+              <ns1:content>
+                <ns1:p>يجب إبرام اتفاقية بين سلطة ضبط السمعي البصري والمستفيد من الترخيص.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="art_63__para_3">
+              <ns1:content>
+                <ns1:p>ويعد هذا الاستعمال طريقة شغل خاص للملكية العمومية للدولة.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:section>
+        <!-- good so far -->
+
+        <ns1:section eId="chp_4_sec_2">
+          <ns1:num>الفصل الثاني</ns1:num>
+          <ns1:heading>سلطة ضبط السمعي البصري</ns1:heading>
+          <ns1:article eId="art_64">
+            <ns1:num>المادة 64</ns1:num>
+            <ns1:content>
+              <ns1:p>تؤسس سلطة ضبط السمعي البصري، وهي سلطة مستقلة تتمتع بالشخصية المعنوية
+                والاستقلال المالي.</ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_65">
+            <ns1:num>المادة 65</ns1:num>
+            <ns1:content>
+              <ns1:p> تحدد مهام وصلاحيات سلطة ضبط السمعي البصري، وكذا تشكيلتها وسيرها بموجب <ns1:ref
+                  href="">القانون المتعلق بالنشاط السمعي البصري</ns1:ref> . </ns1:p>
+            </ns1:content>
+          </ns1:article>
+          <ns1:article eId="art_66">
+            <ns1:num>المادة 66</ns1:num>
+            <ns1:paragraph eId="art_66__para_1">
+              <ns1:content>
+                <ns1:p>يمارس نشاط الإعلام عبر الانترنت بحرية.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="art_66__para_2">
+              <ns1:content>
+                <ns1:p>ويخضع لإجراءات التسجيل ومراقبة صحة المعلومات بإيداع تصريح مسبق من طرف
+                  المدير المسؤول عن جهاز الإعلام عبر الانترنت.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+            <ns1:paragraph eId="art_66__para_3">
+              <ns1:content>
+                <ns1:p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</ns1:p>
+              </ns1:content>
+            </ns1:paragraph>
+          </ns1:article>
+        </ns1:section>
+      </ns1:chapter>
+
+      <chapter eId="chp_5">
+        <num>الخامس</num>
+        <heading>وسائل الإعلام الإلكترونية</heading>
+        <article eId="art_67">
+          <num>67</num>
+          <paragraph>
+            <content>
+              <p>
+                <def eId="art_67__para_1__def_1">يقصد بالصحافة الإلكترونية، في مفهوم هذا القانون
+                  العضوي، كل خدمة اتصال مكتوب عبر الانترنت موجهة للجمهور أو فئة منه، وينشر بصفة
+                  مهنية من قبل شخص طبيعي أو معنوي يخضع للقانون الجزائري، ويتحكم في محتواها الافتتاح</def>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_68">
+          <num>68</num>
+          <paragraph>
+            <content>
+              <p>يتمثل نشاط الصحافة المكتوبة عبر الانترنت في إنتاج مضمون أصلي موجه إلى الصالح العام،
+                ويجدد بصفة منتظمة ويتكون من أخبار لها صلة بالأحداث وتكون موضوع معالجة ذات طابع صحفي.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>لا تدخل المطبوعات الورقية ضمن هذا الصنف عندما تكون النسخة عبر الانترنت والنسخة
+                الأصلية متطابقتين.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_69">
+          <num>69</num>
+          <paragraph>
+            <content>
+              <p>
+                <def eId="art_69__para_1__def_1">يقصد بخدمة السمعي البصري عبر الانترنت في مفهوم هذا
+                القانون العضوي كل خدمة اتصال سمعي بصري عبر الانترنت واب - تلفزيون، واب - إذاعة موجهة
+                للجمهور أو فئة منه، وتنتج وتبث بصفة مهنية من قبل شخص طبيعي أو معنوي يخضع للقانون
+                الجزائري، ويتحكم في محتواها الافتتاحي</def> . </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_70">
+          <num>70</num>
+          <paragraph>
+            <content>
+              <p>يتمثل النشاط السمعي البصري عبر الانترنت في إنتاج مضمون أصلي موجه للصالح العام ويجدد
+                بصفةمنتظمة، ويحتوي خصوصا على أخبار ذات صلة بالأحداث، وتكون موضوع معالجة ذات طابع
+                صحفي.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>لا تدخل ضمن هذا الصنف إلا خدمات السمعي البصري التي تمارس نشاطها حصريا عبر الانترنت.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_71">
+          <num>71</num>
+          <paragraph>
+            <content>
+              <p> يمارس نشاط الصحافة الإلكترونية والنشاط السمعي البصري عبر الانترنت في ظل احترام
+                أحكام <ref href="#art_2">المادة 2 من هذا القانون العضوي</ref> . </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_72">
+          <num>72</num>
+          <paragraph>
+            <content>
+              <p>تستثنى من هذه التعاريف الأخبار التي تشكل أداة للترويج أو فرعا لنشاط صناعي أو تجاري.</p>
+            </content>
+          </paragraph>
+        </article>
+      </chapter>
+
+      <chapter eId="chp_6">
+        <num>الباب السادس</num>
+        <heading>مهنة الصحفي وآداب وأخلاقيات المهنة</heading>
+        <section eId="chp_6_sec_1">
+          <num>الفصل الأول</num>
+          <heading>مهنة الصحفي</heading>
+          <article eId="art_73">
+            <num>المادة 73 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <def eId="art_73_def_1">يعد صحفيا محترفا في مفهوم هذا القانون العضوي، كل من
+                    يتفرغ للبحث عن الأخبار وجمعها وانتقائها ومعالجتها و/أو تقديم الخبر لدى أو لحساب
+                  نشرية دورية أو وكالة أنباء أو خدمة اتصال سمعي بصري أو وسيلة إعلام عبر الانترنت،
+                  ويتخذ من هذا النشاط مهنته المنتظمة ومصدرا رئيسيا لدخله</def> . </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_74">
+            <num>المادة 74 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <def eId="art_74__def_1"> يعد صحفيا محترفا كذلك كل مراسل دائم له علاقة تعاقدية مع
+                  جهاز إعلام، طبقا للإجراءات المنصوص عليها في <ref href="#art_80">المادة 80
+                      أدناه</ref>
+                  </def> . </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_75">
+            <num>المادة 75 :</num>
+            <paragraph>
+              <content>
+                <p>تحدد مدونة مختلف أصناف الصحفيين المحترفين بموجب النص المتضمن القانون الأساسي
+                  للصحفي.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_76">
+            <num>المادة 76 :</num>
+            <paragraph>
+              <content>
+                <p>تثبت صفة الصحفي المحترف بموجب بطاقة وطنية للصحفي المحترف، تصدرها لجنة تحدد
+                  تشكيلتها وتنظيمها وسيرها عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_77">
+            <num>المادة 77 :</num>
+            <paragraph>
+              <content>
+                <p>يمنع على الصحفي الذي يمارس مهنته بصفة دائمة في نشرية دورية أو وسيلة إعلام، أن
+                  يؤدي عملا مهما كانت طبيعته لحساب نشرية دورية أخرى أو وسيلة إعلام أخرى، أو أية هيئة
+                  مستخدمة أخرى، إلا بترخيص من الهيئة المستخدمة الرئيسية.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_78">
+            <num>المادة 78 :</num>
+            <paragraph>
+              <content>
+                <p>يمكن الصحفيين المحترفين إنشاء شركات محررين تساهم في رأسمال المؤسسة الصحفية التي
+                  تشغلهم، ويشاركون في تسييرها.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_79">
+            <num>المادة 79 :</num>
+            <paragraph>
+              <content>
+                <p>يجب على كل مدير مسؤول نشرية دورية للإعلام العام، أن يوظف بصفة دائمة صحفيين حاصلين
+                  على البطاقة الوطنية للصحفي المحترف، على أن يساوي عددهم على الأقل ثلث (1/3) طاقم
+                  التحرير.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تطبق أحكام هذه المادة على طاقم تحرير خدمات الاتصال السمعي البصري.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تستثنى من أحكام هذه المادة وسائل الإعلام الإلكتروني.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_80">
+            <num>المادة 80 :</num>
+            <paragraph>
+              <content>
+                <p>تخضع كل علاقة عمل بين الهيئة المستخدمة والصحفي إلى عقد عمل مكتوب يحدد حقوق
+                  الطرفين وواجباتهما، طبقا للتشريع المعمول به.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_81">
+            <num>المادة 81 :</num>
+            <paragraph>
+              <content>
+                <p>يشترط على الصحفيين المحترفين الذين يعملون لحساب جهاز يخضع للقانون الأجنبي، الحصول
+                  على اعتماد.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_82">
+            <num>المادة 82 :</num>
+            <paragraph>
+              <content>
+                <p>في حالة تغيير توجه أو مضمون أية نشرية دورية أو خدمة اتصال سمعي بصري أو أية وسيلة
+                  إعلام عبر الإنترنت، وكذا توقف نشاطها أو التنازل عنها ، يمكن الصحفي المحترف فسخ
+                  العقد، ويعتبر ذلك تسريحا من العمل يخوله الحق في الاستفادة من التعويضات المنصوص
+                  عليها في التشريع والتنظيم المعمول بهما.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_83">
+            <num>المادة 83 :</num>
+            <paragraph>
+              <content>
+                <p>يجب على كل الهيئات والإدارات والمؤسسات أن تزود الصحفي بالأخبار والمعلومات التي
+                  يطلبها بما يكفل حق المواطن في الإعلام، وفي إطار هذا القانون العضوي والتشريع
+                  المعمول به.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_84">
+            <num>المادة 84 :</num>
+            <content>
+              <p>يعترف للصحفي المحترف بحق الوصول إلى مصدر الخبر، ما عدا في الحالات الآتية :</p>
+              <list>
+                <item>
+                  <p>- عندما يتعلق الخبر بسر الدفاع الوطني كما هو محدد في التشريع المعمول به،</p>
+                </item>
+                <item>
+                  <p>- عندما يمس الخبر بأمن الدولة و/أو السيادة الوطنية مساسا واضحا،</p>
+                </item>
+                <item>
+                  <p>- عندما يتعلق الخبر بسر البحث والتحقيق القضائي،</p>
+                </item>
+                <item>
+                  <p>- عندما يتعلق الخبر بسر اقتصادي استراتيجي،</p>
+                </item>
+                <item>
+                  <p>- عندما يكون من شأن الخبر المساس بالسياسة الخارجية والمصالح الاقتصادية للبلاد.</p>
+                </item>
+              </list>
+            </content>
+          </article>
+          <article eId="art_85">
+            <num>المادة 85 :</num>
+            <paragraph>
+              <content>
+                <p>يعد السر المهني حقا بالنسبة للصحفي والمدير مسؤول كل وسيلة إعلام طبقا للتشريع
+                  والتنظيم المعمول</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_86">
+            <num>المادة 86 :</num>
+            <paragraph>
+              <content>
+                <p>يجب على الصحفي أو كاتب المقال الذي يستعمل اسما مستعارا ، أن يبلغ آليا وكتابيا،
+                  قبل نشر أعماله، المدير مسؤول النشرية بهويته الحقيقية.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_87">
+            <num>المادة 87 :</num>
+            <paragraph>
+              <content>
+                <p>يحق لكل صحفي أجير لدى أية وسيلة إعلام، أن يرفض نشر أو بث أي خبر للجمهور يحمل
+                  توقيعه، إذا أدخلت على هذا الخبر تغييرات جوهرية دون موافقته.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_88">
+            <num>المادة 88 :</num>
+            <paragraph>
+              <content>
+                <p>في حالة نشر أو بث عمل صحفي، من قبل أية وسيلة إعلام، فإن كل استخدام آخر لهذا العمل
+                  يخضع للموافقة المسبقة لصاحبه.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="right">يستفيد الصحفي من حق الملكية الأدبية والفنية على أعماله طبقا
+                    للتشريع المعمول به.</span>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_89">
+            <num>المادة 89 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">يجب أن يتضمن كل خبر تنشره أو تبثه أية وسيلة إعلام، الاسم
+                    أو
+                    الاسم المستعار لصاحبه، أو تتم الإشارة إلى المصدر الأصلي.</span>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_90">
+            <num>المادة 90 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">يجب على الهيئة المستخدمة اكتتاب تأمين خاص على حياة كل
+                    صحفي
+                    يرسل إلى مناطق الحرب أو التمرد أو المناطق التي تشهد أوبئة أو كوارث طبيعية، أو
+                    أية
+                    منطقة أخرى قد تعرض حياته للخطر.</span>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_91">
+            <num>المادة 91 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="right"> يحق لكل صحفي لا يستفيد من التأمين الخاص المذكور في <ref
+                      href="#art_90">المادة 90 أعلاه</ref> ، رفض القيام بالتنقل </span> لا يمثل هذا
+                  الرفض خطأ مهنيا ، ولا يمكن أن يتعرض الصحفي بسببه إلى عقوبة مهما كانت طبيعتها. </p>
+              </content>
+            </paragraph>
+          </article>
+        </section>
+        <!-- good so far -->
+
+        <section eId="sec_2">
+          <num>الفصل الثاني</num>
+          <heading>آداب وأخلاقيات المهنة</heading>
+          <article eId="art_92">
+            <num>المادة 92 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">يجب على الصحفي أن يسهر على الاحترام الكامل لآداب
+                    وأخلاقيات
+                    المهنة خلال ممارسته للنشاط الصحفي.</span>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p> زيادة على الأحكام الواردة في <ref href="#art_2">المادة 2 من هذا القانون
+                    العضوي</ref> ، <span class="obligation">يجب على الصحفي على الخصوص :</span>
+                </p>
+              </content>
+            </paragraph>
+            <list>
+              <item>
+                <p>- احترام شعارات الدولة ورموزها،</p>
+              </item>
+              <item>
+                <p>- التحلي بالاهتمام الدائم لإعداد خبر كامل وموضوعي،</p>
+              </item>
+              <item>
+                <p>- نقل الوقائع والأحداث بنزاهة وموضوعية،</p>
+              </item>
+              <item>
+                <p>- تصحيح كل خبر غير صحيح،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن تعريض الأشخاص للخطر،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن المساس بالتاريخ الوطني،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن تمجيد الاستعمار،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن الإشادة بصفة مباشرة أو غير مباشرة، بالعنصرية وعدم التسامح والعنف،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن السرقة الأدبية والوشاية والقذف،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن استعمال الحظوة المهنية لأغراض شخصية أو مادية،</p>
+              </item>
+              <item>
+                <p>- الامتناع عن نشر أو بث صور أو أقوال تمس بالخلق العام أو تستفز مشاعر المواطن.</p>
+              </item>
+            </list>
+          </article>
+          <article eId="art_93">
+            <num>المادة 93 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">يمنع انتهاك الحياة الخاصة للأشخاص وشرفهم واعتبارهم.</span>
+                </p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">ويمنع انتهاك الحياة الخاصة للشخصيات العمومية بصفة مباشرة
+                    أو
+                    غير مباشرة.</span>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_94">
+            <num>المادة 94 :</num>
+            <paragraph>
+              <content>
+                <p> ينشأ <def refersTo="#council">مجلس أعلى لآداب وأخلاقيات مهنة الصحافة</def> ،
+                  وينتخب أعضاؤه من قبل الصحفيين المحترفين. </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_95">
+            <num>المادة 95 :</num>
+            <paragraph>
+              <content>
+                <p>تحدد تشكيلة المجلس الأعلى لآداب وأخلاقيات مهنة الصحافة وتنظيمه وسيره من قبل
+                  جمعيته
+                  العامة التأسيسية.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>يستفيد المجلس الأعلى لآداب وأخلاقيات مهنة الصحافة من دعم عمومي لتمويله.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_96">
+            <num>المادة 96 :</num>
+            <paragraph>
+              <content>
+                <p>
+                  <span class="obligation">يعد المجلس الأعلى لآداب وأخلاقيات مهنة الصحافة ميثاق شرف
+                    مهنة الصحافة ويصادق عليه.</span>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_97">
+            <num>المادة 97 :</num>
+            <paragraph>
+              <content>
+                <p>يعرض كل خرق لقواعد آداب وأخلاقيات مهنة الصحافة أصحابه إلى عقوبات يأمر بها المجلس
+                  الأعلى لآداب وأخلاقيات مهنة الصحافة.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_98">
+            <num>المادة 98 :</num>
+            <paragraph>
+              <content>
+                <p>يحدد المجلس الأعلى لآداب وأخلاقيات مهنة الصحافة طبيعة هذه العقوبات وكيفيات الطعن
+                  فيها.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_99">
+            <num>المادة 99 :</num>
+            <paragraph>
+              <content>
+                <p>ينصب المجلس الأعلى لآداب وأخلاقيات مهنة الصحافة في أجل أقصاه سنة ابتداء من تاريخ
+                  صدور هذا القانون العضوي.</p>
+              </content>
+            </paragraph>
+          </article>
+        </section>
+      </chapter>
+
+      <chapter eId="chp_7">
+        <num>الباب السابع</num>
+        <heading>حق الرد وحق التصحيح</heading>
+        <article eId="art_100">
+          <num>100</num>
+          <content>
+            <paragraph>
+              <obligation eId="art_100__obligation_1">يجب على المدير مسؤول النشرية أو مدير خدمة
+                الاتصال السمعي البصري أو مدير وسيلة إعلام إلكترونية، أن ينشر أو يبث مجانا كل تصحيح
+                يبلغه إياه شخص طبيعي أو معنوي بشأن وقائع أو آراء، تكون قد أوردتها وسيلة الإعلام
+                المعنية بصورة غير صحيحة.</obligation>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_101">
+          <num>101</num>
+          <content>
+            <paragraph>
+              <right eId="art_101__right_1">يحق لكل شخص يرى أنه تعرض لاتهامات كاذبة من شأنها المساس
+                بشرفه أو سمعته أن يستعمل حقه في الرد.</right>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_102">
+          <num>102</num>
+          <content>
+            <paragraph>يمارس حق الرد وحق التصحيح :</paragraph>
+            <list>
+              <item>
+                <p>- الشخص أو الهيئة المعنية،</p>
+              </item>
+              <item>
+                <p>- الممثل القانوني للشخص أو الهيئة المعنية،</p>
+              </item>
+              <item>
+                <p>- السلطة السلمية أو الوصاية التي ينتمي إليها الشخص أو الهيئة المعنية.</p>
+              </item>
+            </list>
+          </content>
+        </article>
+        <article eId="art_103">
+          <num>103</num>
+          <content>
+            <paragraph>
+              <obligation eId="art_103__obligation_1">يجب أن يتضمن طلب حق الرد أو التصحيح الاتهامات
+                التي يرغب الطالب في الرد عليها، وفحوى الرد أو التصحيح الذي يقترحه.</obligation>
+            </paragraph>
+            <paragraph>يرسل الطلب برسالة موصى عليها مرفقة بوصل استلام، أو عن طريق المحضر القضائي تحت
+              طائلة سقوط الحق، في أجل أقصاه ثلاثون (30) يوما إذا تعلق الأمر بصحيفة يومية أو خدمة
+              اتصال سمعي بصري أو جهاز إعلام إلكتروني، وستون (60) يوما فيما يخص النشريات الدورية
+              الأخرى.</paragraph>
+          </content>
+        </article>
+        <article eId="art_104">
+          <num>104</num>
+          <content>
+            <paragraph>
+              <obligation eId="art_104__obligation_1">يجب على المدير مسؤول النشرية إدراج الرد أو
+                التصحيح المرسل إليه في العدد المقبل للدورية مجانا وحسب الأشكال نفسها.</obligation>
+            </paragraph>
+            <paragraph>
+              <obligation eId="art_104__obligation_2">يجب أن ينشر الرد الوارد على الموضوع المعترض
+              عليه في النشرية اليومية، في أجل يومين (2) وفي المكان نفسه وبالحروف نفسها، دون إضافة أو
+              حذف أو تصرف.</obligation> وفيما يخص النشريات الدورية الأخرى، <obligation
+                eId="art_104__obligation_3">يجب أن ينشر الرد في العدد الموالي لتاريخ استلام الطلب.</obligation>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_105">
+          <num>105</num>
+          <content>
+            <paragraph> تسري الآجال المتعلقة بنشر أو بث الرد أو التصحيح المنصوص عليها في <ref
+                href="#">المواد السابقة</ref> ابتداء من تاريخ استلام الطلب الذي يثبته وصل استلام
+              موصى عليه أو تاريخ التبليغ عن طريق المحضر القضائي. </paragraph>
+          </content>
+        </article>
+        <article eId="art_106">
+          <num>106</num>
+          <content>
+            <paragraph>يقلص الأجل المخصص للنشر خلال فترات الحملات الانتخابية بالنسبة للنشرية اليومية
+              إلى أربع وعشرين (24) ساعة.</paragraph>
+            <paragraph>في حالة رفض نشر الرد، يقلص أجل الاستدعاء إلى أربع وعشرين (24) ساعة، ويمكن أن
+              يسلم الاستدعاء بأمر على عريضة.</paragraph>
+            <paragraph>
+              <right eId="art_106__right_1">ويخوّل رفض نشر الرد الحق في رفع عريضة أمام قضاء
+                الاستعجال، طبقا للتشريع المعمول به.</right>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_107">
+          <num>107</num>
+          <content>
+            <paragraph>
+              <obligation eId="art_107__obligation_1">يجب على مدير خدمة الاتصال السمعي البصري بث
+                الرد مجانا حسب الشروط التقنية، وبنفس شروط أوقات البث التي بث فيها البرنامج المتضمن
+                الاتهام المنسوب.</obligation>
+            </paragraph>
+            <paragraph>ويتم الإعلان على أن الرد يندرج في إطار ممارسة حق الرد مع الإشارة إلى عنوان
+              البرنامج المتضمن الاتهام المنسوب بذكر تاريخ أو فترة بثه.</paragraph>
+            <paragraph>لا يمكن أن تتجاوز المدة القصوى للرسالة المتضمنة الرد دقيقتين (2) اثنتين.</paragraph>
+            <paragraph>تستثنى من ممارسة حق الرد الحصص التي يشارك فيها الشخص محل الجدل.</paragraph>
+          </content>
+        </article>
+        <article eId="art_108">
+          <num>108</num>
+          <content>
+            <paragraph>
+              <right eId="art_108__right_1">في حالة رفض الرد أو السكوت عن الطلب في ظرف الثمانية (8)
+                أيام التي تلي استلامه، يمكن الطالب اللجوء إلى المحكمة التي تنظر في القضايا
+                الاستعجالية، ويصدر أمر الاستعجال في غضون ثلاثة (3) أيام.</right>
+            </paragraph>
+            <paragraph>يمكن أن تأمر المحكمة إجباريا بنشر الرد.</paragraph>
+          </content>
+        </article>
+        <article eId="art_109">
+          <num>109</num>
+          <content>
+            <paragraph>يقلص أجل الرد من ثمانية (8) أيام إلى أربع وعشرين (24) ساعة خلال فترة الحملة
+              الانتخابية، إذا كان المرشح محل جدل من قبل خدمة الاتصال السمعي البصري.</paragraph>
+          </content>
+        </article>
+        <article eId="art_110">
+          <num>110</num>
+          <content>
+            <paragraph> يمارس حق الرد أيضا إذا أرفق نشره أو بثه بتعاليق جديدة. وفي هذه الحالة، <obligation
+                eId="art_110__obligation_1">يجب أن لا يرفق الرد بأي تعليق.</obligation>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_111">
+          <num>111</num>
+          <content>
+            <paragraph>إذا كان الشخص المذكور اسمه في الخبر المعترض عليه متوفى أو كان عاجزا أو منعه
+              عائق مشروع، يمكن أن يحل محله أو ينوب عنه في ممارسة حق الرد ممثله القانوني، أو قرينه،
+              أو أحد أقاربه الأصـول أو الفروع أو الحواشي من الدرجة الأولى.</paragraph>
+          </content>
+        </article>
+        <ns0:article eId="art_112">
+          <ns0:num>112</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> لكل شخص جزائري طبيعي أو معنوي <ns0:role eId="role_1" refersTo="#right">الحق
+                  في ممارسة حق الردّ</ns0:role> على أيّ مقال مكتوب تم نشره أو حصة تم بثها، تمس
+                بالقيم والمصلحة الوطنية. </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_113">
+          <ns0:num>113</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="obligation_1" refersTo="#media_director">يجب على مدير جهاز
+                الإعلام الإلكتروني أن ينشر في موقعه كل رد أو تصحيح فور إخطاره من طرف الشخص أو
+                  الهيئة المعنية</ns0:obligation> . </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> تحدد كيفيات تطبيق <ns0:ref href="#art_113">هذه المادة</ns0:ref> عن طريق
+                التنظيم. </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_114">
+          <ns0:num>114</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يمكن رفض نشر أو بث الرد إذا كان مضمونه منافيا للقانون أو الآداب العامة أو
+                المنفعة المشروعة للغير أو لشرف الصحفي.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </chapter>
+
+      <ns1:chapter eId="chp_8">
+        <ns1:num>الباب الثامن</ns1:num>
+        <ns1:heading>المسؤولية</ns1:heading>
+        <ns1:article eId="art_115">
+          <ns1:num>115</ns1:num>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:obligation eId="art_115__paragraph_1__obligation_1"> يتحمل <ns1:role
+                    eId="role_1">المدير مسؤول النشرية</ns1:role> أو <ns1:role eId="role_2">مدير جهاز
+                  الصحافة الإلكترونية</ns1:role> ، وكذا <ns1:role eId="role_3">صاحب الكتابة أو الرسم</ns1:role>
+                  مسؤولية كل كتابة أو رسم يتم نشرهما من طرف نشرية دورية أو صحافة إلكترونية. </ns1:obligation>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+          <ns1:paragraph>
+            <ns1:content>
+              <ns1:p>
+                <ns1:obligation eId="art_115__paragraph_2__obligation_1"> ويتحمل <ns1:role
+                    eId="role_4">مدير خدمة الاتصال السمعي البصري أو عبر الانترنت</ns1:role> و <ns1:role
+                    eId="role_5">صاحب الخبر الذي تم بثه</ns1:role> المسؤولية عن الخبر السمعي و/أو
+                  البصري المبث من قبل خدمة الاتصال السمعي البصري أو عبر الإنترنت. </ns1:obligation>
+              </ns1:p>
+            </ns1:content>
+          </ns1:paragraph>
+        </ns1:article>
+      </ns1:chapter>
+
+      <chapter eId="chp_9">
+        <num>الباب التاسع</num>
+        <heading>المخالفات المرتكبة في إطار ممارسة النشاط الإعلامي</heading>
+        <article eId="art_116">
+          <num>المادة 116</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_116_1"> يعاقب كل من خالف أحكام <ref
+                    href="/akn/dz/act/xxxx-xx-xx/zz/!main#art_29">المادة 29 من هذا القانون
+                    العضوي</ref> بغرامة من مائة ألف دينار 100.000 دج إلى ثلاثمائة ألف دينار 300.000
+                  دج، والوقف المؤقت أو النهائي للنشرية أو جهاز الإعلام. </obligation>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يمكن أن تأمر المحكمة بمصادرة الأموال محل الجنحة.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_117">
+          <num>المادة 117</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_117_1"> يعاقب بغرامة من مائة ألف دينار 100.000 دج
+                  إلى أربعمائة ألف دينار 400.000 دج كل مدير أي من العناوين أو أجهزة الإعلام المنصوص
+                  عليها في <ref href="/akn/dz/act/xxxx-xx-xx/zz/!main#art_4">المادة 4 أعلاه</ref> ،
+                  تقاضى باسمه الشخصي أو لحساب وسيلة إعلام، سواء بصفة مباشرة أو غير مباشرة أموالا ،
+                  أو قبل مزايا من طرف مؤسسة عمومية أو خاصة أجنبية، ماعدا عائدات الاشتراك والإشهار
+                  وفقا للأسعار والتنظيمات المعمول بها. </obligation>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يمكن أن تأمر المحكمة بمصادرة الأموال محل الجنحة.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_118">
+          <num>المادة 118</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_118_1">يعاقب بغرامة من مائة ألف دينار 100.000 دج
+                  إلى خمسمائة ألف دينار 500.000 دج كل من يقوم عن قصد بإعارة اسمه إلى أي شخص طبيعي أو
+                  معنوي بغرض إنشاء نشرية، ولا سيما عن طريق اكتتاب سهم أو حصة في مؤسسة للنشر.</obligation>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>ويعاقب بنفس العقوبة المستفيد من عملية &quot;إعارة الاسم&quot;.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>يمكن أن تأمر المحكمة بوقف صدور النشرية.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_119">
+          <num>المادة 119</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_119_1"> يعاقب بغرامة من خمسين ألف دينار 50.000 دج
+                  إلى مائة ألف دينار 100.000 دج كل من نشر أو بث بإحدى وسائل الإعلام المنصوص عليها في <ref
+                    href="/akn/dz/act/xxxx-xx-xx/zz/!main">هذا القانون العضوي</ref> ، أي خبر أو
+                  وثيقة تلحق ضررا بسر التحقيق الابتدائي في الجرائم. </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_120">
+          <num>المادة 120</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_120_1"> يعاقب بغرامة من مائة ألف دينار 100.000 دج
+                  إلى مائتي ألف دينار 200.000 دج كل من نشر أو بث بإحدى وسائل الإعلام المنصوص عليها
+                  في <ref href="/akn/dz/act/xxxx-xx-xx/zz/!main">هذا القانون العضوي</ref> ، فحوى
+                  مناقشات الجهات القضائية التي تصدر الحكم، إذا كانت جلساتها سرية. </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_121">
+          <num>المادة 121</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_121_1"> يعاقب بغرامة من خمسين ألف دينار 50.000 دج
+                  إلى مائتي ألف دينار 200.000 دج كل من نشر أو بث بإحدى وسائل الإعلام المنصوص عليها
+                  في <ref href="/akn/dz/act/xxxx-xx-xx/zz/!main">هذا القانون العضوي</ref> ، تقارير
+                  عن المرافعات التي تتعلق بحالة الأشخاص والإجهاض. </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_122">
+          <num>المادة 122</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_122_1"> يعاقب بغرامة من خمسة وعشرين ألف دينار
+                  25.000 دج إلى مائة ألف دينار 100,000 دج كل من نشر أو بث بإحدى وسائل الإعلام
+                  المنصوص عليها في <ref href="/akn/dz/act/xxxx-xx-xx/zz/!main">هذا القانون العضوي</ref>
+                  ، صورا أو رسوما أو أية بيانات توضيحية أخرى تعيد تمثيل كل أو جزء من ظروف الجنايات
+                  أو الجنح المذكورة في المواد <ref href="/akn/dz/act/xxxx-xx-xx/penal_code">255 و256
+                  و257, 342, 341, 339, 338, 337, 336, 335, 334, 333,263, 262, 261, 260, 259, 258, من
+                  قانون العقوبات</ref> . </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_123">
+          <num>المادة 123</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_123_1"> يعاقب بغرامة من خمسة وعشرين ألف دينار
+                  25.000 دج إلى مائة ألف دينار 100.000 دج كل من أهان بإحدى وسائل الإعلام المنصوص
+                  عليها في <ref href="/akn/dz/act/xxxx-xx-xx/zz/!main">هذا القانون العضوي</ref> ،
+                  رؤساء الدول الأجنبية وأعضاء البعثات الدبلوماسية المعتمدين لدى حكومة الجمهورية
+                  الجزائرية الديمقراطية الشعبية. </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_124">
+          <num>المادة 124</num>
+          <paragraph>
+            <content>
+              <p>تتقادم الدعوى العمومية والدعوى المدنية المتعلقتان بالجنح المرتكبة عن طريق الصحافة
+                المكتوبة أو السمعية البصرية أو الإلكترونية، بعد ستة (6) أشهر كاملة ابتداء من تاريخ
+                ارتكابها.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_125">
+          <num>المادة 125</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_125_1"> مع مراعاة أحكام <ref
+                    href="/akn/dz/act/xxxx-xx-xx/zz/!main#range/art_100_112">المواد من 100 إلى 112
+                    من هذا القانون العضوي</ref> يعاقب بغرامة من مائة ألف دينار (100.000 دج) إلى
+                  ثلاثمائة ألف دينار 300.000 دج كل من يرفض نشر أو بث الرد عبر وسيلة الإعلام المعنية. </obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_126">
+          <num>المادة 126</num>
+          <paragraph>
+            <content>
+              <p>
+                <obligation refersTo="#obligation_126_1">يعاقب بغرامة من ثلاثين ألف 30.000 دج إلى
+                  مائة ألف دينار 100.000 دج كل من أهان بالإشارة المشينة أو القول الجارح صحفيا أثناء
+                  ممارسة مهنته أو بمناسبة ذلك.</obligation>
+              </p>
+            </content>
+          </paragraph>
+        </article>
+      </chapter>
+
+      <ns0:chapter eId="chp_10">
+        <ns0:num>الباب العاشر</ns0:num>
+        <ns0:heading>دعم الصحافة وترقيتها</ns0:heading>
+        <ns0:article eId="art_127">
+          <ns0:num>المادة 127</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:obligation eId="art_127__para_1__obligation_1" refersTo="#state">
+                <ns0:p>تمنح الدولة إعانات لترقية حرية التعبير، لا سيما من خلال الصحافة الجوارية
+                  والصحافة المتخصصة.</ns0:p>
+              </ns0:obligation>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تحدد مقاييس وكيفيات منح هذه الإعانات عن طريق التنظيم.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_128">
+          <ns0:num>المادة 128</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:obligation eId="art_128__para_1__obligation_1" refersTo="#state">
+                <ns0:p>تساهم الدولة في رفع المستوى المهني للصحفيين عن طريق التكوين.</ns0:p>
+              </ns0:obligation>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> تحدد كيفيات تطبيق <ns0:ref href="#art_128">هذه المادة</ns0:ref> عن طريق
+                التنظيم. </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_129">
+          <ns0:num>المادة 129</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:obligation eId="art_129__para_1__obligation_1" refersTo="#media_institutions">
+                <ns0:p>يجب على المؤسسات الإعلامية أن تخصص سنويا نسبة 2% % من أرباحها السنوية لتكوين
+                  الصحفيين وترقية الأداء الإعلامي.</ns0:p>
+              </ns0:obligation>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:chapter>
+
+      <ns0:chapter eId="chp_11">
+        <ns0:num>الباب الحادي عشر</ns0:num>
+        <ns0:heading>نشاط وكالات الاستشارة في الاتصال</ns0:heading>
+        <ns0:article eId="art_130">
+          <ns0:num>130</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يمارس نشاط الاستشارة في الاتصال ضمن احترام التشريع والتنظيم المعمول بهما.</ns0:p>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:p>تحدد شروط وكيفيات ممارسة نشاط الاستشارة في الاتصال عن طريق التنظيم.</ns0:p>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:chapter>
+
+      <ns0:chapter eId="chp_12">
+        <ns0:num>الباب الثاني عشر</ns0:num>
+        <ns0:heading>أحكام انتقالية وختامية</ns0:heading>
+        <ns0:article eId="art_131">
+          <ns0:num>131 :</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_131__obligation_1">يجب على العناوين وأجهزة الصحافة الممارسة
+                  لنشاطها أن تتطابق مع أحكام هذا القانون العضوي خلال سنة واحدة ابتداء من تاريخ تنصيب
+                  سلطة ضبط الصحافة المكتوبة.</ns0:obligation>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_132">
+          <ns0:num>132 :</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p> تلغى جميع الأحكام المخالفة لهذا القانون العضوي، لا سيما <ns0:ref
+                  href="/dz/law/1990-04-03/90-07/!main">القانون رقم 90-07 المؤرخ في 8 رمضان عام 1410
+                الموافق 3 أبريل سنة 1990 والمتعلق بالإعلام</ns0:ref> . </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_133">
+          <ns0:num>133 :</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ينشر هذا القانون العضوي في الجريدة الرسميّة للجمهورية الجزائريّة الدّيمقراطية
+                الشعبية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:chapter>
+
+      <ns0:conclusions>
+        <ns0:formula name="promulgation">
+          <ns0:p>حرر بالجزائر في 18 صفر عام 1433 الموافق 12 يناير سنة 2012.</ns0:p>
+        </ns0:formula>
+        <ns0:block name="signature">
+          <ns0:signature>
+            <ns0:person refersTo="#abdelazizBouteflika">عبد العزيز بوتفليقة</ns0:person>
+          </ns0:signature>
+        </ns0:block>
+      </ns0:conclusions>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

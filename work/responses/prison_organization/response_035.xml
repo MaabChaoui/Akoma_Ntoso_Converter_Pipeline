@@ -1,0 +1,83 @@
+<section eId="sec_4" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/AkomaNtoso-core-v1.0-os.xsd">
+  <num>الرابع</num>
+  <article eId="art_144">
+    <num>144</num>
+    <content>
+      <paragraph>
+        <p>تسجل إيرادات ونفقات الاستغلال المباشر في ميزانية الولاية حسب قواعد المحاسبة العمومية.</p>
+      </paragraph>
+    </content>
+  </article>
+  <article eId="art_145">
+    <num>145</num>
+    <content>
+      <paragraph>
+        <p>يمكن المجلس الشعبي الولائي أن يقرر ميزانية مستقلة لصالح بعض المصالح العمومية الولائية المستغلة عن طريق الاستغلال المباشر ويجب عليه ضمان توازنها المالي.</p>
+      </paragraph>
+    </content>
+  </article>
+  <division eId="sec_4__div_2">
+    <num>الفقرة 2</num>
+    <heading>المؤسسة العمومية الولائية</heading>
+    <article eId="art_146">
+      <num>146</num>
+      <content>
+        <paragraph>
+          <p>يمكن المجلس الشعبي الولائي أن ينشئ <def eId="art_146__def_1">مؤسسات عمومية ولائية تتمتع بالشخصية المعنوية والاستقلال المالي</def> قصد تسيير المصالح العمومية.</p>
+        </paragraph>
+      </content>
+    </article>
+    <article eId="art_147">
+      <num>147</num>
+      <content>
+        <paragraph>
+          <p>تأخذ المؤسسة العمومية الولائية شكل <def eId="art_147__def_1">مؤسسة عمومية ذات طابع إداري</def> أو <def eId="art_147__def_2">مؤسسة عمومية ذات طابع صناعي أو تجاري</def> حسب الهدف المرجو منها.</p>
+        </paragraph>
+      </content>
+    </article>
+    <article eId="art_148">
+      <num>148</num>
+      <content>
+        <paragraph>
+          <p>تحدث المؤسسات العمومية الولائية بموجب مداولة من المجلس الشعبي الولائي طبقا لأحكام <ref href="#art_54">المادة 54 من هذا القانون</ref>.</p>
+        </paragraph>
+        <paragraph>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </paragraph>
+      </content>
+    </article>
+  </division>
+  <division eId="sec_4__div_3">
+    <num>الفقرة 3</num>
+    <heading>الامتياز</heading>
+    <article eId="art_149">
+      <num>149</num>
+      <content>
+        <paragraph>
+          <p>إذا تعذر استغلال المصالح العمومية الولائية المذكورة في <ref href="#art_146">المادة 146 أعلاه</ref> عن طريق الاستغلال المباشر أو مؤسسة، فإنه يمكن المجلس الشعبي الولائي الترخيص باستغلالها عن طريق <def eId="art_149__def_1">الامتياز</def> طبقا للتنظيم المعمول به.</p>
+        </paragraph>
+        <paragraph>
+          <p>يخضع الامتياز لدفتر شروط نموذجي يحدد عن طريق التنظيم ويصادق عليه حسب القواعد والإجراءات المعمول بها.</p>
+        </paragraph>
+        <paragraph>
+          <p>ويصادق على العقود المبرمة في هذا الشأن طبقا لأحكام <ref href="#art_54">المادة 54 من هذا القانون</ref>.</p>
+        </paragraph>
+      </content>
+    </article>
+  </division>
+  <division eId="sec_4__div_4">
+    <num>الفقرة 4</num>
+    <heading>الأملاك والتجهيزات المشتركة ما بين الولايات</heading>
+    <article eId="art_150">
+      <num>150</num>
+      <content>
+        <paragraph>
+          <p>يمكن ولايتين أو أكثر إنشاء <def eId="art_150__def_1">مؤسسات ولائية مشتركة لإدارة الممتلكات أو التجهيزات المنجزة بصفة مشتركة والتي يكون تسييرها المشترك ضروريا من الناحية التقنية والقانونية</def> وذلك بعد مداولة مجالسها الشعبية الولائية، طبقا لأحكام <ref href="#art_54">المادة 54 من هذا القانون</ref>.</p>
+        </paragraph>
+        <paragraph>
+          <p>تحدد كيفيات تطبيق هذه المادة عن طريق التنظيم.</p>
+        </paragraph>
+      </content>
+    </article>
+  </division>
+</section>

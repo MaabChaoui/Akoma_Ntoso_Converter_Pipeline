@@ -1,0 +1,117 @@
+# Prompt 110 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:30:27.093101
+# Response Time: 54.81 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>الرهن الحيازي</ns0:heading>
+  <ns0:section eId="chp_3_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>أركان الرهن الحيازي</ns0:heading>
+    <ns0:article eId="art_948">
+      <ns0:num>948</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:def eId="art_948__para_1__def_1">الرهن الحيازي عقد يلتزم به شخص ضمانا لدين عليه أو على غيره، أن يسلم إلى الدائن أو إلى أجنبي يعينه المتعاقدان شيئا يرتب عليه للدائن حقا عينيا يخوله حبس الشيء إلى أن يستوفي الدين، وأن يتقدم الدائنين العاديين والدائنين التالين له في المرتبة في أن يتقاضى حقه من ثمن هذا الشيء في أي يد يكون.</ns0:def>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_949">
+      <ns0:num>949</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يكون محلا للرهن الحيازي إلا ما يمكن بيعه استقلالا بالمزاد العلني من منقول وعقار.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_950">
+      <ns0:num>950</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تسري على الرهن الحيازي أحكام المواد <ns0:ref href="#art_891">891</ns0:ref> و <ns0:ref href="#art_893">893</ns0:ref> و <ns0:ref href="#art_904">904</ns0:ref> المتعلقة بالرهن الرسمي.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_3_sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>آثار الرهن الحيازي</ns0:heading>
+    <ns0:subsection eId="chp_3_sec_2_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>فيما بين المتعاقدين</ns0:heading>
+      <ns0:heading>1 - التزامات الراهن</ns0:heading>
+      <ns0:article eId="art_951">
+        <ns0:num>951</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>ينبغي على الراهن تسليم الشيء المرهون إلى الدائن أو إلى الشخص الذي عينه المتعاقدان لتسليمه.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>ويسري على الالتزام بتسليم الشيء المرهون أحكام الالتزام بتسليم الشيء المبيع.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_952">
+        <ns0:num>952</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا رجع المرهون إلى حيازة الراهن انقضى الرهن إلا إذا أثبت الدائن المرتهن أن الرجوع كان بسبب لا يقصد به انقضاء الرهن كل هذا دون إخلال بحقوق الغير.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_953">
+        <ns0:num>953</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يضمن الراهن سلامة الرهن ونفاذه، وليس له أن يأتي عملا ينقص من قيمة الشيء المرهون أو يحول دون استعمال الدائن لحقوقه المستمدة من العقد. والدائن المرتهن في حالة الاستعجال أن يتخذ على نفقة الراهن كل الوسائل التي تلزم للمحافظة على الشيء المرهون.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_954">
+        <ns0:num>954</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يضمن الراهن هلاك الشيء المرهون أو تلفه إذا كان الهلاك أو التلف راجعا لخطئه أو ناشئا عن قوة قاهرة.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>ويسري على الرهن الحيازي أحكام المادتين <ns0:ref href="#art_899">899</ns0:ref> و <ns0:ref href="#art_900">900</ns0:ref> المتعلقة بهلاك الشيء المرهون رهنا رسميا أو تلفه، بانتقال حق الدائن من الشيء المرهون إلى ما حل محله من حقوق.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:heading>2 - التزامات الدائن المرتهن</ns0:heading>
+      <ns0:article eId="art_955">
+        <ns0:num>955</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا تسلم الدائن المرتهن الشيء المرهون فعليه أن يبذل في حفظه و وصيانته من العناية ما يبذله الشخص المعتاد وهو مسؤول عن هلاك الشيء أو تلفه ما لم يثبت أن ذلك يرجع لسبب لا يد له فيه.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_956">
+        <ns0:num>956</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>ليس للدائن أن ينتفع بالشيء المرهون دون مقابل.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>وعليه أن يستثمره استثمارا كاملا ما لم يتفق على غير ذلك.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>وما حصل عليه الدائن من صافي الريع وما استفاده من استعمال الشيء يخصم من المبلغ المضمون بالرهن ولو لم يكن قد حل أجله، على أن يكون الخصم أولا من قيمة ما انفقه في المحافظة والاصلاحات على الشيء ثم من المصاريف ثم من أجل الدين.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_957">
+        <ns0:num>957</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا لم يعين الطرفان أجلا لحلول الدين المضمون فلا يجوز للدائن أن يطالب باستيفاء حقه إلا عن طريق استنزاله من قيمة الثمار، دون إخلال بحق المدين في الوفاء بالدين في أي وقت أراد.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>
+```

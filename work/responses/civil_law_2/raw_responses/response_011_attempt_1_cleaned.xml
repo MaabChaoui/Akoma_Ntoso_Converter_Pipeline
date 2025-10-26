@@ -1,0 +1,148 @@
+<ns0:subsection eId="sec_2_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_77">
+    <ns0:num>77</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_77__para_1__obligation_1">
+          <ns0:p>لا يجوز لشخص أن يتعاقد مع نفسه باسم من ينوب عنه سواء أكان التعاقد لحسابه هو أم لحساب شخص آخر، دون ترخيص من الأصيل على أنه يجوز للأصيل في هذه الحالة أن يجيز التعاقد كل ذلك مع مراعاة ما يخالفه، مما يقضي به القانون وقواعد التجارة.</ns0:p>
+        </ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_78">
+    <ns0:num>78</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_78__para_1__right_1">
+          <ns0:p>كل شخص أهل للتعاقد ما لم يطرأ على أهليته عارض يجعله ناقص الأهلية أو فاقدها بحكم القانون.</ns0:p>
+        </ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_79">
+    <ns0:num>79</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تسري على القصر وعلى المحجور عليهم وعلى غيرهم من عديمي الأهلية أو ناقصيها قواعد الأهلية المنصوص عليها في <ns0:ref href="path/to/family_law.xml">قانون الأسرة</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_80">
+    <ns0:num>80</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان الشخص أصم أبكم، أو أعمى أصم، أو أعمى أبكم، وتعذر عليه بسبب تلك العاهـة التعبير عن إرادته، جاز للمحكمة أن تعين له مساعدا قضائيا يعاونه في التصرفات التي تقتضيها مصلحته.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويكون قابلا للإبطال كل تصرف عين من أجله مساعد قضائي إذا صدر من الشخص الذي تقررت مساعدته بدون حضور المساعد بعد تسجيل قرار المساعدة.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_81">
+    <ns0:num>81</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_81__para_1__right_1">
+          <ns0:p>يجوز للمتعاقد الذي وقع في غلط جوهري وقت إبرام العقد، أن يطلب ابطاله.</ns0:p>
+        </ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_82">
+    <ns0:num>82</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_82__para_1__def_1">
+          <ns0:p>يكون الغلط جوهريا إذا بلغ حدا من الجسامة بحيث يمتنع معه المتعاقد عن إبرام العقد لو لم يقع في هذا الغلط.</ns0:p>
+        </ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويعتبر الغلط جوهريا على الأخص إذا وقع في صفة للشيء يراها المتعاقدان جوهرية، أو يجب اعتبارها كذلك نظرا لشروط العقد ولحسن النية.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا وقع في ذات المتعاقد أو في صفة من صفاته، وكانت تلك الذات أو هذه الصفة السبب الرئيسي في التعاقد.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_83">
+    <ns0:num>83</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يكون العقد قابلا للابطال لغلط في القانون إذا توفرت فيه شروط الغلط في الواقع طبقا <ns0:ref href="#art_81_82">للمادتين 81 و 82</ns0:ref> ما لم يقض القانون بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_84">
+    <ns0:num>84</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>لا يؤثر في صحة العقد مجرد الغلط في الحساب ولا غلطات القلم، ولكن <ns0:obligation eId="art_84__para_1__obligation_1">يجب تصحيح الغلط</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_85">
+    <ns0:num>85</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_85__para_1__obligation_1">
+          <ns0:p>ليس لمن وقع في غلط أن يتمسك به على وجه يتعارض مع ما يقضي به حسن النية.</ns0:p>
+        </ns0:obligation>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_85__para_2__obligation_1">
+          <ns0:p>ويبقى بالأخص ملزما بالعقد قصد إبرامه إذا أظهر الطرف الآخر استعداده لتنفيذ هذا العقد.</ns0:p>
+        </ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_86">
+    <ns0:num>86</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_86__para_1__right_1">
+          <ns0:p>يجوز إبطال العقد للتدليس إذا كانت الحيل التي لجأ إليها أحد المتعاقدين أو النائب عنه، من الجسامة بحيث لولاها لما ابرم الطرف الثاني العقد.</ns0:p>
+        </ns0:right>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_86__para_2__def_1">
+          <ns0:p>ويعتبر تدليسا السكوت عمدا عن واقعة أو ملابسة إذا ثبت أن المدلس عليه ما كان ليبرم العقد لو علم بتلك الواقعة أو هذه الملابسة.</ns0:p>
+        </ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_87">
+    <ns0:num>87</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا صدر التدليس من غير المتعاقدين، فليس للمتعاقد المدلس عليه أن يطلب إبطال العقد، ما لم يثبت أن المتعاقد الآخر كان يعلم ، أو كان من المفروض حتما أن يعلم بهذا التدليس.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_88">
+    <ns0:num>88</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_88__para_1__right_1">
+          <ns0:p>يجوز إبطال العقد للاكراه إذا تعاقد شخص تحت سلطان رهبة بينة بعثها المتعاقد الآخر في نفسه دون حق.</ns0:p>
+        </ns0:right>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_88__para_2__def_1">
+          <ns0:p>وتعتبر الرهبة قائمة على بينة إذا كانت ظروف الحال تصور للطرف الذي يدعيها أن خطرا جسيما محدقا يهدده هو، أو أحد أقاربه، في النفس، أو الجسم، أو الشرف، أو المال.</ns0:p>
+        </ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويراعى في تقدير الاكراه جنس من وقع عليه هذا الاكراه ، وسنه وحالته الاجتماعية، والصحية، وجميع الظروف الأخرى التي من شأنها أن تؤثر في جسامة الاكراه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

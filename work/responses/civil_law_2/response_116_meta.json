@@ -1,0 +1,17 @@
+{
+  "prompt_index": 116,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 5341,
+  "timestamp": "2025-10-25T16:38:20.804879",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T16:37:31.769118",
+      "status": "success",
+      "api_response_time": 49.03379,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

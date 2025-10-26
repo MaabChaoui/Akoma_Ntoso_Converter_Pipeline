@@ -1,0 +1,22 @@
+{
+  "index": 41,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السادس",
+    "section:الثالث"
+  ],
+  "articles": [
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336"
+  ],
+  "start_line": 742,
+  "end_line": 764,
+  "size": 2373,
+  "file": "chunk_041.txt"
+}

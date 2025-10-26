@@ -1,0 +1,46 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الثالث
+- Chunk Type: article
+- Chunk Index: 20
+
+**Text to Convert:**
+المادة 66 : يحدد أجل تحضير العروض تبعا لعناصر معينة مثل تعقيد موضوع الصفقة المعتزم طرحها والمدة التقديرية اللازمة لتحضير العروض وإيصالها.
+يمكن المصلحة المتعاقدة أن تمدد الأجل المحدد لتحضير العروض، إذا اقتضت الظروف ذلك. وفي هذه الحالة، تخبر المتعهدين بذلك بكل الوسائل.
+تحدد المصلحة المتعاقدة أجل تحضير العروض بالاستناد إلى تاريخ أول نشر لإعلان المنافسة، عندما يكون مطلوبا، في النشرة الرسمية لصفقات المتعامل العمومي أو في الصحافة أو في بوابة الصفقات العمومية. ويدرج تاريخ وآخر ساعة لإيداع العروض وتاريخ وساعة فتح الأظرفة في دفتر الشروط، قبل تسليمه للمتعهدين.
+ومهما يكن من أمر، فإنه يجب أن تفتح المدة المحددة لتحضير العروض المجال واسعا لأكبر عدد ممكن من المتنافسين.
+يوافق تاريخ وآخر ساعة لإيداع العروض وتاريخ وساعة فتح أظرفة العروض التقنية والمالية، آخر يوم من أجل تحضير العروض. وإذا صادف هذا اليوم يوم عطلة أو يوم راحة قانونية، فإن مدة تحضير العروض تمدد إلى غاية يوم العمل الموالي.
+في حالة الإجراءات المحدودة، يحدد أجل تحضير الترشيحات وتاريخ وآخر ساعة لإيداع الترشيحات وتاريخ وساعة فتح أظرفة ملفات الترشيحات، حسب الشروط المنصوص عليها في هذه المادة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.
+
+Focus on detailed article structure including all paragraphs, lists, and sub-items.

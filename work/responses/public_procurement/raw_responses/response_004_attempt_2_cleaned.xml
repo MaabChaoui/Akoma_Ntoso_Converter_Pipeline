@@ -1,0 +1,86 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:chapter eId="chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:chapter eId="chp_1_chp_1">
+      <ns0:num>إلا</ns0:num>
+      <ns0:subsection eId="chp_1_chp_1_subsec_2">
+        <ns0:num>الثاني</ns0:num>
+        <ns0:subsection eId="chp_1_chp_1_subsec_2_subsec_1">
+          <ns0:num>الفرعي</ns0:num>
+          <ns0:article eId="art_16">
+            <ns0:num>16</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>في حالة الخدمات ذات النمط العادي والطابع المتكرر ، <ns0:right eId="art_16__para_1__right_1">يمكن المصلحة المتعاقدة اللجوء للاستشارة</ns0:right> بغض النظر عن الأحكام المخالفة <ns0:ref href="#art_27">للمادة 27 أدناه</ns0:ref>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>إذا تم تجاوز الحدود المنصوص عليها في <ns0:ref href="#art_13">المادة 13 أعلاه</ns0:ref>، <ns0:obligation eId="art_16__para_2__obligation_1">فإنه لا يمكن الالتزام بأي نفقة مماثلة بالرجوع لتجانس الحاجات فيما يخص طلبات اللوازم والدراسات والخدمات وبالرجوع لنفس عملية الأشغال بالنسبة لطلبات الأشغال، دون اللجوء للإجراءات الشكلية</ns0:obligation>، باستثناء الحالات المنصوص عليها في <ns0:ref href="#art_18">المادة 18 أدناه</ns0:ref>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_17">
+            <ns0:num>17</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>في حالة طلبات الأشغال التي لا تتطلب شهادة تصنيف وتأهيل، <ns0:right eId="art_17__para_1__right_1">يمكن المصلحة المتعاقدة أن تستشير <ns0:def eId="art_17__para_1__def_1" refersTo="#craftsmen">الحرفيين، كما هم معرفين بموجب التشريع والتنظيم المعمول بهما</ns0:def></ns0:right>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_18">
+            <ns0:num>18</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p><ns0:right eId="art_18__para_1__right_1">يمكن المصلحة المتعاقدة أن تبرم ملحقا بالصفقة العمومية محل الطلب الأولي، المبرم طبقا للإجراءات المكيفة حسب الشروط المحددة في <ns0:ref href="#art_135">المواد 135</ns0:ref> إلى <ns0:ref href="#art_139">139 من هذا المرسوم</ns0:ref>، باستثناء تلك المتعلقة بالرقابة الخارجية للصفقات العمومية</ns0:right>. ويبرم الملحق في الآجال المنصوص عليها في هذه الأحكام.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>إذا تم تجاوز المبالغ المذكورة في <ns0:ref href="#art_13">المادة 13 أعلاه</ns0:ref> خلال السنة المالية الواحدة، في إطار ميزانية سنوية، أو خلال سنة مالية أو أكثر ، في إطار ميزانية متعددة السنوات <ns0:obligation eId="art_18__para_2__obligation_1">تبرم حينئذ صفقة تدرج فيها الطلبات المنفذة سابقا وتعرض على الهيئة المختصة بالرقابة الخارجية للصفقات العمومية</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>إذا لم تتمكن المصلحة المتعاقدة من إبرام صفقة عمومية، طبقا للفقرة السابقة، وعرضها على هيئة الرقابة الخارجية المسبقة خلال السنة المالية المعنية بالنسبة للعمليات المقيدة في ميزانية سنوية، <ns0:obligation eId="art_18__para_3__obligation_1">تبرم صفقة تسوية، بصفة استثنائية خلال السنة الموالية</ns0:obligation>. <ns0:obligation eId="art_18__para_3__obligation_2">وتقيد هذه النفقات في الاعتمادات المتعلقة بها طبقا للتشريع والتنظيم المعمول بهما</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_19">
+            <ns0:num>19</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p><ns0:obligation eId="art_19__para_1__obligation_1">يجب على المصلحة المتعاقدة إرفاق الالتزام بالنفقة بتقرير تقديمي مفصل يبرر فيه الاستشارة وكيفية اختيار المتعامل الاقتصادي الذي رست عليه الاستشارة</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_20">
+            <ns0:num>20</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p><ns0:obligation eId="art_20__para_1__obligation_1">يجب أن تكون الطلبات المبرمة طبقا للإجراءات المكيفة محل سندات طلب أو في حالة الضرورة، عقود تحدد حقوق الأطراف وواجباتهم</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وفيما يخص خدمات الدراسات <ns0:obligation eId="art_20__para_2__obligation_1">فإنه يتعين على المصلحة المتعاقدة إبرام عقد مهما يكن مبلغ الطلب</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_21">
+            <ns0:num>21</ns0:num>
+            <ns0:heading>المادة</ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>لا تكون محل استشارة وجوبا، الطلبات التي تقل مجموع مبالغها حسب طبيعتها، أشغالا أو لوازم أو دراسات أو خدمات، خلال نفس السنة المالية، عن مليون دينار (1.000.000 دج) فيما يخص الأشغال أو لوازم، وعن خمسمائة ألف دينار (500.000 دج) فيما يخص الدراسات أو الخدمات وتحسب هذه الطلبات بالرجوع لكل ميزانية، على حدة.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p><ns0:obligation eId="art_21__para_2__obligation_1">ويبقى اختيار المتعاملين الاقتصاديين خاضعا للمتطلبات التي ترتبط باختيار أحسن عرض من حيث المزايا الاقتصادية</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وبالإضافة إلى ذلك <ns0:obligation eId="art_21__para_3__obligation_1">يجب على المصلحة المتعاقدة أن لا تلجأ لنفس المتعامل الاقتصادي، عندما يمكن تلبية تلك الخدمات من طرف متعاملين اقتصاديين آخرين إلا في الحالات الاستثنائية المبررة كما ينبغي</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:subsection>
+    </ns0:chapter>
+  </ns0:chapter>
+</ns0:fragment>

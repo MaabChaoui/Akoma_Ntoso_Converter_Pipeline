@@ -1,0 +1,56 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:السابع
+- Chunk Type: mixed
+- Chunk Index: 29
+
+**Text to Convert:**
+وبالنسبة للصفقات العمومية التابعة لاختصاص لجنة الصفقات للمؤسسات العمومية المذكورة في المادة 6 أعلاه، تقدم الطعون لدى لجان الصفقات البلدية أو الولائية أو القطاعية، وفق حدود اختصاص لجنة الصفقات لسلطة الوصاية.
+وترفع الطعون الخاصة بالصفقات العمومية المبرمة في إطار اتفاقية الإشراف المنتدب على المشروع المذكورة في المادة 10 من هذا المرسوم، لدى لجنة الصفقات المختصة، في حدود المبالغ القصوى المحدّدة في المادتين 173 و 184 أدناه.
+القسم السابع
+ترقية الإنتاج الوطني والأداة الوطنية للإنتاج
+المادة 83 : يمنح هامش للأفضلية بنسبة خمسة وعشرين في المائة (25) للمنتجات ذات المنشأ الجزائري و/ أو للمؤسسات الخاضعة للقانون الجزائري، التي يحوز أغلبية رأسمالها جزائريون مقيمون فيما يخص جميع أنواع الصفقات المذكورة في المادة 29 أعلاه.
+وتخضع الاستفادة من هذا الهامش في حالة ما إذا كان المتعهد تجمعا يتكون من مؤسسات خاضعة للقانون الجزائري، كما هو محدد في الفقرة السابقة، ومؤسسات أجنبية، إلى تبرير الحصص التي تحوزها المؤسسات الخاضعة للقانون الجزائري، والمؤسسات الأجنبية، من حيث الأعمال التي يتعين إنجازها ومبالغها.
+يجب أن  يحدد ملف استشارة المؤسسات بوضوح الأفضلية الممنوحة والطريقة المتبعة لتقييم ومقارنة العروض لتطبيق هذه الأفضلية.
+تحدد كيفيات تطبيق أحكام هذه المادة بموجب قرار من الوزير المكلف بالمالية.
+المادة 84 : يجب أن تنص دفاتر شروط الدعوات للمنافسة الدولية، في إطار السياسات العمومية للتنمية، بالنسبة للمتعهدين الأجانب، على الالتزام بالاستثمار في شراكة ، عندما يتعلق الأمر بالمشاريع التي تحدد قائمتها بموجب مقرر من سلطة الهيئة العمومية أو الوزير المعني بالنسبة لمشاريعها وبالنسبة لمشاريع المؤسسات العمومية التابعة لها.
+وبغض النظر عن أحكام المادتين 130) الفقرتان (2 و 3 و 133 أدناه، يجب أن يتضمن دفتر الشروط ضمانات مالية للصفقة.
+وإذا عاينت المصلحة المتعاقدة أن الاستثمار لم يتجسد طبقا للرزنامة الزمنية والمنهجية المذكورتين في دفتر الشروط، لخطأ من المتعامل المتعاقد الأجنبي، فإنها يجب أن تقوم بإعذاره حسب الشروط المحددة في المادة 149 أدناه، بضرورة تدارك ذلك في أجل يحدد في الإعذار، وذلك تحت طائلة تطبيق عقوبات مالية محددة حسب الشروط المنصوص عليها في الفقرة 2 من المادة 147 أدناه، وكذا تسجيله في قائمة المتعاملين الاقتصاديين المقصيين من المشاركة في الصفقات العمومية، حسب الشروط المحددة في المادة 75 أعلاه.
+ويمكن المصلحة المتعاقدة، زيادة على ذلك، إذا رأت ضرورة في ذلك، فسخ الصفقة تحت مسؤولية المتعامل المتعاقد الأجنبي دون سواه، بعد موافقة سلطة الهيئة العمومية أو الوزير المعني، حسب الحالة.
+يمكن الصفقات المبرمة وفق إجراء التراضي بعد الاستشارة ، الخاصة بالمؤسسات العمومية السيادية في الدولة وإجراء التراضي البسيط أن لا تخضع لأحكام هذه المادة.
+توضح كيفيات تطبيق أحكام هذه المادة بقرار من الوزير المكلف بالمالية.
+
+
+
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

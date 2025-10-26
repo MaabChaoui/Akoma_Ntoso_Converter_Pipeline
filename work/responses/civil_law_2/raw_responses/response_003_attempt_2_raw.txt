@@ -1,0 +1,87 @@
+# Prompt 3 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T13:37:17.051295
+# Response Time: 68.44 seconds
+# ============================================================
+
+```xml
+<ns0:section eId="sec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:article eId="art_10">
+    <ns0:num>10</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>معدلة</ns0:status>) يسري على الحالة المدنية للأشخاص وأهليتهم قانون الدولة التي ينتمون إليها بجنسيتهم.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ومع ذلك ففي التصرفات المالية التي تعقد في الجزائر وتنتج آثارها فيها إذا كان أحد الطرفين أجنبيا ناقص الأهلية، وكان نقص أهليته يرجع إلى سبب فيه خفاء لا يسهل تبينه على الطرف الآخر، فإن هذا السبب لا يؤثر في أهليته وفي صحة المعاملة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما <ns0:def eId="art_10__def_1">الأشخاص الاعتبارية من شركات وجمعيات ومؤسسات وغيرها</ns0:def>، يسري على نظامها القانوني قانون الدولة التي يوجد فيها مقرها الاجتماعي الرئيسي والفعلي.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه، إذا مارست الأشخاص الاعتبارية الأجنبية نشاطا في الجزائر ، فإنها تخضع للقانون الجزائري.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_11">
+    <ns0:num>11</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>معدلة</ns0:status>) يسري على الشروط الموضوعية الخاصة بصحة الزواج القانون الوطني لكل من الزوجين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_12">
+    <ns0:num>12</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>معدلة</ns0:status>) يسري قانون الدولة التي ينتمي إليها الزوج وقت انعقاد الزواج على الآثار الشخصية والمالية التي يرتبها عقد الزواج.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويسري على انحلال الزواج والانفصال الجسماني القانون الوطني الذي ينتمي إليه الزوج وقت رفع الدعوى.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_13">
+    <ns0:num>13</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يسري القانون الجزائري وحده في الأحوال المنصوص عليها في <ns0:ref href="#art_11">المادتين 11</ns0:ref> و<ns0:ref href="#art_12">12</ns0:ref> إذا كان أحد الزوجين جزائريا وقت انعقاد الزواج، إلا فيما يخص أهلية الزواج.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_13-bis">
+    <ns0:num>13 مكرر</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>جديدة</ns0:status>) يسري على النسب والإعتراف به وإنكاره قانون جنسية الأب وقت ميلاد الطفل.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة وفاة الأب قبل ميلاد الطفل يطبق قانون جنسية الأب وقت الوفاة.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_13-ter">
+    <ns0:num>13 مكرر 1</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>جديدة</ns0:status>) يسري على صحة الكفالة قانون جنسية كل من الكفيل والمكفول وقت إجرائها، ويسري على آثارها قانون جنسية الكفيل.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وتطبق نفس الأحكام على التبني.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_14">
+    <ns0:num>14</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يطبق القانون الوطني على <ns0:obligation eId="art_14__obligation_1">الالتزام بالنفقة بين الأقارب</ns0:obligation> للمدين بها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_15">
+    <ns0:num>15</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>(<ns0:status>معدلة</ns0:status

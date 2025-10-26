@@ -1,0 +1,132 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>عقد المقايضة</ns0:heading>
+    <ns0:article eId="art_413">
+      <ns0:num>413</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>
+            <ns0:def eId="art_413_def_1">المقايضة عقد <ns0:obligation eId="art_413_obligation_1">يلتزم به كل من المتعاقدين أن ينقل إلى الآخر على سبيل التبادل ملكية مال غير النقود</ns0:obligation>.</ns0:def>
+          </p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_414">
+      <ns0:num>414</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا كانت الأشياء المتقايض فيها مختلفة القيم في تقدير المتعاقدين <ns0:right eId="art_414_right_1">جاز تعويض الفرق بمبلغ من النقود</ns0:right>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_415">
+      <ns0:num>415</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>تسري على المقايضة <ns0:ref eId="art_415_ref_1" href="">أحكام البيع</ns0:ref> بالقدر الذي تسمح به طبيعة المقايضة، ويعتبر كل من المتقايضين بائعا للشيء ومشتريا للشيء الذي قايض عليه.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>عقد الشركة</ns0:heading>
+    <ns0:article eId="art_416">
+      <ns0:num>416</ns0:num>
+      <ns0:heading>
+        <ns0:status>معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>
+            <ns0:def eId="art_416_def_1">الشركة عقد بمقضاه <ns0:obligation eId="art_416_obligation_1">يلتزم شخصان طبيعيان أو اعتباريان أو أكثر على المساهمة في نشاط مشترك بتقديم حصة من عمل أو مال أو نقد، بهدف اقتسام الربح الذي قد ينتج أو تحقيق اقتصاد أو بلوغ هدف اقتصادي ذي منفعة مشتركة</ns0:obligation>.</ns0:def>
+          </p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>كما <ns0:obligation eId="art_416_obligation_2">يتحملون الخسائر التي قد تنجر عن ذلك</ns0:obligation>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_417">
+      <ns0:num>417</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>تعتبر الشركة بمجرد تكوينها شخصا معنويا غير أن هذه الشخصية لا تكون حجة على الغير الا بعد استيفاء <ns0:ref eId="art_417_ref_1" href="">اجراءات الشهر التي ينص عليها القانون</ns0:ref> ومع ذلك إذا لم تقم الشركة بالاجراءات المنصوص عليها في القانون فإنه <ns0:right eId="art_417_right_1">يجوز للغير بأن يتمسك بتلك الشخصية</ns0:right>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:part eId="sec_3_part_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>أركان الشركة</ns0:heading>
+      <ns0:article eId="art_418">
+        <ns0:num>418</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p><ns0:obligation eId="art_418_obligation_1">يجب أن يكون عقد الشركة مكتوبا</ns0:obligation> والا كان باطلا، وكذلك يكون باطلا كل ما يدخل على العقد من تعديلات إذا لم يكن له نفس الشكل الذي يكتسبه ذلك العقد.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>غير أنه <ns0:right eId="art_418_right_1">لا يجوز أن يحتج الشركاء بهذا البطلان قبل الغير</ns0:right> ولا يكون له أثر فيما بينهم الا من اليوم الذي يقوم فيه أحدهم بطلب البطلان.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_419">
+        <ns0:num>419</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>تعتبر حصص الشركاء متساوية القيمة وانها تخص ملكية المال لا مجرد الانتفاع به، ما لم يوجد اتفاق أو عرف يخالف ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_420">
+        <ns0:num>420</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>لا يجوز أن تقتصر حصة الشريك على ما يكون له من نفوذ، أو على ما يتمتع به من ثقة مالية.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_421">
+        <ns0:num>421</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا كانت حصة الشريك مبلغا من النقود يقدمها للشركة ولم يقدم هذا المبلغ ففي هذه الحالة <ns0:obligation eId="art_421_obligation_1">يلزمه التعويض</ns0:obligation>.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_422">
+        <ns0:num>422</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا كانت حصة الشريك حق ملكية أو حق منفعة أو أي حق عيني آخر فإن <ns0:ref eId="art_422_ref_1" href="">أحكام البيع</ns0:ref> هي التي تسري فيما يخص ضمان الحصة إذا هلكت أو استحقت أو ظهر فيها عيب أو نقص اما إذا كانت الحصة مجرد انتفاع بالمال فإن <ns0:ref eId="art_422_ref_2" href="">أحكام الإيجار</ns0:ref> هي التي تسري في ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_423">
+        <ns0:num>423</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا كانت حصة الشريك عملا يقدمه للشركة <ns0:obligation eId="art_423_obligation_1">وجب عليه أن يقوم بالخدمات التي تعهد بها وان يقدم حسابا عما يكون قد كسبه من وقت قيام الشركة بمزاولته العمل الذي قدم كحصة لها</ns0:obligation>.</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>غير أنه لا يكون ملزما بأن يقدم للشركة ما يكون قد حصل عليه من حق اختراع الا إذا وجد اتفاق يقضي بخلاف ذلك.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_424">
+        <ns0:num>424</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <p>إذا كانت الحصة التي قدمها الشريك هي ديون له في ذمة الغير فلا ينقض التزامه للشركة الا إذا استوفيت هذه الديون ومع ذلك <ns0:obligation eId="art_424_obligation_1">يبقى الشريك مسؤولا عن تعويض الضرر إذا لم توف الديون عند حلول أجلها</ns0:obligation>.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:part>
+  </ns0:section>
+</ns0:fragment>

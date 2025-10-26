@@ -1,0 +1,55 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:السادس
+- Chunk Type: mixed
+- Chunk Index: 44
+
+**Text to Convert:**
+- عندما يكون الملحق في مفهوم المادة 136 أعلاه، عديم الأثر المالي ويتعلق بإدخال و / أو تعديل بند تعاقدي أو أكثر، غير البنود المتعلقة بأجال التنفيذ،
+- إذا ترتب على أسباب استثنائية وغير متوقعة وخارجة عن إرادة الطرفين، اختلال التوازن الاقتصادي للعقد اختلالا معتبرا و / أو أدى إلى تأخير الأجل التعاقدي الأصلي،
+- إذا لم يكن من الممكن، وبصفة استثنائية، إبرام الملحق محل ضبط الكميات النهائية للصفقة، في الآجال التعاقدية.
+ويمكن إبرام هذا الملحق حتى بعد الاستلام المؤقت للصفقة، لكن ومهما كان الأمر ، قبل إمضاء الحساب العام والنهائي.
+تعرض الملاحق المنصوص عليها في الفقرتين 2 و 3 أعلاه، مهما تكن مبالغها، على هيئة الرقابة الخارجية القبلية للجنة الصفقات المختصة.
+المادة 139 : لا يخضع الملحق في مفهوم المادة 136 أعلاه، إلى فحص هيئات الرقابة الخارجية القبلية، إذا كان موضوعه لا يعدل تسمية الأطراف المتعاقدة والضمانات التقنية والمالية وأجل التعاقد، وكان مبلغه أو المبلغ الإجمالي لمختلف الملاحق، لا يتجاوز ، زيادة أو نقصانا، نسبة عشرة في المائة (10) من المبلغ الأصلي للصفقة.
+ويخضع الملحق لهيئة الرقابة الخارجية في حالة ما إذا تضمن خدمات تكميلية في مفهوم المادة 136 أعلاه تتجاوز مبالغها النسبة المحددة أعلاه.
+القسم السادس
+المناولة
+المادة 140 : يمكن المتعامل المتعاقد للمصلحة المتعاقدة منح تنفيذ جزء من الصفقة لمناول بواسطة عقد مناولة، حسب الشروط المنصوص عليها في هذا المرسوم.
+ومهما يكن من أمر ، لا يمكن أن تتجاوز المناولة أربعين في المائة (40%) من المبلغ الإجمالي للصفقة.
+ولا يمكن أن تكون صفقات اللوازم العادية محل مناولة ويقصد باللوازم العادية اللوازم الموجودة في السوق والتي هي غير مصنعة استنادا إلى مواصفات تقنية خصوصية أعدتها المصلحة المتعاقدة.
+المادة 141 : المتعامل المتعاقد هو المسؤول الوحيد تجاه المصلحة المتعاقدة عن تنفيذ جزء الصفقة المتعامل فيها بالمناولة.
+المادة 142 : يجب على المناول الذي يتدخل في تنفيذ صفقة عمومية أن يعلن تواجده للمصلحة المتعاقدة.
+تلزم المصلحة المتعاقدة التي تعلم بتواجد مناول غير مصرح به في مكان تنفيذ الصفقة، بإعذار المتعامل المتعاقد بتدارك هذا الوضع، في أجل ثمانية (8) أيام، وإلا اتخذت ضده تدابير قسرية.
+‫المادة 143 : يمكن اللجوء إلى المناولة ضمن الشروط الآتية :
+- يجب أن يحدد صراحة المجال الرئيسي لتدخل المناولة، بالرجوع إلى بعض المهام الأساسية التي يجب أن تنفذ من طرف المتعامل المتعاقد، في دفتر الشروط إذا أمكن ذلك وفي الصفقة. ويمكن التصريح بالمناول في العرض أو أثناء تنفيذ الصفقة. ويتم التصريح بالمناول أثناء تنفيذ الصفقة وقبول شروطه المتعلقة بالدفع طبقا للنموذج الذي يحدد بموجب قرار من الوزير المكلف بالمالية،
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,130 @@
+# Prompt 112 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:35:04.877740
+# Response Time: 59.55 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="chp_3__sec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>الرهن العقاري</ns0:heading>
+    <ns0:article eId="art_966">
+      <ns0:num>966</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_966__para_1__obligation_1">يشترط لنفاذ الرهن العقاري في حق الغير، إلى جانب تسليم الملك للدائن، أن يقيد عقد الرهن العقاري</ns0:obligation>، وتسري على هذا القيد الأحكام الخاصة بقيد الرهن الرسمي.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_967">
+      <ns0:num>967</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_967__para_1__right_1">يجوز للدائن المرتهن لعقار أن يؤجر العقار إلى الراهن دون أن يمنع ذلك من نفاذ الرهن في حق الغير</ns0:right>. فإذا اتفق على الإيجار في عقد الرهن <ns0:obligation eId="art_967__para_1__obligation_1">وجب ذكر ذلك في العقد ذاته</ns0:obligation>. وإذا اتفق عليه بعد الرهن <ns0:obligation eId="art_967__para_1__obligation_2">وجب أن يؤشر به في هامش القيد</ns0:obligation>. ولا يكون هذا التأشير ضروريا إذا جدد الإيجار تجديدا ضمنيا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_968">
+      <ns0:num>968</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_968__para_1__obligation_1">يجب على الدائن المرتهن أن يقوم بصيانة العقار وبالنفقات اللازمة لحفظه، وأن يدفع ما يستحق سنويا على العقار من ضرائب وتكاليف، على أن يستنزل من الثمار التي يحصلها قيمة ما أنفق أو يستوفي هذه القيمة من ثمن العقار في المرتبة التي يخولها له القانون</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_968__para_2__right_1">ويجوز للدائن أن يتحلل من هذه الالتزامات إذا هو تخلى عن حق الرهن</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_3__sec_5">
+    <ns0:num>الخامس</ns0:num>
+    <ns0:heading>رهن المنقول</ns0:heading>
+    <ns0:article eId="art_969">
+      <ns0:num>969</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_969__para_1__obligation_1">يشترط لنفاذ رهن المنقول في حق الغير إلى جانب انتقال الحيازة إلى الدائن، أن يدون العقد في ورقة ثابتة التاريخ يبين فيها المبلغ المضمون بالرهن والعين المرهونة بيانا كافيا</ns0:obligation>، ويحدد هذا التاريخ الثابت مرتبة الدائن المرتهن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_970">
+      <ns0:num>970</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تسري على الرهن المنقول، الأحكام المتعلقة بالآثار التي تترتب على حيازة المنقولات المادية والسندات لحاملها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وبوجه خاص <ns0:right eId="art_970__para_2__right_1">يكون للمرتهن حسن النية أن يتمسك بحقه في الرهن ولو كان الراهن لا يملك التصرف في الشيء المرهون</ns0:right>. كما <ns0:right eId="art_970__para_2__right_2">يجوز من جهة أخرى لكل حائز حسن النية أن يتمسك بالحق الذي كسبه على الشيء المرهون ولو كان ذلك لاحقا لتاريخ الرهن</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_971">
+      <ns0:num>971</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان الشيء مهددا بالهلاك أو التلف أو نقص القيمة بحيث يخشى أن يصبح غير كاف لضمان حق الدائن ولم يطلب الراهن رده إليه مقابل شيء آخر يقدم بدله، <ns0:right eId="art_971__para_1__right_1">جاز للدائن أو للراهن أن يطلب من القاضي الترخيص له في بيعه بالمزاد العلني أو بسعره في السوق</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويفصل القاضي في أمر إيداع الثمن عند الترخيص في البيع وينتقل حق الدائن في هذه الحالة من الشيء إلى الثمن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_972">
+      <ns0:num>972</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_972__para_1__right_1">يجوز للراهن إذا عرضت فرصة لبيع الشيء المرهون وكان البيع صفقة رابحة، أن يطلب من القاضي الترخيص في بيع هذا الشيء، ولو كان ذلك قبل حلول أجل الدين</ns0:right>، ويحدد القاضي عند الترخيص شروط البيع ويفصل في أمر إيداع الثمن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_973">
+      <ns0:num>973</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_973__para_1__right_1">يجوز للدائن المرتهن إذا لم يستوف حقه أن يطلب من القاضي الترخيص له في بيع الشيء المرهون بالمزاد العلني أو بسعره في السوق</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_973__para_2__right_1">ويجوز له أيضا أن يطلب من القاضي أن يأمر بتمليكه الشيء وفاء للدين على أن يحسب عليه بقيمته حسب تقدير الخبراء</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_974">
+      <ns0:num>974</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تسري الأحكام السابقة إذا لم تتعارض مع أحكام القوانين التجارية والأحكام الخاصة بالمنشآت المرخص لها بالتسليف على الرهن وأحكام القوانين واللوائح المتعلقة بأحوال خاصة في رهن المنقول.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_975">
+      <ns0:num>975</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يكون <ns0:def eId="art_975__para_1__def_1">رهن الدين</ns0:def> نافذا في حق المدين إلا باعلان هذا الرهن إليه أو بقبوله له وفقا <ns0:ref href="#art_241">للمادة 241</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا يكون نافذا في حق الغير إلا بتسليم سند الدين المرهون إلى المرتهن، وتحسب للرهن مرتبته من التاريخ الثابت للاعلان أو القبول.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>
+```

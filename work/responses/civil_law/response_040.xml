@@ -1,0 +1,162 @@
+<ns0:section eId="sec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:article eId="art_324-bis-7">
+    <ns0:num>324 مكرر 7</ns0:num>
+    <ns0:heading>
+      <ns0:status>جديدة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_324-bis-7__para_1__def_1">يعتبر العقد الرسمي حجة بين الاطراف حتى ولو لم يعبر فيه الا ببيانات على سبيل الاشارة، شريطة أن يكون لذلك علاقة مباشرة مع الاجراء.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>ولا يمكن استعمال البيانات التي ليست لها صلة بالاجراء سوى كبداية للثبوت.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_325">
+    <ns0:num>325</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_325__para_1__def_1">إذا كان أصل الورقة الرسمية موجودا، فإن صورتها الرسمية خطية كانت أو فوتوغرافية تكون حجة بالقدر الذي تكون فيه مطابقة للأصل.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>وتعتبر الصورة مطابقة للأصل ما لم ينازع في ذلك أحد الطرفين، فإن وقع تنازع ففي هذه الحالة تراجع الصورة على الأصل.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_326">
+    <ns0:num>326</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>إذا لم يوجد أصل الورقة الرسمية كانت الصورة حجة على الوجه الآتي :</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_326__para_2__def_1">يكون للصور الرسمية الاصلية تنفيذية كانت أو غير تنفيذية حجية الأصل متى كان مظهرها الخارجي لا يسمح بالشك في مطابقتها للأصل.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>ويكون للصور الرسمية المأخوذة من الصور الاصلية الحجية ذاتها ولكن <ns0:right eId="art_326__para_3__right_1">يجوز في هذه الحالة لكل من الطرفين أن يطلب مراجعتها على الصورة الاصلية التي أخذت منها</ns0:right>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>أما ما يؤخذ من صور رسمية للصورة المأخوذة من النسخ الأولى فلا يعتد به الا لمجرد الاستئناس تبعا للظروف.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_326-bis-1">
+    <ns0:num>326 مكرر 1</ns0:num>
+    <ns0:heading>
+      <ns0:status>جديدة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>
+            <ns0:def eId="art_326-bis-1__para_1__def_1">يعتبر تقييد العقد الوارد في السجلات العمومية الا كبداية للاثبات بالكتابة</ns0:def> و<ns0:obligation eId="art_326-bis-1__para_1__obligation_1">يجب لذلك</ns0:obligation>:</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:num>1 -</ns0:num>
+          <ns0:p>أن يثبت انه تم فقد جميع أصول الموثق للسنة التي يبدو انه تم تحرير العقد خلالها، أو أن يثبت أن فقدان أصل هذا العقد قد كان نتيجة حادث خاص.</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:num>2 -</ns0:num>
+          <ns0:p>أن يكون فهرس قانوني لدى الموثق، يبين فيه أن العقد قد حرر في نفس التاريخ.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>وعندما يقبل الاثبات بالبينة باقتران هاتين الحالتين <ns0:obligation eId="art_326-bis-1__para_3__obligation_1">يصبح من الضروري الاستماع لمن كان شاهدا على العقد أن كان على قيد الحياة</ns0:obligation>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_326-bis-2">
+    <ns0:num>326 مكرر 2</ns0:num>
+    <ns0:heading>
+      <ns0:status>جديدة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_326-bis-2__para_1__def_1">يعتبر العقد غير رسمي بسبب عدم كفاءة أو أهلية الضابط العمومي أو انعدام الشكل، كمحرر عرفي إذا كان موقعا من قبل الاطراف.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_327">
+    <ns0:num>327</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>
+            <ns0:def eId="art_327__para_1__def_1">يعتبر العقد العرفي صادرا ممن كتبه أو وقعه أو وضع عليه بصمة إصبعه ما لم ينكر صراحة ما هو منسوب إليه</ns0:def>، أما ورثته أو خلفه فلا يطلب منهم الإنكار ويكفي أن يحلفوا يمينا بأنهم لا يعلمون أن الخط أو الإمضاء أو البصمة هو لمن تلقوا منه هذا الحق.</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>ويعتد بالتوقيع الإلكتروني وفق الشروط المذكورة في <ns0:ref href="#art_323-bis-1">المادة 323 مكرر 1</ns0:ref> أعلاه.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_328">
+    <ns0:num>328</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>
+            <ns0:def eId="art_328__para_1__def_1">لا يكون العقد العرفي حجة على الغير في تاريخه إلا منذ أن يكون له تاريخ ثابت</ns0:def>، ويكون تاريخ العقد ثابتا ابتداء :</p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:num>- </ns0:num>
+          <ns0:p>من يوم تسجيله،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:num>- </ns0:num>
+          <ns0:p>من يوم ثبوت مضمونه في عقد آخر حرره موظف عام،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:num>- </ns0:num>
+          <ns0:p>من يوم التأشير عليه على يد ضابط عام مختص،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:num>- </ns0:num>
+          <ns0:p>من يوم وفاة أحد الذين لهم على العقد خط و امضاء.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:content>
+          <p>غير أنه <ns0:right eId="art_328__para_3__right_1">يجوز للقاضي تبعا للظروف، رفض تطبيق هذه الأحكام فيما يتعلق بالمخالصة</ns0:right>.</p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_329">
+    <ns0:num>329</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_329__para_1__def_1">تكون للرسائل الموقع عليها قيمة الاوراق العرفية من حيث الاثبات.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_329__para_2__def_1">وتكون للبرقيات هذه القيمة أيضا إذا كان أصلها المودع في مكتب التصدير موقعا عليه من مرسلها، وتعتبر البرقية مطابقة لأصلها حتى يقوم الدليل على عكس ذلك.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_329__para_3__def_1">وإذا تلف أصل البرقية فلا تعتبر نسختها الا لمجرد الاستئناس.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:section>

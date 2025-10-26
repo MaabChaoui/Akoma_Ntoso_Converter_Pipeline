@@ -1,0 +1,60 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الخامس > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 34
+
+**Text to Convert:**
+‫القسم الثاني
+التجديد والانابة
+المادة 287 : يتجدد الالتزام :
+- بتغيير الدين إذا اتفق الطرفان على استبدال الالتزام الأصلي بالتزام جديد يختلف عنه في محله أو في مصدره
+- بتغيير المدين إذا اتفق الدائن والغير على أن يكون هذا الأخير مدينا مكان المدين الأصلي على أن تبرأ ذمة المدين الأصلي دون حاجة لرضائه، أو إذا حصل المدين على رضا الدائن بشخص أجنبي قبل أن يكون هو المدين الجديد،
+- بتغيير الدائن إذا اتفق الدائن والمدين والغير على أن يكون هذا الأخير هو الدائن الجديد.
+المادة 288 : لا يتم التجديد الا إذا كان الالتزامان القديم والجديد قد خلا كل منهما من اسباب البطلان.
+أما إذا كان الالتزام القديم ناشئا عن عقد قابل للبطلان فلا يكون التجديد صحيحا الا إذا فقد الالتزام الجديد اجازة العقد واحلاله محل الالتزام القديم.
+المادة 289 : لا يفترض التجديد بل يجب الاتفاق عليه صراحة، أو استخلاصه بوضوح من الظروف.
+وبوجه خاص لا ينتج التجديد من كتابة سند بدين موجود قبل ذلك، ولو مما يحدث في الالتزام من تغييرات لا تتناول الا زمان الوفاء، أو مكانه، أو كيفية الوفاء به، ولا مما يدخل على الالتزام من تعديلات لا تتناول الا التأمينات، ما لم يكن هناك اتفاق يقضي بغير ذلك.
+المادة 290 : لا يعد مجرد تقييد الالتزام في حساب جار تجديدا.
+وإنما يتجدد الالتزام إذا قطع رصيد الحساب، وتم اقراره على انه إذا كان الدين مكفولا بتأمين خاص فإن هذا التأمين يبقى ما لم يتفق على غير ذلك.
+المادة 291 : يترتب على التجديد انقضاء الالتزام الأصلي بتوابعه، وانشاء التزام جديد مكانه.
+ولا تنتقل التأمينات التي تكفل تنفيذ الالتزام الأصلي الا بنص في القانون أو الا إذا تبين من الاتفاق أو من الظروف أن نية المتعاقدين انصرفت إلى غير ذلك.
+المادة 292 : إذا قدم المدين تأمينات حقيقية لكفالة الالتزام القديم فإن الاتفاق على نقل هذه التأمينات إلى الالتزام الجديد تراعى فيه الأحكام الآتية :
+- إذا كان التجديد بتغيير الدين جاز للدائن وللمدين الاتفاق على انتقال التأمينات للالتزام الجديد، في الحدود التي لا تلحق ضررا بالغير،
+- إذا كان التجديد بتغيير المدين جاز للدائن وللمدين الجديد الاتفاق على استبقاء التأمينات العينية دون حاجة إلى رضا المدين القديم،
+إذا كان التجديد بتغيير الدائن جاز للاطراف الثلاثة المتعاقدين الاتفاق على استبقاء التأمينات.
+ولا يكون الاتفاق على انتقال التأمينات العينية نافذا في حق الغير، الا إذا تم مع التجديد في وقت واحد، مع مراعاة الأحكام المتعلقة بالتسجيل.
+المادة 293 : لا تنتقل الكفالة العينية، أو الشخصية، ولا التضامن إلى الالتزام الجديد الا إذا رضي بذلك الكفلاء والمدينون المتضامنون.
+‫المادة 294 : تتم الانابة إذا حصل المدين على رضاء الدائن بشخص أجنبي يلتزم بوفاء الدين مكان المدين.
+ولا تقتضي الانابة أن تكون هناك حتما مديونية سابقة بين المدين والغير.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

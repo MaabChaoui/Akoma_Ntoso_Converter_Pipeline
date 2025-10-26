@@ -1,0 +1,242 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:heading>أصحاب السدس</ns0:heading>
+  <ns0:article eId="book_3_chp_2_art_149">
+    <ns0:num>149</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>أصحاب السدس سبعة هم :</ns0:p>
+      </ns0:paragraph>
+      <ns0:list eId="book_3_chp_2_art_149__list_1">
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_1">
+          <ns0:num>1-</ns0:num>
+          <ns0:p>الأب بشرط وجود الولد، أو ولد الابن ذكرا كان أو أنثى،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_2">
+          <ns0:num>2-</ns0:num>
+          <ns0:p>الأم بشرط وجود فرع وارث أو عدد من الإخوة سواء كانوا وارثين أو محجوبين،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_3">
+          <ns0:num>3-</ns0:num>
+          <ns0:p>الجد للأب عند وجود الولد، أو ولد الابن، وعند عدم وجود الأب،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_4">
+          <ns0:num>4-</ns0:num>
+          <ns0:p>الجدة سواء لأب أو لأم وكانت منفردة، فان اجتمعت جدتان وكانتا في درجة واحدة قسم السدس
+            بينهما، أو كانت التي للأم أبعد، فان كانت هي الأقرب اختصت بالسدس،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_5">
+          <ns0:num>5-</ns0:num>
+          <ns0:p>بنت الابن ولو تعددت بشرط أن تكون مع بنت واحدة وأن لا يكون معها ابن ابن في درجتها،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_6">
+          <ns0:num>6-</ns0:num>
+          <ns0:p>الأخت للأب ولو تعددت بشرط أن تكون مع شقيقة واحدة، وانفرادها عن الأخ للأب، والأب
+            والولد ذكرا كان أو أنثى</ns0:p>
+        </ns0:item>
+        <ns0:item eId="book_3_chp_2_art_149__list_1__item_7">
+          <ns0:num>7-</ns0:num>
+          <ns0:p>الأخ للأم بشرط أن يكون منفردا ذكرا كان أو أنثى، وعدم وجود الأصل والفرع الوارث.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:chapter eId="book_3_chp_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الفصل الثالث</ns0:heading>
+    <ns0:heading>العصبة</ns0:heading>
+    <ns0:article eId="book_3_chp_3_art_150">
+      <ns0:num>150</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_3_art_150__def_1">العاصب هو من يستحق التركة كلها عند إنفراده،
+            أو ما بقى منها بعد أخذ أصحاب الفروض حقوقهم،</ns0:def> وان استغرقت الفروض التركة فلا شيء
+            له.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_3_art_151">
+      <ns0:num>151</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>العصبة ثلاثة أنواع :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_3_art_151__list_1">
+          <ns0:item eId="book_3_chp_3_art_151__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:p>عاصب بنفسه،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_151__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:p>عاصب بغيره.</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_151__list_1__item_3">
+            <ns0:num>3-</ns0:num>
+            <ns0:p>عاصب غيره.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>العاصب بنفسه</ns0:heading>
+    <ns0:article eId="book_3_chp_3_art_152">
+      <ns0:num>152</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_3_art_152__def_1">العاصب بنفسه هو كل ذكر ينتمي إلى الهالك،
+              بواسطة ذكر.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_3_art_153">
+      <ns0:num>153</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>العصبة بالنفس أربع جهات يقدم بعضها على بعض عند الاجتماع حسب الترتيب الآتي:</ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_3_art_153__list_1">
+          <ns0:item eId="book_3_chp_3_art_153__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:p>جهة البنوة وتشمل الابن وابن الابن مهما نزلت درجته،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_153__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:p>جهة الأبوة وتشمل الأب، والجد الصحيح مهما علا . مع مر اعاة أحوال الجد،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_153__list_1__item_3">
+            <ns0:num>3-</ns0:num>
+            <ns0:p>جهة الأخوة وتشمل الإخوة الأشقاء أو لأب وأبناءهم مهما نزلوا،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_153__list_1__item_4">
+            <ns0:num>4-</ns0:num>
+            <ns0:p>جهة العمومة وتشمل أعمام الميت، وأعمام أبيه، وأعمام جده مهما علا، وأبناءهم مهما
+              نزلوا.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_3_art_154">
+      <ns0:num>154</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا كان الموجود من العصبة أكثر من واحد واتحدوا في الجهة كان الترجيح بينهم بالدرجة
+            فيقدم أقربهم درجة إلى الميت، وإذا اتحدوا في الجهة والدرجة كان الترجيح بقوة القرابة فمن
+            كان ذا قرابتين قدم على من كان ذا قرابة واحدة، وإذا اتحدوا في الجهة والدرجة والقرابة
+            ورثوا بالتعصيب واشتركوا في المال بالسوية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>العاصب بغيره</ns0:heading>
+    <ns0:article eId="book_3_chp_3_art_155">
+      <ns0:num>155</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_3_art_155__def_1">العاصب بغيره هو كل أنثى عصبها ذكر وهي :</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_3_art_155__list_1">
+          <ns0:item eId="book_3_chp_3_art_155__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:p>البنت مع أخيها،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_155__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:p>بنت الابن مع أخيها، أو ابن عمها المساوي لها في الدرجة أو ابن ابن عمها الأسفل درجة
+              بشرط أن لا ترث بالفرض،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_155__list_1__item_3">
+            <ns0:num>3-</ns0:num>
+            <ns0:p>الأخت الشقيقة مع أخيها الشقيق،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_3_art_155__list_1__item_4">
+            <ns0:num>4-</ns0:num>
+            <ns0:p>الأخت لأب مع أخيها لأب.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+          <ns0:p>وفي كل هذه الأحوال، يكون الإرث للذكر مثل حظ الأنثيين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>العاصب مع غيره</ns0:heading>
+    <ns0:article eId="book_3_chp_3_art_156">
+      <ns0:num>156</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_3_art_156__def_1">العاصب مع غيره : الأخت الشقيقة، أو لأب وإن
+              تعددت عند وجود واحدة فأكثر من بنات الصلب، أو بنات الابن بشرط عدم وجود الأخ المساوي لها
+              في الدرجة، أو الجد.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_3_art_157">
+      <ns0:num>157</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا تكون الأخت لأب عاصبة إلا عند عدم وجود أخت شقيقة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_3_chp_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>الفصل الرابع</ns0:heading>
+    <ns0:heading>أحوال الجد</ns0:heading>
+    <ns0:article eId="book_3_chp_4_art_158">
+      <ns0:num>158</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا اجتمع الجد العاصب مع الإخوة الأشقاء، أو مع الإخوة للأب ذكورا أو إناثا أو
+            مختلطين فله الأفضل من جميع ثلث المال أو المقاسمة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا اجتمع مع الإخوة وذوي الفروض فله الأفضل من :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_4_art_158__list_1">
+          <ns0:item eId="book_3_chp_4_art_158__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:p>سدس جميع المال،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_4_art_158__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:p>أو ثلث ما بقى بعد ذوي الفروض،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_4_art_158__list_1__item_3">
+            <ns0:num>3-</ns0:num>
+            <ns0:p>أو مقاسمة الإخوة كذكر منهم.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_3_chp_5">
+    <ns0:num>الخامس</ns0:num>
+    <ns0:heading>الفصل الخامس</ns0:heading>
+    <ns0:heading>الحجب</ns0:heading>
+    <ns0:article eId="book_3_chp_5_art_159">
+      <ns0:num>159</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_3_chp_5_art_159__def_1">الحجب هو منع الوارث من الميراث كلا أو بعضا
+              وهو نوعان :</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_5_art_159__list_1">
+          <ns0:item eId="book_3_chp_5_art_159__list_1__item_1">
+            <ns0:num>1</ns0:num>
+            <ns0:p>حجب نقصان،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_5_art_159__list_1__item_2">
+            <ns0:num>2</ns0:num>
+            <ns0:p>حجب إسقاط.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+</ns0:fragment>

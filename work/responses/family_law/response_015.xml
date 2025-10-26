@@ -1,0 +1,227 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="book_4_chp_2_art_212">
+    <ns0:num>212</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>الهبة بقصد المنفعة العامة لا رجوع فيها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:chapter eId="book_4_chp_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>الفصل الثالث</ns0:heading>
+    <ns0:heading>الوقف</ns0:heading>
+    <ns0:article eId="book_4_chp_3_art_213">
+      <ns0:num>213</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="book_4_chp_3_art_213__def_1">الوقف حبس المال عن التملك لأي شخص على وجه
+              التأبيد والتصدق.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_214">
+      <ns0:num>214</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجوز للواقف أن يحتفظ بمنفعة الشيء المحبس مدة حياته، على أن يكون مآل الوقف بعد ذلك
+            إلى الجهة المعنية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_215">
+      <ns0:num>215</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يشترط في الوقف والموقوف ما يشترط في الواهب والموهوب طبقا <ns0:ref
+              eId="book_4_chp_3_art_215__ref_1" href="#art_204">للمادتين 204</ns0:ref> و<ns0:ref
+              eId="book_4_chp_3_art_215__ref_2" href="#art_205">205</ns0:ref> من هذا القانون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_216">
+      <ns0:num>216</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجب أن يكون المال المحبس مملوكا للواقف معينا، خاليا من النزاع، ولو كان مشاعا.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_217">
+      <ns0:num>217</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يثبت الوقف بما تثبت به الوصية طبقا <ns0:ref eId="book_4_chp_3_art_217__ref_1"
+              href="#art_191">للمادة 191</ns0:ref> من هذا القانون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_218">
+      <ns0:num>218</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ينفذ شرط الواقف ما لم يتناف ومقتضيات الوقف شرعا، وإلا بطل الشرط وبقي الوقف.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_219">
+      <ns0:num>219</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>كل ما أحدثه المحبس عليه من بناء أو غرس في الحبس يعتبر من الشيء المحبس.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_3_art_220">
+      <ns0:num>220</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يبقى الحبس قائما مهما طرأ على الشيء المحبس تغيير في طبيعته.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا نتج عن التغيير تعويض ينزل منزلة الحبس.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_4_chp_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>الفصل الرابع</ns0:heading>
+    <ns0:heading>أحكام ختامية</ns0:heading>
+    <ns0:article eId="book_4_chp_4_art_221">
+      <ns0:num>221</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يطبق هذا القانون على كل المواطنين الجزائريين وعلى غيرهم من المقيمين بالجزائر مع
+            مراعاة الأحكام الواردة في القانون المدني.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_4_art_222">
+      <ns0:num>222</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>كل ما لم يرد النص عليه في هذا القانون يرجع فيه إلى أحكام الشريعة الإسلامية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_4_art_223">
+      <ns0:num>223</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تلغى جميع الأحكام المخالفة لهذا القانون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_4_chp_4_art_224">
+      <ns0:num>224</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ينشر هذا القانون في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:conclusions>
+    <ns0:container name="location_date">
+      <ns0:paragraph>
+        <ns0:p>حرر بالجزائر في 9 رمضان عام 1404 الموافق 9 يونيو سنة 1984.</ns0:p>
+      </ns0:paragraph>
+    </ns0:container>
+    <ns0:signature>
+      <ns0:p>الشاذلي بن جديد</ns0:p>
+    </ns0:signature>
+  </ns0:conclusions>
+  <ns0:doc eId="decree_2006_06_15">
+    <ns0:num>المرسوم التنفيذي رقم 06-15 المؤرخ في 13 ربيع الثاني عام 1427 الموافق 11 مايو سنة 2006،
+      يحدد شروط وكيفيات تطبيق أحكام المادة 7 مكرر من القانون رقم 84-11 المؤرخ في 9 رمضان عام 1404
+      الموافق سنة 1984</ns0:num>
+    <ns0:heading>والمتضمن قانون الأسرة</ns0:heading>
+    <ns0:preamble>
+      <ns0:formula name="preamble">
+        <ns0:p>إن رئيس الحكومة</ns0:p>
+      </ns0:formula>
+      <ns0:formula name="enactingFormula">
+        <ns0:p>يرسم ما يأتي :</ns0:p>
+      </ns0:formula>
+    </ns0:preamble>
+    <ns0:body>
+      <ns0:article eId="decree_2006_06_15__art_1">
+        <ns0:num>الأولى</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يهدف هذا المرسوم إلي تحديد شروط وكيفيات تطبيق أحكام <ns0:ref
+                eId="decree_2006_06_15__art_1__ref_1" href="#law_1984_84_11_art_7_bis">المادة 7 مكرر
+              من القانون رقم 84-11 المؤرخ في 9 رمضان عام 1404 الموافق 9 يونيو سنة 1984</ns0:ref>
+              والمذكور أعلاه.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="decree_2006_06_15__art_2">
+        <ns0:num>2</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يجب على كل طالب من طالبي الزواج أن يقدم شهادة طبية، لا يزيد تاريخها عن ثلاثة (3)
+              أشهر تثبت خضوعه للفحوصات الطبية المنصوص عليها في هذا المرسوم.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>يسلم الشهادة المنصوص عليها في هذه المادة طبيب، حسب النموذج الموفق بهذا المرسوم.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="decree_2006_06_15__art_3">
+        <ns0:num>3</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا يجوز للطبيب أن يسلم الشهادة الطبية المنصوص عليها في <ns0:ref
+                eId="decree_2006_06_15__art_3__ref_1" href="#decree_2006_06_15__art_2">المادة 2
+              أعلاه</ns0:ref>، إلا بناء على نتائج :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list eId="decree_2006_06_15__art_3__list_1">
+            <ns0:item eId="decree_2006_06_15__art_3__list_1__item_1">
+              <ns0:p>- فحص عيادي شامل،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="decree_2006_06_15__art_3__list_1__item_2">
+              <ns0:p>- تحليل فصيلة الدم (ABO + rhésus)</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="decree_2006_06_15__art_4">
+        <ns0:num>4</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يمكن أن ينصب الفحص الطبي على السوابق الوراثية قصد الكشف عن بعض العيوب و/ أو
+              القابلية للإصابة ببعض الأمراض.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>وزيادة على ذلك، يمكن أن يقترح الطبيب على المعني إجراء فحوصات للكشف عن بعض الأمراض
+              التي يمكن أن تشكل خطر الانتقال إلى الزوج و / أو الذرية، وذلك بعد إعلامه بمخاطر العدوى
+              منها.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="decree_2006_06_15__art_5">
+        <ns0:num>5</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يبلغ الطبيب الشخص الذي خضع للفحص بملاحظاته ونتائج الفحوصات التي تم إجراؤها طبقا <ns0:ref
+                eId="decree_2006_06_15__art_5__ref_1" href="#decree_2006_06_15__art_3">للمادة 3
+              أعلاه</ns0:ref>، ويتم إعداد شهادة طبية بذلك تسلم إلى المعني.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="decree_2006_06_15__art_6">
+        <ns0:num>6</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا يجوز للموثق أو ضابط الحالة المدنية تحرير عقد الزواج، إلا بعد أن يقدم طالبا
+              الزواج الشهادة الطبية المنصوص عليها في هذا المرسوم.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:body>
+  </ns0:doc>
+</ns0:fragment>

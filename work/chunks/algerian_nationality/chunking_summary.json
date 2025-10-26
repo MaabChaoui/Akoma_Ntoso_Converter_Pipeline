@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-10-24T18:53:55.201584",
+  "input_file": "/home/maab/Documents/pfe/gemini/laws/algerian_nationality.txt",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/chunks/algerian_nationality",
+  "total_lines": 159,
+  "total_chunks": 5,
+  "max_chunk_size": 3000,
+  "chunks": [
+    {
+      "index": 0,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2883
+    },
+    {
+      "index": 1,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2927
+    },
+    {
+      "index": 2,
+      "type": "mixed",
+      "articles_count": 17,
+      "size": 2631
+    },
+    {
+      "index": 3,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2994
+    },
+    {
+      "index": 4,
+      "type": "mixed",
+      "articles_count": 2,
+      "size": 256
+    }
+  ]
+}

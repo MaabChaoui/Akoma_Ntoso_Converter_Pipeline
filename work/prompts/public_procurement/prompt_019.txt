@@ -1,0 +1,63 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 19
+
+**Text to Convert:**
+المادة 63 : تضع المصلحة المتعاقدة تحت تصرف المؤسسات دفتر الشروط والوثائق المنصوص عليها في المادة 64
+أدناه.
+ويجب أن يسحب دفتر الشروط من طرف المرشح أو المتعهد أو من طرف ممثليهما المعينين لذلك. ويجب أن يسحب دفتر الشروط، في إطار تجمع مؤقت لمؤسسات، من طرف الوكيل أو من طرف ممثله المعين لذلك، إلا إذا تم الاتفاق على خلاف ذلك في اتفاقية التجمع.
+ويمكن أن ترسل هذه الوثائق إلى المترشح الذي يطلبها.
+المادة 64 : يحتوي ملف استشارة المؤسسات الذي يوضع تحت تصرف المتعهدين على جميع المعلومات الضرورية التي تمكنهم من تقديم عروض مقبولة، لا سيما ما يأتي
+- الوصف الدقيق لموضوع الخدمات المطلوبة أو كل المتطلبات بما في ذلك المواصفات التقنية وإثبات المطابقة، والمقاييس التي يجب أن تتوفر في المنتجات أو الخدمات، وكذلك التصاميم والرسوم والتعليمات الضرورية، إن اقتضى الأمر ذلك،
+- الشروط ذات الطابع الاقتصادي والتقني، والضمانات المالية، حسب الحالة،
+- المعلومات أو الوثائق التكميلية المطلوبة من المتعهدين،
+- اللغة أو اللغات الواجب استعمالها في تقديم التعهدات والوثائق التي تصاحبها،
+- كيفيات التسديد وعملة العرض، إذا اقتضى الأمر،
+- كل الكيفيات الأخرى والشروط التي تحددها المصلحة المتعاقدة والتي يجب أن تخضع لها الصفقة،
+- الأجل الممنوح لتحضير العروض،
+- أجل صلاحية العروض أو الأسعار،
+- تاريخ وآخر ساعة لإيداع العروض والشكلية الحجية المعتمدة فيه،
+- تاريخ وساعة فتح الأظرفة،
+- العنوان الدقيق حيث يجب أن تودع التعهدات.
+المادة 65 : يحرر إعلان طلب العروض باللغة العربية وبلغة أجنبية واحدة، على الأقل. كما ينشر، إجباريا، في النشرة الرسمية لصفقات المتعامل العمومي(ن.ر.ص.م.ع) وعلى الأقل، في جريدتين يوميتين وطنيتين موزعتين على المستوى الوطني.
+يدرج إعلان المنح المؤقت للصفقة في الجرائد التي نشر فيها إعلان طلب العروض، عندما يكون ذلك ممكنا، مع تحديد السعر وأجال الإنجاز وكل العناصر التي سمحت باختيار حائز الصفقة العمومية.
+يمكن إعلان طلبات عروض الولايات والبلديات والمؤسسات العمومية الموضوعة تحت وصايتها والتي تتضمن صفقات أشغال أو لوازم ودراسات أو خدمات يساوي مبلغها تبعا لتقدير إداري، على التوالي، مائة مليون دينار (100.000.000 دج) أو يقل عنها وخمسين مليون دينار (50.000.000 دج) أو يقل عنها ، أن تكون محل إشهار محلي، حسب الكيفيات الآتية :
+* نشر إعلان طلب العروض في يوميتين محليتين أو جهويتين، و
+* إلصاق إعلان طلب العروض بالمقرات المعنية :
+- للولاية،
+- لكافة بلديات الولاية،
+- لغرف التجارة والصناعة والصناعة التقليدية والحرف، والفلاحة للولاية،
+- للمديرية التقنية المعنية في الولاية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

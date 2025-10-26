@@ -1,0 +1,48 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > chapter:الثاني > section:الأول
+- Chunk Type: mixed
+- Chunk Index: 107
+
+**Text to Convert:**
+الباب الثاني
+حق التخصيص
+الفصل الأول
+انشاء حق التخصيص
+المادة 937 : يجوز لكل دائن بيده حكم واجب التنفيذ صادر في أصل الدعوى يلزم المدين بشيء معين، أن يحصل على حق تخصيص بعقارات مدينة ضمانا لأصل الدين والمصاريف.
+ولا يجوز للدائن بعد موت المدين أخذ تخصيص على عقار في التركة.
+المادة 938 : لا يجوز الحصول على حق تخصيص بناء على حكم صادر من محكمة أجنبية أو على قرار صادر من محكمتين إلا إذا أصبح حكم القرار واجب التنفيذ.
+المادة 939 : يجوز الحصول على حق تخصيص بناء على حكم يثبت صلحا أو اتفاقا تم بين الطرفين.
+‫المادة 940 : لا يجوز أخذ حق التخصيص إلا على عقار أو عقارات معينة مملوكة للمدين وقت قيد هذا الحق وجائز بيعها بالمزاد العلني.
+المادة 941 : على الدائن الذي يريد أخذ تخصيص على عقارات مدينة أن يقدم عريضة بذلك إلى رئيس المحكمة التي تقع في دائرتها العقارات التي يريد التخصيص بها.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,132 @@
+# XML Parsing Error - Prompt 0, Attempt 1
+# Error: XML parsing error: XML or text declaration not at start of entity: line 1, column 6
+# Timestamp: 2025-10-25T13:29:48.553919
+# ============================================================
+
+## Raw Response:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:doc name="akomantoso" type="law">
+    <ns0:meta>
+      <ns0:identification source="#sp">
+        <ns0:FRBRWork>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/!main"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8"/>
+          <ns0:FRBRdate date="1975-09-26" name="publication"/>
+          <ns0:FRBRauthor href="#rchp" as="#author"/>
+          <ns0:FRBRcountry value="dz"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/ara@2007-01-01/!main"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8/ara@2007-01-01"/>
+          <ns0:FRBRdate date="2007-01-01" name="edition"/>
+          <ns0:FRBRauthor href="#sgg" as="#editor"/>
+          <ns0:FRBRlanguage language="ara"/>
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/ara@2007-01-01/!main.xml"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8/ara@2007-01-01.xml"/>
+          <ns0:FRBRdate date="2024-05-24" name="generation"/>
+          <ns0:FRBRauthor href="#sp" as="#generator"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+      <ns0:references source="#sp">
+        <ns0:TLCOrganization eId="rchp" href="/ontology/organization/dz/rchp" showAs="رئاسة الجمهورية"/>
+        <ns0:TLCOrganization eId="sgg" href="/ontology/organization/dz/sgg" showAs="الأمانة العامة للحكومة"/>
+      </ns0:references>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:p eId="preface_p_1">الجمهورية الجزائرية الديمقراطية الشعبية</ns0:p>
+      <ns0:p eId="preface_p_2">رئاسة الجمهورية</ns0:p>
+      <ns0:p eId="preface_p_3">الأمانة العامة للحكومة</ns0:p>
+      <ns0:docTitle eId="main-title">القانون المدني</ns0:docTitle>
+      <ns0:docDate eId="doc-date" date="2007-01-01">سنة 2007</ns0:docDate>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:p eId="preamble_p_1">الأمر رقم 75-8 المؤرخ في 20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975، المتضمن القانون المدني، المعدل والمتمم</ns0:p>
+      <ns0:formula name="invocation" eId="formula_1">
+        <ns0:p>باسم الشعب</ns0:p>
+      </ns0:formula>
+      <ns0:formula name="enactingAuthority" eId="formula_2">
+        <ns0:p>إن رئيس الحكومة، رئيس مجلس الوزراء،</ns0:p>
+      </ns0:formula>
+      <ns0:recitals eId="recitals_1">
+        <ns0:recital eId="recital_1">
+          <ns0:p>- بناء على تقرير وزير العدل، حامل الأختام،</ns0:p>
+        </ns0:recital>
+        <ns0:recital eId="recital_2">
+          <ns0:p>- وبعد استطلاع رأي مجلس الوزراء،</ns0:p>
+        </ns0:recital>
+      </ns0:recitals>
+      <ns0:enactingFormula eId="enactingFormula_1">
+        <ns0:p>يأمر بما يلي :</ns0:p>
+      </ns0:enactingFormula>
+    </ns0:preamble>
+    <ns0:body/>
+  </ns0:doc>
+</ns0:akomaNtoso>
+```
+
+## Cleaned Response:
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:doc name="akomantoso" type="law">
+    <ns0:meta>
+      <ns0:identification source="#sp">
+        <ns0:FRBRWork>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/!main"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8"/>
+          <ns0:FRBRdate date="1975-09-26" name="publication"/>
+          <ns0:FRBRauthor href="#rchp" as="#author"/>
+          <ns0:FRBRcountry value="dz"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/ara@2007-01-01/!main"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8/ara@2007-01-01"/>
+          <ns0:FRBRdate date="2007-01-01" name="edition"/>
+          <ns0:FRBRauthor href="#sgg" as="#editor"/>
+          <ns0:FRBRlanguage language="ara"/>
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRthis value="/dz/law/1975-09-26/75-8/ara@2007-01-01/!main.xml"/>
+          <ns0:FRBRuri value="/dz/law/1975-09-26/75-8/ara@2007-01-01.xml"/>
+          <ns0:FRBRdate date="2024-05-24" name="generation"/>
+          <ns0:FRBRauthor href="#sp" as="#generator"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+      <ns0:references source="#sp">
+        <ns0:TLCOrganization eId="rchp" href="/ontology/organization/dz/rchp" showAs="رئاسة الجمهورية"/>
+        <ns0:TLCOrganization eId="sgg" href="/ontology/organization/dz/sgg" showAs="الأمانة العامة للحكومة"/>
+      </ns0:references>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:p eId="preface_p_1">الجمهورية الجزائرية الديمقراطية الشعبية</ns0:p>
+      <ns0:p eId="preface_p_2">رئاسة الجمهورية</ns0:p>
+      <ns0:p eId="preface_p_3">الأمانة العامة للحكومة</ns0:p>
+      <ns0:docTitle eId="main-title">القانون المدني</ns0:docTitle>
+      <ns0:docDate eId="doc-date" date="2007-01-01">سنة 2007</ns0:docDate>
+    </ns0:preface>
+    <ns0:preamble>
+      <ns0:p eId="preamble_p_1">الأمر رقم 75-8 المؤرخ في 20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975، المتضمن القانون المدني، المعدل والمتمم</ns0:p>
+      <ns0:formula name="invocation" eId="formula_1">
+        <ns0:p>باسم الشعب</ns0:p>
+      </ns0:formula>
+      <ns0:formula name="enactingAuthority" eId="formula_2">
+        <ns0:p>إن رئيس الحكومة، رئيس مجلس الوزراء،</ns0:p>
+      </ns0:formula>
+      <ns0:recitals eId="recitals_1">
+        <ns0:recital eId="recital_1">
+          <ns0:p>- بناء على تقرير وزير العدل، حامل الأختام،</ns0:p>
+        </ns0:recital>
+        <ns0:recital eId="recital_2">
+          <ns0:p>- وبعد استطلاع رأي مجلس الوزراء،</ns0:p>
+        </ns0:recital>
+      </ns0:recitals>
+      <ns0:enactingFormula eId="enactingFormula_1">
+        <ns0:p>يأمر بما يلي :</ns0:p>
+      </ns0:enactingFormula>
+    </ns0:preamble>
+    <ns0:body/>
+  </ns0:doc>
+</ns0:akomaNtoso>

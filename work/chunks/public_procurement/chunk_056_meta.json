@@ -1,0 +1,27 @@
+{
+  "index": 56,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:إلا",
+    "section:الخامس",
+    "subsection:الفرعي"
+  ],
+  "articles": [
+    "139",
+    "139",
+    "139",
+    "139",
+    "185",
+    "186",
+    "187",
+    "188",
+    "189",
+    "190",
+    "191"
+  ],
+  "start_line": 998,
+  "end_line": 1016,
+  "size": 1973,
+  "file": "chunk_056.txt"
+}

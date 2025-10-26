@@ -1,0 +1,24 @@
+{
+  "index": 17,
+  "type": "mixed",
+  "hierarchy": [
+    "chapter:الأول",
+    "chapter:السادس",
+    "section:الثالث"
+  ],
+  "articles": [
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "143",
+    "134",
+    "135",
+    "136"
+  ],
+  "start_line": 407,
+  "end_line": 434,
+  "size": 2991,
+  "file": "chunk_017.txt"
+}

@@ -1,0 +1,34 @@
+{
+  "prompt_index": 27,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 3360,
+  "timestamp": "2025-10-25T14:21:08.218575",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:17:49.215842",
+      "status": "xml_parse_error",
+      "api_response_time": 64.497356,
+      "error": "XML parsing error: not well-formed (invalid token): line 104, column 8",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:18:54.716087",
+      "status": "xml_parse_error",
+      "api_response_time": 63.891187,
+      "error": "XML parsing error: not well-formed (invalid token): line 104, column 8",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:20:00.612738",
+      "status": "xml_parse_error",
+      "api_response_time": 67.602968,
+      "error": "XML parsing error: mismatched tag: line 69, column 195",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: mismatched tag: line 69, column 195"
+}

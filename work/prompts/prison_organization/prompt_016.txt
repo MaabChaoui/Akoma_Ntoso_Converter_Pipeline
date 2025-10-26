@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:الخامس > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 16
+
+**Text to Convert:**
+المادة 125 : يجوز لمدير مركز إعادة تربية وإدماج الأحداث، أو مدير المؤسسة العقابية أن يمنح للحدث المحبوس، أثناء فصل الصيف، إجازة لمدة ثلاثين (30) يوما يقضيها عند عائلته، أو بإحدى المخيمات الصيفية أو مراكز الترفيه، مع إخطار لجنة إعادة التربية المنصوص عليها في المادة 126 من هذا القانون.
+‫يمكن المدير أيضا، منح الحدث المحبوس حسن السيرة والسلوك عطلا استثنائية بمناسبة الأعياد الوطنية والدينية لقضائها مع عائلته، غير أنه لا يمكن في جميع الأحوال، أن يتجاوز مجموع مدد العطل الاستثنائية عشرة (10) أيام في كل ثلاثة (3) أشهر.
+القسم الثاني
+لجنة إعادة التربية
+المادة 126 : تحدث لدى كل مركز لإعادة التربية وإدماج الأحداث والمؤسسات العقابية المهيأة بجناح الاستقبال الأحداث، لجنة لإعادة التربية يرأسها قاضي الأحداث، وتتشكل من عضوية :
+- مدير مركز إعادة التربية وإدماج الأحداث، أو مدير المؤسسة العقابية،
+- الطبيب،
+- المختص في علم النفس،
+- المربي،
+- ممثل الوالي،
+- رئيس المجلس الشعبي البلدي أو ممثله.
+يمكن لجنة إعادة التربية أن تستعين بأي شخص من شأنه أن يفيدها في أداء مهامها.
+المادة 127 : يعين رئيس لجنة إعادة التربية، بقرار من وزير العدل، حافظ الأختام لمدة ثلاث (3) سنوات قابلة للتجديد، بناء على اقتراح من رئيس المجلس القضائي المختص.
+المادة 128 : تختص لجنة إعادة التربية على الخصوص بما يأتي :
+- إعداد برامج التعليم وفقا للبرامج الوطنية المعتمدة،
+- إعداد برامج السنوية لمحو الأمية والتكوين المهني،
+- دراسة واقتراح كل التدابير الرامية إلى تكييف وتفريد العقوبة المنصوص عليها في هذا القانون،
+- تقييم تنفيذ تطبيق برامج إعادة التربية وإعادة الإدماج الاجتماعي.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

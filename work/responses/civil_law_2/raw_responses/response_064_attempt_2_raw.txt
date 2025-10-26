@@ -1,0 +1,108 @@
+# Prompt 64 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:20:50.296619
+# Response Time: 65.76 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="chp_9_sec_1_subsec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>انقضاء عقد المقاولة</ns0:heading>
+    <ns0:article eId="art_566">
+      <ns0:num>566</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يمكن لرب العمل أن يتحلل من العقد ويوقف التنفيذ في أي وقت قبل إتمامه. على أن يعوض المقاول عن جميع ما أنفقه من المصروفات، وما أنجزه من الأعمال وما كان يستطيع كسبه لو أنه أتم العمل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أنه يجوز للمحكمة أن تخفض مبلغ التعويض المستحق عما فات المقاول من كسب إذا كانت الظروف تجعل هذا التخفيض عادلا، ويتعين عليها بوجه خاص أن ينقص منه ما يكون المقاول قد اقتصده من جراء تحلل رب العمل من العقد وما يكون قد كسبه باستخدام وقته في أمر آخر.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_567">
+      <ns0:num>567</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ينقضي عقد المقاولة باستحالة تنفيذ العمل المعقود عليه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_568">
+      <ns0:num>568</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا هلك الشيء بسبب حادث مفاجئ قبل تسليمه لرب العمل فليس للمقاول أن يطالب لا بثمن عمله ولا برد نفقاته، ويكون هلاك المادة على من قام بتوريدها من الطرفين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أما إذا كان المقاول قد أعذر بتسليم الشيء أو كان هلاك الشيء أو تلفه قبل التسليم راجعا إلى خطئه، وجب عليه أن يعوض رب العمل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا كان رب العمل هو الذي أعذر بأن يتسلم الشيء أو كان هلاك الشيء أو تلفه راجعا إلى خطإ منه أو إلى عيب في المادة التي قام بتوريدها كان هلاك المادة عليه وكان للمقاول الحق في الأجر وفي إصلاح الضرر عند الاقتضاء.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_569">
+      <ns0:num>569</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ينقضي عقد المقاولة بموت المقاول إذا أخذت بعين الاعتبار مؤهلاته الشخصية وقت التعاقد وإن كان الأمر خلاف ذلك فإن العقد لا ينتهي تلقائيا ولا يجوز لرب العمل فسخه في غير الحالات التي تطبق فيها <ns0:ref href="#art_552__para_2">المادة 552 الفقرة الثانية</ns0:ref> الا إذا لم تتوفر في ورثة المقاول الضمانات الكافية لحسن تنفيذ العمل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_570">
+      <ns0:num>570</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا انقضى العقد بموت المقاول وجب على رب العمل أن يدفع للتركة قيمة ما تم من الأعمال وما انفق لتنفيذ ما لم يتم. وذلك بقدر النفع الذي يعود عليه من هذه الأعمال والنفقات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجوز لرب العمل في نظير ذلك أن يطالب بتسلم المواد التي تم إعدادها والرسوم التي بدئ في تنفيذها، على أن يدفع عنها تعويضا عادلا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وتسري هذه الأحكام أيضا إذا بدأ المقاول في تنفيذ العمل ثم أصبح عاجزا عن إتمامه لسبب خارج عن إرادته.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="chp_9_sec_1_bis">
+    <ns0:num>الأول مكرر</ns0:num>
+    <ns0:heading>عقد التسيير</ns0:heading>
+    <ns0:subsection eId="chp_9_sec_1_bis_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>عقد التسيير</ns0:heading>
+      <ns0:article eId="art_1">
+        <ns0:num>الاولى</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_1__def_1">عقد التسيير هو العقد الذي يلتزم بموجبه متعامل يتمتع بشهرة معترف بها، يسمى مسيرا، إزاء مؤسسة عمومية اقتصادية أو شركة مختلطة الاقتصاد، بتسيير كل أملاكها أو بعضها باسمها ولحسابها مقابل أجر فيضفي عليها علامته حسب مقایسه ومعاييره، ويجعلها تستفيد من شبكاته الخاصة بالترويج والبيع.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="chp_9_sec_1_bis_subsec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>التزامات المؤسسة العمومية أو الشركة المختلطة الاقتصاد</ns0:heading>
+      <ns0:article eId="art_2">
+        <ns0:num>2</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تلتزم المؤسسة العمومية الاقتصادية أو الشركة المختلطة الاقتصاد بالمحافظة على الملك المسير في حالة جيدة طوال مدة الاستعمال، وبقاء هذا الملك حرا من أي التزام ماعدا الالتزامات التي لا تضر بحسن سيره.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:fragment>
+```

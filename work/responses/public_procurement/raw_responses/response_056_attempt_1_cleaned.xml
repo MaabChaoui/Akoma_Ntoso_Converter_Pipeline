@@ -1,0 +1,42 @@
+<ns0:subsection eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الفرعي</ns0:num>
+  <ns0:content>
+    <ns0:fragment eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56">
+      <ns0:paragraph eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56_para_1">
+        <ns0:content>
+          <ns0:p>مليون دينار (12.000.000) (دج وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56_list_1">
+        <ns0:item eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56_list_1_item_1">
+          <ns0:p>- دفتر شروط أو صفقة دراسات أو خدمات للإدارة المركزية، يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، ستة ملايين دينار (6.000.000 دج) ، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56_list_1_item_2">
+          <ns0:p>- صفقة تحتوي على البند المنصوص عليه في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref> يمكن أن يرفع تطبيقه المبلغ الأصلي إلى مقدار المبالغ المحددة أعلاه، أو أكثر من ذلك،</ns0:p>
+        </ns0:item>
+        <ns0:item eId="chp_الأول_chp_إلا_sec_الخامس_subsec_الفرعي_frag_56_list_1_item_3">
+          <ns0:p>- ملحق يرفع المبلغ الأصلي للصفقة إلى المستويات المحددة أعلاه، أو أكثر من ذلك في حدود المستويات المبينة في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:fragment>
+    <ns0:article eId="art_185">
+      <ns0:num>185</ns0:num>
+      <ns0:content>
+        <ns0:paragraph eId="art_185_para_1">
+          <ns0:content>
+            <ns0:p>تتشكل <ns0:def eId="art_185_para_1_def_1">اللجنة القطاعية للصفقات</ns0:def> كما يأتي :</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list eId="art_185_list_1">
+          <ns0:item eId="art_185_list_1_item_1">
+            <ns0:p>- الوزير المعني أو ممثله، رئيسا،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_185_list_1_item_2">
+            <ns0:p>- ممثل الوزير المعني، نائب رئيس،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_185_list_1_item_3">
+            <ns0:p>- ممثل المصلحة المتعاقدة،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_185_list_1_item_4">
+            <ns0:p>- ممثلان (2) عن القطاع المعني،</ns0:p>
+          </ns0:item>

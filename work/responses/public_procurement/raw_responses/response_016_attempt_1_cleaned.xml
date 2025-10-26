@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../schemas/akomantoso30.xsd">
+  <ns0:act>
+    <ns0:body>
+      <ns0:chapter eId="chp_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:chapter eId="chp_2">
+          <ns0:num>إلا</ns0:num>
+          <ns0:section eId="sec_2">
+            <ns0:num>الثاني</ns0:num>
+            <ns0:subsection eId="subsec_1">
+              <ns0:num>الأول</ns0:num>
+              <ns0:article eId="art_51">
+                <ns0:num>51</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p><ns0:obligation eId="art_51__obligation_1">تلجأ المصلحة المتعاقدة إلى التراضي، بعد الاستشارة</ns0:obligation>، في الحالات الآتية :</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:list>
+                    <ns0:item eId="art_51__item_1">
+                      <ns0:num>1 -</ns0:num>
+                      <ns0:p>عندما يعلن عدم جدوى طلب العروض للمرة الثانية،</ns0:p>
+                    </ns0:item>
+                    <ns0:item eId="art_51__item_2">
+                      <ns0:num>2 -</ns0:num>
+                      <ns0:p>في حالة <ns0:def eId="art_51__def_1">صفقات الدراسات واللوازم والخدمات الخاصة التي لا تستلزم طبيعتها اللجوء إلى طلب ع

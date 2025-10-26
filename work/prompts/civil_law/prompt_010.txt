@@ -1,0 +1,55 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الأول > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 10
+
+**Text to Convert:**
+‫المادة 67 : يعتبر التعاقد ما بين الغائبين قد تم في المكان وفي الزمان اللذين يعلم فيهما الموجب بالقبول، ما لم يوجد اتفاق أو نص قانوني يقضي بغير ذلك.
+ويفترض أن الموجب قد علم بالقبول في المكان، وفي الزمان اللذين وصل إليه فيهما القبول.
+المادة 68 : إذا كانت طبيعة المعاملة، أو العرف التجاري، أو غير ذلك من الظروف، تدل على أن الموجب لم يكن لينتظر تصريحا بالقبول فإن العقد يعتبر قد تم إذا لم يرفض الايجاب في وقت مناسب.
+ويعتبر السكوت في الرد قبولا ، إذا اتصل الايجاب بتعامل سابق بين المتعاقدين، أو إذا كان الايجاب لمصلحة من وجه إليه.
+المادة 69 : لا يتم العقد في المزايدات إلا برسم المزاد، ويسقط المزاد بمزاد أعلى ولو كان باطلا.
+المادة 70 : يحصل القبول في عقد الاذعان بمجرد التسليم لشروط مقررة يضعها الموجب ولا يقبل المناقشة فيها.
+المادة 71 : الاتفاق الذي يعد له كلا المتعاقدين أو أحدهما بإبرام عقد معين في المستقبل لا يكون له أثر الا إذا عينت جميع المسائل الجوهرية للعقد  المراد إبرامه، والمدة التي يجب إبرامه فيها.
+وإذا اشترط القانون لتمام العقد استيفاء شكل معين فهذا الشكل يطبق أيضا على الاتفاق المتضمن الوعد بالتعاقد.
+المادة 72 : إذا وعد شخص بإبرام عقد ثم نكل وقاضاه المتعاقد الآخر طالبا تنفيذ الوعد، وكانت الشروط اللازمة لتمام العقد وخاصة ما يتعلق منها بالشكل متوافرة، قام الحكم مقام العقد.
+المادة 72 مكرر : (جديدة) يمنح دفع العربون وقت إبرام العقد لكل من المتعاقدين الحق في العدول عنه خلال المدة المتفق عليها، إلا إذا قضى الاتفاق بخلاف ذلك.
+فإذا عدل من دفع العربون فقدة.
+وإذا عدل من قبضه رده ومثله ولو لم يترتب على العدول أي ضرر.
+المادة 73 : إذا تم العقد بطريق النيابة، كان شخص النائب لا شخص الأصيل هو محل الاعتبار عند النظر في عيوب الرضاء، أو في أثر العلم ببعض الظروف الخاصة، أو افتراض العلم بها حتما.
+غير أنه إذا كان النائب وكيلا ويتصرف وفقا لتعليمات معينة صادرة من موكله، فليس للموكل أن يتمسك بجهل النائب لظروف كان يعلمها هو ، أو كان من المفروض حتما أن يعلمها.
+‫المادة 74 : إذا ابرم النائب في حدود نيابته عقدا باسم الأصيل فإن ما ينشأ عن هذا العقد من حقوق، والتزامات يضاف إلى الأصيل.
+المادة 75 : إذا لم يعلن المتعاقد وقت إبرام العقد أنه يتعاقد بصفته نائبا، فإن أثر العقد لا يضاف إلى الأصيل دائنا أو مدينا، إلا إذا كان من المفروض حتما أن من تعاقد معه النائب يعلم بوجود النيابة أو كان يستوي عنده أن يتعامل مع الأصيل أو النائب.
+المادة 76 : إذا كان النائب ومن تعاقد معه يجهلان معا وقت العقد انقضاء النيابة، فإن أثر العقد الذي يبرمه، حقا كان أو التزاما، يضاف إلى الأصيل أو خلفائه.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

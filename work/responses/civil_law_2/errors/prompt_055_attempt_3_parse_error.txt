@@ -1,0 +1,45 @@
+# XML Parsing Error - Prompt 55, Attempt 3
+# Error: XML parsing error: not well-formed (invalid token): line 18, column 40
+# Timestamp: 2025-10-25T15:05:55.981818
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:chapter eId="chp_8" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب الثامن</ns0:num>
+  <ns0:heading>العقود المتعلقة بالانتفاع بالشيء</ns0:heading>
+  <ns0:section eId="chp_8__sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الإيجار</ns0:heading>
+    <ns0:subsection eId="chp_8__sec_1__subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>الإيجار بصفة عامة</ns0:heading>
+      <ns0:heading>1 - أركان الإيجار</ns0:heading>
+      <ns0:article eId="art_467">
+        <ns0:num>467</ns0:num>
+        <ns0:heading>
+          <ns0:status refersTo="#modified">معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_467__para_
+
+## Cleaned Response:
+<ns0:chapter eId="chp_8" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب الثامن</ns0:num>
+  <ns0:heading>العقود المتعلقة بالانتفاع بالشيء</ns0:heading>
+  <ns0:section eId="chp_8__sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الإيجار</ns0:heading>
+    <ns0:subsection eId="chp_8__sec_1__subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>الإيجار بصفة عامة</ns0:heading>
+      <ns0:heading>1 - أركان الإيجار</ns0:heading>
+      <ns0:article eId="art_467">
+        <ns0:num>467</ns0:num>
+        <ns0:heading>
+          <ns0:status refersTo="#modified">معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_467__para_

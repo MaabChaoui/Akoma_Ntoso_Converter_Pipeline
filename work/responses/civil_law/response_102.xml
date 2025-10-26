@@ -1,0 +1,71 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_899">
+    <ns0:num>899</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_899__para_1__right_1">إذا تسبب الراهن بخطئه في هلاك العقار المرهون أو تلفه كان للدائن المرتهن الخيار بين أن يطلب تأمينا كافيا أو أن يستوفي حقه فورا.</ns0:right>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_899__para_2__right_1">وإذا نشأ الهلاك أو التلف عن سبب لا ينسب إلى الدائن ولم يقبل الدائن بقاء الدين بلا تأمين، فللمدين الخيار بين أن يقدم تأمينا كافيا أو أن يوفي الدين فورا قبل حلول الأجل.</ns0:right>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_899__para_3__right_1">وفي جميع الأحوال إذا كان من شأن الأعمال الواقعة أن تعرض العقار المرهون للهلاك أو للتلف أو جعله غير كاف للضمان، كان للدائن المرتهن أن يطلب من القاضي وقف هذه الأعمال والأمر باتخاذ الوسائل التي تمنع وقوع الضرر.</ns0:right>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_900">
+    <ns0:num>900</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا هلك العقار المرهون أو تلف لأي سبب كان، انتقل الرهن بمرتبه إلى الحق الذي يترتب على ذلك من مبلغ التعويض عن الضرر أو مبلغ التأمين أو الثمن المقرر مقابل نزع ملكيته للمنفعة العامة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subdivision eId="sec_2_subsec_1_subdiv_2">
+    <ns0:heading>2 - بالنسبة إلى الدائن المرتهن</ns0:heading>
+    <ns0:article eId="art_901">
+      <ns0:num>901</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان الراهن شخصا آخر غير المدين فلا يجوز التنفيذ على ماله إلا على ما رهن من ماله، ولا يكون حق الدفع بتجريد المدين إلا إذا وجد اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_902">
+      <ns0:num>902</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_902__para_1__right_1">يمكن للدائن بعد التنبيه على المدين بالوفاء، أن ينفذ بحقه على العقار المرهون ويطلب بيعه في الآجال ووفقا للاوضاع المقررة في <ns0:ref href="/akn/dz/law/xxxx-xx-xx/unknown/!main">قانون الاجراءات المدنية</ns0:ref>.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_902__para_2__right_1">وإذا كان الراهن شخصا آخر غير المدين جاز له تفادي أي إجراء موجه إليه أن هو تخلى عن العقار المرهون وفقا للأوضاع والأحكام التي يتبعها الحائز في تخلية العقار.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_903">
+      <ns0:num>903</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يكون باطلا كل اتفاق يجعل للدائن الحق عند عدم استيفاء الدين وقت حلول أجله في أن يتملك العقار المرهون في نظير ثمن معلوم أيا كان أو في أن يبيعه دون مراعاة للإجراءات التي فرضها القانون ولو كان هذا الاتفاق قد أبرم بعد الرهن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أنه يجوز بعد حلول الدين أو قسط منه الاتفاق على أن يتنازل المدين لدائنه عن العقار المرهون وفاء لدينه.</ns0:p>
+        </ns0

@@ -1,0 +1,35 @@
+<ns0:subsection eId="sec_2_subsec_6" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>السادس</ns0:num>
+  <ns0:article eId="art_841">
+    <ns0:num>841</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_841__right_1">يجوز للقاضي بناء على طلب المالك أن يختار ما يراه مناسبا للوفاء بالمصاريف المنصوص عليها في <ns0:ref href="#art_839">المادتين 839</ns0:ref> و <ns0:ref href="#art_840">840</ns0:ref> وله أيضا أن يقدر بأن يكون الوفاء على أقساط دورية بشرط تقديم الضمانات اللازمة</ns0:right>، <ns0:right eId="art_841__right_2">وللمالك أن يتحلل من هذا الالتزام إذا سبق مبلغا يساوي قيمة هذه الاقساط</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:heading>7 - المسؤولية في حالة الهلاك</ns0:heading>
+  <ns0:article eId="art_842">
+    <ns0:num>842</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا كان الحائز حسن النية وانتفع بالشيء وفقا لما يحسبه من حقه فلا يكون مسؤولا تجاه من هو ملزم برد الشيء إليه عن أي تعويض بسبب هذا الانتفاع.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ولا يكون الحائز مسؤولا عما يصيب الشيء من هلاك أو تلف الا بقدر ما عاد عليه من فائدة ترتبت عن هذا الهلاك أو التلف.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_843">
+    <ns0:num>843</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_843__obligation_1">إذا كان الحائز سيئ النية فإنه يكون مسؤولا عن هلاك الشيء أو تلفه ولو كان ذلك ناشئا عن حادث مفاجئ</ns0:obligation> الا إذا ثبت أن الشيء كان يهلك أو يتلف ولو بقي في يد من يستحقه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>

@@ -1,0 +1,101 @@
+<ns0:subsection eId="sec_1_subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الفرع الأول</ns0:num>
+  <ns0:heading>التزامات البائع</ns0:heading>
+  <ns0:article eId="art_362">
+    <ns0:num>362</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تنتقل الملكية في البيع الجزاف إلى المشتري بنفس الطريق التي تنتقل بها ملكية الشيء المعين.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_362__para_2__def_1">ويعتبر البيع جزافا ولو كان تعيين الثمن موقوفا على تحديد قدر الشيء المبيع.</ns0:def>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_363">
+    <ns0:num>363</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان ثمن البيع مؤجلا جاز للبائع أن يشترط أن يكون نقل الملكية إلى المشتري موقوفا على دفع الثمن كله ولو تم تسليم الشيء المبيع.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا كان الثمن يدفع أقساطا جاز للمتعاقدين أن يتفقا على أن يستبقي البائع جزءا منه على سبيل التعويض في حالة ما إذا وقع فسخ البيع بسبب عدم استيفاء جميع الاقساط. ومع ذلك يجوز للقاضي تبعا للظروف أن يخفض التعويض المتفق عليه وفقا للفقرة الثانية من <ns0:ref href="#art_184">المادة 184</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا وفي المشتري جميع الاقساط يعتبر انه تملك الشيء المبيع من يوم البيع.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تسري أحكام الفقرات الثلاثة السابقة حتى ولو أعطى المتعاقدان للبيع صفة الإيجار.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_364">
+    <ns0:num>364</ns0:num>
+    <ns0:heading>1 - التسليم</ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_364__para_1__obligation_1">يلتزم البائع بتسليم الشيء المبيع للمشتري في الحالة التي كان عليها وقت البيع.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_365">
+    <ns0:num>365</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا عين في عقد البيع مقدار المبيع كان البائع مسؤولاً عما نقص منه بحسب ما يقضي به العرف غير انه لا يجوز للمشتري أن يطلب فسخ العقد لنقص في البيع الا إذا اثبت أن النقص يبلغ من الاهمية درجة لو كان يعلمها المشتري لما أتم البيع.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وبالعكس إذا تبين أن قدر الشيء المبيع يزيد على ما ذكر بالعقد، وكان الثمن مقدرا بحسب الوحدة وجب على المشتري إذا كان المبيع غير قابل للتقسيم أن يدفع ثمنا زائدا الا إذا كانت الزيادة فاحشة ففي هذه الحالة يجوز له أن يطلب فسخ العقد كل هذا ما لم يوجد اتفاق يخالفه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_366">
+    <ns0:num>366</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا وجد في قدر المبيع نقص أو زيادة فإن <ns0:right eId="art_366__para_1__right_1">حق المشتري في طلب انقاص الثمن، أو فسخ العقد</ns0:right> و<ns0:right eId="art_366__para_1__right_2">حق البائع في طلب تكملة الثمن</ns0:right> يسقطان بالتقادم بعد مضي سنة من وقت تسليم المبيع تسليما فعليا.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_367">
+    <ns0:num>367</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:def eId="art_367__para_1__def_1">يتم التسليم بوضع المبيع تحت تصرف المشتري بحيث يتمكن من حيازته والانتفاع به دون عائق ولو لم يتسلمه تسلما ماديا ما دام البائع قد أخبره بانه مستعد لتسليمه بذلك ويحصل التسليم على النحو الذي يتفق مع طبيعة الشيء المبيع.</ns0:def>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وقد يتم التسليم بمجرد تراضي الطرفين على البيع إذا كان المبيع موجودا تحت يد المشتري قبل البيع أو كان البائع قد استبقى المبيع في حيازته بعد البيع لسبب آخر لا علاقة له بالملكية.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_368">
+    <ns0:num>368</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا وجب تصدير المبيع إلى المشتري فلا يتم التسليم الا إذا وصل إليه ما لم يوجد اتفاق يخالف ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_369">
+    <ns0:num>369</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا هلك المبيع قبل تسليمه بسبب لا يد للبائع فيه سقط البيع واسترد المشتري الثمن الا إذا وقع الهلاك بعد اعدار المشتري بتسليم المبيع.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_370">
+    <ns0:num>370</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا نقصت قيمة المبيع قبل التسليم لتلف أصابه <ns0:right eId="art_370__para_1__right_1">جاز للمشتري اما أن يطلب فسخ البيع إذا كان النقص جسيما بحيث لو طرأ قبل العقد لما أتم البيع واما أن يبقي البيع مع انقاص الثمن</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

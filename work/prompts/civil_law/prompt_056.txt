@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثامن > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 56
+
+**Text to Convert:**
+المادة 477 : (معدلة) إذا سلمت العين المؤجرة في حالة لا تكون فيها صالحة للاستعمال الذي أجرت من أجله أو طرأ على هذا الاستعمال نقص معتبر ، جاز للمستأجر أن يطلب فسخ الإيجار أو إنقاص بدل الإيجار بقدر ما نقص من الاستعمال مع التعويض عن الضرر في الحالتين إذا اقتضى الأمر ذلك.
+المادة 478 : (معدلة) يسري على الالتزام بتسليم العين المؤجرة ما يسري على الالتزام بتسليم المبيع من أحكام، خاصة ما تعلق منها بتاريخ ومكان تسليم الشيء المؤجر.
+المادة 479 : (معدلة) يلتزم المؤجر بصيانة العين المؤجرة لتبقى على الحالة التي كانت عليها وقت التسليم.
+ويجب عليه أن يقوم بالترميمات الضرورية أثناء مدة الإيجار، دون الترميمات الخاصة بالمستأجر.
+ويتعين عليه أن يقوم لا سيما بالأعمال اللازمة للأسطح من تجصيص وأعمال تنظيف الآبار وكما يتعين عليه صيانة وتفريغ المراحيض وقنوات تصريف المياه.
+يتحمل المؤجر الرسوم والضرائب وغيرها من التكاليف المثقلة للعين المؤجرة.
+المادة 480 : (معدلة) في حالة عدم تنفيذ المؤجر لالتزامه بالصيانة وبعد إعذاره بموجب محرر غير قضائي، ‫يجوز للمستأجر المطالبة بفسخ العقد أو إنقاص بدل الإيجار، دون الإخلال بحقه في التعويض.
+إذا كانت الترميمات مستعجلة، جاز للمستأجر أن يقوم بتنفيذها على حساب المعني بها.
+المادة 481 : (معدلة) إذا هلكت العين المؤجرة أثناء مدة الإيجار هلاكا كليا يفسخ الإيجار بحكم القانون.
+إذا كان هلاك العين المؤجرة جزئيا، أو إذا أصبحت في حالة لا تصلح للاستعمال الذي أعدت من أجله، أو نقص هذا الاستعمال نقصا معتبرا ولم يكن ذلك بفعل المستأجر ، يجوز لهذا الأخير، إذا لم يقم المؤجر في الوقت المناسب برد العين المؤجرة إلى الحالة التي كانت عليها، أن يطلب حسب الحالة، إما إنقاص بدل الإيجار أو فسخ الإيجار.
+المادة 482 : (معدلة) لا يجوز للمستأجر أن يمنع المؤجر من إجراء الترميمات المستعجلة الضرورية لحفظ العين المؤجرة.
+غير أنه إذا ترتب على إجراء هذه الترميمات إخلال كلي أو جزئي في الانتفاع بالعين المؤجرة، جاز للمستأجر، حسب الحالة، طلب فسخ العقد أو إنقاص بدل الإيجار.
+إذا بقي المستأجر في العين المؤجرة بعد إتمام الترميمات فليس له حق طلب الفسخ.
+المادة 483 : (معدلة) على المؤجر أن يمتنع عن كل تعرض يحول دون انتفاع المستأجر بالعين المؤجرة. ولا يجوز له أن يحدث بها أو بملحقاتها أي تغيير ينقص من هذا الانتفاع.
+ولا يقتصر ضمان المؤجر على الأفعال التي تصدر منه أو من تابعيه، بل يمتد إلى كل ضرر أو تعرض قانوني صادر عن مستأجر آخر أو أي شخص تلقى الحق عن المؤجر. 
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

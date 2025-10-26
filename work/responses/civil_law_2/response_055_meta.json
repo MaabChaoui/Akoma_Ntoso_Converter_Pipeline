@@ -1,0 +1,34 @@
+{
+  "prompt_index": 55,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 741,
+  "timestamp": "2025-10-25T15:05:55.982446",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:02:30.976624",
+      "status": "xml_parse_error",
+      "api_response_time": 68.303225,
+      "error": "XML parsing error: not well-formed (invalid token): line 18, column 40",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:03:40.282139",
+      "status": "xml_parse_error",
+      "api_response_time": 67.999551,
+      "error": "XML parsing error: mismatched tag: line 16, column 44",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T15:04:50.285078",
+      "status": "xml_parse_error",
+      "api_response_time": 65.686763,
+      "error": "XML parsing error: not well-formed (invalid token): line 18, column 40",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: not well-formed (invalid token): line 18, column 40"
+}

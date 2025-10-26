@@ -1,0 +1,54 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2" name="الثاني">
+    <ns0:chapter eId="book_2__chp_4" name="الرابع">
+      <ns0:section eId="book_2__chp_4__sec_2" name="الثاني">
+        <ns0:article eId="art_253">
+          <ns0:num>253</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_253__para_1__obligation_1">ما دام الدائن لم يحدد موقفه من الحوالة اقرارا أو رفضا ، كان المحال عليه ملزما قبل المدين الأصلي بالوفاء للدائن في الوقت المناسب ما لم يكن هناك اتفاق يقضي بغير ذلك، ويسري هذا الحكم ولو رفض الدائن الحوالة.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              غير أنه لا يجوز للمدين الأصلي أن يطالب المحال عليه بالوفاء للدائن ما دام لم يقم هو بما التزم به قبل المحال عليه بمقتضى عقد الحوالة.
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_254">
+          <ns0:num>254</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              يحال الدين بكامل ضماناته.
+            </ns0:paragraph>
+            <ns0:paragraph>
+              غير انه لا يبقى للكفيل عينيا كان أو شخصيا، التزام تجاه الدائن الا إذا رضي بالحوالة.
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_255">
+          <ns0:num>255</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_255__para_1__obligation_1">يضمن المدين الأصلي يسار المحال عليه وقت اقرار الدائن للحوالة ما لم يتفق على غير ذلك.</ns0:obligation>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_256">
+          <ns0:num>256</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:right eId="art_256__para_1__right_1">يتمسك المحال عليه قبل الدائن بالدفوع التي كان للمدين الأصلي أن يتمسك بها، كما يجوز له أن يتمسك بالدفوع المستمدة من عقد الحوالة.</ns0:right>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_257">
+          <ns0:num>257</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              تتم حوالة الدين باتفاق بين الدائن والمحال عليه على أن يتقرر فيه أن هذا الأخير يحل محل المدين الأصلي في التزامه، وفي هذه الحالة تسري أحكام المادتين <ns0:ref href="#art_254">254</ns0:ref> و <ns0:ref href="#art_256">256</ns0:ref>.
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

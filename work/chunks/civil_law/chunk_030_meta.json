@@ -1,0 +1,19 @@
+{
+  "index": 30,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:الرابع",
+    "section:الثاني"
+  ],
+  "articles": [
+    "254",
+    "255",
+    "256",
+    "257"
+  ],
+  "start_line": 547,
+  "end_line": 553,
+  "size": 882,
+  "file": "chunk_030.txt"
+}

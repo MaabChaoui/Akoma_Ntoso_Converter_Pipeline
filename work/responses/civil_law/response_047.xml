@@ -1,0 +1,117 @@
+<ns0:subsection eId="sec_1_subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:article eId="art_377">
+    <ns0:num>377</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:role eId="role_d47e11" refersTo="#right">يجوز</ns0:role> للمتعاقدين بمقتضى اتفاق خاص أن يزيدا في ضمان نزع اليد، أو ينقصا منه، أو يسقطاه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويفترض في حق الارتفاق أن البائع قد اشترط عدم الضمان إذا كان هذا حقا ظاهرا أو كان البائع قد أعلم به المشتري.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويكون باطلا كل شرط يسقط الضمان أو ينقصه إذا تعمد البائع اخفاء حق الغير.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_378">
+    <ns0:num>378</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:role eId="role_d47e30" refersTo="#obligation">يبقى البائع مسؤولا</ns0:role> عن كل نزع يد ينشأ عن فعله ولو وقع الاتفاق على عدم الضمان ويقع باطلا كل اتفاق يقضي بغير ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>‫وإذا كان نزع اليد عن المبيع من فعل الغير فإن <ns0:role eId="role_d47e36" refersTo="#obligation">البائع يبقى مطالبا</ns0:role> قبل المشتري برد قيمة المبيع وقت نزع اليد الا إذا اثبت أن المشتري كان يعلم وقت البيع سبب نزع اليد، أو انه اشتری تحت مسؤولیته.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_379">
+    <ns0:num>379</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:role eId="role_d47e45" refersTo="#obligation">يكون البائع ملزما للضمان</ns0:role> إذا لم يشتمل المبيع على الصفات التي تعهد بوجودها وقت التسليم إلى المشتري أو إذا كان بالمبيع عيب ينقص من قيمته، أو من الانتفاع به بحسب الغاية المقصودة منه حسبما هو مذكور بعقد البيع، أو حسبما يظهر من طبيعته أو استعماله فيكون البائع ضامنا لهذه العيوب ولو لم يكن عالما بوجودها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أن البائع لا يكون ضامنا للعيوب التي كان المشتري على علم بها وقت البيع، أو كان في استطاعته أن يطلع عليها لو انه فحص المبيع بعناية الرجل العادي، الا إذا اثبت المشتري أن البائع أكد له خلو المبيع من تلك العيوب أو أنه أخفاها غشا عنه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_380">
+    <ns0:num>380</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا تسلم المشتري المبيع <ns0:role eId="role_d47e57" refersTo="#obligation">وجب عليه التحقق</ns0:role> من حالته عندما يتمكن من ذلك حسب قواعد التعامل الجارية، فإذا كشف عيبا يضمنه البائع <ns0:role eId="role_d47e60" refersTo="#obligation">وجب عليه أن يخبر</ns0:role> هذا الأخير في أجل مقبول عادة فإن لم يفعل اعتبر راضيا بالبيع.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه إذا كان العيب مما لا يظهر بطريق الاستعمال العادي <ns0:role eId="role_d47e66" refersTo="#obligation">وجب على المشتري بمجرد ظهور العيب أن يخبر</ns0:role> البائع بذلك والا اعتبر راضيا بالمبيع بما فيه من عيوب.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_381">
+    <ns0:num>381</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا أخبر المشتري البائع بالعيب الموجود في المبيع في الوقت الملائم <ns0:role eId="role_d47e75" refersTo="#right">كان له الحق في المطالبة بالضمان</ns0:role> وفقا <ns0:ref href="#art_376">للمادة 376</ns0:ref> .</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_382">
+    <ns0:num>382</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تبقى دعوى الضمان مستمرة ولو هلك الشيء المبيع وبأي سبب كان.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_383">
+    <ns0:num>383</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تسقط بالتقادم دعوى الضمان بعد انقضاء سنة من يوم تسليم المبيع حتى ولو لم يكتشف المشتري العيب الا بعد انقضاء هذا الأجل ما لم يلتزم البائع بالضمان لمدة أطول.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه <ns0:role eId="role_d47e96" refersTo="#obligation">لا يجوز للبائع أن يتمسك بسنة التقادم</ns0:role> متى تبين انه أخفي العيب غشا منه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_384">
+    <ns0:num>384</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:role eId="role_d47e105" refersTo="#right">يجوز</ns0:role> للمتعاقدين بمقتضى اتفاق خاص أن يزيدا في الضمان أو أن ينقصا منه وان يسقطا هذا الضمان غير أن كل شرط يسقط الضمان أو ينقصه يقع باطلا إذا تعمد البائع اخفاء العيب في المبيع غشا منه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_385">
+    <ns0:num>385</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا ضمان للعيب في البيوع القضائية، ولا في البيوع الادارية إذا كانت بالمزاد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_386">
+    <ns0:num>386</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا ضمن البائع صلاحية المبيع للعمل لمدة معلومة ثم ظهر خلل فيها <ns0:role eId="role_d47e121" refersTo="#obligation">فعلى المشتري أن يعلم</ns0:role> البائع في أجل شهر من يوم ظهوره <ns0:role eId="role_d47e124" refersTo="#obligation">وان يرفع دعواه</ns0:role> في مدة ستة (6) أشهر من يوم الاعلام ، كل هذا ما لم يتفق الطرفان على خلافه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>

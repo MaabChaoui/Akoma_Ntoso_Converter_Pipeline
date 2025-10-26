@@ -1,0 +1,148 @@
+# XML Parsing Error - Prompt 108, Attempt 1
+# Error: XML parsing error: XML or text declaration not at start of entity: line 1, column 6
+# Timestamp: 2025-10-25T16:26:36.810419
+# ============================================================
+
+## Raw Response:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:body>
+      <ns0:book name="مدون" eId="book_1">
+        <ns0:fragment eId="art_941__content">
+          <ns0:paragraph eId="art_941__content__para_1">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_941__content__para_1__obligation_1">وهذه العريضة يجب أن تكون مصحوبة بصورة رسمية من الحكم أو بشهادة من قلم الكتاب مدون فيها منطوق الحكم، وأن تشمل البيانات الآتية:</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list eId="art_941__content__list_1">
+            <ns0:item eId="art_941__content__list_1__item_1">
+              <ns0:content>
+                <p>اسم الدائن ولقبه ومهنته وموطنه الأصلي والموطن المختار الذي يعينه في البلدة التي يقع فيها مقر المحكمة،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_2">
+              <ns0:content>
+                <p>اسم المدين ولقبه ومهنته وموطنه،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_3">
+              <ns0:content>
+                <p>تاريخ الحكم وبيان المحكمة التي أصدرته،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_4">
+              <ns0:content>
+                <p>مقدار الدين، فإن كان الدين المذكور في الحكم غير محدد المقدار، تولى رئيس المحكمة تقديره مؤقتا وعين المبلغ الذي يؤخذ به حق التخصيص،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_5">
+              <ns0:content>
+                <p>تعيين العقارات تعيينا دقيقا وبيان موقعها مع تقديم الأوراق الدالة على قيمتها.</p>
+              </ns0:content>
+            </ns0:item>
+          </ns0:list>
+        </ns0:fragment>
+        <ns0:article eId="art_942">
+          <ns0:num>942</ns0:num>
+          <ns0:paragraph eId="art_942__para_1">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_1__obligation_1">يدون رئيس المحكمة في ذيل العريضة أمره بالتخصيص.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph eId="art_942__para_2">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_2__obligation_1">وعليه عند الترخيص به أن يراعي مقدار الدين وقيمة العقارات المبينة بالعريضة بوجه التقريب، عند الاقتضاء ويجعل الاختصاص مقصورا على بعض هذه العقارات أو على واحد منها فقط أو على جزء من أحدها إذا رأى أن ذلك كاف لتأمين دفع أصل الدين والمصاريف المستحقة للدائنين.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph eId="art_942__para_3">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_3__obligation_1">الأمر الصادر بالتخصيص واجب التنفيذ بقطع النظر عن جميع طرق الطعن.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:book>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>
+```
+
+## Cleaned Response:
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:body>
+      <ns0:book name="مدون" eId="book_1">
+        <ns0:fragment eId="art_941__content">
+          <ns0:paragraph eId="art_941__content__para_1">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_941__content__para_1__obligation_1">وهذه العريضة يجب أن تكون مصحوبة بصورة رسمية من الحكم أو بشهادة من قلم الكتاب مدون فيها منطوق الحكم، وأن تشمل البيانات الآتية:</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:list eId="art_941__content__list_1">
+            <ns0:item eId="art_941__content__list_1__item_1">
+              <ns0:content>
+                <p>اسم الدائن ولقبه ومهنته وموطنه الأصلي والموطن المختار الذي يعينه في البلدة التي يقع فيها مقر المحكمة،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_2">
+              <ns0:content>
+                <p>اسم المدين ولقبه ومهنته وموطنه،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_3">
+              <ns0:content>
+                <p>تاريخ الحكم وبيان المحكمة التي أصدرته،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_4">
+              <ns0:content>
+                <p>مقدار الدين، فإن كان الدين المذكور في الحكم غير محدد المقدار، تولى رئيس المحكمة تقديره مؤقتا وعين المبلغ الذي يؤخذ به حق التخصيص،</p>
+              </ns0:content>
+            </ns0:item>
+            <ns0:item eId="art_941__content__list_1__item_5">
+              <ns0:content>
+                <p>تعيين العقارات تعيينا دقيقا وبيان موقعها مع تقديم الأوراق الدالة على قيمتها.</p>
+              </ns0:content>
+            </ns0:item>
+          </ns0:list>
+        </ns0:fragment>
+        <ns0:article eId="art_942">
+          <ns0:num>942</ns0:num>
+          <ns0:paragraph eId="art_942__para_1">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_1__obligation_1">يدون رئيس المحكمة في ذيل العريضة أمره بالتخصيص.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph eId="art_942__para_2">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_2__obligation_1">وعليه عند الترخيص به أن يراعي مقدار الدين وقيمة العقارات المبينة بالعريضة بوجه التقريب، عند الاقتضاء ويجعل الاختصاص مقصورا على بعض هذه العقارات أو على واحد منها فقط أو على جزء من أحدها إذا رأى أن ذلك كاف لتأمين دفع أصل الدين والمصاريف المستحقة للدائنين.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph eId="art_942__para_3">
+            <ns0:content>
+              <p>
+                <ns0:obligation eId="art_942__para_3__obligation_1">الأمر الصادر بالتخصيص واجب التنفيذ بقطع النظر عن جميع طرق الطعن.</ns0:obligation>
+              </p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:book>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

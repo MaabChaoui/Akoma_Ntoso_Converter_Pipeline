@@ -1,0 +1,46 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الحادي > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 74
+
+**Text to Convert:**
+القسم الثاني
+العلاقات بين الكفيل والمدين
+المادة 670 : يجب على الكفيل أن يخبر المدين قبل أن يقوم بوفاء الدين، والا سقط حقه في الرجوع على المدين إذا كان هذا قد وفي الدين أو كانت عنده وقت الاستحقاق أسباب تقضي ببطلان الدين أو بانقضائه. فإذا لم يعارض المدين في الوفاء بقي للكفيل الحق في الرجوع عليه ولو كان المدين قد دفع الدين أو كانت لديه أسباب تقضي ببطلانه أو بانقضائه.
+‫المادة 671 : إذا وفي الكفيل الدين، كان له أن يحل محل الدائن في جميع ما له من حقوق تجاه المدين. ولكن إذا لم يوف الا بعض الدين، فلا يرجع بما وفاه الا بعد أن يستوفي الدائن كل حقه من المدين.
+
+
+المادة 672 : يكون للكفيل الذي وفي الدين أن يرجع على المدين سواء كانت الكفالة قد عقدت بعلمه أو بغيرعلمه ويرجع بأصل الدين والمصروفات غير أنه فيما يخص المصروفات لا يرجع الكفيل الا بالذي دفعه من وقت إخبار المدين الأصلي بالاجراءات التي اتخذت ضده.
+المادة 673 : إذا تعدد المدينون في دين واحد وكانوا متضامنين فللكفيل الذي ضمنهم جميعا أن يرجع على أي منهم بجميع ما وفاه من الدين.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

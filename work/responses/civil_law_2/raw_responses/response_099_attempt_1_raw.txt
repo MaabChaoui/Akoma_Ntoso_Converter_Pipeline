@@ -1,0 +1,146 @@
+# Prompt 99 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:14:20.367347
+# Response Time: 84.01 seconds
+# ============================================================
+
+```xml
+<ns0:book eId="book_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>في الإجراءات الخاصة ببعض الجرائم</ns0:heading>
+  <ns0:chapter eId="book_4__chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>في الجرائم التي تقع بواسطة الصحف أو غيرها من طرق النشر</ns0:heading>
+    <ns0:article eId="art_201">
+      <ns0:num>201</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 147 لسنة 2006</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_202">
+      <ns0:num>202</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 147 لسنة 2006</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_203">
+      <ns0:num>203</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 147 لسنة 2006</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_204">
+      <ns0:num>204</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 147 لسنة 2006</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_205">
+      <ns0:num>205</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 147 لسنة 2006</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_4__chp_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>في الإجراءات في مواد المخالفات</ns0:heading>
+    <ns0:article eId="art_206">
+      <ns0:num>206</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لمأموري الضبط القضائي في أحوال التلبس بالجرائم أن يأمروا بالقبض على المتهم الذي لا تكون شخصيته معروفة، أو الذي يسأل عن اسمه ومحل إقامته ويرفض الإجابة أو يقدم إجابة غير صحيحة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_206bis">
+      <ns0:num>206 مكرر</ns0:num>
+      <ns0:heading>
+        <ns0:status>مضافة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:right>
+            <ns0:p>يكون للمتهم في الجنحة المعاقب عليها بالحبس الذي يجاوز حده الأقصى ستة أشهر، أن يطلب من النيابة العامة أو المحكمة بحسب الأحوال، الفصل في الدعوى الجنائية المرفوعة عليه بطريق الادعاء المباشر خلال ثلاثة أيام من تاريخ إعلانه بأمر التكليف بالحضور، ما لم يكن قد أعلن لشخصه، وإلا فمن تاريخ حضوره بالجلسة، وإذا لم يفصل في طلبه خلال هذه المدة، يعد ذلك رفضا له.</ns0:p>
+          </ns0:right>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وللمحكمة أن تأمر بوقف السير في الدعوى المدنية لحين الفصل في الدعوى الجنائية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_4__chp_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>في الإجراءات التي تتبع في الجرائم التي تقع على الأحداث</ns0:heading>
+    <ns0:article eId="art_207">
+      <ns0:num>207</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 31 لسنة 1974</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_208">
+      <ns0:num>208</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 31 لسنة 1974</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_209">
+      <ns0:num>209</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 31 لسنة 1974</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_210">
+      <ns0:num>210</ns0:num>
+      <ns0:heading>
+        <ns0:status>ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>ملغاة ب<ns0:ref href="#">القانون رقم 31 لسنة 1974</ns0:ref>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+</ns0:book>
+```

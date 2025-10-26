@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس
+- Chunk Type: mixed
+- Chunk Index: 26
+
+**Text to Convert:**
+المادة 78 : يجب أن تكون معايير اختيار المتعامل المتعاقد ووزن كل منها ، مرتبطة بموضوع الصفقة وغير تمييزية، مذكورة إجباريا في دفتر الشروط الخاص بالدعوة للمنافسة. ويجب أن تستند المصلحة المتعاقدة لاختيار أحسن عرض من حيث المزايا الاقتصادية :
+1- إما إلى عدة معايير، من بينها :
+- النوعية،
+- أجال التنفيذ أو التسليم،
+- السعر والكلفة الإجمالية للاقتناء والاستعمال،
+- الطابع الجمالي والوظيفي،
+- النجاعة المتعلقة بالجانب الاجتماعي، لترقية الإدماج المهني للأشخاص المحرومين من سوق الشغل والمعوقين والنجاعة المتعلقة بالتنمية المستدامة،
+- القيمة التقنية،
+- الخدمة بعد البيع والمساعدة التقنية،
+- شروط التمويل، عند الاقتضاء، وتقليص الحصة القابلة للتحويل التي تمنحها المؤسسات الأجنبية.
+ويمكن أن تستخدم معايير أخرى، بشرط أن تكون مدرجة في دفتر الشروط الخاص بالدعوة للمنافسة.
+2- إما إلى معيار السعر وحده، إذا سمح موضوع الصفقة بذلك.
+لا يمكن أن تكون قدرات المؤسسة موضوع معيار اختيار . وتطبق نفس القاعدة على المناولة.
+يمكن أن تكون الوسائل البشرية والمادية الموضوعة تحت تصرف المشروع موضوع معايير اختيار.
+في إطار الصفقات العمومية للدراسات، يستند اختيار المتعاملين المتعاقدين أساسا إلى الطابع التقني للاقتراحات.
+المادة 79 : يجب أن يكون نظام تقييم العروض التقنية، مهما يكن إجراء الإبرام المختار، متلائما مع طبيعة كل مشروع وتعقيده وأهميته.
+المادة 80 : لا يسمح بأي تفاوض مع المتعهدين في إجراء طلب العروض. ويسمح بالتفاوض في الحالات المنصوص
+عليها في أحكام هذا المرسوم فقط.
+غیر أنه، يمكن المصلحة المتعاقدة للسماح بمقارنة ،العروض، أن تطلب من المتعهدين كتابيا توضيح وتفصيل فحوى عروضهم. ولكن لا يمكن بأي حال من الأحوال، أن يسمح جواب المتعهد بتعديل عرضه أو التأثير في المنافسة.
+كما يمكن المصلحة المتعاقدة بعد منح الصفقة وبعد موافقة حائز الصفقة العمومية، أن تضبط الصفقة وتحسن عرضه، غير أنه لا يمكن بأي حال من الأحوال، هذه العملية أن تعيد النظر في شروط المنافسة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

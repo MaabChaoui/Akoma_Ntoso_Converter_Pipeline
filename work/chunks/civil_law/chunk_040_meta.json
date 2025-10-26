@@ -1,0 +1,23 @@
+{
+  "index": 40,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السادس",
+    "section:الأول"
+  ],
+  "articles": [
+    "325",
+    "326",
+    "326 مكرر 1",
+    "326 مكرر 2",
+    "327",
+    "323 مكرر 1",
+    "328",
+    "329"
+  ],
+  "start_line": 718,
+  "end_line": 741,
+  "size": 2496,
+  "file": "chunk_040.txt"
+}

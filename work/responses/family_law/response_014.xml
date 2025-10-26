@@ -1,0 +1,316 @@
+<ns0:book eId="book_4" name="الكتاب الرابع" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الكتاب الرابع</ns0:num>
+  <ns0:heading>التبرعات</ns0:heading>
+  <ns0:heading>الوصية - الهبة - الوقف</ns0:heading>
+  <ns0:chapter eId="book_4__chp_1" name="الفصل الأول">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الوصية</ns0:heading>
+    <ns0:article eId="art_184">
+      <ns0:num>المادة 184</ns0:num>
+      <ns0:paragraph eId="art_184__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_184__para_1__def_1">الوصية تمليك مضاف إلى ما بعد الموت بطريق التبرع.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_185">
+      <ns0:num>المادة 185</ns0:num>
+      <ns0:paragraph eId="art_185__para_1">
+        <ns0:content>
+          <ns0:p>تكون الوصية في حدود ثلث التركة، وما زاد على الثلث توقف على إجازة الورثة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:subsection eId="book_4__chp_1__subsec_1">
+      <ns0:heading>الموصي والموصى له</ns0:heading>
+      <ns0:article eId="art_186">
+        <ns0:num>المادة 186</ns0:num>
+        <ns0:paragraph eId="art_186__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_186__para_1__obligation_1">يشترط في الموصي أن يكون سليم العقل، بالغا من العمر تسع عشرة (19) سنة على الأقل.</ns0:obligation>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_187">
+        <ns0:num>المادة 187</ns0:num>
+        <ns0:paragraph eId="art_187__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_187__para_1__obligation_1">تصح الوصية للحمل بشرط أن يولد حيا</ns0:obligation> ، وإذا ولد توائم يستحقونها بالتساوي ولو اختلف الجنس.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_188">
+        <ns0:num>المادة 188</ns0:num>
+        <ns0:paragraph eId="art_188__para_1">
+          <ns0:content>
+            <ns0:p>لا يستحق الوصية من قتل الموصي عمدا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_189">
+        <ns0:num>المادة 189</ns0:num>
+        <ns0:paragraph eId="art_189__para_1">
+          <ns0:content>
+            <ns0:p>لا وصية لوارث إلا إذا أجازها الورثة بعد وفاة الموصي.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="book_4__chp_1__subsec_2">
+      <ns0:heading>الموصى به</ns0:heading>
+      <ns0:article eId="art_190">
+        <ns0:num>المادة 190</ns0:num>
+        <ns0:paragraph eId="art_190__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:right eId="art_190__para_1__right_1">للموصي أن يوصي بالأموال التي يملكها والتي تدخل في ملكه قبل موته عينا أو منفعة.</ns0:right>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="book_4__chp_1__subsec_3">
+      <ns0:heading>إثبات الوصية</ns0:heading>
+      <ns0:article eId="art_191">
+        <ns0:num>المادة 191</ns0:num>
+        <ns0:paragraph eId="art_191__para_1">
+          <ns0:content>
+            <ns0:p>تثبت الوصية:</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list eId="art_191__list_1">
+          <ns0:item eId="art_191__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:content>
+              <ns0:p>بتصريح الموصي أمام الموثق وتحرير عقد بذلك،</ns0:p>
+            </ns0:content>
+          </ns0:item>
+          <ns0:item eId="art_191__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:content>
+              <ns0:p>وفي حالة وجود مانع قاهر تثبت الوصية بحكم، ويؤشر به على هامش أصل الملكية.</ns0:p>
+            </ns0:content>
+          </ns0:item>
+        </ns0:list>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="book_4__chp_1__subsec_4">
+      <ns0:heading>أحكام الوصية</ns0:heading>
+      <ns0:article eId="art_192">
+        <ns0:num>المادة 192</ns0:num>
+        <ns0:paragraph eId="art_192__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:right eId="art_192__para_1__right_1">يجوز الرجوع في الوصية صراحة أو ضمنا</ns0:right> ، فالرجوع الصريح يكون بوسائل إثباتها والضمني يكون بكل تصرف يستخلص منه الرجوع فيها.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_193">
+        <ns0:num>المادة 193</ns0:num>
+        <ns0:paragraph eId="art_193__para_1">
+          <ns0:content>
+            <ns0:p>رهن الموصى به لا يعد رجوعا في الوصية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_194">
+        <ns0:num>المادة 194</ns0:num>
+        <ns0:paragraph eId="art_194__para_1">
+          <ns0:content>
+            <ns0:p>إذا أوصي لشخص ثم أوصي لثان يكون الموصى به مشتركا بينهما.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_195">
+        <ns0:num>المادة 195</ns0:num>
+        <ns0:paragraph eId="art_195__para_1">
+          <ns0:content>
+            <ns0:p>إذا كانت الوصية لشخصين معينين دون أن يحدد ما يستحقه كل منهما ومات أحدهما وقت الوصية أو بعدها قبل وفاة الموصي، فالوصية كلها للحي منهما ، أما إذا حدد ما يستحقه كل منهما فالحي لا يستحق إلا ما حدد له.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_196">
+        <ns0:num>المادة 196</ns0:num>
+        <ns0:paragraph eId="art_196__para_1">
+          <ns0:content>
+            <ns0:p>الوصية، بمنفعة لمدة غير محدودة تنتهي بوفاة الموصى له وتعتبر عمرى.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_197">
+        <ns0:num>المادة 197</ns0:num>
+        <ns0:paragraph eId="art_197__para_1">
+          <ns0:content>
+            <ns0:p>يكون قبول الوصية صراحة أو ضمنا بعد وفاة الوصي.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_198">
+        <ns0:num>المادة 198</ns0:num>
+        <ns0:paragraph eId="art_198__para_1">
+          <ns0:content>
+            <ns0:p>إذا مات الموصى له قبل القبول <ns0:right eId="art_198__para_1__right_1">فلورثته الحق في القبول أو الرد.</ns0:right>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_199">
+        <ns0:num>المادة 199</ns0:num>
+        <ns0:paragraph eId="art_199__para_1">
+          <ns0:content>
+            <ns0:p>إذا علقت الوصية على شرط استحقها الموصى له بعد إنجاز الشرط وإذا كان الشرط غير صحت الوصية وبطل الشرط.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_200">
+        <ns0:num>المادة 200</ns0:num>
+        <ns0:paragraph eId="art_200__para_1">
+          <ns0:content>
+            <ns0:p>تصح الوصية مع اختلاف الدين.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_201">
+        <ns0:num>المادة 201</ns0:num>
+        <ns0:paragraph eId="art_201__para_1">
+          <ns0:content>
+            <ns0:p>تبطل الوصية بموت الموصى له قبل الموصي، أو بردها.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_202">
+        <ns0:num>المادة 202</ns0:num>
+        <ns0:paragraph eId="art_202__para_1">
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_202__para_1__def_1">الهبة تمليك بلا عوض.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_202__para_2">
+          <ns0:content>
+            <ns0:p>ويجوز للواهب أن يشترط على الموهب له القيام بالتزام يتوقف على إنجاز الشرط.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:chapter>
+  <ns0:chapter eId="book_4__chp_2" name="الفصل الثاني">
+    <ns0:num>الفصل الثاني</ns0:num>
+    <ns0:heading>الهبة</ns0:heading>
+    <ns0:article eId="art_203">
+      <ns0:num>المادة 203</ns0:num>
+      <ns0:paragraph eId="art_203__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_203__para_1__obligation_1">تشترط في الواهب أن يكون سليم العقل، بالغا تسع عشرة (19) سنة وغير محجور عليه.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_204">
+      <ns0:num>المادة 204</ns0:num>
+      <ns0:paragraph eId="art_204__para_1">
+        <ns0:content>
+          <ns0:p>الهبة في مرض الموت، والأمراض والحالات المخيفة، تعتبر وصية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_205">
+      <ns0:num>المادة 205</ns0:num>
+      <ns0:paragraph eId="art_205__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_205__para_1__right_1">يجوز للواهب أن يهب كل ممتلكاته أو جزءا منها عينا، أو منفعة، أو دينا لدى الغير.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_206">
+      <ns0:num>المادة 206</ns0:num>
+      <ns0:paragraph eId="art_206__para_1">
+        <ns0:content>
+          <ns0:p>تنعقد الهبة بالإيجاب والقبول، وتتم الحيازة، ومراعاة أحكام <ns0:ref href="#">قانون التوثيق</ns0:ref> في العقارات والإجراءات الخاصة في المنقولات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_206__para_2">
+        <ns0:content>
+          <ns0:p>وإذا اختل أحد القيود السابقة بطلت الهبة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_207">
+      <ns0:num>المادة 207</ns0:num>
+      <ns0:paragraph eId="art_207__para_1">
+        <ns0:content>
+          <ns0:p>إذا كان الشيء الموهب بيد الموهوب له قبل الهبة يعتبر حيازة وإذا كان بيد الغير وجب إخباره بها ليعتبر حائزا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_208">
+      <ns0:num>المادة 208</ns0:num>
+      <ns0:paragraph eId="art_208__para_1">
+        <ns0:content>
+          <ns0:p>إذا كان الواهب ولي الموهوب له، أو زوجه أو كان الموهوب مشاعا فان التوثيق والإجراءات الإدارية تغنى عن الحيازة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_209">
+      <ns0:num>المادة 209</ns0:num>
+      <ns0:paragraph eId="art_209__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_209__para_1__obligation_1">تصح الهبة للحمل بشرط أن يولد حيا.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_210">
+      <ns0:num>المادة 210</ns0:num>
+      <ns0:paragraph eId="art_210__para_1">
+        <ns0:content>
+          <ns0:p>يحوز الموهوب له الشيء بنفسه أو بوكيله.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_210__para_2">
+        <ns0:content>
+          <ns0:p>وإذا كان قاصرا ، أو محجورا عليه يتولى الحيازة من ينوب عنه قانونا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_211">
+      <ns0:num>المادة 211</ns0:num>
+      <ns0:paragraph eId="art_211__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_211__para_1__right_1">للأبوين حق الرجوع في الهبة لولدهما مهما كانت سنه</ns0:right> إلا في الحالات التالية:</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list eId="art_211__list_1">
+        <ns0:item eId="art_211__list_1__item_1">
+          <ns0:num>1-</ns0:num>
+          <ns0:content>
+            <ns0:p>إذا كانت الهبة من أجل زواج الموهوب له،</ns0:p>
+          </ns0:content>
+        </ns0:item>
+        <ns0:item eId="art_211__list_1__item_2">
+          <ns0:num>2-</ns0:num>
+          <ns0:content>
+            <ns0:p>إذا كانت الهبة لضمان قرض أو قضاء دين،</ns0:p>
+          </ns0:content>
+        </ns0:item>
+        <ns0:item eId="art_211__list_1__item_3">
+          <ns0:num>3-</ns0:num>
+          <ns0:content>
+            <ns0:p>إذا تصرف الموهوب له في الشيء الموهوب ببيع، أو تبرع منه أو أدخل عليه ما غير طبيعته.</ns0:p>
+          </ns0:content>
+        </ns0:item>
+      </ns0:list>
+    </ns0:article>
+  </ns0:chapter>
+</ns0:book>

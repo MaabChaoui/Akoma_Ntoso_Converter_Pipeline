@@ -1,0 +1,117 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:chapter eId="chp_8">
+      <ns0:num>الثامن</ns0:num>
+      <ns0:section eId="sec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:subsection eId="sec_1_subsec_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:article eId="art_477">
+            <ns0:num>477</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إذا سلمت العين المؤجرة في حالة لا تكون فيها صالحة للاستعمال الذي أجرت من أجله أو طرأ على هذا الاستعمال نقص معتبر ، <ns0:right eId="art_477__right_1">جاز للمستأجر أن يطلب فسخ الإيجار أو إنقاص بدل الإيجار بقدر ما نقص من الاستعمال مع التعويض عن الضرر في الحالتين إذا اقتضى الأمر ذلك</ns0:right>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_478">
+            <ns0:num>478</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>يسري على <ns0:obligation eId="art_478__obligation_1">الالتزام بتسليم العين المؤجرة</ns0:obligation> <ns0:ref eId="art_478__ref_1" href="">ما يسري على الالتزام بتسليم المبيع من أحكام</ns0:ref>، خاصة ما تعلق منها بتاريخ ومكان تسليم الشيء المؤجر.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_479">
+            <ns0:num>479</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_479__para_1__obligation_1">يلتزم المؤجر بصيانة العين المؤجرة لتبقى على الحالة التي كانت عليها وقت التسليم</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_479__para_2__obligation_1">ويجب عليه أن يقوم بالترميمات الضرورية أثناء مدة الإيجار، دون الترميمات الخاصة بالمستأجر</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_479__para_3__obligation_1">ويتعين عليه أن يقوم لا سيما بالأعمال اللازمة للأسطح من تجصيص وأعمال تنظيف الآبار وكما يتعين عليه صيانة وتفريغ المراحيض وقنوات تصريف المياه</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_479__para_4__obligation_1">يتحمل المؤجر الرسوم والضرائب وغيرها من التكاليف المثقلة للعين المؤجرة</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_480">
+            <ns0:num>480</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>في حالة عدم تنفيذ المؤجر لالتزامه بالصيانة وبعد إعذاره بموجب محرر غير قضائي، <ns0:right eId="art_480__para_1__right_1">‫يجوز للمستأجر المطالبة بفسخ العقد أو إنقاص بدل الإيجار، دون الإخلال بحقه في التعويض</ns0:right>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إذا كانت الترميمات مستعجلة، <ns0:right eId="art_480__para_2__right_1">جاز للمستأجر أن يقوم بتنفيذها على حساب المعني بها</ns0:right>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_481">
+            <ns0:num>481</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إذا هلكت العين المؤجرة أثناء مدة الإيجار هلاكا كليا يفسخ الإيجار بحكم القانون.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إذا كان هلاك العين المؤجرة جزئيا، أو إذا أصبحت في حالة لا تصلح للاستعمال الذي أعدت من أجله، أو نقص هذا الاستعمال نقصا معتبرا ولم يكن ذلك بفعل المستأجر ، <ns0:right eId="art_481__para_2__right_1">يجوز لهذا الأخير، إذا لم يقم المؤجر في الوقت المناسب برد العين المؤجرة إلى الحالة التي كانت عليها، أن يطلب حسب الحالة، إما إنقاص بدل الإيجار أو فسخ الإيجار</ns0:right>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_482">
+            <ns0:num>482</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_482__para_1__obligation_1">لا يجوز للمستأجر أن يمنع المؤجر من إجراء الترميمات المستعجلة الضرورية لحفظ العين المؤجرة</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>غير أنه إذا ترتب على إجراء هذه الترميمات إخلال كلي أو جزئي في الانتفاع بالعين المؤجرة، <ns0:right eId="art_482__para_2__right_1">جاز للمستأجر، حسب الحالة، طلب فسخ العقد أو إنقاص بدل الإيجار</ns0:right>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p>إذا بقي المستأجر في العين المؤجرة بعد إتمام الترميمات فليس له حق طلب الفسخ.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+          <ns0:article eId="art_483">
+            <ns0:num>483</ns0:num>
+            <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_483__para_1__obligation_1">على المؤجر أن يمتنع عن كل تعرض يحول دون انتفاع المستأجر بالعين المؤجرة</ns0:obligation>. <ns0:obligation eId="art_483__para_1__obligation_2">ولا يجوز له أن يحدث بها أو بملحقاتها أي تغيير ينقص من هذا الانتفاع</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:content>
+                <ns0:p><ns0:obligation eId="art_483__para_2__obligation_1">ولا يقتصر ضمان المؤجر على الأفعال التي تصدر منه أو من تابعيه، بل يمتد إلى كل ضرر أو تعرض قانوني صادر عن مستأجر آخر أو أي شخص تلقى الحق عن المؤجر</ns0:obligation>.</ns0:p>
+              </ns0:content>
+            </ns0:paragraph>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

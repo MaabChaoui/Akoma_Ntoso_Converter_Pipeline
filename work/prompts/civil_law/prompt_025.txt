@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثالث > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 25
+
+**Text to Convert:**
+‫الباب الثالث
+الأوصاف المعدلة لأثر الالتزام
+الفصل الأول
+الشرط والاجل
+القسم الأول
+الشرط
+المادة 203 : يكون الالتزام معلقا إذا كان وجوده أو زواله مترتبا على أمر مستقبل وممكن وقوعه.
+المادة 204 : لا يكون الالتزام قائما إذا علق على شرط غير ممكن، أو على شرط مخالف للآداب أو النظام العام، هذا إذا كان الشرط واقفا اما إذا كان الشرط فاسخا فهو نفسه الذي يعتبر غير قائم.
+غير أنه لا يقوم الالتزام الذي علق على شرط فاسخ مخالف للآداب أو النظام العام، إذا كان هذا الشرط هو السبب الموجب للالتزام.
+المادة 205 : لا يكون الالتزام قائما إذا علق على شرط واقف يجعل وجود الالتزام متوقفا على محض ارادة الملتزم.
+المادة 206 : إذا كان الالتزام معلقا على شرط واقف، فلا يكون نافذا الا إذا تحقق الشرط اما قبل تحقق الشرط، فلا يكون الالتزام قابلا للتنفيذ الجبري، ولا للتنفيذ الاختياري، على انه يجوز للدائن أن يتخذ من الاجراءات ما يحافظ به على حقه.
+المادة 207 : يزول الالتزام إذا تحقق الشرط الفاسخ، ويكون الدائن ملزما برد ما أخذه فإذا استحال الرد لسبب هو مسؤول عنه وجب عليه تعويض الضرر.
+غير أن أعمال الادارة التي تصدر من الدائن تبقى نافذة رغم تحقق الشرط.
+المادة 208 : إذا تحقق الشرط يرجع أثره إلى اليوم الذي نشأ فيه الالتزام، الا إذا تبين من ارادة المتعاقدين أو من طبيعة العقد أن وجود الالتزام، أو زواله، انما يكون في الوقت الذي تحقق فيه الشرط.
+غير أنه لا يكون للشرط أثر رجعي، إذا أصبح تنفيذ الالتزام قبل تحقق الشرط غير ممكن لسبب لا يد للمدين فيه.
+‫القسم الثاني
+الأجل
+المادة 209 : يكون الالتزام لاجل إذا كان نفاذه أو انقضاؤه مترتبا على أمر مستقبل محقق الوقوع.
+ويعتبر الأمر محقق الوقوع متى كان وقوعه محتما، ولو لم يعرف الوقت الذي يقع فيه.
+المادة 210 : إذا تبين من الالتزام أن المدين لا يقوم بوفائه الا عند المقدرة أو الميسرة، عين القاضي ميعادا مناسبا لحلول الأجل، مراعيا في ذلك موارد المدين الحالية والمستقبلة مع اشتراط عناية الرجل الحريص على الوفاء بالتزامه.
+المادة 211 : يسقط حق المدين في الأجل :
+- إذا شهر افلاسه وفقا لنصوص القانون،
+- إذا انقص بفعله إلى حد كبير ما أعطى الدائن من تأمين خاص، ولو كان هذا التأمين قد أعطي بعقد لاحق أو بمقتضى القانون، هذا ما لم يفضل الدائن أن يطالب بتكملة التأمين، اما إذا كان انقاص التأمين يرجع إلى سبب لا دخل للمدين فيه فإن الأجل يسقط ما لم يقدم المدين للدائن ضمانا كافيا،
+- إذا لم يقدم للدائن ما وعد في العقد بتقديمه من تأمينات.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

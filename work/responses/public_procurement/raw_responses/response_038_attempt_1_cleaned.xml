@@ -1,0 +1,102 @@
+<ns0:chapter eId="chp_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="chp_1_sec_4">
+    <ns0:subsection eId="sec_4_subsec_3">
+      <ns0:article eId="art_116">
+        <ns0:num>116</ns0:num>
+        <ns0:paragraph eId="art_116__para_1">
+          <ns0:content>
+            <p>
+              <ns0:obligation eId="art_116__para_1__obligation_1">تتم استعادة التسبيقات الجزافية والتسبيقات على التموين عن طريق اقتطاعات من المبالغ المدفوعة في شكل دفع على الحساب أو تسوية على رصيد الحساب، تقوم بها المصلحة المتعاقدة.</ns0:obligation>
+              <ns0:obligation eId="art_116__para_1__obligation_2">ويبدأ استرداد التسبيقات بخصم من المبالغ التي يستحقها صاحب الصفقة العمومية، على أبعد تقدير عندما يبلغ مجموع المبالغ المدفوعة نسبة خمسة وثلاثين في المائة (35) من المبلغ الأصلي للصفقة .</ns0:obligation>
+              <ns0:obligation eId="art_116__para_1__obligation_3">ويجب أن ينتهي استرداد التسبيقات عندما يبلغ مجموع المبالغ المدفوعة نسبة ثمانين في المائة (80%) من المبلغ الأصلي للصفقة.</ns0:obligation>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_116__para_2">
+          <ns0:content>
+            <p>يمكن أن يكون الاسترداد الجزئي للتسبيقات محل تحرير جزئي يعادله لكفالة استرجاع التسبيقات.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_117">
+        <ns0:num>117</ns0:num>
+        <ns0:paragraph eId="art_117__para_1">
+          <ns0:content>
+            <p>
+              <ns0:right eId="art_117__para_1__right_1">يمكن أن يقدم دفع على الحساب لكل صاحب صفقة عمومية، إذا أثبت القيام بعمليات جوهرية في تنفيذ هذه الصفقة.</ns0:right>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_117__para_2">
+          <ns0:content>
+            <p>
+              <ns0:right eId="art_117__para_2__right_1">غير أنه يجوز لأصحاب صفقات عمومية للأشغال أن يستفيدوا من دفعات على الحساب عند التموين بالمنتجات المسلمة في الورشة والتي لم تكن محل دفع عن طريق التسبيقات على التموين حتى نسبة ثمانين في المائة (80%) من مبلغها المحسوب بتطبيق الأسعار بالوحدة للتموين المعدة خصيصا للصفقة المقصودة على أساس الكميات المعاينة.</ns0:right>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_117__para_3">
+          <ns0:content>
+            <p>
+              <ns0:obligation eId="art_117__para_3__obligation_1">ولا يستفيد المتعامل المتعاقد بأي حال من الأحوال من هذا الدفع على الحساب إلا فيما يخص التموينات المقتناة في الجزائر.</ns0:obligation>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_118">
+        <ns0:num>118</ns0:num>
+        <ns0:paragraph eId="art_118__para_1">
+          <ns0:content>
+            <p>
+              <ns0:obligation eId="art_118__para_1__obligation_1">يكون الدفع على الحساب شهريا، غير أنه يمكن أن تنص الصفقة على فترة أطول تتلاءم مع طبيعة الخدمات.</ns0:obligation>
+              <ns0:obligation eId="art_118__para_1__obligation_2">ويتوقف هذا الدفع على تقديم الوثائق المنصوص عليهم في دفتر الشروط، حسب الحالة.</ns0:obligation>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_119">
+        <ns0:num>119</ns0:num>
+        <ns0:paragraph eId="art_119__para_1">
+          <ns0:content>
+            <p>تهدف التسوية على رصيد الحساب المؤقت إذا نصت عليها الصفقة، إلى دفع المبالغ المستحقة للمتعامل المتعاقد بعنوان التنفيذ العادي للخدمات المتعاقد عليها، مع خصم ما يأتي :</p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list eId="art_119__list_1">
+          <ns0:item eId="art_119__list_1__item_1">
+            <ns0:content>
+              <p>- اقتطاع الضمان المحتمل،</p>
+            </ns0:content>
+          </ns0:item>
+          <ns0:item eId="art_119__list_1__item_2">
+            <ns0:content>
+              <p>- الغرامات المالية التي تبقى على عاتق المتعامل، عند الاقتضاء،</p>
+            </ns0:content>
+          </ns0:item>
+          <ns0:item eId="art_119__list_1__item_3">
+            <ns0:content>
+              <p>- الدفعات بعنوان التسبيقات والدفع على الحساب على اختلاف أنواعها، التي لم تسترجعها المصلحة المتعاقدة بعد.</p>
+            </ns0:content>
+          </ns0:item>
+        </ns0:list>
+      </ns0:article>
+      <ns0:article eId="art_120">
+        <ns0:num>120</ns0:num>
+        <ns0:paragraph eId="art_120__para_1">
+          <ns0:content>
+            <p>
+              <ns0:obligation eId="art_120__para_1__obligation_1">يترتب على تسوية حساب الرصيد النهائي رد اقتطاعات الضمان ورفع اليد عن الكفالات التي كونها المتعامل المتعاقد، عند الاقتضاء.</ns0:obligation>
+            </p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_121">
+        <ns0:num>121</ns0:num>
+        <ns0:paragraph eId="art_121__para_1">
+          <ns0:content>
+            <p>
+              <ns0:obligation eId="art_121__para_1__obligation_1">يجب أن تحدد الصفقة الآجال المخولة للمصلحة المتعاقدة لتقوم بعمليات الإثبات التي تعطي الحق في الدفع.</ns0:obligation> ويبدأ سريان الآجال اعتبارا من تقديم صاحب الصفقة العمومية طلبا بذلك مدعما بالمبررات الضرورية.</p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

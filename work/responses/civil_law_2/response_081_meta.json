@@ -1,0 +1,33 @@
+{
+  "prompt_index": 81,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 5154,
+  "timestamp": "2025-10-25T15:43:52.080232",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:41:25.569250",
+      "status": "xml_parse_error",
+      "api_response_time": 39.452107,
+      "error": "XML parsing error: mismatched tag: line 9, column 473",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:42:06.025087",
+      "status": "xml_parse_error",
+      "api_response_time": 42.710979,
+      "error": "XML parsing error: mismatched tag: line 9, column 473",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T15:42:50.740090",
+      "status": "success",
+      "api_response_time": 61.337336,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

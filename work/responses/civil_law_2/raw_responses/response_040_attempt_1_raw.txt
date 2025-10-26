@@ -1,0 +1,75 @@
+# Prompt 40 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:42:14.657319
+# Response Time: 74.79 seconds
+# ============================================================
+
+```xml
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 akomantoso30.xsd">
+  <ns0:act name="law">
+    <ns0:body>
+      <ns0:book eId="book_2" name="الثاني">
+        <ns0:chapter eId="chp_6" name="السادس">
+          <ns0:section eId="chp_6_sec_1" name="الأول">
+            <ns0:article eId="art_324-bis-7">
+              <ns0:num>324 مكرر 7</ns0:num>
+              <ns0:heading>
+                <ns0:status>جديدة</ns0:status>
+              </ns0:heading>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:def eId="art_324-bis-7_para_1_def_1">يعتبر العقد الرسمي حجة بين الاطراف حتى ولو لم يعبر فيه الا ببيانات على سبيل الاشارة، شريطة أن يكون لذلك علاقة مباشرة مع الاجراء.</ns0:def>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>ولا يمكن استعمال البيانات التي ليست لها صلة بالاجراء سوى كبداية للثبوت.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_325">
+              <ns0:num>325</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:def eId="art_325_para_1_def_1">إذا كان أصل الورقة الرسمية موجودا، فإن صورتها الرسمية خطية كانت أو فوتوغرافية تكون حجة بالقدر الذي تكون فيه مطابقة للأصل.</ns0:def>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>وتعتبر الصورة مطابقة للأصل ما لم ينازع في ذلك أحد الطرفين، فإن وقع تنازع ففي هذه الحالة تراجع الصورة على الأصل.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_326">
+              <ns0:num>326</ns0:num>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>إذا لم يوجد أصل الورقة الرسمية كانت الصورة حجة على الوجه الآتي :</ns0:p>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:def eId="art_326_para_2_def_1">يكون للصور الرسمية الاصلية تنفيذية كانت أو غير تنفيذية حجية الأصل متى كان مظهرها الخارجي لا يسمح بالشك في مطابقتها للأصل.</ns0:def>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>ويكون للصور الرسمية المأخوذة من الصور الاصلية الحجية ذاتها ولكن <ns0:right eId="art_326_para_3_right_1">يجوز في هذه الحالة لكل من الطرفين أن يطلب مراجعتها على الصورة الاصلية التي أخذت منها</ns0:right>.</ns0:p>
+                </ns0:paragraph>
+                <ns0:paragraph>
+                  <ns0:p>أما ما يؤخذ من صور رسمية للصورة المأخوذة من النسخ الأولى فلا يعتد به الا لمجرد الاستئناس تبعا للظروف.</ns0:p>
+                </ns0:paragraph>
+              </ns0:content>
+            </ns0:article>
+            <ns0:article eId="art_326-bis-1">
+              <ns0:num>326 مكرر 1</ns0:num>
+              <ns0:heading>
+                <ns0:status>جديدة</ns0:status>
+              </ns0:heading>
+              <ns0:content>
+                <ns0:paragraph>
+                  <ns0:p>يعتبر تقييد العقد الوارد في السجلات العمومية الا كبداية للاثبات بالكتابة و<ns0:obligation eId="art_326-bis-1_para_1_obligation_1">يجب لذلك</ns0:obligation>:</ns0:p>
+                </ns0:paragraph>
+                <ns0:list>
+                  <ns0:item>
+                    <ns0:num>1 -</ns0:num>
+                    <ns0:p>أن يثبت انه تم فقد جميع أصول الموثق للسنة التي يبدو انه تم تحرير العقد خلالها، أو أن يثبت أن فقدان أصل هذا العقد قد كان نتيجة حادث خاص.</ns0:p>
+                  </ns0:item>
+                  <ns0:item>
+                    <ns0:num>2 -</ns0:num>
+                    <ns0:p>أن يكون فهرس قانوني لدى الموثق، يبين فيه أن العقد قد حرر في نفس التاريخ.</ns0:p>
+                  </ns0:item>
+                </ns0:list>
+                <ns0:paragraph>
+                  <ns0:p>وعندما يقبل الاثبات بالبينة باقتران هاتين الحالتين <ns0:obligation eId="art_326-bis-1_para_3_obligation_1">يصبح من الضروري الاستماع لمن كان شاهدا على العقد أن كان على قيد الحياة</ns0:obligation>.</ns

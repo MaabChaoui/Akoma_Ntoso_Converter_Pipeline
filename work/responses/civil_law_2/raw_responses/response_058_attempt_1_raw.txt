@@ -1,0 +1,140 @@
+# Prompt 58 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:09:40.484880
+# Response Time: 53.08 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:chapter eId="chp_8">
+      <ns0:num>الثامن</ns0:num>
+      <ns0:section eId="sec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:subsection eId="subsec_1">
+          <ns0:num>الأول</ns0:num>
+          <ns0:article eId="art_492">
+            <ns0:num>492</ns0:num>
+            <ns0:status>معدلة</ns0:status>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_492__para_1__obligation_1">لا يجوز للمستأجر أن يحدث بالعين المؤجرة أي تغيير بدون إذن مكتوب من المؤجر.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_492__para_2__obligation_1">إذا أحدث المستأجر تغييرا في العين المؤجرة يلزم بإرجاعها إلى الحالة التي كانت عليها ويعوض الضرر عند الاقتضاء.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_492__para_3__obligation_1">وإذا أحدث المستأجر، بإذن المؤجر، تغييرات في العين المؤجرة زادت في قيمتها، وجب على المؤجر عند انتهاء الإيجار، أن يرد للمستأجر المصاريف التي أنفقها أو قيمة ما زاد في العين المؤجرة، ما لم يوجد اتفاق يقضي بخلاف ذلك.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_493">
+            <ns0:num>493</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_493__para_1__right_1">يجوز للمستأجر أن يضع بالعين المؤجرة أجهزة لتوصيل المياه والكهرباء والغاز، والتلفون وما يشبه ذلك على شرط أن لا تخالف طريقة وضع هذه الاجهزة القواعد المعمول بها، الا إذا أثبت المؤجر أن وضع هذه الاجهزة تهدد سلامة العقار.</ns0:right>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>فإذا كان تدخل المؤجر لازما لذلك <ns0:right eId="art_493__para_2__right_1">جاز للمستأجر أن يطلب منه هذا التدخل</ns0:right> على أن <ns0:obligation eId="art_493__para_2__obligation_1">يتكفل المستأجر برد ما ينفقه المؤجر من مصاريف.</ns0:obligation></ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_494">
+            <ns0:num>494</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_494__para_1__obligation_1">يلتزم المستأجر بالقيام بالترميمات الخاصة بالإيجار والجاري بها العمل ما لم يوجد اتفاق على خلاف ذلك.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_495">
+            <ns0:num>495</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_495__para_1__obligation_1">يجب على المستأجر أن يعتني بالعين المؤجرة وان يحافظ عليها مثلما يبذله الرجل العادي.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_495__para_2__obligation_1">وهو مسؤول عما يلحق العين أثناء انتفاعه بها من فساد أو هلاك غير ناشيء عن استعمالها استعمالا عاديا.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_496">
+            <ns0:num>496</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_496__para_1__obligation_1">المستأجر مسؤول عن حريق العين المؤجرة الا إذا اثبت أن الحريق نشأ عن سبب ليس من فعله.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_496__para_2__obligation_1">فإذا تعدد المستأجرون لعقار واحد كان كل واحد منهم مسؤول عن الحريق بالنسبة للجزء الذي يشغله بما فيهم المؤجر أن كان يسكن العقار الا إذا ثبت أن الحريق بدأ نشوبه في الجزء الذي يشغله أحد المستأجرين فيكون وحده مسؤولا عن الحريق.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_497">
+            <ns0:num>497</ns0:num>
+            <ns0:status>معدلة</ns0:status>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_497__para_1__obligation_1">يجب على المستأجر أن يخبر ، فورا ، المؤجر بكل أمر يستوجب تدخله كأن تحتاج العين المؤجرة إلى ترميمات مستعجلة أو يظهر عيب فيها أو يقع اغتصاب عليها، أو يتعدى الغير بالتعرض، أو الإضرار بها.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_498">
+            <ns0:num>498</ns0:num>
+            <ns0:status>معدلة</ns0:status>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_498__para_1__obligation_1">يجب على المستأجر أن يقوم بدفع بدل الإيجار في المواعيد المتفق عليها، فإذا لم يكن هناك اتفاق وجب الوفاء ببدل الإيجار في المواعيد المعمول بها الجهة.</ns0:obligation>
+                </ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>ويكون دفع بدل الإيجار في موطن المستأجر ما لم يكن اتفاق أو عرف يقضي بخلاف ذلك.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_499">
+            <ns0:num>499</ns0:num>
+            <ns0:status>معدلة</ns0:status>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>الوفاء بقسط من بدل الإيجار يعتبر قرينة على الوفاء بالاقساط السابقة حتى يقوم الدليل على عكس ذلك.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_500">
+            <ns0:num>500</ns0:num>
+            <ns0:status>معدلة</ns0:status>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_500__para_1__right_1">يمكن الأطراف الإتفاق على كفالة لضمان الوفاء ببدل الإيجار والتكاليف.</ns0:right>
+                </ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>
+```

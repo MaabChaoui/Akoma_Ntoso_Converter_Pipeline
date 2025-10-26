@@ -1,0 +1,126 @@
+# Prompt 18 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:56:20.990119
+# Response Time: 46.64 seconds
+# ============================================================
+
+```xml
+<ns0:article eId="art_57" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>57</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>كل متعهد أو مرشح يتقدم بمفرده أو في تجمع، <ns0:right eId="art_57__right_1">يجوز له أن يعتد بقدرات مؤسسات أخرى</ns0:right>، حسب الشروط المذكورة في <ns0:ref href="#art_57">هذه المادة</ns0:ref>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>ويكون الأخذ في الحسبان لقدرات مؤسسات أخرى مشروطا بوجود علاقة قانونية بينها تتمثل في المناولة أو التعاقد المشترك أو في إطار قانون أساسي (فرع) أو شركة أم في نفس مع (لشركات وبإلزامية مشاركتها في إجراء إبرام الصفقة العمومية.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وفي إطار تجمع مؤسسات مؤقت، تأخذ المصلحة المتعاقدة في الحسبان قدرات التجمع إجمالا. وبهذه الصفة، لا يطلب من أعضاء التجمع إثبات كل القدرات المطلوبة من التجمع في دفتر الشروط.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وتؤخذ في الحسبان، عند تقييم قدرات المرشح أو المتعهد، قدرات المناول المقدم في العرض.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p><ns0:right eId="art_57__right_2">لا يكون المبلغ الأدنى لرقم الأعمال وعدد الحصائل المالية أو غياب مراجع مهنية مماثلة سببا لرفض ترشيحات مؤسسات صغيرة ومتوسطة، أنشئت حديثا</ns0:right>، كما هي معرفة بموجب التشريع والتنظيم المعمول بهما، إلا إذا تطلب موضوع وطبيعة الصفقة ذلك.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p><ns0:right eId="art_57__right_3">ولا تطلب ملكية الوسائل المادية من المتعهدين أو المرشحين</ns0:right> إلا إذا تطلب موضوع وطبيعة الصفقة ذلك.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_58" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>58</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p><ns0:obligation eId="art_58__obligation_1">تمسك بطاقية وطنية للمتعاملين الاقتصاديين وبطاقيات قطاعية وبطاقية على مستوى كل مصلحة متعاقدة، وتحين بانتظام</ns0:obligation>. <ns0:obligation eId="art_58__obligation_2">ويحدد محتوى هذه البطاقيات وشروط تحيينها بموجب قرار من الوزير المكلف بالمالية</ns0:obligation>.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:subsection eId="sec_2_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>إجراءات الإبرام</ns0:heading>
+  <ns0:article eId="art_59">
+    <ns0:num>59</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يحدد البحث عن الشروط الأكثر ملاءمة لتحقيق الأهداف المسطرة للمصلحة المتعاقدة في إطار مهمتها، اختيار كيفية إبرام الصفقات.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويدخل هذا الاختيار ضمن اختصاصات المصلحة المتعاقدة التي تتصرف طبقا <ns0:ref href="">لأحكام هذا المرسوم</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_60">
+    <ns0:num>60</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_60__obligation_1">يجب على المصلحة المتعاقدة أن تعلل اختيارها عند كل رقابة تمارسها أي سلطة مختصة</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_61">
+    <ns0:num>61</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_61__obligation_1">يكون اللجوء إلى الإشهار الصحفي إلزاميا في الحالات الآتية</ns0:obligation> :</ns0:p>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- طلب العروض المفتوح،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- طلب العروض المفتوح مع اشتراط قدرات دنيا،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- طلب العروض المحدود،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- المسابقة،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- التراضي بعد الاستشارة، عند الاقتضاء.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_62">
+    <ns0:num>62</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_62__obligation_1">يجب أن يحتوي إعلان طلب العروض على البيانات الإلزامية الآتية</ns0:obligation> :</ns0:p>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- تسمية المصلحة المتعاقدة وعنوانها ورقم تعريفها الجبائي،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- كيفية طلب العروض،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- شروط التأهيل أو الانتقاء الأولي،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- موضوع العملية،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- قائمة موجزة بالمستندات المطلوبة مع إحالة القائمة المفصلة إلى <ns0:ref href="">أحكام دفتر الشروط ذات الصلة</ns0:ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- مدة تحضير العروض ومكان إيداع العروض،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- مدة صلاحية العروض،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- إلزامية كفالة التعهد، إذا اقتضى الأمر،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- تقديم العروض في ظرف مغلق بإحكام، تكتب عليه عبارة "لا يفتح إلا من طرف لجنة فتح الأظرفة وتقييم العروض" ومراجع طلب العروض،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- ثمن الوثائق، عند الاقتضاء.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>
+```

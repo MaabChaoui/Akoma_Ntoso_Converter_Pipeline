@@ -1,0 +1,23 @@
+{
+  "index": 39,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثالث",
+    "section:الثالث"
+  ],
+  "articles": [
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126"
+  ],
+  "start_line": 1082,
+  "end_line": 1093,
+  "size": 982,
+  "file": "chunk_039.txt"
+}

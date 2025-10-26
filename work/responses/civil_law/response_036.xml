@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="chp_5_sec_3_subsec_4">
+    <ns0:num>الرابع</ns0:num>
+    <ns0:heading>اتحاد الذمة</ns0:heading>
+    <ns0:article eId="art_304">
+      <ns0:num>304</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_304__para_1__def_1">إذا اجتمع في شخص واحد صفتا الدائن والمدين بالنسبة إلى دين واحد انقضى هذا الدين بالقدر الذي اتحدت فيه الذمة.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا زال السبب الذي أدى لاتحاد الذمة وكان لزواله أثر رجعي عاد الدين إلى الوجود بملحقاته بالنسبة إلى المعنيين بالأمر ويعتبر اتحاد الذمة كانه لم يكن.</ns0:

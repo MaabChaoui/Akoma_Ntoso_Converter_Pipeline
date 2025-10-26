@@ -1,0 +1,119 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:chapter eId="chp_1">
+      <ns0:section eId="sec_2">
+        <ns0:subsection eId="subsec_2">
+          <ns0:article eId="art_67">
+            <ns0:num>67</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يعتبر التعاقد ما بين الغائبين قد تم في المكان وفي الزمان اللذين يعلم فيهما الموجب بالقبول، ما لم يوجد اتفاق أو نص قانوني يقضي بغير ذلك.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>ويفترض أن الموجب قد علم بالقبول في المكان، وفي الزمان اللذين وصل إليه فيهما القبول.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_68">
+            <ns0:num>68</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا كانت طبيعة المعاملة، أو العرف التجاري، أو غير ذلك من الظروف، تدل على أن الموجب لم يكن لينتظر تصريحا بالقبول فإن العقد يعتبر قد تم إذا لم يرفض الايجاب في وقت مناسب.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>ويعتبر <ns0:def eId="art_68__def_1">السكوت في الرد قبولا</ns0:def> ، إذا اتصل الايجاب بتعامل سابق بين المتعاقدين، أو إذا كان الايجاب لمصلحة من وجه إليه.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_69">
+            <ns0:num>69</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>لا يتم العقد في المزايدات إلا برسم المزاد، ويسقط المزاد بمزاد أعلى ولو كان باطلا.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_70">
+            <ns0:num>70</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يحصل القبول في <ns0:def eId="art_70__def_1">عقد الاذعان</ns0:def> بمجرد التسليم لشروط مقررة يضعها الموجب ولا يقبل المناقشة فيها.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_71">
+            <ns0:num>71</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>الاتفاق الذي يعد له كلا المتعاقدين أو أحدهما بإبرام عقد معين في المستقبل لا يكون له أثر الا إذا عينت جميع المسائل الجوهرية للعقد المراد إبرامه، والمدة التي يجب إبرامه فيها.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا اشترط القانون لتمام العقد استيفاء شكل معين فهذا الشكل يطبق أيضا على الاتفاق المتضمن الوعد بالتعاقد.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_72">
+            <ns0:num>72</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا وعد شخص بإبرام عقد ثم نكل وقاضاه المتعاقد الآخر طالبا تنفيذ الوعد، وكانت الشروط اللازمة لتمام العقد وخاصة ما يتعلق منها بالشكل متوافرة، قام الحكم مقام العقد.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_72-bis">
+            <ns0:num>72 مكرر</ns0:num>
+            <ns0:heading>
+              <ns0:status>new</ns0:status>
+            </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يمنح دفع العربون وقت إبرام العقد لكل من المتعاقدين <ns0:right eId="art_72-bis__right_1">الحق في العدول عنه</ns0:right> خلال المدة المتفق عليها، إلا إذا قضى الاتفاق بخلاف ذلك.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>فإذا عدل من دفع العربون <ns0:obligation eId="art_72-bis__obligation_1">فقدة</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا عدل من قبضه <ns0:obligation eId="art_72-bis__obligation_2">رده ومثله</ns0:obligation> ولو لم يترتب على العدول أي ضرر.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_73">
+            <ns0:num>73</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا تم العقد بطريق النيابة، كان شخص النائب لا شخص الأصيل هو محل الاعتبار عند النظر في عيوب الرضاء، أو في أثر العلم ببعض الظروف الخاصة، أو افتراض العلم بها حتما.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>غير أنه إذا كان النائب وكيلا ويتصرف وفقا لتعليمات معينة صادرة من موكله، فليس للموكل أن يتمسك بجهل النائب لظروف كان يعلمها هو ، أو كان من المفروض حتما أن يعلمها.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_74">
+            <ns0:num>74</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا ابرم النائب في حدود نيابته عقدا باسم الأصيل فإن ما ينشأ عن هذا العقد من حقوق، والتزامات يضاف إلى الأصيل.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_75">
+            <ns0:num>75</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا لم يعلن المتعاقد وقت إبرام العقد أنه يتعاقد بصفته نائبا، فإن أثر العقد لا يضاف إلى الأصيل دائنا أو مدينا، إلا إذا كان من المفروض حتما أن من تعاقد معه النائب يعلم بوجود النيابة أو كان يستوي عنده أن يتعامل مع الأصيل أو النائب.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_76">
+            <ns0:num>76</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا كان النائب ومن تعاقد معه يجهلان معا وقت العقد انقضاء النيابة، فإن أثر العقد الذي يبرمه، حقا كان أو التزاما، يضاف إلى الأصيل أو خلفائه.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>

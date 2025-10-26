@@ -1,0 +1,45 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > section:الأول > section:السابع
+- Chunk Type: mixed
+- Chunk Index: 9
+
+**Text to Convert:**
+‫المادة 120 : يجب أن يحتفظ الولد المكفول بنسبه الأصلي إن كان معلوم النسب وإن كان مجهول النسب تطبق عليه المادة 64 من قانون الحالة المدنية.
+المادة 121 : تخول الكفالة الكافل الولاية القانونية وجميع المنح العائلية والدراسية التي يتمتع بها الولد الأصلي.
+المادة 122 : يدير الكافل أموال الولد المكفول المكتسبة من الإرث والوصية، أو الهبة لصالح الولد المكفول.
+المادة 123 : يجوز للكافل أن يوصي أو يتبرع للمكفول بماله في حدود الثلث، وإن أوصى أو تبرع بأكثر من ذلك، بطل ما زاد على الثلث إلا إذا أجازه الورثة.
+المادة 124 : إذا طلب الأبوان أو أحدهما عودة الولد المكفول إلى ولايتهما يخير الولد في الالتحاق بهما إذا بلغ سن التمييز وإن لم يكن مميزا لا يسلم إلا بإذن من القاضي مع مراعاة مصلحة المكفول.
+المادة 125 : التخلي عن الكفالة يتم أمام الجهة التي أقرت الكفالة ، وأن يكون بعلم النيابة العامة وفي حالة الوفاة
+تنتقل الكفالة إلى الورثة إن التزموا بذلك وإلا فعلى القاضي أن يسند أمر القاصر إلى الجهة المختصة بالرعاية.
+المادة 126 : أسباب الإرث : القرابة، والزوجية.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefix
+
+Return ONLY the XML without any additional explanation or markdown formatting.

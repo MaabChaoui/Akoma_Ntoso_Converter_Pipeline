@@ -1,0 +1,88 @@
+# Prompt 66 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:14:25.477064
+# Response Time: 114.19 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_5" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الخامس</ns0:num>
+  <ns0:heading>أحكام مختلفة وانتقالية</ns0:heading>
+  <ns0:article eId="art_215">
+    <ns0:num>215</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تلغى أحكام <ns0:ref href="">المرسوم الرئاسي رقم 10-2236 المؤرخ في 28 شوال عام 1431 الموافق 7 أكتوبر سنة 2010 والمتضمن تنظيم الصفقات العمومية، المعدل والمتمم</ns0:ref>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_216">
+    <ns0:num>216</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تستمر لجان الصفقات المختصة بدراسة مشاريع دفاتر الشروط والصفقات والملاحق المودعة لديها، قبل بداية سريان مفعول هذا المرسوم، بغض النظر عن المستويات الجديدة لاختصاص لجان الصفقات.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تستمر دفاتر الشروط المؤشر عليها، قبل بداية سريان مفعول هذا المرسوم، في ترتيب آثارها إلى غاية اكتمال إجراءات منح الصفقة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا قررت المصلحة المتعاقدة إجراء مطابقة دفاتر الشروط المذكورة أعلاه مع أحكام هذا المرسوم، فإنه <ns0:obligation eId="art_216__obligation_1">يجب عليها، في هذه الحالة، تقديمها إلى لجنة الصفقات المختصة لدراستها وفق المستويات الجديدة</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تستمر اللجان المنشأة بموجب الأحكام السابقة عن هذا المرسوم بدراسة الملفات التي هي من اختصاصها حتى تنصيب اللجان المنشأة بموجب هذا المرسوم.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تبقى إجراءات إبرام الصفقات العمومية التي تم إرسال إعلان طلبات العروض المتعلقة بها للنشر أو شرع في الاستشارة بشأنها، قبل صدور هذا المرسوم، خاضعة لأحكام <ns0:ref href="">المرسوم الرئاسي رقم 10-236 المؤرخ في 28 شوال عام 1431 الموافق 7 أكتوبر سنة 2010</ns0:ref> والمذكور أعلاه.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>تبقى الصفقات العمومية المبلغة قبل بداية سريان هذا المرسوم، خاضعة لتنفيذها لأحكام <ns0:ref href="">المرسوم الرئاسي رقم 10-23 المؤرخ في 28 شوال عام 1431 الموافق 7 أكتوبر سنة 2010</ns0:ref> والمذكور أعلاه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_217">
+    <ns0:num>217</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_217__obligation_1">يوضح قرار مشترك بين الوزير المكلف بالمالية والوزير أو مسؤول الهيئة العمومية المعني، عند الحاجة ، كيفيات تطبيق الأحكام الخاصة بكل قطاع.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_218">
+    <ns0:num>218</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تبقى النصوص المتخذة تطبيقا لأحكام <ns0:ref href="">المرسوم الرئاسي رقم 100-2236 المؤرخ في 28 شوال عام 1431 الموافق 7 أكتوبر سنة 2010</ns0:ref> والمذكور أعلاه، التي تمت إعادة إدراجها في هذا المرسوم، سارية المفعول حتى نشر النصوص الجديدة المتخذة تطبيقا لأحكام هذا المرسوم.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_219">
+    <ns0:num>219</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تحدد بداية سريان أحكام هذا المرسوم بعد ثلاثة (3) أشهر من تاريخ نشره في الجريدة الرسمية.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_220">
+    <ns0:num>220</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_220__obligation_1">ينشر هذا المرسوم في الجريدة الرسميّة للجمهورية الجزائرية الديمقراطية الشعبية.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:chapter>
+<ns0:conclusions xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:formula name="release">
+    <ns0:p>حرر بالجزائر في 2 ذي الحجة عام 1436 الموافق 16 سبتمبر سنة 2015.</ns0:p>
+  </ns0:formula>
+  <ns0:block name="signature">
+    <ns0:signature>
+      <ns0:person refersTo="#abdelaziz_bouteflika">عبد العزيز بوتفليقة</ns0:person>
+    </ns0:signature>
+  </ns0:block>
+</ns0:conclusions>
+```

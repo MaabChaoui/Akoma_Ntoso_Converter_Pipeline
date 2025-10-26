@@ -1,0 +1,20 @@
+# Prompt 59 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:05:24.349306
+# Response Time: 76.57 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:chapter eId="chp_1__chp_ila">
+    <ns0:num>إلا</ns0:num>
+    <ns0:section eId="chp_1__chp_ila__sec_5">
+      <ns0:num>الخامس</ns0:num>
+      <ns0:subsection eId="chp_1__chp_ila__sec_5__subsec_al_fari">
+        <ns0:num>الفرعي</ns0:num>
+        <ns0:article eId="art_196">
+          <ns0:num>196</ns0:num>
+          <ns0:content>
+            <ns0:paragraph eId="art_196__para_1">
+              <ns0:obligation eId="art_196__para_1__obligation_1">
+                <ns0:p>يجب على المصلحة المتعاقدة أن تطلب إجباريا التأشيرة وتفرض التأشيرة الشاملة التي تسلمها لجنة الصفقات العمومية على المصلحة المتعاقدة والمراقب المالي والمحاسب المكلف، إلا في حالة معاينة عدم مطابقة ذلك لأحكام تشريعية.</ns

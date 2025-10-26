@@ -1,0 +1,91 @@
+<ns0:section eId="sec_5" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الخامس</ns0:num>
+  <ns0:article eId="art_78">
+    <ns0:num>78</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_78__obligation_1">يجب أن تكون معايير اختيار المتعامل المتعاقد ووزن كل منها ، مرتبطة بموضوع الصفقة وغير تمييزية، مذكورة إجباريا في دفتر الشروط الخاص بالدعوة للمنافسة</ns0:obligation>. <ns0:obligation eId="art_78__obligation_2">ويجب أن تستند المصلحة المتعاقدة لاختيار أحسن عرض من حيث المزايا الاقتصادية</ns0:obligation> :
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:list eId="art_78__list_1">
+        <ns0:item eId="art_78__item_1">
+          <ns0:num>1-</ns0:num>
+          <ns0:p>إما إلى عدة معايير، من بينها :</ns0:p>
+          <ns0:list eId="art_78__item_1__list_1">
+            <ns0:item eId="art_78__item_1__list_1__item_1">
+              <ns0:p>- النوعية،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_2">
+              <ns0:p>- أجال التنفيذ أو التسليم،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_3">
+              <ns0:p>- السعر والكلفة الإجمالية للاقتناء والاستعمال،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_4">
+              <ns0:p>- الطابع الجمالي والوظيفي،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_5">
+              <ns0:p>- النجاعة المتعلقة بالجانب الاجتماعي، لترقية الإدماج المهني للأشخاص المحرومين من سوق الشغل والمعوقين والنجاعة المتعلقة بالتنمية المستدامة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_6">
+              <ns0:p>- القيمة التقنية،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_7">
+              <ns0:p>- الخدمة بعد البيع والمساعدة التقنية،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_78__item_1__list_1__item_8">
+              <ns0:p>- شروط التمويل، عند الاقتضاء، وتقليص الحصة القابلة للتحويل التي تمنحها المؤسسات الأجنبية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+          <ns0:paragraph>
+            <ns0:p>ويمكن أن تستخدم معايير أخرى، بشرط أن تكون مدرجة في دفتر الشروط الخاص بالدعوة للمنافسة.</ns0:p>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item eId="art_78__item_2">
+          <ns0:num>2-</ns0:num>
+          <ns0:p>إما إلى معيار السعر وحده، إذا سمح موضوع الصفقة بذلك.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_78__obligation_3">لا يمكن أن تكون قدرات المؤسسة موضوع معيار اختيار</ns0:obligation>. وتطبق نفس القاعدة على المناولة.
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_78__right_1">يمكن أن تكون الوسائل البشرية والمادية الموضوعة تحت تصرف المشروع موضوع معايير اختيار</ns0:right>.
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>في إطار الصفقات العمومية للدراسات، <ns0:obligation eId="art_78__obligation_4">يستند اختيار المتعاملين المتعاقدين أساسا إلى الطابع التقني للاقتراحات</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_79">
+    <ns0:num>79</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_79__obligation_1">يجب أن يكون نظام تقييم العروض التقنية، مهما يكن إجراء الإبرام المختار، متلائما مع طبيعة كل مشروع وتعقيده وأهميته</ns0:obligation>.
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_80">
+    <ns0:num>80</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_80__obligation_1">لا يسمح بأي تفاوض مع المتعهدين في إجراء طلب العروض</ns0:obligation>. <ns0:right eId="art_80__right_1">ويسمح بالتفاوض في الحالات المنصوص عليها في أحكام <ns0:ref href="#this">هذا المرسوم</ns0:ref> فقط</ns0:right>.
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غیر أنه، <ns0:right eId="art_80__right_2">يمكن المصلحة المتعاقدة للسماح بمقارنة ،العروض، أن تطلب من المتعهدين كتابيا توضيح وتفصيل فحوى عروضهم</ns0:right>. ولكن <ns0:obligation eId="art_80__obligation_2">لا يمكن بأي حال من الأحوال، أن يسمح جواب المتعهد بتعديل عرضه أو التأثير في المنافسة</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>كما <ns0:right eId="art_80__right_3">يمكن المصلحة المتعاقدة بعد منح الصفقة وبعد موافقة حائز الصفقة العمومية، أن تضبط الصفقة وتحسن عرضه</ns0:right>، غير أنه <ns0:obligation eId="art_80__obligation_3">لا يمكن بأي حال من الأحوال، هذه العملية أن تعيد النظر في شروط المنافسة</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:section>

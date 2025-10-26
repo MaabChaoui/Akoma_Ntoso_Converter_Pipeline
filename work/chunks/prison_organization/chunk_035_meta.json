@@ -1,0 +1,24 @@
+{
+  "index": 35,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الرابع",
+    "section:الرابع"
+  ],
+  "articles": [
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "54",
+    "150",
+    "54"
+  ],
+  "start_line": 1155,
+  "end_line": 1172,
+  "size": 1507,
+  "file": "chunk_035.txt"
+}

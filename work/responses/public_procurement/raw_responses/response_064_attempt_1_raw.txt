@@ -1,0 +1,27 @@
+# Prompt 64 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T16:12:03.183463
+# Response Time: 28.34 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>التكوين في الصفقات العمومية وتفويضات المرفق العام</ns0:heading>
+  <ns0:article eId="art_211">
+    <ns0:num>211</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:obligation eId="art_211__obligation_1">يجب أن يتلقى الموظفون والأعوان العموميون المكلفون بتحضير وإبرام وتنفيذ ومراقبة الصفقات العمومية وتفويضات المرفق العام، تكوينا مؤهلا في هذا المجال.</ns0:obligation>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_212">
+    <ns0:num>212</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_212__right_1">يستفيد الموظفون والأعوان العموميون المكلفون بتحضير وإبرام وتنفيذ ومراقبة الصفقات العمومية وتفويضات المرفق العام من دورات تكوين وتحسين المستوى وتجديد المعارف تضمنها الهيئة المستخدمة، بالاتصال مع سلطة ضبط الصفقات العمومية وتفويضات المرفق العام، وذلك من أجل تحسين مستمر لمؤهلاتهم وكفاءاتهم.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:chapter>
+```

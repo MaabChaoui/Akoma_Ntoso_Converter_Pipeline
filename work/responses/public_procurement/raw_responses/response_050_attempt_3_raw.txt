@@ -1,0 +1,133 @@
+# Prompt 50 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T15:51:48.738609
+# Response Time: 64.09 seconds
+# ============================================================
+
+```xml
+<ns0:article eId="art_154" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>154</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_154__obligation_1">تنشأ لدى كل وزير ومسؤول هيئة عمومية وكل وال لجنة للتسوية الودية للنزاعات الناجمة عن تنفيذ الصفقات العمومية المبرمة مع المتعاملين الاقتصاديين الجزائريين.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:list>
+      <ns0:item eId="art_154__item_1">
+        <ns0:num>1</ns0:num>
+        <ns0:p>لجنة التسوية الودية للنزاعات في الوزارة والهيئة العمومية تختص بدراسة نزاعات الإدارة المركزية ومصالحها الخارجية أو الهيئة العمومية والمؤسسات العمومية الوطنية التابعة لها.</ns0:p>
+        <ns0:p>تتشكل اللجنة كما يأتي :</ns0:p>
+        <ns0:list>
+          <ns0:item eId="art_154__item_1__item_1">
+            <ns0:p>- ممثل عن الوزير أو مسؤول الهيئة العمومية، رئيسا،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_1__item_2">
+            <ns0:p>- ممثل عن المصلحة المتعاقدة،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_1__item_3">
+            <ns0:p>- ممثل عن الوزارة المعنية بموضوع النزاع،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_1__item_4">
+            <ns0:p>- ممثل عن المديرية العامة للمحاسبة.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:item>
+      <ns0:item eId="art_154__item_2">
+        <ns0:num>2</ns0:num>
+        <ns0:p>لجنة التسوية الودية للنزاعات في الولاية تختص بدراسة نزاعات الولاية والبلديات والمؤسسات العمومية المحلية التابعة لها والمصالح غير الممركزة للدولة.</ns0:p>
+        <ns0:p>تتشكل اللجنة كما يأتي :</ns0:p>
+        <ns0:list>
+          <ns0:item eId="art_154__item_2__item_1">
+            <ns0:p>- ممثل عن الوالي، رئيسا،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_2__item_2">
+            <ns0:p>- ممثل عن المصلحة المتعاقدة،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_2__item_3">
+            <ns0:p>- ممثل عن المديرية التقنية للولاية المعنية بموضوع النزاع،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_154__item_2__item_4">
+            <ns0:p>- ممثل عن المحاسب العمومي المكلف.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:item>
+    </ns0:list>
+    <ns0:paragraph>
+      <ns0:p>يعين أعضاء اللجان المختارون نظرا لكفاءتهم في الميدان المعني، بموجب مقرر من مسؤول الهيئة العمومية أو الوزير أو الوالي المعني.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>ويمكن رئيس اللجنة أن يستعين على سبيل الاستشارة، بكل كفاءة من شأنها توضيح أشغال اللجنة.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>ويعين رئيس اللجنة مقررا من ضمن أعضاء اللجنة.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>توضع أمانة اللجنة لدى رئيس اللجنة.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:article eId="art_155" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>155</ns0:num>
+  <ns0:content>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:right eId="art_155__right_1">يمكن المتعامل المتعاقد والمصلحة المتعاقدة عرض النزاع على اللجنة.</ns0:right>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_155__obligation_1">يوجه الشاكي إلى أمانة اللجنة تقريرا مفصلا مرفقا بكل وثيقة ثبوتية برسالة موصى عليها مع وصل استلام.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:right eId="art_155__right_2">كما يمكنه إيداعه مقابل وصل استلام.</ns0:right>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>تدعى الجهة الشاكية من طرف رئيس اللجنة برسالة موصى عليها مع وصل استلام ، لإعطاء رأيها في النزاع.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>
+        <ns0:obligation eId="art_155__obligation_2">ويجب عليها أن تبلغ رأيها لرئيس اللجنة برسالة موصى عليها مع وصل استلام في أجل أقصاه عشرة (10) أيام من تاريخ مراسلتها.</ns0:obligation>
+      </ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وتؤدي دراسة النزاع في أجل أقصاه ثلاثون (30) يوما، ابتداء من تاريخ جواب الطرف الخصم، لرأي مبرر.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>يمكن اللجنة أن تستمع لطرفي النزاع و / أو تطلب منهما إبلاغها بكل معلومة أو وثيقة من شأنها توضيح أعمالها.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وتؤخذ آراء اللجنة بأغلبية أصوات أعضائها. وعند تعادل الأصوات، يكون صوت الرئيس مرجحا.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>يبلغ رأي اللجنة لطرفي النزاع بإرسال موصى عليه مع وصل استلام وترسل نسخة من هذا الرأي إلى سلطة ضبط الصفقات العمومية وتفويضات المرفق العام المنشأة بموجب أحكام <ns0:ref href="#art_213">المادة 213 من هذا المرسوم</ns0:ref>.</ns0:p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:p>وتبلغ المصلحة المتعاقدة قرارها في رأي اللجنة للمتعامل المتعاقد في أجل أقصاه ثمانية (8) أيام، ابتداء من تاريخ تبليغها برسالة موصى عليها مع وصل استلام. وتعلم اللجنة بذلك.</ns0:p>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:section eId="sec_5" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الخامس</ns0:num>
+  <ns0:heading>رقابة الصفقات العمومية</ns0:heading>
+  <ns0:subsection eId="sec_5_subsec_preliminary">
+    <ns0:num>التمهيدي</ns0:num>
+    <ns0:heading>أحكام عامة</ns0:heading>
+    <ns0:article eId="art_156">
+      <ns0:num>156</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_156__obligation_1">تخضع الصفقات العمومية التي تبرمها المصالح المتعاقدة للرقابة قبل دخولها حيز التنفيذ وقبل تنفيذها وبعده.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>تمارس عمليات الرقابة التي تخضع لها الصفقات العمومية في شكل رقابة داخلية ورقابة خارجية ورقابة الوصاية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:section>
+```

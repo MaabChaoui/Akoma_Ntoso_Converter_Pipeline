@@ -1,0 +1,21 @@
+{
+  "index": 115,
+  "type": "mixed",
+  "hierarchy": [
+    "book:إعلان",
+    "chapter:الرابع",
+    "section:الثاني",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "991",
+    "992",
+    "993",
+    "994",
+    "995"
+  ],
+  "start_line": 2083,
+  "end_line": 2092,
+  "size": 1480,
+  "file": "chunk_115.txt"
+}

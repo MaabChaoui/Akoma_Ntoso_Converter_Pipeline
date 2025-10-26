@@ -1,0 +1,69 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > section:الأول > section:العاشر
+- Chunk Type: mixed
+- Chunk Index: 13
+
+**Text to Convert:**
+المادة 174 : إذا ادعت المرأة الحمل وكذبها الورثة تعرض على أهل المعرفة مع مراعاة أحكام المادة 43 من هذا القانون.
+الفصل التاسع
+المسائل الخاصة
+مسألة الاكدرية والغراء
+المادة 175 : لا يفرض للأخت مع الجد في مسألة إلا في الاكدرية وهي : زوج، وأم، وأخت شقيقة أو لأب، وجد فيضم الجد ما حسب له إلى ما حسب لها ويقسمان للذكر مثل حظ الأنثيين، أصلها من ستة، وتعول إلى تسعة، وتصح من سبعة وعشرين للزوج تسعة وللأم ستة، وللأخت أربعة، وللجد ثمانية.
+
+
+مسألة مشتركة
+المادة 176 : يأخذ الذكر من الإخوة كالأنثى في المشتركة ، وهي زوج وأم أو جدة وإخوة لأم، وإخوة أشقاء، فيشتركان في الثلث الإخوة للأم والإخوة الأشقاء الذكور والإناث في ذلك سواء على عدد رؤوسهم لأن جميعهم من أم واحدة.
+
+
+مسألة الغراوين
+المادة 177 : إذا اجتمعت زوجة، وأبوان، فللزوجة الربع وللأم ثلث ما بقى وهو الربع وللأب ما بقي، فإذا اجتمع زوج وأبوان فللزوج النصف وللأم ثلث ما بقي وهو السدس وما بقي للأب.
+
+
+مسألة المباهلة
+المادة 178 : إذا اجتمع زوج، وأم، وأخت شقيقة أو لأب كان للزوج النصف، وللأخت النصف وللأم الثلث أصلها من ستة وتعول إلى ثمانية للزوج ثلاثة، وللأخت ثلاثة وللأم اثنان.
+
+
+مسألة المنبرية
+المادة 179 : إذا اجتمعت زوجة وبنتان وأبوان صحت فريضتهم من أربعة وعشرين وتعول إلى سبعة وعشرين، للبنتين الثلثان - ستة عشر - وللأبوين الثلث - ثمانية - وللزوجة الثمن - ثلاثة - ويصير ثمنها تسعا.
+‫المادة 180 : يؤخذ من التركة حسب الترتيب الآتي:
+1- مصاريف التجهيز، والدفن بالقدر المشروع،
+2- الديون الثابتة في ذمة المتوفى،
+3- الوصية.
+الفصل العاشر
+قسمة التركات
+فإذا لم يوجد ذوو فروض أو عصبة آلت التركة إلى ذوي الأرحام ، فان لم يوجدوا آلت إلى الخزينة العامة.
+المادة 181 : يراعي في قسمة التركات أحكام المادتين 109 و 173 من هذا القانون وما ورد في القانون المدني فيما يتعلق بالملكية الشائعة.
+وفي حالة وجود قاصر بين الورثة يجب أن تكون القسمة عن طريق القضاء.
+المادة 182 : في حالة عدم وجود ولي أو وصي يجوز لمن له مصلحة أو للنيابة العامة أن يتقدم إلى المحكمة بطلب تصفية التركة وبتعيين مقدم، ولرئيس المحكمة أن يقرر وضع الأختام، وإيداع النقود والأشياء ذات القيمة، وأن يفصل في الطلب.
+المادة 183 : يجب أن تتبع الإجراءات المستعجلة في قسمة التركات فيما يتعلق بالمواعيد وسر موضوعها، وطرق الطعن في أحكامها.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefix
+
+Return ONLY the XML without any additional explanation or markdown formatting.

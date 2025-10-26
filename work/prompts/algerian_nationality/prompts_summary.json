@@ -1,0 +1,44 @@
+{
+  "timestamp": "2025-10-24T18:59:05.782140",
+  "chunks_dir": "/home/maab/Documents/pfe/gemini/work/chunks/algerian_nationality",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/prompts/algerian_nationality",
+  "total_prompts": 5,
+  "document_metadata": {
+    "doc_type": "قانون",
+    "title": "قانون الجنسية الجزائرية",
+    "date": "17 شوال عام 1390 الموافق 15 ديسمبر سنة",
+    "number": "-8670"
+  },
+  "prompts": [
+    {
+      "chunk_index": 0,
+      "chunk_type": "mixed",
+      "prompt_length": 4172,
+      "timestamp": "2025-10-24T18:59:05.780868"
+    },
+    {
+      "chunk_index": 1,
+      "chunk_type": "mixed",
+      "prompt_length": 4321,
+      "timestamp": "2025-10-24T18:59:05.781259"
+    },
+    {
+      "chunk_index": 2,
+      "chunk_type": "mixed",
+      "prompt_length": 3805,
+      "timestamp": "2025-10-24T18:59:05.781663"
+    },
+    {
+      "chunk_index": 3,
+      "chunk_type": "mixed",
+      "prompt_length": 4234,
+      "timestamp": "2025-10-24T18:59:05.781871"
+    },
+    {
+      "chunk_index": 4,
+      "chunk_type": "mixed",
+      "prompt_length": 1543,
+      "timestamp": "2025-10-24T18:59:05.782065"
+    }
+  ]
+}

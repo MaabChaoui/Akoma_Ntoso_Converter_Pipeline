@@ -1,0 +1,163 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment>
+    <ns0:chapter eId="chp_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>آثار الالتزام</ns0:heading>
+      <ns0:article eId="art_160">
+        <ns0:num>160</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_160__para_1__obligation_1">المدين ملزم بتنفيذ ما تعهد به.</ns0:obligation>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه لا يجبر على التنفيذ إذا كان الالتزام طبيعيا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_161">
+        <ns0:num>161</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يقدر القاضي، عند عدم النص ما إذا كان هناك التزام طبيعي وعلى أي حال فإنه لا يجوز أن يخالف الالتزام الطبيعي النظام العام.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_162">
+        <ns0:num>162</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يسترد المدين ما أداه باختياره، بقصد تنفيذ التزام طبيعي.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_163">
+        <ns0:num>163</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يمكن أن يكون الالتزام الطبيعي سببا لالتزام مدني.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:section eId="chp_2-sec_1">
+        <ns0:num>الأول</ns0:num>
+        <ns0:heading>التنفيذ العيني</ns0:heading>
+        <ns0:article eId="art_164">
+          <ns0:num>164</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجبر المدين بعد اعذاره طبقا <ns0:ref href="#art_180">للمادتين 180</ns0:ref> و <ns0:ref href="#art_181">181</ns0:ref> على تنفيذ التزامه تنفيذا عينيا، متى كان ذلك ممكنا.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_165">
+          <ns0:num>165</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>الالتزام بنقل الملكية، أو أي حق عيني آخر من شأنه أن ينقل بحكم القانون الملكية أو الحق العيني، إذا كان محل الالتزام شيئا معينا بالذات يملكه الملتزم ، وذلك مع مراعاة الأحكام المتعلقة بالاشهار العقاري.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_166">
+          <ns0:num>166</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا ورد الالتزام بنقل حق عيني على شيء لم يعين إلا بنوعه فلا ينتقل الحق إلا بإفراز هذا الشيء.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_166__para_2__right_1">فإذا لم يقم المدين بتنفيذ التزامه، جاز للدائن أن يحصل على شيء من النوع ذاته على نفقة المدين بعد استئذان القاضي كما يجوز له أن يطالب بقيمة الشيء من غير إخلال بحقه في التعويض.</ns0:right>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_167">
+          <ns0:num>167</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_167__para_1__obligation_1">الالتزام بنقل حق عيني يتضمن الالتزام بتسليم الشيء والمحافظة عليه حتى التسليم.</ns0:obligation>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_168">
+          <ns0:num>168</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا كان المدين الملزم بالقيام بعمل يقتضي تسليم شيء ولم يسلمه بعد الاعذار فإن الاخطار تكون على حسابه ولو كانت قبل الاعذار على حساب الدائن.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>غير أن هذه الاخطار لا تتعدى إلى المدين رغم الاعذار إذا أثبت المدين أن الشيء قد يضيع عند الدائن لو سلم له، ما لم يكن المدين قد قبل أن يتحمل تبعية الحوادث المفاجئة.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>على أن الشيء المسروق إذا هلك أو ضاع بأية صورة كانت فإن تبعية الهلاك تقع على السارق.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_169">
+          <ns0:num>169</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_169__para_1__right_1">في الالتزام بعمل، إذا نص الاتفاق، أو استوجبت طبيعة الدين أن ينفذ المدين الالتزام بنفسه جاز للدائن أن يرفض الوفاء من غير المدين.</ns0:right>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_170">
+          <ns0:num>170</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_170__para_1__right_1">في الالتزام بعمل، إذا لم يقم المدين بتنفيذ التزامه جاز للدائن أن يطلب ترخيصا من القاضي في تنفيذ الالتزام على نفقة المدين إذا كان هذا التنفيذ ممكنا.</ns0:right>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_171">
+          <ns0:num>171</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>في الالتزام بعمل، قد يكون حكم القاضي بمثابة سند التنفيذ، إذا سمحت بهذا طبيعة الالتزام مع مراعاة المقتضيات القانونية والتنظيمية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_172">
+          <ns0:num>172</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_172__para_1__obligation_1">في الالتزام بعمل، إذا كان المطلوب من المدين أن يحافظ على الشيء، أو أن يقوم بإدارته أو أن يتوخى الحيطة في تنفيذ التزامه فإن المدين يكون قد وفى بالالتزام إذا بذل في تنفيذه من العناية كل ما يبذله الشخص العادي، ولو لم يتحقق الغرض المقصود . هذا ما لم ينص القانون أو الاتفاق على خلاف ذلك.</ns0:obligation>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وعلى كل حال يبقى المدين مسؤولا عن غشه، أو خطئه الجسيم.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_173">
+          <ns0:num>173</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_173__para_1__right_1">إذا التزم المدين بالامتناع عن عمل وأخل بهذا الالتزام جاز للدائن أن يطالب إزالة ما وقع مخالفا للالتزام ويمكنه أن يحصل من القضاء على ترخيص للقيام بهذه الازالة على نفقة المدين.</ns0:right>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:fragment>
+</ns0:akomaNtoso>

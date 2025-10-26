@@ -1,0 +1,81 @@
+# Prompt 49 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:48:12.326642
+# Response Time: 52.84 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_152">
+    <ns0:num>152</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يمكن الاعتراض على قرار المصلحة المتعاقدة بفسخ الصفقة العمومية عند تطبيقها البنود التعاقدية للضمان، والمتابعات الرامية إلى إصلاح الضرر الذي لحقها بسبب خطأ المتعاقد معها. وزيادة على ذلك، يتحمل هذا الأخير التكاليف الإضافية التي تنجم عن الصفقة الجديدة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وفي حالة فسخ صفقة عمومية جارية التنفيذ باتفاق مشترك، يوقع الطرفان وثيقة الفسخ التي يجب أن تنص على تقديم الحسابات المعدة تبعا للأشغال المنجزة والأشغال الباقي تنفيذها وكذلك تطبيق مجموع بنود الصفقة بصفة عامة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:subsection eId="sec_x_subsec_11">
+    <ns0:num>الحادي عشر</ns0:num>
+    <ns0:heading>التسوية الودية للنزاعات</ns0:heading>
+    <ns0:article eId="art_153">
+      <ns0:num>153</ns0:num>
+      <ns0:paragraph eId="art_153__para_1">
+        <ns0:content>
+          <ns0:p>تسوى النزاعات التي تطرأ عند تنفيذ الصفقة في إطار الأحكام التشريعية والتنظيمية المعمول بها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:obligation eId="art_153__para_2__obligation_1">
+            <ns0:p>يجب على المصلحة المتعاقدة، دون المساس بتطبيق أحكام <ns0:ref href="#art_153__para_1">الفقرة أعلاه</ns0:ref>، أن تبحث عن حل ودي للنزاعات التي تطرأ عند تنفيذ صفقاتها كلما سمح هذا الحل بما يأتي :</ns0:p>
+          </ns0:obligation>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>- إيجاد التوازن للتكاليف المترتبة على كل طرف من الطرفين،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- التوصل إلى أسرع إنجاز لموضوع الصفقة،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>- الحصول على تسوية نهائية أسرع وبأقل تكلفة.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وفي حالة عدم اتفاق الطرفين، يعرض النزاع أمام لجنة التسوية الودية للنزاعات المختصة، المنشأة بموجب أحكام <ns0:ref href="#art_154">المادة 154 أدناه</ns0:ref> لدراسته، حسب الشروط المنصوص عليها في <ns0:ref href="#art_155">المادة 155 أدناه</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:obligation eId="art_153__para_5__obligation_1">
+            <ns0:p>يجب على المصلحة المتعاقدة أن تدرج في دفتر الشروط، اللجوء لإجراء التسوية الودية للنزاعات هذا، قبل كل مقاضاة أمام العدالة.</ns0:p>
+          </ns0:obligation>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:obligation eId="art_153__para_6__obligation_1">
+            <ns0:p>ويجب على اللجنة أن تبحث على العناصر المتعلقة بالقانون أو الوقائع لإيجاد حل ودي ومنصف، حسب الشروط المذكورة أعلاه، للنزاعات الناجمة عن تنفيذ الصفقات والمطروحة أمامها.</ns0:p>
+          </ns0:obligation>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يجب أن لا يكون أعضاء اللجنة قد شاركوا في إجراءات إبرام ومراقبة وتنفيذ الصفقة المعنية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويخضع لجوء المصالح المتعاقدة، في إطار تسوية النزاعات التي تطرأ عند تنفيذ الصفقات العمومية المبرمة مع متعاملين متعاقدين أجانب، إلى هيئة تحكيم دولية بناء على اقتراح من الوزير المعني، للموافقة المسبقة أثناء اجتماع الحكومة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>
+```

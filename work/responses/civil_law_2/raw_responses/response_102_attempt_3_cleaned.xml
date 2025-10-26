@@ -1,0 +1,111 @@
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_899">
+    <ns0:num>899</ns0:num>
+    <ns0:paragraph eId="art_899__para_1">
+      <ns0:content>
+        <ns0:p>إذا تسبب الراهن بخطئه في هلاك العقار المرهون أو تلفه كان <ns0:right eId="art_899__para_1__right_1">للدائن المرتهن الخيار بين أن يطلب تأمينا كافيا أو أن يستوفي حقه فورا</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_899__para_2">
+      <ns0:content>
+        <ns0:p>وإذا نشأ الهلاك أو التلف عن سبب لا ينسب إلى الدائن ولم يقبل الدائن بقاء الدين بلا تأمين، <ns0:right eId="art_899__para_2__right_1">فللمدين الخيار بين أن يقدم تأمينا كافيا أو أن يوفي الدين فورا قبل حلول الأجل</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_899__para_3">
+      <ns0:content>
+        <ns0:p>وفي جميع الأحوال إذا كان من شأن الأعمال الواقعة أن تعرض العقار المرهون للهلاك أو للتلف أو جعله غير كاف للضمان، كان <ns0:right eId="art_899__para_3__right_1">للدائن المرتهن أن يطلب من القاضي وقف هذه الأعمال والأمر باتخاذ الوسائل التي تمنع وقوع الضرر</ns0:right>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_900">
+    <ns0:num>900</ns0:num>
+    <ns0:paragraph eId="art_900__para_1">
+      <ns0:content>
+        <ns0:p>إذا هلك العقار المرهون أو تلف لأي سبب كان، انتقل الرهن بمرتبه إلى الحق الذي يترتب على ذلك من مبلغ التعويض عن الضرر أو مبلغ التأمين أو الثمن المقرر مقابل نزع ملكيته للمنفعة العامة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:division eId="sec_2_subsec_3_div_2">
+    <ns0:num>2</ns0:num>
+    <ns0:heading>بالنسبة إلى الدائن المرتهن</ns0:heading>
+    <ns0:article eId="art_901">
+      <ns0:num>901</ns0:num>
+      <ns0:paragraph eId="art_901__para_1">
+        <ns0:content>
+          <ns0:p>إذا كان الراهن شخصا آخر غير المدين <ns0:obligation eId="art_901__para_1__obligation_1">فلا يجوز التنفيذ على ماله إلا على ما رهن من ماله</ns0:obligation>، ولا يكون <ns0:right eId="art_901__para_1__right_1">حق الدفع بتجريد المدين</ns0:right> إلا إذا وجد اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_902">
+      <ns0:num>902</ns0:num>
+      <ns0:paragraph eId="art_902__para_1">
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_902__para_1__right_1">يمكن للدائن بعد التنبيه على المدين بالوفاء، أن ينفذ بحقه على العقار المرهون ويطلب بيعه في الآجال ووفقا للاوضاع المقررة في <ns0:ref href="/akn/dz/law/1966-02-18/66-154/!main">قانون الاجراءات المدنية</ns0:ref></ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_902__para_2">
+        <ns0:content>
+          <ns0:p>وإذا كان الراهن شخصا آخر غير المدين <ns0:right eId="art_902__para_2__right_1">جاز له تفادي أي إجراء موجه إليه أن هو تخلى عن العقار المرهون وفقا للأوضاع والأحكام التي يتبعها الحائز في تخلية العقار</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_903">
+      <ns0:num>903</ns0:num>
+      <ns0:paragraph eId="art_903__para_1">
+        <ns0:content>
+          <ns0:p>يكون باطلا كل اتفاق يجعل للدائن الحق عند عدم استيفاء الدين وقت حلول أجله في أن يتملك العقار المرهون في نظير ثمن معلوم أيا كان أو في أن يبيعه دون مراعاة للإجراءات التي فرضها <ns0:ref href="/akn/dz/law/1975-09-26/75-58/!main">القانون</ns0:ref> ولو كان هذا الاتفاق قد أبرم بعد الرهن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_903__para_2">
+        <ns0:content>
+          <ns0:p>غير أنه <ns0:right eId="art_903__para_2__right_1">يجوز بعد حلول الدين أو قسط منه الاتفاق على أن يتنازل المدين لدائنه عن العقار المرهون وفاء لدينه</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:division>
+  <ns0:section eId="sec_3">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>آثار الرهن بالنسبة إلى الغير</ns0:heading>
+    <ns0:article eId="art_904">
+      <ns0:num>904</ns0:num>
+      <ns0:paragraph eId="art_904__para_1">
+        <ns0:content>
+          <ns0:p>لا يكون الرهن نافذا في حق الغير إلا إذا قيد العقد أو الحكم المثبت للرهن قبل أن يكسب هذا الغير حقا عينيا على العقار، وذلك دون إخلال بالأحكام المقررة في الافلاس.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_904__para_2">
+        <ns0:content>
+          <ns0:p>لا يصح التمسك تجاه الغير بتحويل حق مضمون بقيد، ولا التمسك بالحق الناشئ من حلول شخص محل الدائن في هذا الحق بحكم القانون أو بالاتفاق، ولا التمسك كذلك بالتنازل عن مرتبة القيد لمصلحة دائن آخر إلا إذا حصل التأشير بذلك في هامش القيد الأصلي.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_905">
+      <ns0:num>905</ns0:num>
+      <ns0:paragraph eId="art_905__para_1">
+        <ns0:content>
+          <ns0:p>تسري على إجراء القيد وتجديده وشطبه وإلغاء الشطب والآثار المترتبة على ذلك كله، الأحكام الواردة في <ns0:ref href="/akn/dz/law/1975-11-12/75-74/!main">قانون تنظيم الاشهار العقاري</ns0:ref>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_906">
+      <ns0:num>906</ns0:num>
+      <ns0:paragraph eId="art_906__para_1">
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_906__para_1__obligation_1">تكون مصاريف القيد وتجديده وشطبه على الراهن</ns0:obligation> ما لم يتفق على غير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_4">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>حق التقادم وحق التتبع</ns0:heading>
+    <ns0:article eId="art_907">
+      <ns0:num>907</ns0:num>
+      <ns0:paragraph eId="art_907__para_1">
+        <ns0:content>
+          <ns0:p><ns0:right eId="art_907__para_1__right_1">يستوفي الدائنون المرتهنون حقوقهم تجاه الدائنين العاديين من ثمن العقار المرهون أو من المال الذي حل محل هذا العقار، بحسب مرتبة كل منهم ولو كانوا أجروا القيد في يوم واحد</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</fragment>

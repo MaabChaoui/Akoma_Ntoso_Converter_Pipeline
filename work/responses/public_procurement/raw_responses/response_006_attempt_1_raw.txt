@@ -1,0 +1,52 @@
+# Prompt 6 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:34:33.564322
+# Response Time: 38.34 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_1_subsec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>دفاتر الشروط</ns0:heading>
+    <ns0:article eId="art_26">
+      <ns0:num>26</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>توضح <ns0:def eId="art_26__def_1">دفاتر الشروط</ns0:def> المحينة دوريا، الشروط التي تبرم وتنفذ وفقها الصفقات العمومية، وهي تشمل، على الخصوص، ما يأتي :</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- <ns0:def eId="art_26__def_2">دفاتر البنود الإدارية العامة</ns0:def> المطبقة على الصفقات العمومية للأشغال واللوازم والدراسات والخدمات الموافق عليها بموجب <ns0:ref href="">مرسوم تنفيذي</ns0:ref>،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- <ns0:def eId="art_26__def_3">دفاتر التعليمات التقنية المشتركة</ns0:def> التي تحدد الترتيبات التقنية المطبقة على كل الصفقات العمومية المتعلقة بنوع واحد من الأشغال أو اللوازم أو الدراسات أو الخدمات الموافق عليها بقرار من الوزير المعني،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- <ns0:def eId="art_26__def_4">دفاتر التعليمات الخاصة</ns0:def> التي تحدد الشروط الخاصة بكل صفقة عمومية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+      </ns0:list>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>تحديد الحاجات والصفقات العمومية والمتعاملين المتعاقدين</ns0:heading>
+    <ns0:subsection eId="sec_2_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>تحديد حاجات المصلحة المتعاقدة</ns0:heading>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:fragment>
+```

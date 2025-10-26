@@ -1,0 +1,1471 @@
+{
+  "timestamp": "2025-10-25T16:14:25.480072",
+  "prompts_dir": "/home/maab/Documents/pfe/gemini/work/prompts/public_procurement",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/responses/public_procurement",
+  "total_prompts": 67,
+  "responses_generated": 60,
+  "partial_success": 7,
+  "failed_prompts": [],
+  "success_rate": 89.55223880597015,
+  "dry_run": false,
+  "responses": [
+    {
+      "prompt_index": 0,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 2632,
+      "timestamp": "2025-10-25T14:27:53.125402",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:25:39.687490",
+          "status": "xml_parse_error",
+          "api_response_time": 44.75338,
+          "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:26:25.452072",
+          "status": "xml_parse_error",
+          "api_response_time": 38.267109,
+          "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T14:27:05.723351",
+          "status": "xml_parse_error",
+          "api_response_time": 47.399191,
+          "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6"
+    },
+    {
+      "prompt_index": 1,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 2808,
+      "timestamp": "2025-10-25T14:28:39.941648",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:27:53.126022",
+          "status": "success",
+          "api_response_time": 46.813332,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 2,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4721,
+      "timestamp": "2025-10-25T14:30:34.144386",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:28:39.942368",
+          "status": "xml_parse_error",
+          "api_response_time": 74.15801,
+          "error": "XML parsing error: not well-formed (invalid token): line 95, column 18",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:29:55.103608",
+          "status": "success",
+          "api_response_time": 39.037969,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 3,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5191,
+      "timestamp": "2025-10-25T14:31:15.894534",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:30:34.144964",
+          "status": "success",
+          "api_response_time": 41.747837,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 4,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6182,
+      "timestamp": "2025-10-25T14:33:17.810101",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:31:15.894970",
+          "status": "xml_parse_error",
+          "api_response_time": 68.558933,
+          "error": "XML parsing error: mismatched tag: line 75, column 177",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:32:25.457251",
+          "status": "success",
+          "api_response_time": 52.3499,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 5,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3574,
+      "timestamp": "2025-10-25T14:33:55.222223",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:33:17.810856",
+          "status": "success",
+          "api_response_time": 37.409421,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 6,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 1982,
+      "timestamp": "2025-10-25T14:34:33.565458",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:33:55.222790",
+          "status": "success",
+          "api_response_time": 38.341147,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 7,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6076,
+      "timestamp": "2025-10-25T14:38:01.657509",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:34:33.566028",
+          "status": "xml_parse_error",
+          "api_response_time": 72.865315,
+          "error": "XML parsing error: mismatched tag: line 33, column 19",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:35:47.433109",
+          "status": "xml_parse_error",
+          "api_response_time": 74.070092,
+          "error": "XML parsing error: not well-formed (invalid token): line 17, column 19",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T14:37:03.507417",
+          "status": "success",
+          "api_response_time": 58.147632,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 8,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5309,
+      "timestamp": "2025-10-25T14:39:09.593827",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:38:01.658205",
+          "status": "success",
+          "api_response_time": 67.933165,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 9,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 779,
+      "timestamp": "2025-10-25T14:42:37.266888",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:39:09.594461",
+          "status": "xml_parse_error",
+          "api_response_time": 67.138393,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 8",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:40:17.735183",
+          "status": "xml_parse_error",
+          "api_response_time": 69.082676,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 8",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T14:41:28.821657",
+          "status": "xml_parse_error",
+          "api_response_time": 68.442763,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 8",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: not well-formed (invalid token): line 15, column 8"
+    },
+    {
+      "prompt_index": 10,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3939,
+      "timestamp": "2025-10-25T14:44:38.516291",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:42:37.267680",
+          "status": "xml_parse_error",
+          "api_response_time": 62.419882,
+          "error": "XML parsing error: mismatched tag: line 23, column 66",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:43:40.689398",
+          "status": "success",
+          "api_response_time": 57.824366,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 11,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5660,
+      "timestamp": "2025-10-25T14:45:20.206195",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:44:38.517030",
+          "status": "success",
+          "api_response_time": 41.686925,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 12,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4816,
+      "timestamp": "2025-10-25T14:46:10.628249",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:45:20.206740",
+          "status": "success",
+          "api_response_time": 50.419475,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 13,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4174,
+      "timestamp": "2025-10-25T14:46:46.801638",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:46:10.628806",
+          "status": "success",
+          "api_response_time": 36.170578,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 14,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4839,
+      "timestamp": "2025-10-25T14:50:27.455980",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:46:46.802379",
+          "status": "xml_parse_error",
+          "api_response_time": 75.746689,
+          "error": "XML parsing error: mismatched tag: line 17, column 102",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:48:03.551779",
+          "status": "xml_parse_error",
+          "api_response_time": 73.863204,
+          "error": "XML parsing error: mismatched tag: line 17, column 102",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T14:49:19.420078",
+          "status": "success",
+          "api_response_time": 68.03452,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 15,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4214,
+      "timestamp": "2025-10-25T14:51:19.394189",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:50:27.456340",
+          "status": "success",
+          "api_response_time": 51.936041,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 16,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4890,
+      "timestamp": "2025-10-25T14:54:27.455096",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:51:19.394694",
+          "status": "xml_parse_error",
+          "api_response_time": 67.902283,
+          "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:52:28.299084",
+          "status": "xml_parse_error",
+          "api_response_time": 75.051366,
+          "error": "XML parsing error: not well-formed (invalid token): line 49, column 125",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T14:53:45.355080",
+          "status": "success",
+          "api_response_time": 42.096933,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 17,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4912,
+      "timestamp": "2025-10-25T14:55:34.344329",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:54:27.455983",
+          "status": "success",
+          "api_response_time": 66.885883,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 18,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5382,
+      "timestamp": "2025-10-25T14:56:20.991920",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:55:34.344958",
+          "status": "success",
+          "api_response_time": 46.644768,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 19,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6048,
+      "timestamp": "2025-10-25T14:58:39.950102",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:56:20.992435",
+          "status": "xml_parse_error",
+          "api_response_time": 62.718938,
+          "error": "XML parsing error: mismatched tag: line 70, column 289",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T14:57:24.715068",
+          "status": "success",
+          "api_response_time": 75.232775,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 20,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 1390,
+      "timestamp": "2025-10-25T14:59:18.673119",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:58:39.950569",
+          "status": "success",
+          "api_response_time": 38.720971,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 21,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 818,
+      "timestamp": "2025-10-25T15:02:51.761871",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T14:59:18.673807",
+          "status": "xml_parse_error",
+          "api_response_time": 73.881067,
+          "error": "XML parsing error: not well-formed (invalid token): line 18, column 15",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:00:33.557070",
+          "status": "xml_parse_error",
+          "api_response_time": 65.295115,
+          "error": "XML parsing error: mismatched tag: line 13, column 168",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:01:40.856216",
+          "status": "xml_parse_error",
+          "api_response_time": 70.902961,
+          "error": "XML parsing error: not well-formed (invalid token): line 22, column 22",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: not well-formed (invalid token): line 22, column 22"
+    },
+    {
+      "prompt_index": 22,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3685,
+      "timestamp": "2025-10-25T15:03:46.240364",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:02:51.762603",
+          "status": "success",
+          "api_response_time": 54.47575,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 23,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 4259,
+      "timestamp": "2025-10-25T15:07:27.382161",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:03:46.240913",
+          "status": "xml_parse_error",
+          "api_response_time": 73.107075,
+          "error": "XML parsing error: not well-formed (invalid token): line 29, column 3",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:05:00.349147",
+          "status": "xml_parse_error",
+          "api_response_time": 78.291592,
+          "error": "XML parsing error: not well-formed (invalid token): line 29, column 3",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:06:20.652071",
+          "status": "xml_parse_error",
+          "api_response_time": 66.727155,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: unbound prefix: line 1, column 6"
+    },
+    {
+      "prompt_index": 24,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4749,
+      "timestamp": "2025-10-25T15:08:31.262786",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:07:27.390727",
+          "status": "success",
+          "api_response_time": 63.869424,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 25,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4955,
+      "timestamp": "2025-10-25T15:09:28.949457",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:08:31.271320",
+          "status": "success",
+          "api_response_time": 57.675838,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 26,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4819,
+      "timestamp": "2025-10-25T15:10:44.258604",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:09:28.958050",
+          "status": "success",
+          "api_response_time": 75.29758,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 27,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 2928,
+      "timestamp": "2025-10-25T15:11:20.141448",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:10:44.267101",
+          "status": "success",
+          "api_response_time": 35.87238,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 28,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4223,
+      "timestamp": "2025-10-25T15:12:32.719250",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:11:20.149968",
+          "status": "success",
+          "api_response_time": 72.566459,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 29,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 1854,
+      "timestamp": "2025-10-25T15:16:18.401919",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:12:32.728087",
+          "status": "xml_parse_error",
+          "api_response_time": 69.858301,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:13:43.589106",
+          "status": "xml_parse_error",
+          "api_response_time": 76.37641,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:15:01.969070",
+          "status": "xml_parse_error",
+          "api_response_time": 76.4302,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: unbound prefix: line 1, column 6"
+    },
+    {
+      "prompt_index": 30,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3299,
+      "timestamp": "2025-10-25T15:17:00.448659",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:16:18.403744",
+          "status": "success",
+          "api_response_time": 42.043706,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 31,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4932,
+      "timestamp": "2025-10-25T15:20:23.704439",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:17:00.456712",
+          "status": "xml_parse_error",
+          "api_response_time": 66.694124,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:18:08.154106",
+          "status": "xml_parse_error",
+          "api_response_time": 69.454937,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:19:19.613081",
+          "status": "success",
+          "api_response_time": 64.087504,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 32,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4052,
+      "timestamp": "2025-10-25T15:21:09.383140",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:20:23.713251",
+          "status": "success",
+          "api_response_time": 45.667922,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 33,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 7107,
+      "timestamp": "2025-10-25T15:22:13.683275",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:21:09.391374",
+          "status": "success",
+          "api_response_time": 64.288492,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 34,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5855,
+      "timestamp": "2025-10-25T15:25:41.393797",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:22:13.691598",
+          "status": "xml_parse_error",
+          "api_response_time": 75.857941,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 86",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:23:30.551074",
+          "status": "xml_parse_error",
+          "api_response_time": 80.597971,
+          "error": "XML parsing error: not well-formed (invalid token): line 43, column 7",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:24:53.153034",
+          "status": "success",
+          "api_response_time": 48.238329,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 35,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3171,
+      "timestamp": "2025-10-25T15:27:52.814270",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:25:41.402168",
+          "status": "xml_parse_error",
+          "api_response_time": 75.737945,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 17",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:26:58.143075",
+          "status": "success",
+          "api_response_time": 54.668129,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 36,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4816,
+      "timestamp": "2025-10-25T15:30:00.392349",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:27:52.822969",
+          "status": "xml_parse_error",
+          "api_response_time": 70.313204,
+          "error": "XML parsing error: mismatched tag: line 97, column 40",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:29:04.139088",
+          "status": "success",
+          "api_response_time": 56.249984,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 37,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4512,
+      "timestamp": "2025-10-25T15:31:09.958292",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:30:00.400782",
+          "status": "success",
+          "api_response_time": 69.555322,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 38,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5287,
+      "timestamp": "2025-10-25T15:31:55.732298",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:31:09.966629",
+          "status": "success",
+          "api_response_time": 45.763885,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 39,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3762,
+      "timestamp": "2025-10-25T15:32:39.305574",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:31:55.740514",
+          "status": "success",
+          "api_response_time": 43.563243,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 40,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4666,
+      "timestamp": "2025-10-25T15:34:31.891158",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:32:39.313707",
+          "status": "xml_parse_error",
+          "api_response_time": 62.72701,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:33:43.043341",
+          "status": "success",
+          "api_response_time": 48.845087,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 41,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 851,
+      "timestamp": "2025-10-25T15:38:06.482644",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:34:31.899398",
+          "status": "xml_parse_error",
+          "api_response_time": 72.027118,
+          "error": "XML parsing error: mismatched tag: line 18, column 39",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:35:44.929174",
+          "status": "xml_parse_error",
+          "api_response_time": 81.031974,
+          "error": "XML parsing error: mismatched tag: line 15, column 20",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:37:07.965072",
+          "status": "xml_parse_error",
+          "api_response_time": 58.5153,
+          "error": "XML parsing error: mismatched tag: line 23, column 26",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: mismatched tag: line 23, column 26"
+    },
+    {
+      "prompt_index": 42,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4388,
+      "timestamp": "2025-10-25T15:40:10.568071",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:38:06.490955",
+          "status": "xml_parse_error",
+          "api_response_time": 73.977047,
+          "error": "XML parsing error: mismatched tag: line 10, column 265",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:39:21.471078",
+          "status": "success",
+          "api_response_time": 49.094411,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 43,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3937,
+      "timestamp": "2025-10-25T15:41:49.304130",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:40:10.576439",
+          "status": "success",
+          "api_response_time": 98.725601,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 44,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5179,
+      "timestamp": "2025-10-25T15:42:30.473332",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:41:49.305908",
+          "status": "success",
+          "api_response_time": 41.16482,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 45,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3454,
+      "timestamp": "2025-10-25T15:44:23.575561",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:42:30.481845",
+          "status": "xml_parse_error",
+          "api_response_time": 69.480794,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 15",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:43:40.965077",
+          "status": "success",
+          "api_response_time": 42.607695,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 46,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6615,
+      "timestamp": "2025-10-25T15:45:35.630908",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:44:23.584026",
+          "status": "success",
+          "api_response_time": 72.045409,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 47,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 2836,
+      "timestamp": "2025-10-25T15:46:28.134019",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:45:35.638930",
+          "status": "success",
+          "api_response_time": 52.492998,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 48,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4870,
+      "timestamp": "2025-10-25T15:47:19.475936",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:46:28.142584",
+          "status": "success",
+          "api_response_time": 51.330704,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 49,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3656,
+      "timestamp": "2025-10-25T15:48:12.328032",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:47:19.485470",
+          "status": "success",
+          "api_response_time": 52.840676,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 50,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5858,
+      "timestamp": "2025-10-25T15:51:48.740966",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:48:12.336367",
+          "status": "xml_parse_error",
+          "api_response_time": 74.409364,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:49:27.748331",
+          "status": "xml_parse_error",
+          "api_response_time": 74.893517,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T15:50:44.645654",
+          "status": "success",
+          "api_response_time": 64.092026,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 51,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4613,
+      "timestamp": "2025-10-25T15:54:05.498226",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:51:48.749870",
+          "status": "xml_parse_error",
+          "api_response_time": 72.528927,
+          "error": "XML parsing error: not well-formed (invalid token): line 15, column 38",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:53:02.281065",
+          "status": "success",
+          "api_response_time": 63.215924,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 52,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 5356,
+      "timestamp": "2025-10-25T15:56:32.588818",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:54:05.506235",
+          "status": "xml_parse_error",
+          "api_response_time": 60.655275,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:55:07.164076",
+          "status": "success",
+          "api_response_time": 85.423309,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 53,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4535,
+      "timestamp": "2025-10-25T15:57:28.198925",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:56:32.596987",
+          "status": "success",
+          "api_response_time": 55.599244,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 54,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4902,
+      "timestamp": "2025-10-25T15:59:27.875097",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:57:28.207544",
+          "status": "xml_parse_error",
+          "api_response_time": 63.76816,
+          "error": "XML parsing error: not well-formed (invalid token): line 23, column 25",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T15:58:32.978073",
+          "status": "success",
+          "api_response_time": 54.894126,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 55,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6201,
+      "timestamp": "2025-10-25T16:00:11.008739",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T15:59:27.883373",
+          "status": "success",
+          "api_response_time": 43.123842,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 56,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4668,
+      "timestamp": "2025-10-25T16:02:36.269684",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:00:11.016780",
+          "status": "xml_parse_error",
+          "api_response_time": 80.784609,
+          "error": "XML parsing error: mismatched tag: line 42, column 23",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T16:01:32.804093",
+          "status": "success",
+          "api_response_time": 63.462422,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 57,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3776,
+      "timestamp": "2025-10-25T16:03:26.217379",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:02:36.278098",
+          "status": "success",
+          "api_response_time": 49.937039,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 58,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3037,
+      "timestamp": "2025-10-25T16:04:07.766714",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:03:26.219365",
+          "status": "success",
+          "api_response_time": 41.546391,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 59,
+      "status": "partial_success",
+      "xml_valid": false,
+      "response_length": 745,
+      "timestamp": "2025-10-25T16:07:51.118851",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:04:07.775278",
+          "status": "xml_parse_error",
+          "api_response_time": 76.57363,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2025-10-25T16:05:25.351051",
+          "status": "xml_parse_error",
+          "api_response_time": 70.121938,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2025-10-25T16:06:37.476082",
+          "status": "xml_parse_error",
+          "api_response_time": 73.641634,
+          "error": "XML parsing error: unbound prefix: line 1, column 6",
+          "xml_valid": false
+        }
+      ],
+      "error": "XML parsing error: unbound prefix: line 1, column 6"
+    },
+    {
+      "prompt_index": 60,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4082,
+      "timestamp": "2025-10-25T16:08:53.573481",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:07:51.120121",
+          "status": "success",
+          "api_response_time": 62.451066,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 61,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 2681,
+      "timestamp": "2025-10-25T16:09:39.271629",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:08:53.581952",
+          "status": "success",
+          "api_response_time": 45.687611,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 62,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 1329,
+      "timestamp": "2025-10-25T16:10:21.687942",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:09:39.273276",
+          "status": "success",
+          "api_response_time": 42.412889,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 63,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 6110,
+      "timestamp": "2025-10-25T16:11:34.836740",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:10:21.696630",
+          "status": "success",
+          "api_response_time": 73.13732,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 64,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 1078,
+      "timestamp": "2025-10-25T16:12:03.184091",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:11:34.845288",
+          "status": "success",
+          "api_response_time": 28.337892,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 65,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 3494,
+      "timestamp": "2025-10-25T16:12:31.276377",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:12:03.184696",
+          "status": "success",
+          "api_response_time": 28.089359,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "prompt_index": 66,
+      "status": "success",
+      "xml_valid": true,
+      "response_length": 4053,
+      "timestamp": "2025-10-25T16:14:25.479564",
+      "attempts": [
+        {
+          "attempt": 1,
+          "timestamp": "2025-10-25T16:12:31.285225",
+          "status": "success",
+          "api_response_time": 114.191324,
+          "xml_valid": true
+        }
+      ],
+      "error": null
+    }
+  ]
+}

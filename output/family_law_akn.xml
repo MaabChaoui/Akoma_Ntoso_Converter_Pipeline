@@ -1,0 +1,2762 @@
+<?xml version="1.0" ?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:ns1="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD11" xmlns:ns2="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:akn="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:act>
+    <ns0:meta>
+      <ns0:identification>
+        <ns0:FRBRWork>
+          <ns0:FRBRuri value="/akn/dz/act/84_11"/>
+          <ns0:FRBRdate date="9 رمضان عام 1404 الموافق 9 يونيو سنة 1984" name="enactment"/>
+          <ns0:FRBRauthor href="#algerianParliament"/>
+        </ns0:FRBRWork>
+        <ns0:FRBRExpression>
+          <ns0:FRBRuri value="/akn/dz/act/84_11/ara@"/>
+          <ns0:FRBRdate date="9 رمضان عام 1404 الموافق 9 يونيو سنة 1984" name="publication"/>
+          <ns0:FRBRauthor href="#algerianParliament"/>
+          <ns0:FRBRlanguage language="ara"/>
+        </ns0:FRBRExpression>
+        <ns0:FRBRManifestation>
+          <ns0:FRBRuri value="/akn/dz/act/84_11/ara@.xml"/>
+          <ns0:FRBRdate date="2025-10-23" name="generation"/>
+          <ns0:FRBRauthor href="#aknConverter"/>
+        </ns0:FRBRManifestation>
+      </ns0:identification>
+    </ns0:meta>
+    <ns0:preface>
+      <ns0:docTitle>قانون الأسرة</ns0:docTitle>
+    </ns0:preface>
+    <ns0:body>
+      <section eId="error_0">
+        <content>
+          <p>[Error processing chunk 0]</p>
+        </content>
+      </section>
+      <ns1:book eId="book_1">
+        <ns1:num>الكتاب الأول</ns1:num>
+        <ns1:heading>الزواج وانحلاله</ns1:heading>
+      </ns1:book>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/AkomaNtoso30-CSD13.xsd">
+        <ns2:law>
+          <ns2:body>
+            <ns2:book eId="book_الأول">
+              <ns2:num>الباب الأول</ns2:num>
+              <ns2:heading>الزواج</ns2:heading>
+              <ns2:chapter eId="book_الأول__chp_الأول">
+                <ns2:num>الفصل الأول</ns2:num>
+                <ns2:heading>الخطبة والزواج</ns2:heading>
+                <ns2:section eId="book_الأول__chp_الأول__sec_الأول">
+                  <ns2:num>القسم الأول</ns2:num>
+                  <ns2:heading>في الخطبة</ns2:heading>
+                  <ns2:article eId="art_4">
+                    <ns2:num>
+                      المادة 4 
+                      <ns2:note eId="note_1" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:def eId="art_4__para_1__def_1">الزواج هو عقد رضائي يتم بين رجل وامرأة على الوجه الشرعي، من أهدافه، تكوين أسرة</ns2:def>
+                          .
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_5">
+                    <ns2:num>
+                      المادة 5 
+                      <ns2:note eId="note_2" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:def eId="art_5__para_1__def_1">الخطبة وعد بالزواج.</ns2:def>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:right eId="art_5__para_2__right_1">يجوز للطرفين العدول عن الخطبة.</ns2:right>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          إذا ترتب عن العدول عن الخطبة ضرر مادي أو معنوي لأحد الطرفين 
+                          <ns2:right eId="art_5__para_3__right_1">جاز الحكم له بالتعويض.</ns2:right>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>يسترد الخاطب من المخطوبة شيئا مما أهداها إن كان العدول منه، وعليه أن يرد للمخطوبة ما لم يستهلك مما أهدته له أو قيمته.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>وإن كان العدول من المخطوبة ، فعليها أن ترد للخاطب ما لم يستهلك من هدايا أو قيمته.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_6">
+                    <ns2:num>
+                      المادة 6 
+                      <ns2:note eId="note_3" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>إن اقتران الفاتحة بالخطبة لا يعد زواجا.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          غير أن اقتران الفاتحة بالخطبة بمجلس العقد يعتبر زواجا متى توافر ركن الرضا وشروط الزواج المنصوص عليها في 
+                          <ns2:ref href="#art_9-bis">المادة 9 مكرر من هذا القانون</ns2:ref>
+                          .
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                </ns2:section>
+                <ns2:section eId="book_الأول__chp_الأول__sec_الثاني">
+                  <ns2:num>القسم الثاني</ns2:num>
+                  <ns2:heading>في الزواج</ns2:heading>
+                  <ns2:article eId="art_7">
+                    <ns2:num>
+                      المادة 7 
+                      <ns2:note eId="note_4" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>تكتمل أهلية الرجل والمرأة في الزواج بتمام 19 سنة. وللقاضي أن يرخص بالزواج قبل ذلك لمصلحة أو ضرورة، متى تأكدت قدرة الطرفين على الزواج.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>يكتسب الزوج القاصر أهلية التقاضي فيما يتعلق بآثار عقد الزواج من حقوق والتزامات.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_7-bis">
+                    <ns2:num>
+                      المادة 7 مكرر 
+                      <ns2:note eId="note_5" placement="inline" marker="(جديدة)">(جديدة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:obligation eId="art_7-bis__para_1__obligation_1">يجب على طالبي الزواج أن يقدما وثيقة طبية، لا يزيد تاريخها عن ثلاثة (3) أشهر تثبت خلوهما من أي مرض أو أي عامل قد يشكل خطرا يتعارض مع الزواج.</ns2:obligation>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:obligation eId="art_7-bis__para_2__obligation_1">يتعين على الموثق أو ضابط الحالة المدنية، أن يتأكد قبل تحرير عقد الزواج من خضوع الطرفين للفحوصات الطبية ومن علمهما بما قد تكشف عنه من أمراض أو عوامل قد تشكل خطرا يتعارض مع الزواج.</ns2:obligation>
+                           ويؤشر بذلك في عقد الزواج.
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>تحدد شروط وكيفيات تطبيق هذه المادة عن طريق التنظيم.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_8">
+                    <ns2:num>
+                      المادة 8 
+                      <ns2:note eId="note_6" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>يسمح بالزواج بأكثر من زوجة واحدة في حدود الشريعة الإسلامية متى وجد المبرر الشرعي وتوفرت شروط ونية العدل.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:obligation eId="art_8__para_2__obligation_1">يجب على الزوج إخبار الزوجة السابقة والمرأة التي يقبل على الزواج بها وأن يقدم طلب الترخيص بالزواج إلى رئيس المحكمة لمكان مسكن الزوجية.</ns2:obligation>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>يمكن رئيس المحكمة أن يرخص بالزواج الجديد، إذا تأكد من موافقتهما وأثبت الزوج المبرر الشرعي وقدرته على توفير العدل والشروط الضرورية للحياة الزوجية.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_8-bis">
+                    <ns2:num>
+                      المادة 8 مكرر 
+                      <ns2:note eId="note_7" placement="inline" marker="(جديدة)">(جديدة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          في حالة التدليس، 
+                          <ns2:right eId="art_8-bis__para_1__right_1">يجوز لكل زوجة رفع دعوى قضائية ضد الزوج للمطالبة بالتطليق.</ns2:right>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_8-bis-1">
+                    <ns2:num>
+                      المادة 8 مكرر 1 
+                      <ns2:note eId="note_8" placement="inline" marker="(جديدة)">(جديدة)</ns2:note>
+                    </ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          يفسخ الزواج الجديد قبل الدخول، إذا لم يستصدر الزوج ترخيصا من القاضي وفقا للشروط المنصوص عليها في 
+                          <ns2:ref href="#art_8">المادة 8 أعلاه</ns2:ref>
+                          .
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:subdivision eId="book_الأول__chp_الأول__sec_الثاني__subd_1">
+                    <ns2:heading>أركان الزواج</ns2:heading>
+                    <ns2:article eId="art_9">
+                      <ns2:num>
+                        المادة 9 
+                        <ns2:note eId="note_9" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                      </ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>ينعقد الزواج بتبادل رضا الزوجين.</ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                    </ns2:article>
+                    <ns2:article eId="art_9-bis">
+                      <ns2:num>
+                        المادة 9 مكرر 
+                        <ns2:note eId="note_10" placement="inline" marker="(جديدة)">(جديدة)</ns2:note>
+                      </ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>
+                            <ns2:obligation eId="art_9-bis__para_1__obligation_1">يجب أن تتوفر في عقد الزواج الشروط الآتية :</ns2:obligation>
+                          </ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                      <ns2:list>
+                        <ns2:item>
+                          <ns2:p>- أهلية الزواج،</ns2:p>
+                        </ns2:item>
+                        <ns2:item>
+                          <ns2:p>- الصداق،</ns2:p>
+                        </ns2:item>
+                        <ns2:item>
+                          <ns2:p>- الولي،</ns2:p>
+                        </ns2:item>
+                        <ns2:item>
+                          <ns2:p>- شاهدان</ns2:p>
+                        </ns2:item>
+                        <ns2:item>
+                          <ns2:p>- انعدام الموانع الشرعية للزواج.</ns2:p>
+                        </ns2:item>
+                      </ns2:list>
+                    </ns2:article>
+                    <ns2:article eId="art_10">
+                      <ns2:num>المادة 10</ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>يكون الرضا بإيجاب من أحد الطرفين وقبول من الطرف الآخر بكل لفظ يفيد معنى النكاح شرعا.</ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>ويصح الإيجاب والقبول من العاجز بكل ما يفيد معنى النكاح لغة أو عرفا كالكتابة والإشارة.</ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                    </ns2:article>
+                    <ns2:article eId="art_11">
+                      <ns2:num>
+                        المادة 11 
+                        <ns2:note eId="note_11" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                      </ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>تعقد المرأة الراشدة زواجها بحضور واليها وهو أبوها أو أحد أقاربها أو أي شخص آخر تختاره.</ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>
+                            دون الإخلال بأحكام 
+                            <ns2:ref href="#art_7">المادة 7 من هذا القانون</ns2:ref>
+                            ، يتولى زواج القصر أولياؤهم وهم الأب، فأحد الأقارب الأولين والقاضي ولي من لا ولي له.
+                          </ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                    </ns2:article>
+                    <ns2:article eId="art_12">
+                      <ns2:num>
+                        المادة 12 
+                        <ns2:note eId="note_12" placement="inline" marker="(ملغاة)">(ملغاة)</ns2:note>
+                      </ns2:num>
+                      <ns2:content>
+                        <ns2:p>[ملغاة]</ns2:p>
+                      </ns2:content>
+                    </ns2:article>
+                    <ns2:article eId="art_13">
+                      <ns2:num>
+                        المادة 13 
+                        <ns2:note eId="note_13" placement="inline" marker="(معدلة)">(معدلة)</ns2:note>
+                      </ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>لا يجوز للولي، أبا كان أو غيره، أن يجبر القاصرة التي هي في ولايته على الزواج، ولا يجوز له أن يزوجها بدون موافقتها.</ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                    </ns2:article>
+                    <ns2:article eId="art_14">
+                      <ns2:num>المادة 14</ns2:num>
+                      <ns2:paragraph>
+                        <ns2:content>
+                          <ns2:p>
+                            <ns2:def eId="art_14__para_1__def_1">الصداق هو ما يدفع نحلة للزوجة من نقود أو غيرها من كل ما هو مباح شرعا وهو ملك لها تتصرف فيه كما تشاء.</ns2:def>
+                          </ns2:p>
+                        </ns2:content>
+                      </ns2:paragraph>
+                    </ns2:article>
+                  </ns2:subdivision>
+                </ns2:section>
+              </ns2:chapter>
+            </ns2:book>
+          </ns2:body>
+        </ns2:law>
+      </ns2:akomaNtoso>
+      <book eId="book_الأول" dir="rtl">
+        <meta>
+          <identification source="#un">
+            <FRBRWork>
+              <FRBRthis value="/dz/law/1984-06-09/84-11/!main"/>
+              <FRBRuri value="/dz/law/1984-06-09/84-11"/>
+              <FRBRdate date="1984-06-09" name="publication"/>
+              <FRBRauthor href="#parliament" as="#author"/>
+              <FRBRcountry value="dz"/>
+            </FRBRWork>
+            <FRBRExpression>
+              <FRBRthis value="/dz/law/1984-06-09/84-11/ara@/!main"/>
+              <FRBRuri value="/dz/law/1984-06-09/84-11/ara@"/>
+              <FRBRdate date="2005-02-27" name="modification"/>
+              <FRBRauthor href="#parliament" as="#author"/>
+              <FRBRlanguage lang="ara"/>
+            </FRBRExpression>
+            <FRBRManifestation>
+              <FRBRthis value="/dz/law/1984-06-09/84-11/ara@/!main.xml"/>
+              <FRBRuri value="/dz/law/1984-06-09/84-11/ara@.akn"/>
+              <FRBRdate date="2024-04-23" name="generation"/>
+              <FRBRauthor href="#expert" as="#editor"/>
+            </FRBRManifestation>
+          </identification>
+        </meta>
+        <chapter eId="chp_الأول">
+          <section eId="sec_الرابع">
+            <article eId="art_15" status="modified">
+              <num>المادة 15</num>
+              <paragraph>
+                <content>
+                  <p>
+                    <def eId="art_15__def_1">يحدد الصداق في العقد، سواء كان معجلا أو مؤجلا.</def>
+                  </p>
+                </content>
+              </paragraph>
+              <paragraph>
+                <content>
+                  <p>في حالة عدم تحديد قيمة الصداق، تستحق الزوجة صداق المثل.</p>
+                </content>
+              </paragraph>
+            </article>
+            <article eId="art_16">
+              <num>المادة 16</num>
+              <paragraph>
+                <content>
+                  <p>تستحق الزوجة الصداق كاملا بالدخول، أو بوفاة الزوج، وتستحق نصفه عند الطلاق قبل الدخول.</p>
+                </content>
+              </paragraph>
+            </article>
+            <article eId="art_17">
+              <num>المادة 17</num>
+              <paragraph>
+                <content>
+                  <p>في حالة النزاع في الصداق بين الزوجين أو ورثتهما وليس لأحدهما بينة وكان قبل الدخول، فالقول للزوجة أو ورثتها مع اليمين وإذا كان بعد البناء فالقول للزوج أو ورثته مع اليمين.</p>
+                </content>
+              </paragraph>
+            </article>
+            <subsection eId="subsec_الثالث">
+              <num>القسم الثالث</num>
+              <heading>في عقد الزواج وإثباته</heading>
+              <article eId="art_18" status="modified">
+                <num>المادة 18</num>
+                <paragraph>
+                  <content>
+                    <p>
+                      يتم عقد الزواج أمام الموثق أو أمام موظف مؤهل قانونا مع مراعاة ما ورد في 
+                      <ref href="#art_9">المادتين 9</ref>
+                       و
+                      <ref href="#art_9-bis">9 مكرر</ref>
+                       من هذا القانون.
+                    </p>
+                  </content>
+                </paragraph>
+              </article>
+              <article eId="art_19" status="modified">
+                <num>المادة 19</num>
+                <paragraph>
+                  <content>
+                    <p>للزوجين أن يشترطا في عقد الزواج أو في عقد رسمي لاحق كل الشروط التي يريانها ضرورية، ولا سيما شرط عدم تعدد الزوجات وعمل المرأة، ما لم تتنافى هذه الشروط مع أحكام هذا القانون.</p>
+                  </content>
+                </paragraph>
+              </article>
+              <article eId="art_20" status="repealed">
+                <num>المادة 20</num>
+                <paragraph>
+                  <content>
+                    <p>(ملغاة)</p>
+                  </content>
+                </paragraph>
+              </article>
+              <article eId="art_21">
+                <num>المادة 21</num>
+                <paragraph>
+                  <content>
+                    <p>
+                      تطبق أحكام 
+                      <ref href="/dz/law/1970-02-19/70-20/!main">قانون الحالة المدنية</ref>
+                       في إجراءات تسجيل عقد الزواج.
+                    </p>
+                  </content>
+                </paragraph>
+              </article>
+              <article eId="art_22" status="modified">
+                <num>المادة 22</num>
+                <paragraph>
+                  <content>
+                    <p>يثبت الزواج بمستخرج من سجل الحالة المدنية، وفي حالة عدم تسجيله يثبت بحكم قضائي.</p>
+                  </content>
+                </paragraph>
+                <paragraph>
+                  <content>
+                    <p>يجب تسجيل حكم تثبيت الزواج في الحالة المدنية بسعي من النيابة العامة.</p>
+                  </content>
+                </paragraph>
+              </article>
+            </subsection>
+          </section>
+        </chapter>
+        <chapter eId="chp_الثاني">
+          <num>الفصل الثاني</num>
+          <heading>موانع الزواج</heading>
+          <article eId="art_23">
+            <num>المادة 23</num>
+            <paragraph>
+              <content>
+                <p>يجب أن يكون كل من الزوجين خلوا من الموانع الشرعية المؤبدة والمؤقتة.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_24">
+            <num>المادة 24</num>
+            <content>
+              <intro>
+                <p>موانع النكاح المؤبدة هي :</p>
+              </intro>
+              <list>
+                <item>
+                  <p>- القرابة،</p>
+                </item>
+                <item>
+                  <p>- المصاهرة،</p>
+                </item>
+                <item>
+                  <p>- الرضاع.</p>
+                </item>
+              </list>
+            </content>
+          </article>
+          <article eId="art_25">
+            <num>المادة 25</num>
+            <paragraph>
+              <content>
+                <p>
+                  <def eId="art_25__def_1">المحرمات بالقرابة هي : الأمهات والبنات، والأخوات والعمات والخالات وبنات الأخ ، وبنات الأخت.</def>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_26">
+            <num>المادة 26</num>
+            <content>
+              <intro>
+                <p>المحرمات بالمصاهرة هي :</p>
+              </intro>
+              <list>
+                <item>
+                  <num>1 -</num>
+                  <p>أصول الزوجة بمجرد العقد عليها،</p>
+                </item>
+                <item>
+                  <num>2 -</num>
+                  <p>فروعها إن حصل الدخول بها،</p>
+                </item>
+                <item>
+                  <num>3 -</num>
+                  <p>أرامل أو مطلقات أصول الزوج وإن علوا،</p>
+                </item>
+                <item>
+                  <num>4 -</num>
+                  <p>أرامل أو مطلقات فروع الزوج وإن نزلوا.</p>
+                </item>
+              </list>
+            </content>
+          </article>
+          <article eId="art_27">
+            <num>المادة 27</num>
+            <paragraph>
+              <content>
+                <p>يحرم من الرضاع ما يحرم من النسب.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_28">
+            <num>المادة 28</num>
+            <paragraph>
+              <content>
+                <p>
+                  <def eId="art_28__def_1">يعد الطفل الرضيع وحده دون إخوته وأخواته ولدا للمرضعة وزوجها وأخا لجميع أولادها، ويسري التحريم عليه وعلى فروعه.</def>
+                </p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_29">
+            <num>المادة 29</num>
+            <paragraph>
+              <content>
+                <p>لا يحرم الرضاع إلا ما حصل قبل الفطام أو في الحولين سواء كان اللبن قليلا أو كثيرا.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_30" status="modified">
+            <num>المادة 30</num>
+            <content>
+              <intro>
+                <p>يحرم من النساء مؤقتا :</p>
+              </intro>
+              <list>
+                <item>
+                  <p>- المحصنة،</p>
+                </item>
+                <item>
+                  <p>- المعتدة من طلاق أو وفاة،</p>
+                </item>
+                <item>
+                  <p>المطلقة ثلاثا،</p>
+                </item>
+              </list>
+              <p>كما يحرم مؤقتا</p>
+              <list>
+                <item>
+                  <p>- الجمع بين الأختين أو بين المرأة وعمتها أو خالتها، سواء كانت شقيقة أو لأب أو لأم أو من رضاع،</p>
+                </item>
+                <item>
+                  <p>- زواج المسلمة مع غير المسلم.</p>
+                </item>
+              </list>
+            </content>
+          </article>
+          <article eId="art_31" status="modified">
+            <num>المادة 31</num>
+            <paragraph>
+              <content>
+                <p>يخضع زواج الجزائريين والجزائريات بالأجانب من الجنسين إلى أحكام تنظيمية.</p>
+              </content>
+            </paragraph>
+          </article>
+        </chapter>
+        <chapter eId="chp_الثالث">
+          <num>الفصل الثالث</num>
+          <heading>النكاح الفاسد والباطل</heading>
+          <article eId="art_32" status="modified">
+            <num>المادة 32</num>
+            <paragraph>
+              <content>
+                <p>يبطل الزواج، إذا اشتمل على مانع أو شرط يتنافى ومقتضيات العقد.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_33" status="modified">
+            <num>المادة 33</num>
+            <paragraph>
+              <content>
+                <p>يبطل الزواج إذا اختل ركن الرضا.</p>
+              </content>
+            </paragraph>
+            <paragraph>
+              <content>
+                <p>إذا تم الزواج بدون شاهدين أو صداق أو ولي في حالة وجوبه، يفسخ قبل الدخول ولا صداق فيه، ويثبت بعد الدخول بصداق المثل.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_34">
+            <num>المادة 34</num>
+            <paragraph>
+              <content>
+                <p>كل زواج بإحدى المحرمات يفسخ قبل الدخول وبعده ويترتب عليه ثبوت النسب، ووجوب الاستبراء.</p>
+              </content>
+            </paragraph>
+          </article>
+          <article eId="art_35">
+            <num>المادة 35</num>
+            <paragraph>
+              <content>
+                <p>إذا اقترن عقد الزواج بشرط ينافيه كان ذلك الشرط باطلا والعقد صحيحا.</p>
+              </content>
+            </paragraph>
+          </article>
+        </chapter>
+        <chapter eId="chp_الرابع">
+          <num>الفصل الرابع</num>
+          <heading>حقوق وواجبات الزوجين</heading>
+        </chapter>
+      </book>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../../AkomaNtoso30-CSD13.xsd">
+        <ns2:doc name="law">
+          <ns2:meta>
+            <ns2:identification source="#sl-engine">
+              <ns2:FRBRWork>
+                <ns2:FRBRthis value="/akn/dz/law/2024-01-01/ar/!main"/>
+                <ns2:FRBRuri value="/akn/dz/law/2024-01-01/ar/"/>
+                <ns2:FRBRdate date="2024-01-01" name="publication"/>
+                <ns2:FRBRauthor href="#palmirani" as="#author"/>
+                <ns2:FRBRcountry value="dz"/>
+              </ns2:FRBRWork>
+              <ns2:FRBRExpression>
+                <ns2:FRBRthis value="/akn/dz/law/2024-01-01/ar/!main"/>
+                <ns2:FRBRuri value="/akn/dz/law/2024-01-01/ar/"/>
+                <ns2:FRBRdate date="2024-01-01" name="publication"/>
+                <ns2:FRBRauthor href="#sl-engine" as="#editor"/>
+                <ns2:FRBRlanguage language="ara"/>
+              </ns2:FRBRExpression>
+              <ns2:FRBRManifestation>
+                <ns2:FRBRthis value="/akn/dz/law/2024-01-01/ar/!main.xml"/>
+                <ns2:FRBRuri value="/akn/dz/law/2024-01-01/ar/.xml"/>
+                <ns2:FRBRdate date="2024-01-01" name="publication"/>
+                <ns2:FRBRauthor href="#sl-engine" as="#editor"/>
+              </ns2:FRBRManifestation>
+            </ns2:identification>
+          </ns2:meta>
+          <ns2:mainBody>
+            <ns2:article eId="art_36" status="modified">
+              <ns2:num>المادة 36</ns2:num>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>يجب على الزوجين :</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:list>
+                <ns2:item eId="art_36__item_1">
+                  <ns2:num>1-</ns2:num>
+                  <ns2:p>المحافظة على الروابط الزوجية وواجبات الحياة المشتركة،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_2">
+                  <ns2:num>2-</ns2:num>
+                  <ns2:p>المعاشرة بالمعروف، وتبادل الاحترام والمودة والرحمة،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_3">
+                  <ns2:num>3-</ns2:num>
+                  <ns2:p>التعاون على مصلحة الأسرة ورعاية الأولاد وحسن تربيتهم،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_4">
+                  <ns2:num>4-</ns2:num>
+                  <ns2:p>التشاور في تسيير شؤون الأسرة وتباعد الولادات،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_5">
+                  <ns2:num>5-</ns2:num>
+                  <ns2:p>حسن معاملة كل منهما لأبوي الآخر وأقاربه واحترامهم وزيارتهم،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_6">
+                  <ns2:num>6-</ns2:num>
+                  <ns2:p>المحافظة على روابط القرابة والتعامل مع الوالدين الأقربين بالحسنى والمعروف،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_36__item_7">
+                  <ns2:num>7-</ns2:num>
+                  <ns2:p>زيارة كل منهما لأبويه وأقاربه واستضافتهم بالمعروف.</ns2:p>
+                </ns2:item>
+              </ns2:list>
+            </ns2:article>
+            <ns2:article eId="art_37" status="modified">
+              <ns2:num>المادة 37</ns2:num>
+              <ns2:paragraph eId="art_37__para_1">
+                <ns2:content>
+                  <ns2:p>لكل واحد من الزوجين ذمة مالية مستقلة عن ذمة الآخر.</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:paragraph eId="art_37__para_2">
+                <ns2:content>
+                  <ns2:p>غير أنه يجوز للزوجين أن يتفقا في عقد الزواج أو في عقد رسمي لاحق، حول الأموال المشتركة بينهما، التي يكتسبانها خلال الحياة الزوجية وتحديد النسب التي تؤول إلى كل واحد منها.</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+            </ns2:article>
+            <ns2:article eId="art_38" status="repealed">
+              <ns2:num>المادة 38</ns2:num>
+              <ns2:content>
+                <ns2:p>(ملغاة)</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_39" status="repealed">
+              <ns2:num>المادة 39</ns2:num>
+              <ns2:content>
+                <ns2:p>(ملغاة)</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:chapter eId="chp_5">
+              <ns2:num>الخامس</ns2:num>
+              <ns2:heading>النسب</ns2:heading>
+              <ns2:article eId="art_40" status="modified">
+                <ns2:num>المادة 40</ns2:num>
+                <ns2:paragraph eId="art_40__para_1">
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:def eId="art_40__para_1__def_1">يثبت النسب بالزواج الصحيح أو بالإقرار أو بالبينة أو بنكاح الشبهة أو بكل زواج تم فسخه بعد الدخول</ns2:def>
+                       طبقا للمواد 
+                      <ns2:ref href="#art_32">32</ns2:ref>
+                       و 
+                      <ns2:ref href="#art_33">33</ns2:ref>
+                       و 
+                      <ns2:ref href="#art_34">34</ns2:ref>
+                       من هذا القانون.
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+                <ns2:paragraph eId="art_40__para_2">
+                  <ns2:content>
+                    <ns2:p>يجوز للقاضي اللجوء إلى الطرق العلمية لإثبات النسب.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:article>
+              <ns2:article eId="art_41">
+                <ns2:num>المادة 41</ns2:num>
+                <ns2:content>
+                  <ns2:p>ينسب الولد لأبيه متى كان الزواج شرعيا وأمكن الاتصال ولم ينفه بالطرق المشروعة.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_42">
+                <ns2:num>المادة 42</ns2:num>
+                <ns2:content>
+                  <ns2:p>أقل مدة الحمل ستة أشهر وأقصاها عشر (10) أشهر.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_43">
+                <ns2:num>المادة 43</ns2:num>
+                <ns2:content>
+                  <ns2:p>ينسب الولد لأبيه إذا وضع الحمل خلال عشرة (10) أشهر من تاريخ الانفصال أو الوفاة.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_44">
+                <ns2:num>المادة 44</ns2:num>
+                <ns2:content>
+                  <ns2:p>
+                    <ns2:def eId="art_44__def_1">يثبت النسب بالإقرار بالبنوة، أو الأبوة أو الأمومة، لمجهول النسب ولو في مرض الموت متى صدقه العقل أو العادة</ns2:def>
+                    .
+                  </ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_45">
+                <ns2:num>المادة 45</ns2:num>
+                <ns2:content>
+                  <ns2:p>الإقرار بالنسب في غير البنوة، والأبوة، والأمومة لا يسري على غير المقر إلا بتصديقه.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_45-bis" status="new">
+                <ns2:num>المادة 45 مكرر</ns2:num>
+                <ns2:paragraph eId="art_45-bis__para_1">
+                  <ns2:content>
+                    <ns2:p>يجوز للزوجين اللجوء إلى التلقيح الاصطناعي.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+                <ns2:paragraph eId="art_45-bis__para_2">
+                  <ns2:content>
+                    <ns2:p>يخضع التلقيح الاصطناعي للشروط الآتية :</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+                <ns2:list eId="art_45-bis__list_1">
+                  <ns2:item eId="art_45-bis__list_1__item_1">
+                    <ns2:num>- </ns2:num>
+                    <ns2:p>أن يكون الزواج شرعيا،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_45-bis__list_1__item_2">
+                    <ns2:num>- </ns2:num>
+                    <ns2:p>أن يكون التلقيح برضا الزوجين وأثناء حياتهما،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_45-bis__list_1__item_3">
+                    <ns2:num>- </ns2:num>
+                    <ns2:p>أن يتم بمني الزوج وبويضة رحم الزوجة دون غيرهما.</ns2:p>
+                  </ns2:item>
+                </ns2:list>
+                <ns2:paragraph eId="art_45-bis__para_3">
+                  <ns2:content>
+                    <ns2:p>لا يجوز اللجوء إلى التلقيح الاصطناعي باستعمال الأم البديلة.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:article>
+              <ns2:article eId="art_46">
+                <ns2:num>المادة 46</ns2:num>
+                <ns2:content>
+                  <ns2:p>يمنع التبني شرعا وقانونا.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+            </ns2:chapter>
+          </ns2:mainBody>
+        </ns2:doc>
+      </ns2:akomaNtoso>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns2:doc name="law" xml:lang="ar">
+          <ns2:mainBody>
+            <ns2:book eId="book_2">
+              <ns2:num>الباب الثاني</ns2:num>
+              <ns2:heading>انحلال الزواج</ns2:heading>
+              <ns2:article eId="article_47">
+                <ns2:num>المادة 47 :</ns2:num>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:def eId="article_47__p_1__def_1">تنحل الرابطة الزوجية بالطلاق أو الوفاة.</ns2:def>
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:article>
+              <ns2:chapter eId="book_2__chapter_1">
+                <ns2:num>الفصل الأول</ns2:num>
+                <ns2:heading>الطلاق</ns2:heading>
+                <ns2:article eId="article_48">
+                  <ns2:num>المادة 48 : (معدلة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        مع مراعاة أحكام 
+                        <ns2:ref href="#article_49">المادة 49</ns2:ref>
+                         أدناه، يحل عقد الزواج بالطلاق الذي يتم بإرادة الزوج أو بتراضي الزوجين أو بطلب من الزوجة في حدود ما ورد في 
+                        <ns2:ref href="#article_53">المادتين 53</ns2:ref>
+                         و 
+                        <ns2:ref href="#article_54">54</ns2:ref>
+                         من هذا القانون.
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_49">
+                  <ns2:num>المادة 49 : (معدلة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>لا يثبت الطلاق إلا بحكم بعد عدة محاولات صلح يجريها القاضي دون أن تتجاوز مدته ثلاثة (3) أشهر ابتداء من تاريخ رفع الدعوى.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:obligation eId="article_49__p_2__obligation_1">يتعين على القاضي تحرير محضر يبين مساعي ونتائج محاولات الصلح ، يوقعه مع كاتب الضبط والطرفين.</ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:obligation eId="article_49__p_3__obligation_1">تسجل أحكام الطلاق وجوبا في الحالة المدنية بسعي من النيابة العامة.</ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_50">
+                  <ns2:num>المادة 50 :</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>من راجع زوجته أثناء محاولة الصلح لا يحتاج إلى عقد جديد ومن راجعها بعد صدور الحكم بالطلاق يحتاج إلى عقد جديد.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_51">
+                  <ns2:num>المادة 51 :</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>لا يمكن أن يراجع الرجل من طلقها ثلاث مرات متتالية إلا بعد أن تتزوج غيره وتطلق منه أو يموت عنها بعد البناء.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_52">
+                  <ns2:num>المادة 52 : (معدلة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        إذا تبين للقاضي تعسف الزوج في الطلاق 
+                        <ns2:right eId="article_52__p_1__right_1">حكم للمطلقة بالتعويض عن الضرر اللاحق بها.</ns2:right>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_53">
+                  <ns2:num>المادة 53 : (معدلة)</ns2:num>
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:right eId="article_53__p_1__right_1">يجوز للزوجة أن تطلب التطليق للأسباب الآتية :</ns2:right>
+                    </ns2:p>
+                    <ns2:list>
+                      <ns2:item>
+                        <ns2:num>1 –</ns2:num>
+                        <ns2:p>
+                          عدم الإنفاق بعد صدور الحكم بوجوبه ما لم تكن عالمة بإعساره وقت الزواج، مع مراعاة 
+                          <ns2:ref href="#article_78">المواد 78</ns2:ref>
+                           و
+                          <ns2:ref href="#article_79">79</ns2:ref>
+                          و
+                          <ns2:ref href="#article_80">80</ns2:ref>
+                           من هذا القانون،
+                        </ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>2 -</ns2:num>
+                        <ns2:p>العيوب التي تحول دون تحقيق الهدف من الزواج،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>3 -</ns2:num>
+                        <ns2:p>الهجر في المضجع فوق أربعة أشهر،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>4 -</ns2:num>
+                        <ns2:p>الحكم على الزوج عن جريمة فيها مساس بشرف الأسرة وتستحيل معها مواصلة العشرة والحياة الزوجية،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>5 -</ns2:num>
+                        <ns2:p>الغيبة بعد مرور سنة بدون عذر ولا نفقة،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>6 -</ns2:num>
+                        <ns2:p>
+                          مخالفة الأحكام الواردة في 
+                          <ns2:ref href="#article_8">المادة 8</ns2:ref>
+                           أعلاه،
+                        </ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>7 -</ns2:num>
+                        <ns2:p>ارتكاب فاحشة مبينة،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>8 -</ns2:num>
+                        <ns2:p>الشقاق المستمر بين الزوجين،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>9 -</ns2:num>
+                        <ns2:p>مخالفة الشروط المتفق عليها في عقد الزواج،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:num>10 -</ns2:num>
+                        <ns2:p>كل ضرر معتبر شرعا.</ns2:p>
+                      </ns2:item>
+                    </ns2:list>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="article_53__bis">
+                  <ns2:num>المادة 53 مكرر : (جديدة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        يجوز للقاضي في حالة الحكم بالتطليق أن 
+                        <ns2:right eId="article_53__bis__p_1__right_1">يحكم للمطلقة بالتعويض عن الضرر اللاحق بها.</ns2:right>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_54">
+                  <ns2:num>المادة 54 : (معدلة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:right eId="article_54__p_1__right_1">يجوز للزوجة دون موافقة الزوج أن تخالع نفسها بمقابل مالي.</ns2:right>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>إذا لم يتفق الزوجان على المقابل المالي للخلع، يحكم القاضي بما لا يتجاوز قيمة صداق المثل وقت صدور الحكم.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_55">
+                  <ns2:num>المادة 55 :</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>عند نشوز أحد الزوجين يحكم القاضي بالطلاق وبالتعويض للطرف المتضرر.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_56">
+                  <ns2:num>المادة 56 :</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>إذا اشتد الخصام بين الزوجين ولم يثبت الضرر وجب تعيين حكمين للتوفيق بينهما.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        يعين القاضي الحكمين، حكما من أهل الزوج وحكما من أهل الزوجة، 
+                        <ns2:obligation eId="article_56__p_2__obligation_1">وعلى هذين الحكمين أن يقدما تقريرا عن مهمتهما في أجل شهرين.</ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_57">
+                  <ns2:num>المادة 57 : (معدلة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>تكون الأحكام الصادرة في دعاوى الطلاق والتطليق والخلع غير قابلة للاستئناف فيما عدا جوانبها المادية.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>تكون الأحكام المتعلقة بالحضانة قابلة للاستئناف.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+                <ns2:article eId="article_57__bis">
+                  <ns2:num>المادة 57 مكرر : (جديدة)</ns2:num>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>يجوز للقاضي الفصل على وجه الاستعجال بموجب أمر على عريضة في جميع التدابير المؤقتة ولا سيما ما تعلق منها بالنفقة والحضانة والزيارة والمسكن.</ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:article>
+              </ns2:chapter>
+              <ns2:chapter eId="book_2__chapter_2">
+                <ns2:num>الفصل الثاني</ns2:num>
+                <ns2:heading>آثار الطلاق</ns2:heading>
+                <ns2:subsection eId="book_2__chapter_2__subsection_1">
+                  <ns2:heading>العدة</ns2:heading>
+                  <ns2:article eId="article_58">
+                    <ns2:num>المادة 58 :</ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:obligation eId="article_58__p_1__obligation_1">تعتد المطلقة المدخول بها غير الحامل بثلاثة قروء، واليائس من المحيض بثلاثة أشهر من تاريخ التصريح بالطلاق.</ns2:obligation>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="article_59">
+                    <ns2:num>المادة 59 :</ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          <ns2:obligation eId="article_59__p_1__obligation_1">تعتد المتوفى عنها زوجها بمضي أربعة أشهر وعشرة أيام، وكذا زوجة المفقود من تاريخ صدور الحكم.</ns2:obligation>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="article_60">
+                    <ns2:num>المادة 60 :</ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>عدة الحامل وضع حملها، وأقصى مدة الحمل عشرة (10) أشهر من تاريخ الطلاق أو الوفاة.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="article_61">
+                    <ns2:num>المادة 61 :</ns2:num>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          لا تخرج الزوجة المطلقة ولا المتوفى عنها زوجها من السكن العائلي ما دامت في عدة طلاقها أو وفاة زوجها إلا في حالة الفاحشة المبينة 
+                          <ns2:right eId="article_61__p_1__right_1">ولها الحق في النفقة في عدة الطلاق.</ns2:right>
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                </ns2:subsection>
+                <ns2:subsection eId="book_2__chapter_2__subsection_2">
+                  <ns2:heading>الحضانة</ns2:heading>
+                </ns2:subsection>
+              </ns2:chapter>
+            </ns2:book>
+          </ns2:mainBody>
+        </ns2:doc>
+      </ns2:akomaNtoso>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../schemas/akomantoso30.xsd">
+        <ns2:doc name="fragment">
+          <ns2:mainBody>
+            <ns2:section eId="section_الثالث">
+              <ns2:num>الثالث</ns2:num>
+              <ns2:article eId="art_62">
+                <ns2:num>62</ns2:num>
+                <ns2:content>
+                  <ns2:p>
+                    <ns2:def eId="def_1">الحضانة هي رعاية الولد وتعليمه والقيام بتربيته على دين أبيه والسهر على حمايته وحفظه صحة وخلقا.</ns2:def>
+                  </ns2:p>
+                  <ns2:p>ويشترط في الحاضن أن يكون أهلا للقيام بذلك.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_63" status="repealed">
+                <ns2:num>63</ns2:num>
+                <ns2:content>
+                  <ns2:p>(ملغاة)</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_64" status="modified">
+                <ns2:num>64</ns2:num>
+                <ns2:content>
+                  <ns2:p>الأم أولى بحضانة ولدها، ثم الأب، ثم الجدة لأم، ثم الجدة لأب، ثم الخالة، ثم العمة، ثم الأقربون درجة مع مراعاة مصلحة المحضون في كل ذلك، وعلى القاضي عندما يحكم بإسناد الحضانة أن يحكم بحق الزيارة.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_65">
+                <ns2:num>65</ns2:num>
+                <ns2:content>
+                  <ns2:p>تنقضي مدة حضانة الذكر ببلوغه (10) سنوات، والأنثى ببلوغها سن الزواج، وللقاضي أن يمدد الحضانة بالنسبة للذكر إلى (16) سنة إذا كانت الحاضنة أما لم تتزوج ثانية.</ns2:p>
+                  <ns2:p>على أن يراعى في الحكم بانتهائها مصلحة المحضون.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_66">
+                <ns2:num>66</ns2:num>
+                <ns2:content>
+                  <ns2:p>يسقط حق الحاضنة بالتزوج بغير قريب محرم، وبالتنازل ما لم يضر بمصلحة المحضون.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_67" status="modified">
+                <ns2:num>67</ns2:num>
+                <ns2:content>
+                  <ns2:p>
+                    تسقط الحضانة باختلال أحد الشروط المنصوص عليها في 
+                    <ns2:ref href="#art_62">المادة 62 أعلاه</ns2:ref>
+                    .
+                  </ns2:p>
+                  <ns2:p>ولا يمكن لعمل المرأة أن يشكل سببا من أسباب سقوط الحق عنها في ممارسة الحضانة.</ns2:p>
+                  <ns2:p>غير أنه يجب في جميع الحالات مراعاة مصلحة المحضون.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_68">
+                <ns2:num>68</ns2:num>
+                <ns2:content>
+                  <ns2:p>إذا لم يطلب من له الحق في الحضانة مدة تزيد عن سنة بدون عذر سقط حقه فيها.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_69">
+                <ns2:num>69</ns2:num>
+                <ns2:content>
+                  <ns2:p>إذا أراد الشخص الموكول له حق الحضانة أن يستوطن في بلد أجنبي رجع الأمر للقاضي في إثبات الحضانة له أو إسقاطها عنه، مع مراعاة مصلحة المحضون.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_70">
+                <ns2:num>70</ns2:num>
+                <ns2:content>
+                  <ns2:p>تسقط حضانة الجدة أو الخالة إذا سكنت بمحضونها مع أم المحضون المتزوجة بغير قريب .</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_71">
+                <ns2:num>71</ns2:num>
+                <ns2:content>
+                  <ns2:p>يعود الحق في الحضانة إذا زال سبب سقوطه غير الاختياري.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_72" status="modified">
+                <ns2:num>72</ns2:num>
+                <ns2:content>
+                  <ns2:p>في حالة الطلاق، يجب على الأب أن يوفر ، لممارسة الحضانة، سكنا ملائما للحاضنة، وإن تعذر ذلك فعليه دفع بدل الإيجار.</ns2:p>
+                  <ns2:p>وتبقى الحاضنة في بيت الزوجية حتى تنفيذ الأب للحكم القضائي المتعلق بالسكن.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:subsection eId="section_الثالث__subsec_1">
+                <ns2:num/>
+                <ns2:heading>النزاع في متاع البيت</ns2:heading>
+                <ns2:article eId="art_73">
+                  <ns2:num>73</ns2:num>
+                  <ns2:content>
+                    <ns2:p>إذا وقع النزاع بين الزوجين أو ورثتهما في متاع البيت وليس لأحدهما بينة فالقول للزوجة أو ورثتها مع اليمين في المعتاد للنساء والقول للزوج أو ورثته مع اليمين في المعتاد للرجال.</ns2:p>
+                    <ns2:p>والمشتركات بينهما يتقسمانها مع اليمين.</ns2:p>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+            </ns2:section>
+            <ns2:chapter eId="chapter_الثالث">
+              <ns2:num>الثالث</ns2:num>
+              <ns2:heading>النفقة</ns2:heading>
+              <ns2:article eId="art_74">
+                <ns2:num>74</ns2:num>
+                <ns2:content>
+                  <ns2:p>
+                    تجب نفقة الزوجة على زوجها بالدخول بها أو دعوتها إليه ببينة مع مراعاة أحكام المواد 
+                    <ns2:ref href="#art_78">78</ns2:ref>
+                     و
+                    <ns2:ref href="#art_79">79</ns2:ref>
+                     و
+                    <ns2:ref href="#art_80">80</ns2:ref>
+                     من هذا القانون.
+                  </ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_75">
+                <ns2:num>75</ns2:num>
+                <ns2:content>
+                  <ns2:p>تجب نفقة الولد على الأب ما لم يكن له مال، فبالنسبة للذكور إلى سن الرشد والإناث إلى الدخول وتستمر في حالة ما إذا كان الولد عاجزا لآفة عقلية أو بدنية أو مزاولا للدراسة وتسقط بالاستغناء عنها بالكسب.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_76">
+                <ns2:num>76</ns2:num>
+                <ns2:content>
+                  <ns2:p>في حالة عجز الأب تجب نفقة الأولاد على الأم إذا كانت قادرة على ذلك.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_77">
+                <ns2:num>77</ns2:num>
+                <ns2:content>
+                  <ns2:p>تجب نفقة الأصول على الفروع والفروع على الأصول حسب القدرة والاحتياج ودرجة القرابة في الإرث.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_78">
+                <ns2:num>78</ns2:num>
+                <ns2:content>
+                  <ns2:p>
+                    <ns2:def eId="def_2">تشمل النفقة : الغذاء والكسوة والعلاج، والسكن أو أجرته، وما يعتبر من الضروريات في العرف والعادة.</ns2:def>
+                  </ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_79">
+                <ns2:num>79</ns2:num>
+                <ns2:content>
+                  <ns2:p>يراعي القاضي في تقدير النفقة حال الطرفين وظروف المعاش ولا يراجع تقديره قبل مضى سنة من الحكم.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_80">
+                <ns2:num>80</ns2:num>
+                <ns2:content>
+                  <ns2:p>تستحق النفقة من تاريخ رفع الدعوى وللقاضي أن يحكم باستحقاقها بناء على بينة لمدة لا تتجاوز سنة قبل رفع الدعوى.</ns2:p>
+                </ns2:content>
+              </ns2:article>
+            </ns2:chapter>
+          </ns2:mainBody>
+        </ns2:doc>
+      </ns2:akomaNtoso>
+      <ns2:book name="book" eId="book_2">
+        <ns2:num>الكتاب الثاني</ns2:num>
+        <ns2:heading>النيابة الشرعية</ns2:heading>
+        <ns2:chapter eId="chapter_1">
+          <ns2:num>الفصل الأول</ns2:num>
+          <ns2:heading>أحكام عامة</ns2:heading>
+          <ns2:article eId="art_81">
+            <ns2:num>المادة 81 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  من كان فاقد الأهلية أو ناقصها لصغر السن، أو جنون، أو عته، أو سفه، 
+                  <ns2:obligation eId="art_81__obligation_1">ينوب عنه قانونا ولي أو وصي أو مقدم طبقا لأحكام هذا القانون</ns2:obligation>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_82">
+            <ns2:num>المادة 82 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  من لم يبلغ سن التمييز لصغر سنه طبقا ل
+                  <ns2:ref href="/akn/dz/law/civil-code/!main#art_42">لمادة (42) من القانون المدني</ns2:ref>
+                   تعتبر جميع تصرفاته باطلة.
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_83">
+            <ns2:num>المادة 83 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  من بلغ سن التمييز ولم يبلغ سن الرشد طبقا ل
+                  <ns2:ref href="/akn/dz/law/civil-code/!main#art_43">لمادة (43) من القانون المدني</ns2:ref>
+                   تكون تصرفاته نافذة إذا كانت نافعة له، وباطلة إذا كانت ضارة به وتتوقف على إجازة الولي أو الوصي فيما إذا كانت مترددة بين النفع والضرر، وفي حالة النزاع يرفع الأمر للقضاء.
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_84">
+            <ns2:num>المادة 84 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:right eId="art_84__right_1">للقاضي أن يأذن لمن يبلغ سن التمييز في التصرف جزئيا أو كليا في أمواله، بناء على طلب من له مصلحة</ns2:right>
+                  ، وله الرجوع في الإذن إذا ثبت لديه ما يبرر ذلك.
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_85">
+            <ns2:num>المادة 85 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>تعتبر تصرفات المجنون والمعتوه والسفيه غير نافذة إذا صدرت في حالة الجنون، أو العته، أو السفه.</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_86">
+            <ns2:num>المادة 86 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:def eId="art_86__def_1">من بلغ سن الرشد ولم يحجر عليه يعتبر كامل الأهلية</ns2:def>
+                   وفقا لأحكام 
+                  <ns2:ref href="/akn/dz/law/civil-code/!main#art_40">المادة 40 من القانون المدني</ns2:ref>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+        </ns2:chapter>
+        <ns2:chapter eId="chapter_2">
+          <ns2:num>الفصل الثاني</ns2:num>
+          <ns2:heading>الولاية</ns2:heading>
+          <ns2:article eId="art_87" status="modified">
+            <ns2:num>المادة 87 :</ns2:num>
+            <ns2:heading>(معدلة)</ns2:heading>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>يكون الأب وليا على أولاده القصر، وبعد وفاته تحل الأم محله قانونا.</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>وفي حالة غياب الأب أو حصول مانع له، تحل الأم محله في القيام بالأمور المستعجلة المتعلقة بالأولاد.</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>وفي حالة الطلاق، يمنح القاضي الولاية لمن أسندت له حضانة الأولاد.</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_88">
+            <ns2:num>المادة 88 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:obligation eId="art_88__obligation_1">على الولي أن يتصرف في أموال القاصر تصرف الرجل الحريص ويكون مسؤولا طبقا لمقتضيات القانون العام</ns2:obligation>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>وعليه أن يستأذن القاضي في التصرفات التالية:</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:list>
+              <ns2:item eId="art_88__item_1">
+                <ns2:num>1 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بيع العقار، وقسمته، ورهنه، وإجراء المصالحة،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_88__item_2">
+                <ns2:num>2 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بيع المنقولات ذات الأهمية الخاصة،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_88__item_3">
+                <ns2:num>3 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>استثمار أموال القاصر بالإقراض، أو الاقتراض أو المساهمة في شركة،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_88__item_4">
+                <ns2:num>4 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>إيجار عقار القاصر لمدة تزيد على ثلاث سنوات أو تمتد لأكثر من سنة بعد بلوغه سن الرشد.</ns2:p>
+                </ns2:content>
+              </ns2:item>
+            </ns2:list>
+          </ns2:article>
+          <ns2:article eId="art_89">
+            <ns2:num>المادة 89 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:obligation eId="art_89__obligation_1">على القاضي أن يراعي في الإذن : حالة الضرورة والمصلحة، وأن يتم بيع العقار بالمزاد العلني</ns2:obligation>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_90">
+            <ns2:num>المادة 90 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  إذا تعارضت مصالح الولي ومصالح القاصر 
+                  <ns2:obligation eId="art_90__obligation_1">يعين القاضي متصرفا خاصا تلقائيا أو بناء على طلب من له مصلحة</ns2:obligation>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_91">
+            <ns2:num>المادة 91 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>تنتهي وظيفة الولي :</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:list>
+              <ns2:item eId="art_91__item_1">
+                <ns2:num>1 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بعجزه،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_91__item_2">
+                <ns2:num>2 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بموته،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_91__item_3">
+                <ns2:num>3 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بالحجر عليه،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_91__item_4">
+                <ns2:num>4 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بإسقاط الولاية عنه.</ns2:p>
+                </ns2:content>
+              </ns2:item>
+            </ns2:list>
+          </ns2:article>
+        </ns2:chapter>
+        <ns2:chapter eId="chapter_3">
+          <ns2:num>الفصل الثالث</ns2:num>
+          <ns2:heading>الوصاية</ns2:heading>
+          <ns2:article eId="art_92">
+            <ns2:num>المادة 92 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:right eId="art_92__right_1">يجوز للأب أو الجد تعيين وصي للولد القاصر إذا لم تكن له أم تتولى أموره أو تثبت عدم أهليتها لذلك بالطرق القانونية</ns2:right>
+                   وإذا تعدد الأوصياء فللقاضي اختيار الأصلح منهم مع مراعاة أحكام 
+                  <ns2:ref href="#art_86">المادة (86) من هذا القانون</ns2:ref>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_93">
+            <ns2:num>المادة 93 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:obligation eId="art_93__obligation_1">يشترط في الوصي أن يكون مسلما عاقلا بالغا قادرا أمينا حسن التصرف</ns2:obligation>
+                   وللقاضي عزله إذا لم تتوفر فيه الشروط المذكورة.
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_94">
+            <ns2:num>المادة 94 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:obligation eId="art_94__obligation_1">يجب عرض الوصاية على القاضي بمجرد وفاة الأب لتثبيتها أو رفضها</ns2:obligation>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_95">
+            <ns2:num>المادة 95 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>
+                  للوصي نفس سلطة الولي في التصرف وفقا لأحكام 
+                  <ns2:ref href="#art_88">المواد 88</ns2:ref>
+                   و 
+                  <ns2:ref href="#art_89">89</ns2:ref>
+                   و 
+                  <ns2:ref href="#art_90">90 من هذا القانون</ns2:ref>
+                  .
+                </ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+          </ns2:article>
+          <ns2:article eId="art_96">
+            <ns2:num>المادة 96 :</ns2:num>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>تنتهي مهمة الوصي:</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:list>
+              <ns2:item eId="art_96__item_1">
+                <ns2:num>1 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بموت القاصر، أو زوال أهلية الوصي أو موته،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_96__item_2">
+                <ns2:num>2 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>ببلوغ القاصر سن الرشد ما لم يصدر حكم من القضاء بالحجر عليه،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_96__item_3">
+                <ns2:num>3 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بانتهاء المهام التي أقيم الوصي من أجلها،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_96__item_4">
+                <ns2:num>4 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بقبول عذره في التخلي عن مهمته،</ns2:p>
+                </ns2:content>
+              </ns2:item>
+              <ns2:item eId="art_96__item_5">
+                <ns2:num>5 -</ns2:num>
+                <ns2:content>
+                  <ns2:p>بعزله بناء على طلب من له مصلحة إذا ثبت من تصرفات الوصي ما يهدد مصلحة القاصر.</ns2:p>
+                </ns2:content>
+              </ns2:item>
+            </ns2:list>
+          </ns2:article>
+        </ns2:chapter>
+      </ns2:book>
+      <ns2:article eId="art_97">
+        <ns2:num>المادة 97 :</ns2:num>
+        <ns2:paragraph>
+          <ns2:content>
+            <ns2:p>
+              <ns2:obligation eId="art_97__para_1__obligation_1">على الوصي الذي انتهت مهمته أن يسلم الأموال التي في عهدته ويقدم عنها حسابا بالمستندات إلى من يخلفه أو إلى القاصر الذي رشد أو إلى ورثته في مدة لا تتجاوز شهرين من تاريخ انتهاء مهمته.</ns2:obligation>
+            </ns2:p>
+          </ns2:content>
+        </ns2:paragraph>
+        <ns2:paragraph>
+          <ns2:content>
+            <ns2:p>
+              <ns2:obligation eId="art_97__para_2__obligation_1">وأن يقدم صورة عن الحساب المذكور إلى القضاء.</ns2:obligation>
+            </ns2:p>
+          </ns2:content>
+        </ns2:paragraph>
+        <ns2:paragraph>
+          <ns2:content>
+            <ns2:p>
+              <ns2:obligation eId="art_97__para_3__obligation_1">وفي حالة وفاة الوصي أو فقده فعلى ورثته تسليم أموال القاصر بواسطة القضاء إلى المعني بالأمر.</ns2:obligation>
+            </ns2:p>
+          </ns2:content>
+        </ns2:paragraph>
+      </ns2:article>
+      <ns2:article eId="art_98">
+        <ns2:num>المادة 98 :</ns2:num>
+        <ns2:content>
+          <ns2:p>
+            <ns2:obligation eId="art_98__para_1__obligation_1">يكون الوصي مسؤولا عما يلحق أموال القاصر من ضرر بسبب تقصيره.</ns2:obligation>
+          </ns2:p>
+        </ns2:content>
+      </ns2:article>
+      <ns2:chapter eId="chp_4">
+        <ns2:num>الفصل الرابع</ns2:num>
+        <ns2:heading>التقديم</ns2:heading>
+        <ns2:article eId="art_99">
+          <ns2:num>المادة 99 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              <ns2:def eId="art_99__para_1__def_1">المقدم هو من تعينه المحكمة في حالة عدم وجود ولي أوصي على من كان فاقد الأهلية أو ناقصها بناء على طلب أحد أقاربه، أو ممن له مصلحة أو من النيابة العامة.</ns2:def>
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_100">
+          <ns2:num>المادة 100 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يقوم المقدم مقام الوصي ويخضع لنفس الأحكام.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+      </ns2:chapter>
+      <ns2:chapter eId="chp_5">
+        <ns2:num>الفصل الخامس</ns2:num>
+        <ns2:heading>الحجر</ns2:heading>
+        <ns2:article eId="art_101">
+          <ns2:num>المادة 101 :</ns2:num>
+          <ns2:content>
+            <ns2:p>من بلغ سن الرشد وهو مجنون، أو معتوه، أو سفيه، أو طرأت عليه إحدى الحالات المذكورة بعد رشده يحجر عليه.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_102">
+          <ns2:num>المادة 102 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يكون الحجر بناء على طلب أحد الأقارب أو ممن له مصلحة ، أو من النيابة العامة.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_103">
+          <ns2:num>المادة 103:</ns2:num>
+          <ns2:content>
+            <ns2:p>يجب أن يكون الحجر بحكم وللقاضي أن يستعين بأهل الخبرة في إثبات أسباب الحجر.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_104">
+          <ns2:num>المادة 104 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              إذا لم يكن للمحجور عليه ولي، أو وصي وجب على القاضي أن يعين في نفس الحكم مقدما لرعاية المحجور عليه والقيام بشؤونه مع مراعاة أحكام 
+              <ns2:ref href="#art_100">المادة 100 من هذا القانون</ns2:ref>
+              .
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_105">
+          <ns2:num>المادة 105 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              <ns2:right eId="art_105__para_1__right_1">يجب أن يمكن الشخص الذي يراد التحجير عليه من الدفاع عن حقوقه</ns2:right>
+               وللمحكمة أن تعين له مساعدا إذا رأت في ذلك مصلحة.
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_106">
+          <ns2:num>المادة 106 :</ns2:num>
+          <ns2:content>
+            <ns2:p>الحكم بالحجر قابل لكل طرق الطعن ويجب نشره للإعلام.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_107">
+          <ns2:num>المادة 107 :</ns2:num>
+          <ns2:content>
+            <ns2:p>تعتبر تصرفات المحجور عليه بعد الحكم باطلة، وقبل الحكم إذا كانت أسباب الحجر ظاهرة وفاشية وقت صدورها.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_108">
+          <ns2:num>المادة 108 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يمكن رفع الحجر إذا زالت أسبابه بناء على طلب المحجور عليه.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+      </ns2:chapter>
+      <ns2:chapter eId="chp_6">
+        <ns2:num>الفصل السادس</ns2:num>
+        <ns2:heading>المفقود والغائب</ns2:heading>
+        <ns2:article eId="art_109">
+          <ns2:num>المادة 109 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              <ns2:def eId="art_109__para_1__def_1">المفقود هو الشخص الغائب الذي لا يعرف مكانه ولا يعرف حياته أو موته</ns2:def>
+               ولا يعتبر مفقودا إلا بحكم.
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_110">
+          <ns2:num>المادة 110 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              <ns2:def eId="art_110__para_1__def_1">الغائب الذي منعته ظروف قاهرة من الرجوع إلى محل إقامته أو إدارة شؤونه بنفسه أو بواسطة مدة سنة وتسبب غيابه في ضرر الغير يعتبر كالمفقود.</ns2:def>
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_111">
+          <ns2:num>المادة 111 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              على القاضي عندما يحكم بالفقيد أن يحصر أموال المفقود وأن يعين في حكمه مقدما من الأقارب أو غيرهم لتسيير أموال المفقود ويتسلم ما استحقه من ميراث أو تبرع مع مراعاة أحكام 
+              <ns2:ref href="#art_99">المادة (99) من هذا القانون</ns2:ref>
+              .
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_112">
+          <ns2:num>المادة 112 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              لزوجة المفقود أو الغائب أن تطلب الطلاق بناء على 
+              <ns2:ref href="#art_53__para_5">الفقرة الخامسة من المادة 53 من هذا القانون</ns2:ref>
+              .
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_113">
+          <ns2:num>المادة 113 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يجوز الحكم بموت المفقود في الحروب والحالات الاستثنائية بمضي أربع سنوات بعد التحري، وفي الحالات التي تغلب فيها السلامة يفوض الأمر إلى القاضي في تقدير المدة المناسبة بعد مضي أربع سنوات.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_114">
+          <ns2:num>المادة 114 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يصدر الحكم بفقدان أو موت المفقود بناء على طلب أحد الورثة أو من له مصلحة أو النيابة العامة.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_115">
+          <ns2:num>المادة 115 :</ns2:num>
+          <ns2:content>
+            <ns2:p>لا يورث المفقود ولا تقسم أمواله إلا بعد صدور الحكم بموته، وفي حالة رجوعه أو ظهوره حيا يسترجع ما بقى عينا من أمواله أو قيمة ما بيع منها.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+      </ns2:chapter>
+      <ns2:chapter eId="chp_7">
+        <ns2:num>الفصل السابع</ns2:num>
+        <ns2:heading>الكفالة</ns2:heading>
+        <ns2:article eId="art_116">
+          <ns2:num>المادة 116 :</ns2:num>
+          <ns2:content>
+            <ns2:p>
+              <ns2:def eId="art_116__para_1__def_1">الكفالة التزام على وجه التبرع بالقيام بولد قاصر من نفقة وتربية ورعاية قيام الأب بابنه وتتم بعقد شرعي.</ns2:def>
+            </ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_117">
+          <ns2:num>المادة 117 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يجب أن تكون الكفالة أمام المحكمة أو أمام الموثق وأن تتم برضا من له أبوان.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_118">
+          <ns2:num>المادة 118 :</ns2:num>
+          <ns2:content>
+            <ns2:p>يشترط أن يكون الكافل مسلما، عاقلا أهلا للقيام بشؤون المكفول وقادرا على رعايته.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+        <ns2:article eId="art_119">
+          <ns2:num>المادة 119 :</ns2:num>
+          <ns2:content>
+            <ns2:p>الولد المكفول إما أن يكون مجهول النسب أو معلوم النسب.</ns2:p>
+          </ns2:content>
+        </ns2:article>
+      </ns2:chapter>
+      <ns0:section eId="section_7" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/AkomaNtoso.xsd">
+        <ns0:num>السابع</ns0:num>
+        <ns0:heading>في آثار الكفالة</ns0:heading>
+        <ns0:article eId="article_120">
+          <ns0:num>120</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_120__obligation_1">
+                <ns0:content>
+                  <ns0:p>يجب أن يحتفظ الولد المكفول بنسبه الأصلي إن كان معلوم النسب</ns0:p>
+                </ns0:content>
+              </ns0:obligation>
+               وإن كان مجهول النسب تطبق عليه 
+              <ns0:ref href="/akn/dz/law/1970-02-19/70-20/!main#art_64">المادة 64 من قانون الحالة المدنية</ns0:ref>
+              .
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_121">
+          <ns0:num>121</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:right eId="art_121__right_1">
+                <ns0:content>
+                  <ns0:p>تخول الكفالة الكافل الولاية القانونية وجميع المنح العائلية والدراسية التي يتمتع بها الولد الأصلي.</ns0:p>
+                </ns0:content>
+              </ns0:right>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_122">
+          <ns0:num>122</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_122__obligation_1">
+                <ns0:content>
+                  <ns0:p>يدير الكافل أموال الولد المكفول المكتسبة من الإرث والوصية، أو الهبة لصالح الولد المكفول.</ns0:p>
+                </ns0:content>
+              </ns0:obligation>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_123">
+          <ns0:num>123</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:right eId="art_123__right_1">
+                <ns0:content>
+                  <ns0:p>يجوز للكافل أن يوصي أو يتبرع للمكفول بماله في حدود الثلث،</ns0:p>
+                </ns0:content>
+              </ns0:right>
+               وإن أوصى أو تبرع بأكثر من ذلك، بطل ما زاد على الثلث إلا إذا أجازه الورثة.
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_124">
+          <ns0:num>124</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+        إذا طلب الأبوان أو أحدهما عودة الولد المكفول إلى ولايتهما 
+              <ns0:right eId="art_124__right_1">
+                <ns0:content>
+                  <ns0:p>يخير الولد في الالتحاق بهما إذا بلغ سن التمييز</ns0:p>
+                </ns0:content>
+              </ns0:right>
+               وإن لم يكن مميزا لا يسلم إلا بإذن من القاضي مع مراعاة مصلحة المكفول.
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_125">
+          <ns0:num>125</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+        التخلي عن الكفالة يتم أمام الجهة التي أقرت الكفالة ، وأن يكون بعلم النيابة العامة وفي حالة الوفاة
+        تنتقل الكفالة إلى الورثة إن التزموا بذلك وإلا 
+              <ns0:obligation eId="art_125__obligation_1">
+                <ns0:content>
+                  <ns0:p>فعلى القاضي أن يسند أمر القاصر إلى الجهة المختصة بالرعاية.</ns0:p>
+                </ns0:content>
+              </ns0:obligation>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="article_126">
+          <ns0:num>126</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:term eId="art_126__term_1" refersTo="#causeOfInheritance">أسباب الإرث</ns0:term>
+               : 
+              <ns0:def eId="art_126__def_1" refersTo="#causeOfInheritance">القرابة، والزوجية</ns0:def>
+              .
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+      </ns0:section>
+      <section eId="error_10">
+        <content>
+          <p>[Error processing chunk 10]</p>
+        </content>
+      </section>
+      <ns2:fragment>
+        <ns2:article eId="art_149">
+          <ns2:num>المادة 149 :</ns2:num>
+          <ns2:content>
+            <ns2:paragraph>
+              <ns2:content>
+                <ns2:p>أصحاب السدس سبعة هم :</ns2:p>
+              </ns2:content>
+            </ns2:paragraph>
+            <ns2:list>
+              <ns2:item eId="art_149-list_1-it_1">
+                <ns2:num>1-</ns2:num>
+                <ns2:p>الأب بشرط وجود الولد، أو ولد الابن ذكرا كان أو أنثى،</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_2">
+                <ns2:num>2-</ns2:num>
+                <ns2:p>الأم بشرط وجود فرع وارث أو عدد من الإخوة سواء كانوا وارثين أو محجوبين،</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_3">
+                <ns2:num>3-</ns2:num>
+                <ns2:p>الجد للأب عند وجود الولد، أو ولد الابن، وعند عدم وجود الأب،</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_4">
+                <ns2:num>4-</ns2:num>
+                <ns2:p>الجدة سواء لأب أو لأم وكانت منفردة، فان اجتمعت جدتان وكانتا في درجة واحدة قسم السدس بينهما، أو كانت التي للأم أبعد، فان كانت هي الأقرب اختصت بالسدس،</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_5">
+                <ns2:num>5-</ns2:num>
+                <ns2:p>بنت الابن ولو تعددت بشرط أن تكون مع بنت واحدة وأن لا يكون معها ابن ابن في درجتها،</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_6">
+                <ns2:num>6-</ns2:num>
+                <ns2:p>الأخت للأب ولو تعددت بشرط أن تكون مع شقيقة واحدة، وانفرادها عن الأخ للأب، والأب والولد ذكرا كان أو أنثى</ns2:p>
+              </ns2:item>
+              <ns2:item eId="art_149-list_1-it_7">
+                <ns2:num>7-</ns2:num>
+                <ns2:p>الأخ للأم بشرط أن يكون منفردا ذكرا كان أو أنثى، وعدم وجود الأصل والفرع الوارث.</ns2:p>
+              </ns2:item>
+            </ns2:list>
+          </ns2:content>
+        </ns2:article>
+        <ns2:chapter eId="chp_3">
+          <ns2:num>الفصل الثالث</ns2:num>
+          <ns2:heading>العصبة</ns2:heading>
+          <ns2:article eId="art_150">
+            <ns2:num>المادة 150 :</ns2:num>
+            <ns2:content>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>
+                    <ns2:def eId="art_150-def_1">العاصب هو من يستحق التركة كلها عند إنفراده، أو ما بقى منها بعد أخذ أصحاب الفروض حقوقهم،</ns2:def>
+                  </ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>وان استغرقت الفروض التركة فلا شيء له.</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_151">
+            <ns2:num>المادة 151 :</ns2:num>
+            <ns2:content>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>العصبة ثلاثة أنواع :</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:list>
+                <ns2:item eId="art_151-list_1-it_1">
+                  <ns2:num>1-</ns2:num>
+                  <ns2:p>عاصب بنفسه،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_151-list_1-it_2">
+                  <ns2:num>2-</ns2:num>
+                  <ns2:p>عاصب بغيره.</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_151-list_1-it_3">
+                  <ns2:num>3-</ns2:num>
+                  <ns2:p>عاصب غيره.</ns2:p>
+                </ns2:item>
+              </ns2:list>
+            </ns2:content>
+          </ns2:article>
+          <ns2:subsection eId="chp_3-subsec_1">
+            <ns2:heading>العاصب بنفسه</ns2:heading>
+            <ns2:article eId="art_152">
+              <ns2:num>المادة 152 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:def eId="art_152-def_1">العاصب بنفسه هو كل ذكر ينتمي إلى الهالك، بواسطة ذكر.</ns2:def>
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_153">
+              <ns2:num>المادة 153 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>العصبة بالنفس أربع جهات يقدم بعضها على بعض عند الاجتماع حسب الترتيب الآتي:</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+                <ns2:list>
+                  <ns2:item eId="art_153-list_1-it_1">
+                    <ns2:num>1-</ns2:num>
+                    <ns2:p>جهة البنوة وتشمل الابن وابن الابن مهما نزلت درجته،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_153-list_1-it_2">
+                    <ns2:num>2-</ns2:num>
+                    <ns2:p>جهة الأبوة وتشمل الأب، والجد الصحيح مهما علا . مع مر اعاة أحوال الجد،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_153-list_1-it_3">
+                    <ns2:num>3-</ns2:num>
+                    <ns2:p>جهة الأخوة وتشمل الإخوة الأشقاء أو لأب وأبناءهم مهما نزلوا،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_153-list_1-it_4">
+                    <ns2:num>4-</ns2:num>
+                    <ns2:p>جهة العمومة وتشمل أعمام الميت، وأعمام أبيه، وأعمام جده مهما علا، وأبناءهم مهما نزلوا.</ns2:p>
+                  </ns2:item>
+                </ns2:list>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_154">
+              <ns2:num>المادة 154 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>إذا كان الموجود من العصبة أكثر من واحد واتحدوا في الجهة كان الترجيح بينهم بالدرجة فيقدم أقربهم درجة إلى الميت، وإذا اتحدوا في الجهة والدرجة كان الترجيح بقوة القرابة فمن كان ذا قرابتين قدم على من كان ذا قرابة واحدة، وإذا اتحدوا في الجهة والدرجة والقرابة ورثوا بالتعصيب واشتركوا في المال بالسوية.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+          <ns2:subsection eId="chp_3-subsec_2">
+            <ns2:heading>العاصب بغيره</ns2:heading>
+            <ns2:article eId="art_155">
+              <ns2:num>المادة 155 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:def eId="art_155-def_1">العاصب بغيره هو كل أنثى عصبها ذكر وهي :</ns2:def>
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+                <ns2:list>
+                  <ns2:item eId="art_155-list_1-it_1">
+                    <ns2:num>1-</ns2:num>
+                    <ns2:p>البنت مع أخيها،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_155-list_1-it_2">
+                    <ns2:num>2-</ns2:num>
+                    <ns2:p>بنت الابن مع أخيها، أو ابن عمها المساوي لها في الدرجة أو ابن ابن عمها الأسفل درجة بشرط أن لا ترث بالفرض،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_155-list_1-it_3">
+                    <ns2:num>3-</ns2:num>
+                    <ns2:p>الأخت الشقيقة مع أخيها الشقيق،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_155-list_1-it_4">
+                    <ns2:num>4-</ns2:num>
+                    <ns2:p>الأخت لأب مع أخيها لأب.</ns2:p>
+                  </ns2:item>
+                </ns2:list>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>وفي كل هذه الأحوال، يكون الإرث للذكر مثل حظ الأنثيين.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+          <ns2:subsection eId="chp_3-subsec_3">
+            <ns2:heading>العاصب مع غيره</ns2:heading>
+            <ns2:article eId="art_156">
+              <ns2:num>المادة 156 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>
+                      <ns2:def eId="art_156-def_1">العاصب مع غيره : الأخت الشقيقة، أو لأب وإن تعددت عند وجود واحدة فأكثر من بنات الصلب، أو بنات الابن بشرط عدم وجود الأخ المساوي لها في الدرجة، أو الجد.</ns2:def>
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_157">
+              <ns2:num>المادة 157 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>لا تكون الأخت لأب عاصبة إلا عند عدم وجود أخت شقيقة.</ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+        </ns2:chapter>
+        <ns2:chapter eId="chp_4">
+          <ns2:num>الفصل الرابع</ns2:num>
+          <ns2:heading>أحوال الجد</ns2:heading>
+          <ns2:article eId="art_158">
+            <ns2:num>المادة 158 :</ns2:num>
+            <ns2:content>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>إذا اجتمع الجد العاصب مع الإخوة الأشقاء، أو مع الإخوة للأب ذكورا أو إناثا أو مختلطين فله الأفضل من جميع ثلث المال أو المقاسمة.</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>وإذا اجتمع مع الإخوة وذوي الفروض فله الأفضل من :</ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:list>
+                <ns2:item eId="art_158-list_1-it_1">
+                  <ns2:num>1-</ns2:num>
+                  <ns2:p>سدس جميع المال،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_158-list_1-it_2">
+                  <ns2:num>2-</ns2:num>
+                  <ns2:p>أو ثلث ما بقى بعد ذوي الفروض،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_158-list_1-it_3">
+                  <ns2:num>3-</ns2:num>
+                  <ns2:p>أو مقاسمة الإخوة كذكر منهم.</ns2:p>
+                </ns2:item>
+              </ns2:list>
+            </ns2:content>
+          </ns2:article>
+        </ns2:chapter>
+        <ns2:chapter eId="chp_5">
+          <ns2:num>الفصل الخامس</ns2:num>
+          <ns2:heading>الحجب</ns2:heading>
+          <ns2:article eId="art_159">
+            <ns2:num>المادة 159 :</ns2:num>
+            <ns2:content>
+              <ns2:paragraph>
+                <ns2:content>
+                  <ns2:p>
+                    <ns2:def eId="art_159-def_1">الحجب هو منع الوارث من الميراث كلا أو بعضا وهو نوعان :</ns2:def>
+                  </ns2:p>
+                </ns2:content>
+              </ns2:paragraph>
+              <ns2:list>
+                <ns2:item eId="art_159-list_1-it_1">
+                  <ns2:num>1-</ns2:num>
+                  <ns2:p>حجب نقصان،</ns2:p>
+                </ns2:item>
+                <ns2:item eId="art_159-list_1-it_2">
+                  <ns2:num>2-</ns2:num>
+                  <ns2:p>حجب إسقاط.</ns2:p>
+                </ns2:item>
+              </ns2:list>
+            </ns2:content>
+          </ns2:article>
+          <ns2:subsection eId="chp_5-subsec_1">
+            <ns2:heading>حجب النقصان</ns2:heading>
+          </ns2:subsection>
+        </ns2:chapter>
+      </ns2:fragment>
+      <section eId="error_12">
+        <content>
+          <p>[Error processing chunk 12]</p>
+        </content>
+      </section>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/AkomaNtoso30.xsd">
+        <ns2:doc name="law">
+          <ns2:mainBody>
+            <ns2:article eId="art_174">
+              <ns2:num>المادة 174 :</ns2:num>
+              <ns2:content>
+                <ns2:paragraph>
+                  <ns2:content>
+                    <ns2:p>
+                      إذا ادعت المرأة الحمل وكذبها الورثة 
+                      <ns2:obligation eId="art_174__obligation_1">تعرض على أهل المعرفة</ns2:obligation>
+                       مع مراعاة 
+                      <ns2:ref href="/akn/dz/law/1984-06-09/84-11/!main#art_43">أحكام المادة 43 من هذا القانون</ns2:ref>
+                      .
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:paragraph>
+              </ns2:content>
+            </ns2:article>
+            <ns2:chapter eId="chp_9">
+              <ns2:num>الفصل التاسع</ns2:num>
+              <ns2:heading>المسائل الخاصة</ns2:heading>
+              <ns2:subsection eId="chp_9__subsec_1">
+                <ns2:heading>مسألة الاكدرية والغراء</ns2:heading>
+                <ns2:article eId="art_175">
+                  <ns2:num>المادة 175 :</ns2:num>
+                  <ns2:content>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          لا يفرض للأخت مع الجد في مسألة إلا في الاكدرية 
+                          <ns2:def eId="art_175__def_1">وهي : زوج، وأم، وأخت شقيقة أو لأب، وجد</ns2:def>
+                           فيضم الجد ما حسب له إلى ما حسب لها ويقسمان للذكر مثل حظ الأنثيين، أصلها من ستة، وتعول إلى تسعة، وتصح من سبعة وعشرين للزوج تسعة وللأم ستة، وللأخت أربعة، وللجد ثمانية.
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+              <ns2:subsection eId="chp_9__subsec_2">
+                <ns2:heading>مسألة مشتركة</ns2:heading>
+                <ns2:article eId="art_176">
+                  <ns2:num>المادة 176 :</ns2:num>
+                  <ns2:content>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>
+                          يأخذ الذكر من الإخوة كالأنثى في المشتركة ، 
+                          <ns2:def eId="art_176__def_1">وهي زوج وأم أو جدة وإخوة لأم، وإخوة أشقاء</ns2:def>
+                          ، فيشتركان في الثلث الإخوة للأم والإخوة الأشقاء الذكور والإناث في ذلك سواء على عدد رؤوسهم لأن جميعهم من أم واحدة.
+                        </ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+              <ns2:subsection eId="chp_9__subsec_3">
+                <ns2:heading>مسألة الغراوين</ns2:heading>
+                <ns2:article eId="art_177">
+                  <ns2:num>المادة 177 :</ns2:num>
+                  <ns2:content>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>إذا اجتمعت زوجة، وأبوان، فللزوجة الربع وللأم ثلث ما بقى وهو الربع وللأب ما بقي، فإذا اجتمع زوج وأبوان فللزوج النصف وللأم ثلث ما بقي وهو السدس وما بقي للأب.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+              <ns2:subsection eId="chp_9__subsec_4">
+                <ns2:heading>مسألة المباهلة</ns2:heading>
+                <ns2:article eId="art_178">
+                  <ns2:num>المادة 178 :</ns2:num>
+                  <ns2:content>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>إذا اجتمع زوج، وأم، وأخت شقيقة أو لأب كان للزوج النصف، وللأخت النصف وللأم الثلث أصلها من ستة وتعول إلى ثمانية للزوج ثلاثة، وللأخت ثلاثة وللأم اثنان.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+              <ns2:subsection eId="chp_9__subsec_5">
+                <ns2:heading>مسألة المنبرية</ns2:heading>
+                <ns2:article eId="art_179">
+                  <ns2:num>المادة 179 :</ns2:num>
+                  <ns2:content>
+                    <ns2:paragraph>
+                      <ns2:content>
+                        <ns2:p>إذا اجتمعت زوجة وبنتان وأبوان صحت فريضتهم من أربعة وعشرين وتعول إلى سبعة وعشرين، للبنتين الثلثان - ستة عشر - وللأبوين الثلث - ثمانية - وللزوجة الثمن - ثلاثة - ويصير ثمنها تسعا.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:subsection>
+            </ns2:chapter>
+            <ns2:article eId="art_180">
+              <ns2:num>المادة 180 :</ns2:num>
+              <ns2:content>
+                <ns2:intro>
+                  <ns2:p>يؤخذ من التركة حسب الترتيب الآتي:</ns2:p>
+                </ns2:intro>
+                <ns2:list>
+                  <ns2:item eId="art_180__item_1">
+                    <ns2:num>1-</ns2:num>
+                    <ns2:p>مصاريف التجهيز، والدفن بالقدر المشروع،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_180__item_2">
+                    <ns2:num>2-</ns2:num>
+                    <ns2:p>الديون الثابتة في ذمة المتوفى،</ns2:p>
+                  </ns2:item>
+                  <ns2:item eId="art_180__item_3">
+                    <ns2:num>3-</ns2:num>
+                    <ns2:p>الوصية.</ns2:p>
+                  </ns2:item>
+                </ns2:list>
+              </ns2:content>
+            </ns2:article>
+            <ns2:chapter eId="chp_10">
+              <ns2:num>الفصل العاشر</ns2:num>
+              <ns2:heading>قسمة التركات</ns2:heading>
+              <ns2:intro>
+                <ns2:p>فإذا لم يوجد ذوو فروض أو عصبة آلت التركة إلى ذوي الأرحام ، فان لم يوجدوا آلت إلى الخزينة العامة.</ns2:p>
+              </ns2:intro>
+              <ns2:article eId="art_181">
+                <ns2:num>المادة 181 :</ns2:num>
+                <ns2:content>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:obligation eId="art_181__obligation_1">
+                          يراعي في قسمة التركات أحكام 
+                          <ns2:ref href="/akn/dz/law/1984-06-09/84-11/!main#art_109">المادتين 109</ns2:ref>
+                           و 
+                          <ns2:ref href="/akn/dz/law/1984-06-09/84-11/!main#art_173">173 من هذا القانون</ns2:ref>
+                           وما ورد في القانون المدني فيما يتعلق بالملكية الشائعة.
+                        </ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        وفي حالة وجود قاصر بين الورثة 
+                        <ns2:obligation eId="art_181__obligation_2">يجب أن تكون القسمة عن طريق القضاء.</ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_182">
+                <ns2:num>المادة 182 :</ns2:num>
+                <ns2:content>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        في حالة عدم وجود ولي أو وصي 
+                        <ns2:right eId="art_182__right_1">يجوز لمن له مصلحة أو للنيابة العامة أن يتقدم إلى المحكمة بطلب تصفية التركة وبتعيين مقدم</ns2:right>
+                        ، 
+                        <ns2:right eId="art_182__right_2">ولرئيس المحكمة أن يقرر وضع الأختام، وإيداع النقود والأشياء ذات القيمة، وأن يفصل في الطلب.</ns2:right>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:content>
+              </ns2:article>
+              <ns2:article eId="art_183">
+                <ns2:num>المادة 183 :</ns2:num>
+                <ns2:content>
+                  <ns2:paragraph>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:obligation eId="art_183__obligation_1">يجب أن تتبع الإجراءات المستعجلة في قسمة التركات فيما يتعلق بالمواعيد وسر موضوعها، وطرق الطعن في أحكامها.</ns2:obligation>
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:paragraph>
+                </ns2:content>
+              </ns2:article>
+            </ns2:chapter>
+          </ns2:mainBody>
+        </ns2:doc>
+      </ns2:akomaNtoso>
+      <ns2:book eId="book_4">
+        <ns2:num>الكتاب الرابع</ns2:num>
+        <ns2:heading>التبرعات</ns2:heading>
+        <ns2:intro>
+          <ns2:p>الوصية - الهبة - الوقف</ns2:p>
+        </ns2:intro>
+        <ns2:chapter eId="book_4__chp_1">
+          <ns2:num>الفصل الأول</ns2:num>
+          <ns2:heading>الوصية</ns2:heading>
+          <ns2:article eId="art_184">
+            <ns2:num>المادة 184:</ns2:num>
+            <ns2:content>
+              <ns2:p>
+                <ns2:def eId="art_184__p_1__def_1">الوصية تمليك مضاف إلى ما بعد الموت بطريق التبرع.</ns2:def>
+              </ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_185">
+            <ns2:num>المادة 185 :</ns2:num>
+            <ns2:content>
+              <ns2:p>تكون الوصية في حدود ثلث التركة، وما زاد على الثلث توقف على إجازة الورثة.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:subsection eId="book_4__chp_1__subsec_1">
+            <ns2:heading>الموصي والموصى له</ns2:heading>
+            <ns2:article eId="art_186">
+              <ns2:num>المادة 186 :</ns2:num>
+              <ns2:content>
+                <ns2:p>يشترط في الموصي أن يكون سليم العقل، بالغا من العمر تسع عشرة (19) سنة على الأقل.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_187">
+              <ns2:num>المادة 187 :</ns2:num>
+              <ns2:content>
+                <ns2:p>تصح الوصية للحمل بشرط أن يولد حيا ، وإذا ولد توائم يستحقونها بالتساوي ولو اختلف الجنس.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_188">
+              <ns2:num>المادة 188 :</ns2:num>
+              <ns2:content>
+                <ns2:p>لا يستحق الوصية من قتل الموصي عمدا.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_189">
+              <ns2:num>المادة 189 :</ns2:num>
+              <ns2:content>
+                <ns2:p>لا وصية لوارث إلا إذا أجازها الورثة بعد وفاة الموصي.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+          <ns2:subsection eId="book_4__chp_1__subsec_2">
+            <ns2:heading>الموصى به</ns2:heading>
+            <ns2:article eId="art_190">
+              <ns2:num>المادة 190 :</ns2:num>
+              <ns2:content>
+                <ns2:p>للموصي أن يوصي بالأموال التي يملكها والتي تدخل في ملكه قبل موته عينا أو منفعة.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+          <ns2:subsection eId="book_4__chp_1__subsec_3">
+            <ns2:heading>إثبات الوصية</ns2:heading>
+            <ns2:article eId="art_191">
+              <ns2:num>المادة 191 :</ns2:num>
+              <ns2:content>
+                <ns2:p>تثبت الوصية:</ns2:p>
+                <ns2:list>
+                  <ns2:point eId="art_191__point_1">
+                    <ns2:num>1-</ns2:num>
+                    <ns2:content>
+                      <ns2:p>بتصريح الموصي أمام الموثق وتحرير عقد بذلك،</ns2:p>
+                    </ns2:content>
+                  </ns2:point>
+                  <ns2:point eId="art_191__point_2">
+                    <ns2:num>2-</ns2:num>
+                    <ns2:content>
+                      <ns2:p>وفي حالة وجود مانع قاهر تثبت الوصية بحكم، ويؤشر به على هامش أصل الملكية.</ns2:p>
+                    </ns2:content>
+                  </ns2:point>
+                </ns2:list>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+          <ns2:subsection eId="book_4__chp_1__subsec_4">
+            <ns2:heading>أحكام الوصية</ns2:heading>
+            <ns2:article eId="art_192">
+              <ns2:num>المادة 192 :</ns2:num>
+              <ns2:content>
+                <ns2:p>يجوز الرجوع في الوصية صراحة أو ضمنا ، فالرجوع الصريح يكون بوسائل إثباتها والضمني يكون بكل تصرف يستخلص منه الرجوع فيها.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_193">
+              <ns2:num>المادة 193 :</ns2:num>
+              <ns2:content>
+                <ns2:p>رهن الموصى به لا يعد رجوعا في الوصية.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_194">
+              <ns2:num>المادة 194 :</ns2:num>
+              <ns2:content>
+                <ns2:p>إذا أوصي لشخص ثم أوصي لثان يكون الموصى به مشتركا بينهما.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_195">
+              <ns2:num>المادة 195 :</ns2:num>
+              <ns2:content>
+                <ns2:p>إذا كانت الوصية لشخصين معينين دون أن يحدد ما يستحقه كل منهما ومات أحدهما وقت الوصية أو بعدها قبل وفاة الموصي، فالوصية كلها للحي منهما ، أما إذا حدد ما يستحقه كل منهما فالحي لا يستحق إلا ما حدد له.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_196">
+              <ns2:num>المادة 196 :</ns2:num>
+              <ns2:content>
+                <ns2:p>الوصية، بمنفعة لمدة غير محدودة تنتهي بوفاة الموصى له وتعتبر عمرى.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_197">
+              <ns2:num>المادة 197 :</ns2:num>
+              <ns2:content>
+                <ns2:p>يكون قبول الوصية صراحة أو ضمنا بعد وفاة الوصي.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_198">
+              <ns2:num>المادة 198 :</ns2:num>
+              <ns2:content>
+                <ns2:p>إذا مات الموصى له قبل القبول فلورثته الحق في القبول أو الرد.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_199">
+              <ns2:num>المادة 199 :</ns2:num>
+              <ns2:content>
+                <ns2:p>إذا علقت الوصية على شرط استحقها الموصى له بعد إنجاز الشرط وإذا كان الشرط غير صحت الوصية وبطل الشرط.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_200">
+              <ns2:num>المادة 200 :</ns2:num>
+              <ns2:content>
+                <ns2:p>تصح الوصية مع اختلاف الدين.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_201">
+              <ns2:num>المادة 201 :</ns2:num>
+              <ns2:content>
+                <ns2:p>تبطل الوصية بموت الموصى له قبل الموصي، أو بردها.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+            <ns2:article eId="art_202">
+              <ns2:num>المادة 202 :</ns2:num>
+              <ns2:content>
+                <ns2:p>
+                  <ns2:def eId="art_202__p_1__def_1">الهبة تمليك بلا عوض.</ns2:def>
+                </ns2:p>
+                <ns2:p>ويجوز للواهب أن يشترط على الموهب له القيام بالتزام يتوقف على إنجاز الشرط.</ns2:p>
+              </ns2:content>
+            </ns2:article>
+          </ns2:subsection>
+        </ns2:chapter>
+        <ns2:chapter eId="book_4__chp_2">
+          <ns2:num>الفصل الثاني</ns2:num>
+          <ns2:heading>الهبة</ns2:heading>
+          <ns2:article eId="art_203">
+            <ns2:num>المادة 203 :</ns2:num>
+            <ns2:content>
+              <ns2:p>تشترط في الواهب أن يكون سليم العقل، بالغا تسع عشرة (19) سنة وغير محجور عليه.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_204">
+            <ns2:num>المادة 204 :</ns2:num>
+            <ns2:content>
+              <ns2:p>الهبة في مرض الموت، والأمراض والحالات المخيفة، تعتبر وصية.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_205">
+            <ns2:num>المادة 205 :</ns2:num>
+            <ns2:content>
+              <ns2:p>يجوز للواهب أن يهب كل ممتلكاته أو جزءا منها عينا، أو منفعة، أو دينا لدى الغير.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_206">
+            <ns2:num>المادة 206 :</ns2:num>
+            <ns2:content>
+              <ns2:p>تنعقد الهبة بالإيجاب والقبول، وتتم الحيازة، ومراعاة أحكام قانون التوثيق في العقارات والإجراءات الخاصة في المنقولات.</ns2:p>
+              <ns2:p>وإذا اختل أحد القيود السابقة بطلت الهبة.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_207">
+            <ns2:num>المادة 207 :</ns2:num>
+            <ns2:content>
+              <ns2:p>إذا كان الشيء الموهب بيد الموهوب له قبل الهبة يعتبر حيازة وإذا كان بيد الغير وجب إخباره بها ليعتبر حائزا.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_208">
+            <ns2:num>المادة 208 :</ns2:num>
+            <ns2:content>
+              <ns2:p>إذا كان الواهب ولي الموهوب له، أو زوجه أو كان الموهوب مشاعا فان التوثيق والإجراءات الإدارية تغنى عن الحيازة.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_209">
+            <ns2:num>المادة 209 :</ns2:num>
+            <ns2:content>
+              <ns2:p>تصح الهبة للحمل بشرط أن يولد حيا.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_210">
+            <ns2:num>المادة 210 :</ns2:num>
+            <ns2:content>
+              <ns2:p>يحوز الموهوب له الشيء بنفسه أو بوكيله.</ns2:p>
+              <ns2:p>وإذا كان قاصرا ، أو محجورا عليه يتولى الحيازة من ينوب عنه قانونا.</ns2:p>
+            </ns2:content>
+          </ns2:article>
+          <ns2:article eId="art_211">
+            <ns2:num>المادة 211 :</ns2:num>
+            <ns2:content>
+              <ns2:p>للأبوين حق الرجوع في الهبة لولدهما مهما كانت سنه إلا في الحالات التالية:</ns2:p>
+              <ns2:list>
+                <ns2:point eId="art_211__point_1">
+                  <ns2:num>1-</ns2:num>
+                  <ns2:content>
+                    <ns2:p>إذا كانت الهبة من أجل زواج الموهوب له،</ns2:p>
+                  </ns2:content>
+                </ns2:point>
+                <ns2:point eId="art_211__point_2">
+                  <ns2:num>2-</ns2:num>
+                  <ns2:content>
+                    <ns2:p>إذا كانت الهبة لضمان قرض أو قضاء دين،</ns2:p>
+                  </ns2:content>
+                </ns2:point>
+                <ns2:point eId="art_211__point_3">
+                  <ns2:num>3-</ns2:num>
+                  <ns2:content>
+                    <ns2:p>إذا تصرف الموهوب له في الشيء الموهوب ببيع، أو تبرع منه أو أدخل عليه ما غير طبيعته.</ns2:p>
+                  </ns2:content>
+                </ns2:point>
+              </ns2:list>
+            </ns2:content>
+          </ns2:article>
+        </ns2:chapter>
+      </ns2:book>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+        <ns2:components>
+          <ns2:component eId="cmp_1">
+            <ns2:doc name="law" lang="ar">
+              <ns2:mainBody>
+                <ns2:article eId="art_212">
+                  <ns2:num>المادة 212</ns2:num>
+                  <ns2:content>
+                    <ns2:p>الهبة بقصد المنفعة العامة لا رجوع فيها.</ns2:p>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:chapter eId="chp_3">
+                  <ns2:num>الفصل الثالث</ns2:num>
+                  <ns2:heading>الوقف</ns2:heading>
+                  <ns2:article eId="chp_3__art_213">
+                    <ns2:num>المادة 213</ns2:num>
+                    <ns2:content>
+                      <ns2:p>
+                        <ns2:def eId="chp_3__art_213__def_1">الوقف</ns2:def>
+                         حبس المال عن التملك لأي شخص على وجه التأبيد والتصدق.
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_214">
+                    <ns2:num>المادة 214</ns2:num>
+                    <ns2:content>
+                      <ns2:p class="right">يجوز للواقف أن يحتفظ بمنفعة الشيء المحبس مدة حياته، على أن يكون مآل الوقف بعد ذلك إلى الجهة المعنية.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_215">
+                    <ns2:num>المادة 215</ns2:num>
+                    <ns2:content>
+                      <ns2:p>
+                        يشترط في الوقف والموقوف ما يشترط في الواهب والموهوب طبقا 
+                        <ns2:ref href="#art_204">للمادتين 204</ns2:ref>
+                         و
+                        <ns2:ref href="#art_205">205 من هذا القانون</ns2:ref>
+                        .
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_216">
+                    <ns2:num>المادة 216</ns2:num>
+                    <ns2:content>
+                      <ns2:p class="obligation">يجب أن يكون المال المحبس مملوكا للواقف معينا، خاليا من النزاع، ولو كان مشاعا.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_217">
+                    <ns2:num>المادة 217</ns2:num>
+                    <ns2:content>
+                      <ns2:p>
+                        يثبت الوقف بما تثبت به الوصية طبقا 
+                        <ns2:ref href="#art_191">للمادة 191 من هذا القانون</ns2:ref>
+                        .
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_218">
+                    <ns2:num>المادة 218</ns2:num>
+                    <ns2:content>
+                      <ns2:p>ينفذ شرط الواقف ما لم يتناف ومقتضيات الوقف شرعا، وإلا بطل الشرط وبقي الوقف.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_219">
+                    <ns2:num>المادة 219</ns2:num>
+                    <ns2:content>
+                      <ns2:p>كل ما أحدثه المحبس عليه من بناء أو غرس في الحبس يعتبر من الشيء المحبس.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_3__art_220">
+                    <ns2:num>المادة 220</ns2:num>
+                    <ns2:content>
+                      <ns2:p>يبقى الحبس قائما مهما طرأ على الشيء المحبس تغيير في طبيعته.</ns2:p>
+                      <ns2:p>وإذا نتج عن التغيير تعويض ينزل منزلة الحبس.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                </ns2:chapter>
+                <ns2:chapter eId="chp_4">
+                  <ns2:num>الفصل الرابع</ns2:num>
+                  <ns2:heading>أحكام ختامية</ns2:heading>
+                  <ns2:article eId="chp_4__art_221">
+                    <ns2:num>المادة 221</ns2:num>
+                    <ns2:content>
+                      <ns2:p>
+                        يطبق هذا القانون على كل المواطنين الجزائريين وعلى غيرهم من المقيمين بالجزائر مع مراعاة الأحكام الواردة في 
+                        <ns2:ref href="">القانون المدني</ns2:ref>
+                        .
+                      </ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_4__art_222">
+                    <ns2:num>المادة 222</ns2:num>
+                    <ns2:content>
+                      <ns2:p>كل ما لم يرد النص عليه في هذا القانون يرجع فيه إلى أحكام الشريعة الإسلامية.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_4__art_223">
+                    <ns2:num>المادة 223</ns2:num>
+                    <ns2:content>
+                      <ns2:p>تلغى جميع الأحكام المخالفة لهذا القانون.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                  <ns2:article eId="chp_4__art_224">
+                    <ns2:num>المادة 224</ns2:num>
+                    <ns2:content>
+                      <ns2:p>ينشر هذا القانون في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</ns2:p>
+                    </ns2:content>
+                  </ns2:article>
+                </ns2:chapter>
+              </ns2:mainBody>
+              <ns2:conclusions>
+                <ns2:formula name="releasePlace">
+                  <ns2:p>حرر بالجزائر في 9 رمضان عام 1404 الموافق 9 يونيو سنة 1984.</ns2:p>
+                </ns2:formula>
+                <ns2:block name="signature">
+                  <ns2:signature>
+                    <ns2:person refersTo="#chadhliBenDjedid">الشاذلي بن جديد</ns2:person>
+                  </ns2:signature>
+                </ns2:block>
+              </ns2:conclusions>
+            </ns2:doc>
+          </ns2:component>
+          <ns2:component eId="cmp_2">
+            <ns2:doc name="decree" lang="ar">
+              <ns2:preface>
+                <ns2:p class="title">
+                  <ns2:docTitle>المرسوم التنفيذي رقم 06-15 المؤرخ في 13 ربيع الثاني عام 1427 الموافق 11 مايو سنة 2006، يحدد شروط وكيفيات تطبيق أحكام المادة 7 مكرر من القانون رقم 84-11 المؤرخ في 9 رمضان عام 1404 الموافق سنة 1984 والمتضمن قانون الأسرة</ns2:docTitle>
+                </ns2:p>
+              </ns2:preface>
+              <ns2:preamble>
+                <ns2:formula name="authorialNote">
+                  <ns2:p>إن رئيس الحكومة</ns2:p>
+                </ns2:formula>
+                <ns2:formula name="enactingClause">
+                  <ns2:p>يرسم ما يأتي :</ns2:p>
+                </ns2:formula>
+              </ns2:preamble>
+              <ns2:mainBody>
+                <ns2:article eId="art_1">
+                  <ns2:num>المادة الأولى</ns2:num>
+                  <ns2:content>
+                    <ns2:p>
+                      يهدف هذا المرسوم إلي تحديد شروط وكيفيات تطبيق أحكام 
+                      <ns2:ref href="/dz/law/1984/84-11/!main#art_7-bis">المادة 7 مكرر من القانون رقم 84-11 المؤرخ في 9 رمضان عام 1404 الموافق 9 يونيو سنة 1984</ns2:ref>
+                       والمذكور أعلاه.
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="art_2">
+                  <ns2:num>المادة 2</ns2:num>
+                  <ns2:content>
+                    <ns2:p class="obligation">يجب على كل طالب من طالبي الزواج أن يقدم شهادة طبية، لا يزيد تاريخها عن ثلاثة (3) أشهر تثبت خضوعه للفحوصات الطبية المنصوص عليها في هذا المرسوم.</ns2:p>
+                    <ns2:p>يسلم الشهادة المنصوص عليها في هذه المادة طبيب، حسب النموذج الموفق بهذا المرسوم.</ns2:p>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="art_3">
+                  <ns2:num>المادة 3</ns2:num>
+                  <ns2:content>
+                    <ns2:p>
+                      لا يجوز للطبيب أن يسلم الشهادة الطبية المنصوص عليها في 
+                      <ns2:ref href="#art_2">المادة 2 أعلاه</ns2:ref>
+                      ، إلا بناء على نتائج :
+                    </ns2:p>
+                    <ns2:list>
+                      <ns2:item>
+                        <ns2:p>- فحص عيادي شامل،</ns2:p>
+                      </ns2:item>
+                      <ns2:item>
+                        <ns2:p>- تحليل فصيلة الدم (ABO + rhésus)</ns2:p>
+                      </ns2:item>
+                    </ns2:list>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="art_4">
+                  <ns2:num>المادة 4</ns2:num>
+                  <ns2:content>
+                    <ns2:p>يمكن أن ينصب الفحص الطبي على السوابق الوراثية قصد الكشف عن بعض العيوب و/ أو القابلية للإصابة ببعض الأمراض.</ns2:p>
+                    <ns2:p>وزيادة على ذلك، يمكن أن يقترح الطبيب على المعني إجراء فحوصات للكشف عن بعض الأمراض التي يمكن أن تشكل خطر الانتقال إلى الزوج و / أو الذرية، وذلك بعد إعلامه بمخاطر العدوى منها.</ns2:p>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="art_5">
+                  <ns2:num>المادة 5</ns2:num>
+                  <ns2:content>
+                    <ns2:p>
+                      يبلغ الطبيب الشخص الذي خضع للفحص بملاحظاته ونتائج الفحوصات التي تم إجراؤها طبقا 
+                      <ns2:ref href="#art_3">للمادة 3 أعلاه</ns2:ref>
+                      ، ويتم إعداد شهادة طبية بذلك تسلم إلى المعني.
+                    </ns2:p>
+                  </ns2:content>
+                </ns2:article>
+                <ns2:article eId="art_6">
+                  <ns2:num>المادة 6</ns2:num>
+                  <ns2:content>
+                    <ns2:p>لا يجوز للموثق أو ضابط الحالة المدنية تحرير عقد الزواج، إلا بعد أن يقدم طالبا الزواج الشهادة الطبية المنصوص عليها في هذا المرسوم.</ns2:p>
+                  </ns2:content>
+                </ns2:article>
+              </ns2:mainBody>
+            </ns2:doc>
+          </ns2:component>
+        </ns2:components>
+      </ns2:akomaNtoso>
+      <ns2:akomaNtoso xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/ns/akn/3.0/akomantoso30.xsd">
+        <ns2:doc name="main" lang="ar">
+          <ns2:mainBody>
+            <ns2:book eId="book_4" name="الرابع">
+              <ns2:section eId="book_4__sec_1" name="الأول">
+                <ns2:section eId="book_4__sec_1__sec_4" name="الرابع">
+                  <ns2:article eId="art_7">
+                    <ns2:num>7</ns2:num>
+                    <ns2:paragraph eId="art_7__para_1">
+                      <ns2:obligation eId="art_7__para_1__obligation_1">يجب على الموثق أو ضابط الحالة المدنية التأكد من خلال الاستماع إلى كلا الطرفين في أن واحد من علمهما بنتائج الفحوصات التي خضع لها كل منهما وبالأمراض أو العوامل التي قد تشكل خطراً يتعارض مع الزواج و يؤشر بذلك في عقد الزواج.</ns2:obligation>
+                    </ns2:paragraph>
+                    <ns2:paragraph eId="art_7__para_2">
+                      <ns2:content>
+                        <ns2:p>لا يجوز للموثق أو ضابط الحالة المدنية رفض إبرام عقد الزواج لأسباب طبية خلافا لإرادة المعنيين.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                  <ns2:article eId="art_8">
+                    <ns2:num>8</ns2:num>
+                    <ns2:paragraph eId="art_8__para_1">
+                      <ns2:content>
+                        <ns2:p>ينشر هذا المرسوم في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</ns2:p>
+                      </ns2:content>
+                    </ns2:paragraph>
+                  </ns2:article>
+                </ns2:section>
+              </ns2:section>
+            </ns2:book>
+            <ns2:conclusions>
+              <ns2:formula name="releaseInfo">
+                <ns2:p>حرر بالجزائر في 13 ربيع الثاني عام 1427 الموافق 11 مايو سنة 2006.</ns2:p>
+              </ns2:formula>
+              <ns2:block name="signature">
+                <ns2:signature>
+                  <ns2:person refersTo="#ahmedOuyahia">أحمد أويحيى</ns2:person>
+                </ns2:signature>
+              </ns2:block>
+            </ns2:conclusions>
+          </ns2:mainBody>
+        </ns2:doc>
+      </ns2:akomaNtoso>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

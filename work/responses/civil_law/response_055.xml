@@ -1,0 +1,126 @@
+<ns0:chapter eId="chp_8" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب الثامن</ns0:num>
+  <ns0:heading>العقود المتعلقة بالانتفاع بالشيء</ns0:heading>
+  <ns0:section eId="chp_8_sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الإيجار</ns0:heading>
+    <ns0:subsection eId="chp_8_sec_1_subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>الإيجار بصفة عامة</ns0:heading>
+      <ns0:subdivision eId="chp_8_sec_1_subsec_1_subdiv_1">
+        <ns0:num>1 -</ns0:num>
+        <ns0:heading>أركان الإيجار</ns0:heading>
+      </ns0:subdivision>
+      <ns0:article eId="art_467">
+        <ns0:num>المادة 467</ns0:num>
+        <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p><ns0:def eId="art_467__def_1">الإيجار عقد يمكن المؤجر بمقتضاه المستأجر من الانتفاع بشيء لمدة محددة مقابل بدل إيجار معلوم</ns0:def>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجوز أن يحدد بدل الإيجار نقدا أو بتقديم أي عمل آخر.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_467bis">
+        <ns0:num>المادة 467 مكرر</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ينعقد الإيجار كتابة ويكون له تاريخ ثابت وإلا كان باطلا.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_468">
+        <ns0:num>المادة 468</ns0:num>
+        <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يجوز لمن لا يملك الا حق القيام بأعمال الإدارة أن يعقد ايجارا تزيد مدته على ثلاث (3) سنوات ما لم يوجد نص يقضي بخلاف ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا عقد الإيجار لمدة أطول من ذلك تخفض المدة إلى ثلاث (3) سنوات.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469">
+        <ns0:num>المادة 469</ns0:num>
+        <ns0:heading>(<ns0:status>معدلة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ينتهي بقوة القانون الإيجار الصادر من المنتفع بانقضاء الانتفاع.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469bis">
+        <ns0:num>المادة 469 مكرر</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يجوز لصاحب حق الاستعمال وحق السكن أن يعقد إيجارا ما لم ينص العقد المنشئ لحقه صراحة على ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ينتهي الإيجار بقوة القانون بانقضاء حق الاستعمال وحق السكن.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469bis1">
+        <ns0:num>المادة 469 مكرر 1</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ينتهي الإيجار بانقضاء المدة المتفق عليها دون حاجة إلى تنبيه بالإخلاء.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه <ns0:right eId="art_469bis1__right_1">يجوز للمستأجر إنهاء عقد الإيجار قبل ذلك لسبب عائلي أو مهني</ns0:right>. ويجب عليه إخطار المؤجر بموجب محرر غیر قضائي يتضمن إشعارا لمدة شهرين.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469bis2">
+        <ns0:num>المادة 469 مكرر 2</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا ينتقل الإيجار إلى الورثة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه في حالة وفاة المستأجر، ما لم يوجد اتفاق على خلاف ذلك، يستمر العقد إلى انتهاء مدته، وفي هذه الحالة، <ns0:right eId="art_469bis2__right_1">يجوز للورثة الذين كانوا يعيشون عادة معه منذ ستة (6) أشهر إنهاء العقد إذا أصبحت تكاليفه باهظة بالنسبة إلى مواردهم أو أصبح الإيجار يزيد عن حاجتهم</ns0:right>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تجب ممارسة حق إنهاء الإيجار خلال ستة (6) أشهر من يوم وفاة المستأجر.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ويجب إخطار المؤجر بموجب محرر غير قضائي يتضمن إشعارا لمدة شهرين.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469bis3">
+        <ns0:num>المادة 469 مكرر 3</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا انتقلت ملكية العين المؤجرة إراديا أو جبرا يكون الإيجار نافذا في حق من انتقلت إليه الملكية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_469bis4">
+        <ns0:num>المادة 469 مكرر 4</ns0:num>
+        <ns0:heading>(<ns0:status>جديدة</ns0:status>)</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يجوز للمستأجر أن يحتج على من انتقلت إليه الملكية بما دفعه مقدما من بدل الإيجار إذا أثبت هذا الأخير أن المستأجر كان يعلم وقت الدفع بانتقال الملكية أو كان من المفروض حتما أن يعلم ذلك. وفي حالة عدم إثبات ذلك فلا يكون لمن انتقلت إليه الملكية إلا الرجوع على المؤجر السابق.</ns0:p>

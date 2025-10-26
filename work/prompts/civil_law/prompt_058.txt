@@ -1,0 +1,53 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثامن > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 58
+
+**Text to Convert:**
+المادة 492 : (معدلة) لا يجوز للمستأجر أن يحدث بالعين المؤجرة أي تغيير بدون إذن مكتوب من المؤجر.
+إذا أحدث المستأجر تغييرا في العين المؤجرة يلزم بإرجاعها إلى الحالة التي كانت عليها ويعوض الضرر عند الاقتضاء.
+وإذا أحدث المستأجر، بإذن المؤجر، تغييرات في العين المؤجرة زادت في قيمتها، وجب على المؤجر عند انتهاء الإيجار، أن يرد للمستأجر المصاريف التي أنفقها أو قيمة ما زاد في العين المؤجرة، ما لم يوجد اتفاق يقضي بخلاف ذلك.
+‫المادة 493 : يجوز للمستأجر أن يضع بالعين المؤجرة أجهزة لتوصيل المياه والكهرباء والغاز، والتلفون وما يشبه ذلك على شرط أن لا تخالف طريقة وضع هذه الاجهزة القواعد المعمول بها، الا إذا أثبت المؤجر أن وضع هذه الاجهزة تهدد سلامة العقار.
+فإذا كان تدخل المؤجر لازما لذلك جاز للمستأجر أن يطلب منه هذا التدخل على أن يتكفل المستأجر برد ما ينفقه المؤجر من مصاريف.
+المادة 494 : يلتزم المستأجر بالقيام بالترميمات الخاصة بالإيجار والجاري بها العمل ما لم يوجد اتفاق على خلاف ذلك.
+المادة 495 : يجب على المستأجر أن يعتني بالعين المؤجرة وان يحافظ عليها مثلما يبذله الرجل العادي.
+وهو مسؤول عما يلحق العين أثناء انتفاعه بها من فساد أو هلاك غير ناشيء عن استعمالها استعمالا عاديا.
+المادة 496 : المستأجر مسؤول عن حريق العين المؤجرة الا إذا اثبت أن الحريق نشأ عن سبب ليس من فعله.
+فإذا تعدد المستأجرون لعقار واحد كان كل واحد منهم مسؤول عن الحريق بالنسبة للجزء الذي يشغله بما فيهم المؤجر أن كان يسكن العقار الا إذا ثبت أن الحريق بدأ نشوبه في الجزء الذي يشغله أحد المستأجرين فيكون وحده مسؤولا عن الحريق.
+المادة 497 : (معدلة) يجب على المستأجر أن يخبر ، فورا ، المؤجر بكل أمر يستوجب تدخله كأن تحتاج العين المؤجرة إلى ترميمات مستعجلة أو يظهر عيب فيها أو يقع اغتصاب عليها، أو يتعدى الغير بالتعرض، أو الإضرار بها.
+المادة 498 : (معدلة) يجب على المستأجر أن يقوم بدفع بدل الإيجار في المواعيد المتفق عليها، فإذا لم يكن هناك اتفاق وجب الوفاء ببدل الإيجار في المواعيد المعمول بها الجهة.
+ويكون دفع بدل الإيجار في موطن المستأجر ما لم يكن اتفاق أو عرف يقضي بخلاف ذلك.
+المادة 499 : (معدلة) الوفاء بقسط من بدل الإيجار يعتبر قرينة على الوفاء بالاقساط السابقة حتى يقوم الدليل على عكس ذلك.
+‫المادة 500 : (معدلة) يمكن الأطراف الإتفاق على كفالة لضمان الوفاء ببدل الإيجار والتكاليف.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,50 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الثاني > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 97
+
+**Text to Convert:**
+المادة 872 : لمالك العقار المرتفق أن يجري من الأعمال ما هو ضروري لاستعمال حقه في الارتفاق ويحفظه، ويجب عليه أن يباشر هذا الحق على الوجه الذي ينشأ عنه أخف الضرر للعقار المرتفق به ولا يجوز أن يترتب على ما يوجد من حاجات العقار المرتفق أي زيادة في عبء الارتفاق.
+المادة 873 : لا يلزم مالك العقار المرتفق به أن يقوم بمنشآت لمصلحة العقار المرتفق الا إذا كانت المنشآت إضافية يقتضيها استعمال الارتفاق على الوجه المألوف ما لم يوجد شرط يخالف ذلك.
+‫المادة 874 : تكون نفقة المنشآت اللازمة لاستعمال حق الارتفاق والمحافظة عليه على مالك العقار المرتفق، ما لم يشترط خلاف ذلك.
+وإذا كان مالك العقار المرتفق به هو المكلف بأن يقوم بتلك المنشآت على نفقته جاز له دائما أن يتخلص من هذا التكليف بالتخلي عن العقار المرتفق به كله أو بعضه لمالك العقار المرتفق.
+وإذا كانت المنشآت نافعة أيضا لمالك العقار المرتفق به كانت نفقة الصيانة على الطرفين بنسبة ما يعود على كل منهما من الفائدة.
+المادة 875 : لا يجوز لمالك العقار المرتفق به أن يعمل شيئا يؤدي إلى الانتقاص من استعمال حق الارتفاق أو أن يجعله شاقا، ولا يجوز له بوجه أخص أن يغير من الوضع القائم أو أن يبدل الموضع المعين أصلا لاستعمال حق الارتفاق بموضع آخر.
+غير أنه إذا كان الموضع الذي عين أصلا قد أصبح من شأنه أن يزيد في عبء الارتفاق، أو أصبح الارتفاق مانعا من إحداث تحسينات في العقار المرتفق به فلمالك هذا العقار أن يطلب نقل الارتفاق إلى موضع آخر من العقار، أو على عقار آخر يملكه هو أو يملكه أجنبي إذا رضي الأجنبي بذلك، كل هذا متى كان استعمال الارتفاق في وضعه الجديد ميسورا لمالك العقار المرتفق بالقدر الذي كان ميسورا به في وضعه السابق.
+المادة 876 : إذا جزئ العقار المرتفق بقي الارتفاق مستحقا لكل جزء منه ما لم يزد ذلك عبء تكاليف العقار المرتفق به.
+غیر أنه إذا كان الارتفاق لا يفيد في الواقع الا جزءا من هذه الأجزاء جاز لمالك العقار المرتفق به أن يطلب زوال هذا الارتفاق عن الأجزاء الأخرى.
+المادة 877 : إذا جزئ العقار المرتفق به بقي حق الارتفاق واقعا على كل جزء منه.
+غير أنه إذا كان حق الارتفاق لا يستعمل في الواقع على بعض هذه الأجزاء وكان لا يمكن أن يستعمل عليها، فلمالك كل جزء منها أن يطلب زوال هذا الارتفاق عن الجزء الذي يملكه.
+المادة 878 : تنتهي حقوق الارتفاق بانقضاء الأجل المحدد، وبهلاك العقار المرتفق به هلاكا تاما أو باجتماع العقار المرتفق به والعقار المرتفق في يد مالك واحد، ويعود حق الارتفاق إذا زال اجتماع العقارين.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

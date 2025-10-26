@@ -1,0 +1,121 @@
+# Prompt 53 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:01:34.951561
+# Response Time: 44.91 seconds
+# ============================================================
+
+```xml
+<ns0:fragment eId="chp_7_sec_4_art_441__chp_7_sec_5_art_449" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_441">
+    <ns0:num>441</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يجوز أن تحل الشركة بحكم قضائي بناء على طلب أحد الشركاء، لعدم وفاء شريك بما تعهد به أو بأي سبب آخر ليس هو من فعل الشركاء، ويقدر القاضي خطورة السبب المبرر لحل الشركة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويكون باطلا كل اتفاق يقضي بخلاف ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_442">
+    <ns0:num>442</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right>يجوز لكل شريك أن يطلب من السلطة القضائية فصل أي شريك يكون وجوده سببا أثار اعتراضا على مد أجلها أو تكون تصرفاته سببا مقبولا لحل الشركة على شرط أن تستمر الشركة قائمة بين الشركاء الباقين.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right>ويجوز أيضا لأي شريك إذا كانت الشركة معينة لأجل أن يطلب من السلطة القضائية إخراجه من الشركة متى استند في ذلك إلى أسباب معقولة،</ns0:right> وفي هذه الحالة تنحل الشركة ما لم يتفق الشركاء على استمرارها.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="chp_7_sec_5">
+    <ns0:num>الخامس</ns0:num>
+    <ns0:heading>تصفية الشركة وقسمتها</ns0:heading>
+    <ns0:article eId="art_443">
+      <ns0:num>443</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تتم تصفية أموال الشركة وقسمتها بالطريقة المبينة في العقد، فإن خلا من حكم خاص تتبع الأحكام التالية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_444">
+      <ns0:num>444</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تنتهي مهام المتصرفين عند انحلال الشركة اما شخصية الشركة فتبقى مستمرة إلى أن تنتهي التصفية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_445">
+      <ns0:num>445</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تتم التصفية عند الحاجة اما على يد جميع الشركاء، واما على يد مصف واحد أو أكثر تعينهم أغلبية الشركاء.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا لم يتفق الشركاء على تعيين المصفي، فيعينه القاضي بناء على طلب أحدهم.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وفي الحالات التي تكون فيها الشركة باطلة فإن المحكمة تعين المصفي وتحدد طريقة التصفية بناء على طلب كل من يهمه الأمر.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وحتى يتم تعيين المصفي يعتبر المتصرفون بالنسبة إلى الغير في حكم المصفين.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_446">
+      <ns0:num>446</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation>ليس للمصفي أن يباشر أعمالا جديدة للشركة الا إذا كانت لازمة لاتمام أعمال سابقة.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right>ويجوز له أن يبيع مال الشركة منقولا أو عقارا اما بالمزاد، واما بالتراضي ما لم يقيد قرار تعيينه هذه السلطة.</ns0:right>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_447">
+      <ns0:num>447</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تقسم أموال الشركة بين سائر الشركاء بعد استيفاء الدائنين لدينهم، وبعد طرح المبالغ اللازمة لقضاء الديون التي لم يحل أجلها أو الديون المتنازع فيها، وبعد رد المصاريف أو القروض التي يكون أحد الشركاء قيد باشرها في مصلحة الشركة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right>ويسترد كل واحد من الشركاء مبلغا يعادل قيمة الحصة التي قدمها في رأس المال، كما هي مبينة في العقد أو يعادل قيمة هذه الحصة وقت تسليمها إذا لم تبين تلك القيمة في العقد، ما لم يكن الشريك قد اقتصر على تقديم عمله أو اقتصر فيما قدمه من شيء على حق المنفعة فيه أو على مجرد الانتفاع به.</ns0:right>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>إذا بقي شيء وجبت قسمته بين الشركاء بنسبة نصيب كل واحد في الارباح.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا لم يف رأس المال الصافي للوفاء بحصص الشركاء فإن الخسارة توزع على الشركاء جميعا بحسب النسبة المتفق عليها في توزيع الخسائر والا كان ذلك حسب أحكام <ns0:ref href="#art_425">المادة 425</ns0:ref> .</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_448">
+      <ns0:num>448</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>تطبق في قسمة الشركات القواعد المتعلقة بقسمة المال المشاع.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_449">
+      <ns0:num>449</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا تطبق مقتضيات هذا الفصل على الشركات التجارية الا فيما يخالف القوانين التجارية والعرف التجاري.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:fragment>
+```

@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > chapter:الأول > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 101
+
+**Text to Convert:**
+المادة 891 : يجوز أن يترتب الرهن ضمانا لدين معلق على شرط أو دين مستقبل أو دين احتمالي كما يجوز أن يترتب ضمانا لاعتماد مفتوح أو لفتح حساب جار على أن يتحدد في عقد الرهن مبلغ الدين المضمون أو الحد الاقصى الذي ينتهي إليه هذا الدين.
+المادة 892 : كل جزء من العقار أو العقارات المرهونة ضامن لكل دين وكل جزء من الدين مضمون بالعقار أو العقارات المرهونة كلها، ما لم ينص القانون أو يقضي الاتفاق بغير ذلك.
+المادة 893 : لا ينفصل الرهن عن الدين المضمون، بل يكون تابعا له في صحته وفي انقضائه، ما لم ينص القانون على غير ذلك.
+وإذا كان الراهن غير المدين كان له إلى جانب تمسكه بأوجه الدفع الخاصة به أن يتمسك بما للمدين التمسك  به من أوجه الدفع المتعلقة بالدين، ويبقى له هذا الحق ولو تنازل عنه المدين.
+‫1 - بالنسبة إلى الراهن
+الفصل الثاني
+آثار الرهن
+القسم الأول
+أثر الرهن بين المتعاقدين
+المادة 894 : يجوز للراهن أن يتصرف في العقار المرهون، على أن أي تصرف يصدر منه لا يؤثر في حق الدائن المرتهن.
+المادة 895 : أن للراهن الحق في إدارة العقار المرهون وفي قبض ثماره إلى وقت التحاقها بالعقار.
+المادة 896 : الإيجار الصادر من الراهن لا ينفذ في حق الدائن المرتهن إلا إذا كان ثابت التاريخ قبل تسجيل تنبيه نزع الملكية، أما إذا لم يكن الإيجار ثابت التاريخ على هذا الوجه، أو كان قد عقد بعد تسجيل التنبيه ولم تعجل فيه الأجرة، فلا يكون نافذا إلا إذا أمكن اعتباره داخلا في أعمال الادارة الحسنة.
+وإذا كان الإيجار السابق على تسجيل التنبيه تزيد مدته على تسع (9) سنوات، فلا يكون نافذا في حق الدائن المرتهن الا لمدة تسع (9) سنوات، ما لم يكن قد سجل قبل قيد الرهن.
+المادة 897 : لا تكون المخالصة بالأجرة مقدما لمدة لا تزيد على ثلاث (3) سنوات ولا الحوالة بها كذلك نافذة في حق الدائن المرتهن إلا إذا كان تاريخها ثابتا وسابقا لتسجيل تنبيه نزع الملكية.
+وإذا كانت المخالصة أو الحوالة لمدة تزيد على ثلاث (3) سنوات فانها لا تكون نافذة في حق الدائن المرتهن الا إذا سجلت قبل قيد الرهن والا خفضت المدة إلى ثلاث (3) سنوات مع مراعاة المقتضى الوارد في الفقرة السابقة.
+المادة 898 : يلتزم الراهن بضمان سلامة الرهن، وللدائن المرتهن أن يعترض على كل عمل أو تقصير من شأنه انقاص ضمانه انقاصا كبيرا ، وله في حالة الاستعجال أن يتخذ ما يلزم من الوسائل التحفظية اللازمة وأن يرجع على الراهن بما ينفق في ذلك.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

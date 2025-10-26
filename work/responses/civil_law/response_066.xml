@@ -1,0 +1,126 @@
+<ns0:fragment eId="chunk_66" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="book_2__chp_9__sec_2__subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>آثار الوكالة</ns0:heading>
+    <ns0:article eId="art_575">
+      <ns0:num>575</ns0:num>
+      <ns0:paragraph eId="art_575__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_575__para_1__obligation_1">الوكيل ملزم بتنفيذ الوكالة دون أن يجاوز الحدود المرسومة.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_575__para_2">
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_575__para_2__right_1">لكن يسوغ له أن يتجاوز الحدود إذا تعذر عليه إخطار الموكل سلفا وكانت الظروف يغلب معها الظن بأنه ما كان يسع الموكل الا الموافقة على هذا التصرف</ns0:right>
+            <ns0:obligation eId="art_575__para_2__obligation_1">وعلى الوكيل في هذه الحالة أن يخبر الموكل حالا بتجاوزه حدود الوكالة.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_576">
+      <ns0:num>576</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_576__p__obligation_1">يجب دائما على الوكيل أن يبذل في تنفيذه للوكالة عناية الرجل العادي.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_577">
+      <ns0:num>577</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_577__p__obligation_1">على الوكيل أن يوافي الموكل بالمعلومات الضرورية عما وصل إليه في تنفيذ الوكالة وأن يقدم له حسابا عنها.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_578">
+      <ns0:num>578</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_578__p__obligation_1">لا يجوز للوكيل أن يستعمل مال الموكل لصالح نفسه.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_579">
+      <ns0:num>579</ns0:num>
+      <ns0:paragraph eId="art_579__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_579__para_1__obligation_1">إذا تعدد الوكلاء كانوا مسؤولين بالتضامن متى كانت الوكالة غير قابلة للانقسام أو كان الضرر الذي أصاب الموكل نتيجة خطا مشترك</ns0:obligation> على أن الوكلاء ولو كانوا متضامنين لا يسألون عما فعله أحدهم متجاوزا حدود الوكالة أو متعسفا في تنفيذها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_579__para_2">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_579__para_2__obligation_1">وإذا عين الوكلاء في عقد واحد دون أن يرخص في انفرادهم في العمل كان عليهم أن يعملوا مجتمعين</ns0:obligation> الا إذا كان العمل مما لا يحتاج فيه إلى تبادل الرأي كقبض الدين أو وفائه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_580">
+      <ns0:num>580</ns0:num>
+      <ns0:paragraph eId="art_580__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_580__para_1__obligation_1">إذا أناب الوكيل عنه غيره في تنفيذ الوكالة دون أن يكون مرخصا له في ذلك كان مسؤولا عما فعل النائب كما لو كان هذا العمل قد صدر منه هو، ويكون الوكيل ونائبه في هذه الحالة متضامنين في المسؤولية.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_580__para_2">
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_580__para_2__obligation_1">أما إذا رخص للوكيل في إقامة نائب عنه دون أن يعين شخص النائب فإن الوكيل لا يكون مسؤولا الا عن خطئه في اختيار نائبه أو عن خطئه فيما أصدره له من تعليمات.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_580__para_3">
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_580__para_3__right_1">ويجوز في الحالتين السابقتين للموكل والنائب الوكيل أن يرجع كل منهما مباشرة على الآخر.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_581">
+      <ns0:num>581</ns0:num>
+      <ns0:paragraph eId="art_581__para_1">
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_581__para_1__def_1">الوكالة تبرعية ما لم يتفق على غير ذلك صراحة أو يستخلص ضمنيا من حالة الوكيل.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph eId="art_581__para_2">
+        <ns0:content>
+          <ns0:p>فإذا اتفق على أجر للوكالة كان هذا الأجر خاضعا لتقدير القاضي الا إذا دفع طوعا بعد تنفيذ الوكالة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_582">
+      <ns0:num>582</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_582__p__obligation_1">على الموكل أن يرد للوكيل ما أنفقه في تنفيذ الوكالة تنفيذا معتادا وذلك مهما كان حظ الوكيل من النجاح في تنفيذ الوكالة</ns0:obligation> فإذا اقتضى تنفيذ الوكالة أن يقدم الموكل للوكيل مبالغ للانفاق منها في شؤون الوكالة <ns0:obligation eId="art_582__p__obligation_2">وجب على الموكل أن يقدم هذه المبالغ إذا طلب الوكيل ذلك.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_583">
+      <ns0:num>583</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_583__p__obligation_1">يكون الموكل مسؤولا عما أصاب الوكيل من ضرر دون خطأ منه بسبب تنفيذ الوكالة تنفيذا معتادا.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_584">
+      <ns0:num>584</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_584__p__obligation_1">إذا وكل أشخاص متعددون وكيلا واحدا في عمل مشترك كان جميع الموكلين متضامنين تجاه الوكيل في تنفيذ الوكالة ما لم يتفق على غير ذلك.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_585">
+      <ns0:num>585

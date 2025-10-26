@@ -1,0 +1,96 @@
+<fragment xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd">
+  <article eId="art_170">
+    <num>المادة 170 :</num>
+    <paragraph>
+      <content>
+        <p>يجوز للوالي نقل الاعتمادات داخل الباب الواحد ويمكنه في حالة الاستعجال نقل الاعتمادات من باب إلى باب بالاتفاق مع مكتب المجلس الشعبي الولائي الذي يتولى إخطار المجلس بذلك خلال دورته القادمة.</p>
+      </content>
+    </paragraph>
+    <paragraph>
+      <content>
+        <p>غير أنه لا يجوز إجراء أي نقل للاعتمادات المقيدة بتخصيص خاص.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_171">
+    <num>المادة 171 :</num>
+    <paragraph>
+      <content>
+        <p>تودع ميزانية الولاية بمقر الولاية.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_172">
+    <num>المادة 172 :</num>
+    <paragraph>
+      <content>
+        <p>تعد ميزانية الولاية للسنة المدنية وتمتد فترة تنفيذها :</p>
+      </content>
+    </paragraph>
+    <list>
+      <item>
+        <paragraph>
+          <content>
+            <p>- إلى غاية 15 مارس من السنة الموالية بالنسبة لعمليات التصفية ودفع النفقات،</p>
+          </content>
+        </paragraph>
+      </item>
+      <item>
+        <paragraph>
+          <content>
+            <p>- إلى غاية 31 مارس بالنسبة لعمليات تصفية وتحصيل الإيرادات ودفع النفقات.</p>
+          </content>
+        </paragraph>
+      </item>
+    </list>
+  </article>
+  <article eId="art_173">
+    <num>المادة 173 :</num>
+    <paragraph>
+      <content>
+        <p>تعتبر منجزة عند نهاية السنة المالية :</p>
+      </content>
+    </paragraph>
+    <list>
+      <item>
+        <paragraph>
+          <content>
+            <p>- <def eId="art_173__item_1__def_1">كل النفقات المأمور بصرفها والمعترف بصحتها</def>،</p>
+          </content>
+        </paragraph>
+      </item>
+      <item>
+        <paragraph>
+          <content>
+            <p>- <def eId="art_173__item_2__def_1">كل الإيرادات التي كانت موضوع إصدار سندات تحصيل</def>.</p>
+          </content>
+        </paragraph>
+      </item>
+    </list>
+    <paragraph>
+      <content>
+        <p>تتولى الخزينة العمومية، من أجل تغطية حاجات خزينة الولايات تحصيل الإيرادات وتقدم تسبيقات على الإيرادات الجبائية وفقا للأحكام المحددة في <ref href="/akn/dz/act/xxxx-xx-xx/!main">قانون المالية</ref> وطبقا للإجراءات المحددة عن طريق التنظيم.</p>
+      </content>
+    </paragraph>
+  </article>
+  <article eId="art_174">
+    <num>المادة 174 :</num>
+    <paragraph>
+      <content>
+        <p>ترفع الولاية الديون المستحقة على الولاية التي لم تتم تصفيتها أو الإذن بصرفها أو دفعها في أجل أربع (4) سنوات من بداية السنة المالية التي ترتبط بها أمام المحكمة المختصة إقليميا لمعاينة انقضاء الأجل الرباعي للديون المذكورة أعلاه .</p>
+      </content>
+    </paragraph>
+  </article>
+  <chapter eId="chp_4">
+    <num>الفصل الرابع</num>
+    <heading>مراقبة الحسابات وتطهيرها</heading>
+    <article eId="art_175">
+      <num>المادة 175 :</num>
+      <paragraph>
+        <content>
+          <p>يمارس مجلس المحاسبة مراقبة الحساب الإداري للوالي وحساب تسيير المحاسب وتطهيرهما طبقا للتشريع المعمول به.</p>
+        </content>
+      </paragraph>
+    </article>
+  </chapter>
+</fragment>

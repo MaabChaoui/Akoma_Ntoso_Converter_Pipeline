@@ -1,0 +1,95 @@
+<ns0:chapter eId="chp_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:subsection eId="chp_1_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:subsubsection eId="chp_1_subsec_2_subsubsec_1">
+      <ns0:num>الفرعي</ns0:num>
+      <ns0:article eId="art_6">
+        <ns0:num>6</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا تطبق أحكام هذا الباب إلا على الصفقات العمومية محل نفقات:</ns0:p>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>- الدولة،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- الجماعات الإقليمية،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المؤسسات العمومية ذات الطابع الإداري،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المؤسسات العمومية الخاضعة للتشريع الذي يحكم النشاط التجاري، عندما تكلف بإنجاز عملية ممولة، كليا أو جزئيا، بمساهمة مؤقتة أو نهائية من الدولة أو من الجماعات الإقليمية.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+          <ns0:paragraph>
+            <ns0:p>وتدعى في صلب النص "<ns0:def eId="art_6__def_1">المصلحة المتعاقدة</ns0:def>".</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_7">
+        <ns0:num>7</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا تخضع لأحكام هذا الباب، العقود الآتية :</ns0:p>
+          </ns0:paragraph>
+          <ns0:list>
+            <ns0:item>
+              <ns0:p>- المبرمة من طرف الهيئات والإدارات العمومية والمؤسسات العمومية ذات الطابع الإداري فيما بينها، المبرمة مع المؤسسات العمومية المنصوص عليها في المطة الأخيرة من <ns0:ref href="#art_6">المادة 6 أعلاه</ns0:ref>، عندما تزاول هذه المؤسسات نشاطا لا يكون خاضعا للمنافسة،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المتعلقة بالإشراف المنتدب على المشاريع،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المتعلقة باقتناء أو تأجير أراض أو عقارات،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المبرمة مع بنك الجزائر، المبرمة بموجب إجراءات المنظمات والهيئات الدولية أو بموجب الاتفاقات الدولية، عندما يكون ذلك مطلوبا،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المتعلقة بخدمات الصلح والتحكيم،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المبرمة مع محامين بالنسبة لخدمات المساعدة والتمثيل،</ns0:p>
+            </ns0:item>
+            <ns0:item>
+              <ns0:p>- المبرمة مع هيئة مركزية للشراء خاضعة لأحكام هذا الباب، وتتصرف لحساب المصالح المتعاقدة.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_8">
+        <ns0:num>8</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_8__obligation_1">يتعين على المؤسسات المنصوص عليها في المطة الأخيرة من <ns0:ref href="#art_6">المادة 6 أعلاه</ns0:ref>، عندما تنجز عملية غير ممولة كليا أو جزئيا بمساهمة مؤقتة أو نهائية من الدولة أو الجماعات الإقليمية، أن تكيف إجراءاتها الخاصة مع تنظيم الصفقات العمومية والعمل على اعتمادها من هيئاتها المؤهلة.</ns0:obligation>
+            </ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_8__obligation_2">ويتعين على سلطة الوصاية لهذه المؤسسات العمومية أن تضع جهازا لمراقبة صفقاتها، وتوافق عليه، طبقا لأحكام <ns0:ref href="#art_159">المادة 159 من هذا المرسوم</ns0:ref>.</ns0:obligation>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_9">
+        <ns0:num>9</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>لا تخضع المؤسسات العمومية الاقتصادية لأحكام إبرام الصفقات العمومية المنصوص عليها في هذا الباب.</ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_9__obligation_1">ومع ذلك يتعين عليها إعداد إجراءات إبرام الصفقات حسب خصوصياتها، على أساس مبادئ حرية الاستفادة من الطلب والمساواة في التعامل مع المرشحين وشفافية الإجراءات، والعمل على اعتمادها من طرف هيئاتها الاجتماعية.</ns0:obligation>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_10">
+        <ns0:num>10</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p

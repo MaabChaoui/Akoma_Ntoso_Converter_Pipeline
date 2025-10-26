@@ -1,0 +1,34 @@
+{
+  "prompt_index": 32,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 4254,
+  "timestamp": "2025-10-25T14:29:11.140413",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:25:31.272550",
+      "status": "xml_parse_error",
+      "api_response_time": 72.102053,
+      "error": "XML parsing error: unbound prefix: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:26:44.377570",
+      "status": "xml_parse_error",
+      "api_response_time": 72.400958,
+      "error": "XML parsing error: mismatched tag: line 28, column 21",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:27:58.782435",
+      "status": "xml_parse_error",
+      "api_response_time": 72.355318,
+      "error": "XML parsing error: unbound prefix: line 1, column 6",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: unbound prefix: line 1, column 6"
+}

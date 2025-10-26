@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:التاسع > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 65
+
+**Text to Convert:**
+المادة 3 : تضع المؤسسة العمومية الاقتصادية أو الشركة المختلطة الاقتصاد تحت تصرف المسير الوسائل اللازمة لأداء مهمته، وتعقد جميع التأمينات التي تحفظ وتصون الملك المسير.
+القسم الثالث
+التزامات المسير
+المادة 4 : يلتزم المسير بتحسين المردودية الاقتصادية والمالية للملك واقتحام الأسواق الخارجية لا سيما عن طريق رفع شأن المنتوجات والخدمات المقدمة.
+المادة 5 : يجب على المسير أن يسير الملك طبقا للمستوى المطلوب، كما يجب عليه أن يستخدم الوسائل اللازمة ويتوخى جميع الأنشطة التي تترتب عادة على نوع الاستغلال محل العقد.
+المادة 6 : يجب على المسير أن يكتتب جميع التأمينات التي تضمنه من التبعات المالية الناجمة عن المسؤولية المدنية المهنية التي قد يتحملها بسبب الاضرار البدنية والمادية والمعنوية التي قد تصيب الزبن ومقدمي الخدمات أو الغير من جراء استغلال الملك المسير.
+المادة 7 : يجب على المسير أن يقدم للمالك جميع المعلومات الخاصة بتنفيذ العقد وأن يقدم له تقريرا دوريا عن تسييره.
+المادة 8 : يحدد أجر المسير في العقد، ويجب أن يكون مطابقا للأعراف المكرسة في هذا المجال.
+القسم الرابع
+انقضاء عقد التسيير
+المادة 9 : ينتهي عقد التسيير بانقضاء المدة التي أبرم من أجلها ، ويمكن فسخه لعدم احترام الالتزامات المتبادلة.
+المادة 10 : يمكن أحد الطرفين أن يفسخ العقد في أي وقت شريطة أن يعوض المتعامل معه الضرر الناجم عن هذا الفسخ.
+‫الفصل الثاني
+الوكالة
+القسم الأول
+عناصر الوكالة
+المادة 571 : الوكالة أو الانابة هو عقد بمقتضاه يفوض شخص شخصا آخر للقيام بعمل شيء لحساب الموكل وباسمه.
+المادة 572 : يجب أن يتوفر في الوكالة الشكل الواجب توفره في العمل القانوني الذي يكون محل الوكالة ما لم يوجد نص يقضي بخلاف ذلك.
+المادة 573 : إن الوكالة الواردة بألفاظ عامة والتي لا تخصيص فيها حتى لنوع العمل القانوني الحاصل فيه التوكيل لا تخول للوكيل الا القدرة على تنفيذ العقود الادارية.
+ويعتبر من العقود الادارية الإيجار لمدة لا تزيد عن ثلاث (3) سنوات وأعمال الحفظ والصيانة واستيفاء الحقوق ووفاء الديون وجميع أعمال التصرف كبيع المحصول، وبيع البضاعة أو المنقولات التي يسرع إليها التلف وشراء ما يستلزم الشيء محل الوكالة من أدوات لحفظه ولاستغلاله.
+المادة 574 : لا بد من وكالة خاصة في كل عمل ليس من أعمال الادارة لا سيما في البيع والرهن والتبرع والصلح والاقرار والتحكيم وتوجيه اليمين والمرافعة أمام القضاء.
+الوكالة الخاصة في نوع معين من أنواع الأعمال القانونية تصح ولو لم يعين محل هذا العمل على وجه التخصيص، الا إذا كان العمل من التبرعات.
+الوكالة الخاصة لا تخول للوكيل الا القدرة على مباشرة الأمور المحددة فيها وما تقتضيه هذه الأمور من توابع ضرورية وفقا لطبيعة كل أمر وللعرف الجاري.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

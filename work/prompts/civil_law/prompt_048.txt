@@ -1,0 +1,61 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السابع > section:الأول > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 48
+
+**Text to Convert:**
+‫3 - التزامات المشتري (headline)
+المادة 387 : يدفع ثمن البيع من مكان تسليم المبيع ما لم يوجد اتفاق أو عرف يقضي بغير ذلك.
+فإذا لم يكن ثمن المبيع مستحقا وقت تسلم المبيع وجب الوفاء به في المكان الذي يوجد فيه موطن للمشتري وقت استحقاقه الثمن.
+المادة 388 : يكون ثمن المبيع مستحقا في الوقت الذي يقع فيه تسليم المبيع، ما لم يوجد اتفاق أو عرف يقضي بخلاف ذلك.
+فإذا تعرض أحد للمشتري مستندا إلى حق سابق أو آل من البائع، أو إذا خيف على المبيع أن ينزع من يد المشتري جاز له أن لم يمنعه شرط في العقد أن يمسك الثمن إلى أن ينقطع التعرض أو يزول الخطر، ومع ذلك يجوز للبائع أن يطالب باستيفاء الثمن إذا ظهر للمشتري عيب في الشيء المبيع.
+المادة 389 : يستحق المشتري انتفاع وايراد الشيء المبيع، كما يتحمل تكاليفه من يوم انعقاد البيع، هذا ما لم يوجد اتفاق أو عرف يقضيان بخلاف ذلك.
+المادة 390 : إذا كان تعجيل الثمن كله أو بعضه مستحق الدفع في الحال جاز للبائع أن يمسك المبيع إلى أن يقبض الثمن المستحق ولو قدم له المشتري رهنا أو كفالة هذا ما لم يمنحه البائع أجلا بعد انعقاد البيع.
+يجوز كذلك للبائع أن يمسك المبيع ولو لم يحل الأجل المتفق عليه لدفع الثمن إذا سقط حق المشتري في الأجل طبقا لمقتضيات المادة 212
+المادة 391 : إذا تلف المبلغ في يد البائع وهو ماسك له كان تلفه على المشتري ما لم يكن التلف قد وقع من فعل البائع.
+المادة 392 : في بيع العروض وغيرها من المنقولات إذا عين أجل لدفع الثمن وتسلم المبيع يكون البيع مفسوخا وجوبا في صالح البائع ودون سابق انذار إذا لم يدفع الثمن عند حلول الأجل وهذا ما لم يوجد اتفاق على خلاف ذلك.
+المادة 393 : أن نفقات التسجيل، والطابع ورسوم الاعلان العقاري، والتوثيق وغيرها تكون على المشتري ما لم تكن هناك نصوص قانونية تقضي بغير ذلك.
+المادة 394 : إذا لم يعين الاتفاق أو العرف مكانا أو زمانا لتسلم المبيع وجب على المشتري أن يتسلمه في المكان الذي يوجد فيه المبيع وقت البيع وان يتسلمه دون تأخير باستثناء الوقت الذي تتطلبه عملية التسلم.
+المادة 395 : أن نفقات تسلم المبيع تكون على المشتري ما لم يوجد عرف أو اتفاق يقضي بغير ذلك.
+المادة 396 : يكون البيع باطلا إذا احتفظ البائع يوم البيع بحق استرداد الشيء المبيع في أجل معين.
+‫القسم الثاني
+أنواع البيع
+1 - بيع ملك الغير
+المادة 397 : إذا باع شخص شيئا معينا بالذات وهو لا يملكه فللمشتري الحق في طلب إبطال البيع ويكون الأمر كذلك ولو وقع البيع على عقار أعلن أو لم يعلن ببيعه.
+وفي كل حالة لا يكون هذا البيع ناجزا في حق مالك الشيء المبيع ولو أجازه المشتري.
+المادة 398 : إذا أقر المالك البيع سرى مفعوله عليه وصار ناجزا في حق المشتري.
+وكذلك يعتبر البيع صحيحا في حق المشتري إذا أكتسب البائع ملكية المبيع بعد انعقاد البيع.
+المادة 399 : إذا أبطل البيع في صالح المشتري بمقتضى حكم وكان المشتري يجهل أن البائع كان لا يملك المبيع فله أن يطالب بالتعويض ولو كان البائع حسن النية.
+2 - بيع الحقوق المتنازع عليها
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,55 @@
+# XML Parsing Error - Prompt 54, Attempt 1
+# Error: XML parsing error: not well-formed (invalid token): line 23, column 25
+# Timestamp: 2025-10-25T15:58:31.977380
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:subsection eId="chp_1__sec_5__subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:num>الفرعي</ns0:num>
+    <ns0:content>
+        <ns0:list>
+            <ns0:item>
+                <ns0:paragraph>
+                    <ns0:content>
+                        <ns0:p>- الملاحق التي تبرمها البلدية والمؤسسات العمومية المحلية، ضمن حدود المستويات المحددة في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>.</ns0:p>
+                    </ns0:content>
+                </ns0:paragraph>
+            </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+            <ns0:content>
+                <ns0:p>وتتشكل اللجنة من :</ns0:p>
+            </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+            <ns0:item>
+                <ns0:paragraph>
+                    <ns0:content>
+                        <ns0:p>- الوالي أو ممثله، رئيسا،</ns0:p>
+                    </ns0
+
+## Cleaned Response:
+<ns0:subsection eId="chp_1__sec_5__subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <ns0:num>الفرعي</ns0:num>
+    <ns0:content>
+        <ns0:list>
+            <ns0:item>
+                <ns0:paragraph>
+                    <ns0:content>
+                        <ns0:p>- الملاحق التي تبرمها البلدية والمؤسسات العمومية المحلية، ضمن حدود المستويات المحددة في <ns0:ref href="#art_139">المادة 139 من هذا المرسوم</ns0:ref>.</ns0:p>
+                    </ns0:content>
+                </ns0:paragraph>
+            </ns0:item>
+        </ns0:list>
+        <ns0:paragraph>
+            <ns0:content>
+                <ns0:p>وتتشكل اللجنة من :</ns0:p>
+            </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+            <ns0:item>
+                <ns0:paragraph>
+                    <ns0:content>
+                        <ns0:p>- الوالي أو ممثله، رئيسا،</ns0:p>
+                    </ns0

@@ -1,0 +1,51 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 88
+
+**Text to Convert:**
+المادة 781 : الأراضي التي يحولها النهر من مكانها أو ينكشف عنها والجزر التي تتكون في مجراه تكون ملكيتها خاضعة للقوانين الخاصة بها.
+المادة 782 : كل ما على الأرض أو تحتها من غراس أو بناء أو منشآت أخرى يعتبر من عمل صاحب الأرض وأقامه على نفقته ويكون مملوكا له.
+غير أنه يجوز أن تقام البينة على أن أجنبيا أقام المنشآت على نفقته كما يجوز أن تقام البينة على أن صاحب الأرض قد خول أجنبيا ملكية منشآت كانت قائمة من قبل أو خوله الحق في إقامة هذه المنشآت وفي تملكها.
+المادة 783 : يكون ملكا خالصا لصاحب الأرض ما يحدثه فيها من غراس أو بناء أو منشآت أخرى يقيمها بمواد مملوكة لغيره إذا لم يكن ممكنا نزع هذه المواد دون أن يلحق المنشآت ضرر جسيم أو كان ممكنا نزعها ولكن لم ترفع الدعوى بالاسترداد خلال سنة من اليوم الذي علم فيه مالك المواد أنها اندمجت في هذه المنشآت.
+إذا تملك صاحب الأرض المواد كان عليه أن يدفع قيمتها مع التعويض عن الضرر الحاصل إذا اقتضى الحال ذلك.
+وفي حالة استرداد المواد من صاحبها فإن نزعها يكون على نفقة مالك الأرض.
+المادة 784: إذا أقام شخص المنشآت بمواد من عنده على أرض يعلم أنها ملك لغيره دون رضاء صاحبها فلصاحب الأرض أن يطلب في أجل سنة من اليوم الذي علم فيه بإقامة المنشآت إزالة المنشآت على نفقة من أقامها مع التعويض عن الضرر إذا اقتضى الحال ذلك، أو أن يطلب استبقاءها مقابل دفع قيمتها أو قيمتها في حالة الهدم أو دفع مبلغ يساوي ما زاد في ثمن الأرض بسبب وجود المنشآت بها.
+ويجوز لمن أقام المنشآت أن يطلب نزعها أن كان ذلك لا يلحق بالأرض ضررا الا إذا اختار صاحب الأرض استبقاءها طبقا لأحكام الفقرة السابقة.
+المادة 785 : إذا كان من أقام المنشآت المشار إليها في المادة 784 يعتقد بحسن نية أن له الحق في إقامتها فليس لصاحب الأرض أن يطلب الازالة وإنما يخير بين أن يدفع قيمة المواد وأجرة العمل أو مبلغا يساوي ما زاد في قيمة الأرض بسبب هذه المنشآت هذا ما لم يطلب صاحب المنشآت نزعها.
+‫غير أنه إذا كانت المنشآت قد بلغت حدا من الأهمية وكان تسديدها مرهقا لصاحب الأرض جاز له أن يطلب تمليك الأرض لمن أقام المنشآت نظير تعويض عادل.
+المادة 786 : إذا أقام أجنبي منشآت بمواد من عنده بعد الترخيص له من مالك الأرض فلا يجوز لمالك الأرض أن يطلب إزالة المنشآت إذا لم يوجد اتفاق في شأنها، ويجب عليه أن يدفع للغير إذا لم يطلب هذا الأجر نزعها إحدى القيمتين المنصوص عليهما في الفقرة الأولى من المادة 785.
+المادة 787 : تطبق أحكام المادة 841 في أداء التعويض المنصوص عليه في المواد 784 و 785 و786.
+المادة 788 : إذا كان مالك الأرض وهو يقيم بناء بها قد تعدى بحسن نية على جزء من الأرض الملاصقة جاز للمحكمة إذا رأت محلا لذلك أن تجبر صاحب الأرض الملاصقة على أن يتنازل لجاره عن ملكية الجزء المشغول بالبناء مقابل تعويض عادل.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

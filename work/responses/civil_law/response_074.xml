@@ -1,0 +1,36 @@
+<ns0:subsection eId="sec_2_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>القسم الثاني</ns0:num>
+  <ns0:heading>العلاقات بين الكفيل والمدين</ns0:heading>
+  <ns0:article eId="art_670">
+    <ns0:num>المادة 670</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:obligation eId="art_670__para_1__obligation_1">يجب على الكفيل أن يخبر المدين قبل أن يقوم بوفاء الدين</ns0:obligation>، والا <ns0:right eId="art_670__para_1__right_1">سقط حقه في الرجوع على المدين</ns0:right> إذا كان هذا قد وفي الدين أو كانت عنده وقت الاستحقاق أسباب تقضي ببطلان الدين أو بانقضائه. فإذا لم يعارض المدين في الوفاء <ns0:right eId="art_670__para_1__right_2">بقي للكفيل الحق في الرجوع عليه</ns0:right> ولو كان المدين قد دفع الدين أو كانت لديه أسباب تقضي ببطلانه أو بانقضائه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_671">
+    <ns0:num>المادة 671</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا وفي الكفيل الدين، <ns0:right eId="art_671__para_1__right_1">كان له أن يحل محل الدائن في جميع ما له من حقوق تجاه المدين</ns0:right>. ولكن إذا لم يوف الا بعض الدين، فلا يرجع بما وفاه الا بعد أن يستوفي الدائن كل حقه من المدين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_672">
+    <ns0:num>المادة 672</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_672__para_1__right_1">يكون للكفيل الذي وفي الدين أن يرجع على المدين</ns0:right> سواء كانت الكفالة قد عقدت بعلمه أو بغيرعلمه <ns0:right eId="art_672__para_1__right_2">ويرجع بأصل الدين والمصروفات</ns0:right> غير أنه فيما يخص المصروفات لا يرجع الكفيل الا بالذي دفعه من وقت إخبار المدين الأصلي بالاجراءات التي اتخذت ضده.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_673">
+    <ns0:num>المادة 673</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا تعدد المدينون في دين واحد وكانوا متضامنين <ns0:right eId="art_673__para_1__right_1">فللكفيل الذي ضمنهم جميعا أن يرجع على أي منهم بجميع ما وفاه من الدين</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

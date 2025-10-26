@@ -1,0 +1,25 @@
+{
+  "index": 3,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الأول",
+    "chapter:الأول",
+    "section:الثاني"
+  ],
+  "articles": [
+    "11",
+    "12",
+    "13",
+    "13 مكرر",
+    "13 مكرر 1",
+    "14",
+    "15",
+    "16",
+    "17",
+    "17 مكرر"
+  ],
+  "start_line": 41,
+  "end_line": 59,
+  "size": 2311,
+  "file": "chunk_003.txt"
+}

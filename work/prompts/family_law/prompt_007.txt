@@ -1,0 +1,77 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > section:الأول > section:الثالث
+- Chunk Type: mixed
+- Chunk Index: 7
+
+**Text to Convert:**
+‫الكتاب الثاني
+النيابة الشرعية
+الفصل الأول
+أحكام عامة
+المادة 81 : من كان فاقد الأهلية أو ناقصها لصغر السن، أو جنون، أو عته، أو سفه، ينوب عنه قانونا ولي أو وصي أو مقدم طبقا لأحكام هذا القانون.
+المادة 82 : من لم يبلغ سن التمييز لصغر سنه طبقا للمادة (42) من القانون المدني تعتبر جميع تصرفاته باطلة.
+المادة 83 : من بلغ سن التمييز ولم يبلغ سن الرشد طبقا للمادة (43) من القانون المدني تكون تصرفاته نافذة إذا كانت نافعة له، وباطلة إذا كانت ضارة به وتتوقف على إجازة الولي أو الوصي فيما إذا كانت مترددة بين النفع والضرر، وفي حالة النزاع يرفع الأمر للقضاء.
+المادة 84 : للقاضي أن يأذن لمن يبلغ سن التمييز في التصرف جزئيا أو كليا في أمواله، بناء على طلب من له مصلحة، وله الرجوع في الإذن إذا ثبت لديه ما يبرر ذلك.
+المادة 85 : تعتبر تصرفات المجنون والمعتوه والسفيه غير نافذة إذا صدرت في حالة الجنون، أو العته، أو السفه.
+المادة 86 : من بلغ سن الرشد ولم يحجر عليه يعتبر كامل الأهلية وفقا لأحكام المادة 40 من القانون المدني.
+الفصل الثاني
+الولاية
+المادة 87 : (معدلة) يكون الأب وليا على أولاده القصر، وبعد وفاته تحل الأم محله قانونا.
+وفي حالة غياب الأب أو حصول مانع له، تحل الأم محله في القيام بالأمور المستعجلة المتعلقة بالأولاد.
+وفي حالة الطلاق، يمنح القاضي الولاية لمن أسندت له حضانة الأولاد.
+المادة 88 : على الولي أن يتصرف في أموال القاصر تصرف الرجل الحريص ويكون مسؤولا طبقا لمقتضيات القانون العام.
+وعليه أن يستأذن القاضي في التصرفات التالية:
+1 - بيع العقار، وقسمته، ورهنه، وإجراء المصالحة،
+2 - بيع المنقولات ذات الأهمية الخاصة،
+3 - استثمار أموال القاصر بالإقراض، أو الاقتراض أو المساهمة في شركة،
+4 - إيجار عقار القاصر لمدة تزيد على ثلاث سنوات أو تمتد لأكثر من سنة بعد بلوغه سن الرشد.
+المادة 89 : على القاضي أن يراعي في الإذن : حالة الضرورة والمصلحة، وأن يتم بيع العقار بالمزاد العلني.
+المادة 90 : إذا تعارضت مصالح الولي ومصالح القاصر يعين القاضي متصرفا خاصا تلقائيا أو بناء على طلب من له مصلحة.
+المادة 91 : تنتهي وظيفة الولي :
+1 - بعجزه،
+2 - بموته،
+3 - بالحجر عليه،
+4 - بإسقاط الولاية عنه.
+‫الفصل الثالث
+الوصاية
+المادة 92 : يجوز للأب أو الجد تعيين وصي للولد القاصر إذا لم تكن له أم تتولى أموره أو تثبت عدم أهليتها لذلك بالطرق القانونية وإذا تعدد الأوصياء فللقاضي اختيار الأصلح منهم مع مراعاة أحكام المادة (86) من هذا القانون.
+المادة 93 : يشترط في الوصي أن يكون مسلما عاقلا بالغا قادرا أمينا حسن التصرف وللقاضي عزله إذا لم تتوفر فيه الشروط المذكورة.
+المادة 94 : يجب عرض الوصاية على القاضي بمجرد وفاة الأب لتثبيتها أو رفضها.
+المادة 95 : للوصي نفس سلطة الولي في التصرف وفقا لأحكام المواد 88 و 89 و 90 من هذا القانون.
+المادة 96 : تنتهي مهمة الوصي:
+1 - بموت القاصر، أو زوال أهلية الوصي أو موته،
+2 - ببلوغ القاصر سن الرشد ما لم يصدر حكم من القضاء بالحجر عليه،
+3 - بانتهاء المهام التي أقيم الوصي من أجلها،
+4 - بقبول عذره في التخلي عن مهمته،
+5 - بعزله بناء على طلب من له مصلحة إذا ثبت من تصرفات الوصي ما يهدد مصلحة القاصر.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefix
+
+Return ONLY the XML without any additional explanation or markdown formatting.

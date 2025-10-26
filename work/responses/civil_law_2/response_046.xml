@@ -1,0 +1,79 @@
+<ns0:subsection eId="sec_1_subsec_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:article eId="art_371">
+    <ns0:num>371</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_371__para_1__obligation_1">يضمن البائع عدم التعرض للمشتري في الانتفاع بالمبيع كله أو بعضه سواء كان التعرض من فعله أو من فعل الغير يكون له وقت البيع حق على المبيع يعارض به المشتري</ns0:obligation>. <ns0:obligation eId="art_371__para_1__obligation_2">ويكون البائع مطالبا بالضمان ولو كان حق ذلك الغير قد ثبت بعد البيع وقد آل إليه هذا الحق من البائع نفسه</ns0:obligation>.
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_372">
+    <ns0:num>372</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا رفعت على المشتري دعوى استحقاق المبيع <ns0:obligation eId="art_372__para_1__obligation_1">كان على البائع حسب الأحوال ووفقا ل<ns0:ref>قانون الاجراءات المدنية</ns0:ref> أن يتدخل في الخصومة إلى جانب المشتري أو أن يحل فيها محله</ns0:obligation>. إذا أعلم البائع في الوقت المناسب ولم يتدخل في الخصام <ns0:obligation eId="art_372__para_1__obligation_2">وجب عليه الضمان</ns0:obligation> الا إذا اثبت أن الحكم الصادر في الدعوى كان نتيجة تدليس، أو خطأ. جسیم صادر من المشتري.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا لم يخبر المشتري البائع بدعوى الاستحقاق من الوقت المناسب وصدر عليه حكم حاز قوة الشيء المقضي به فإنه يفقد حق الرجوع بالضمان إذا اثبت البائع أن التدخل في الدعوى كان يؤدي إلى رفض دعوى الاستحقاق.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_373">
+    <ns0:num>373</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>أن <ns0:right eId="art_373__para_1__right_1">الرجوع بالضمان هو حق يثبت للمشتري</ns0:right> ولو اعترف عن حسن نية بحق الغير أو تصالح معه دون أن ينتظر حكما قضائيا متى أخبر البائع بالدعوى في الوقت المناسب ودعاه يحل محله فيها دون جدوى، كل ذلك ما لم يثبت البائع أن الغير لم يكن على حق في دعواه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_374">
+    <ns0:num>374</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>عندما يتجنب المشتري نزع اليد عن الشيء المبيع كله أو بعضه بدفع مبلغ من النقود أو باداء شيء آخر، <ns0:obligation eId="art_374__para_1__obligation_1">فعلى البائع أن يتخلص من نتائج الضمان بأن يرد للمشتري ما دفعه من النقود أو قيمة ما أداه من شيء آخر مع مصاريف الخصام</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_375">
+    <ns0:num>375</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>في حالة نزع اليد الكلي عن المبيع <ns0:right eId="art_375__para_1__right_1">فللمشتري أن يطلب من البائع</ns0:right> :</ns0:p>
+      </ns0:paragraph>
+      <ns0:list>
+        <ns0:item>
+          <ns0:p>قيمة المبيع وقت نزع اليد،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>قيمة الثمار التي ألزم المشتري بردها إلى الملاك الذي نزع يد المشتري عن المبيع،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>المصاريف النافعة التي يمكنه أن يطلبها من صاحب المبيع وكذلك المصاريف الكمالية إذا كان البائع سيئ النية،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>جميع مصاريف دعوى الضمان ودعوى الاستحقاق باستثناء ما كان المشتري يستطيع أن يتقيه منها لو أعلم البائع بهذه الدعوى الاخيرة طبقا ل<ns0:ref href="#art_373">لمادة 373</ns0:ref>،</ns0:p>
+        </ns0:item>
+        <ns0:item>
+          <ns0:p>وبوجه عام تعويضه عما لحقه من الخسائر وما فاته من كسب بسبب نزع اليد عن المبيع.</ns0:p>
+        </ns0:item>
+      </ns0:list>
+      <ns0:paragraph>
+        <ns0:p>كل ذلك ما لم يقم المشتري دعواه على طلب فسخ البيع أو ابطاله.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_376">
+    <ns0:num>376</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>في حالة نزع اليد الجزئي عن البيع وفي حالة وجود تكاليف عنه وكانت خسارة المشتري قد بلغت قدرا لو علمه المشتري لما أتم العقد <ns0:right eId="art_376__para_1__right_1">كان له أن يطالب البائع بالمبالغ المبينة ب<ns0:ref href="#art_375">المادة 375</ns0:ref> مقابل رد المبيع مع الانتفاع الذي حصل عليه منه</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا اختار المشتري: استبقاء المبيع، أو كانت الخسارة التي لحقته لم تبلغ القدر المشار إليه في الفقرة السابقة <ns0:right eId="art_376__para_2__right_1">لم يكن له سوى المطالبة بحق التعويض عن الضرر الذي لحقه بسبب نزع اليد عن المبيع</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

@@ -1,0 +1,197 @@
+# XML Parsing Error - Prompt 15, Attempt 1
+# Error: XML parsing error: not well-formed (invalid token): line 94, column 30
+# Timestamp: 2025-10-25T13:56:41.611439
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="book_2_chp_1_sec_3_subsec_4">
+    <ns0:num>القسم الرابع</ns0:num>
+    <ns0:heading>انحلال العقد</ns0:heading>
+    <ns0:article eId="art_119">
+      <ns0:num>119</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في العقود الملزمة للجانبين، إذا لم يوف أحد المتعاقدين بالتزامه <ns0:right eId="art_119__right_1">جاز للمتعاقد الآخر بعد اعذاره المدين أن يطالب بتنفيذ العقد أو فسخه، مع التعويض في الحالتين إذا اقتضى الحال ذلك</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجوز للقاضي أن يمنح المدين أجلا حسب الظروف، كما يجوز له أن يرفض الفسخ إذا كان ما لم يوف به المدين قليل الأهمية بالنسبة إلى كامل الالتزامات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_120">
+      <ns0:num>120</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يجوز الاتفاق على أن يعتبر العقد مفسوخا بحكم القانون عند عدم الوفاء بالالتزامات الناشئة عنه بمجرد تحقيق الشروط المتفق عليها وبدون حاجة إلى حكم قضائي.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وهذا الشرط لا يعفي من الاعذار ، الذي يحدد حسب العرف عند عدم تحديده من طرف المتعاقدين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_121">
+      <ns0:num>121</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>modified</ns0:status>(معدلة) في العقود الملزمة للجانبين إذا انقضى التزام بسبب استحالة تنفيذه انقـضــت معـه الالتزامات المقابلة له وينفسخ العقد بحكم القانون.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_122">
+      <ns0:num>122</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا فسخ العقد أعيد المتعاقدان إلى الحالة التي كانا عليها قبل العقد، فإذا استحال ذلك جاز للمحكمة أن تحكم بالتعويض.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_123">
+      <ns0:num>123</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في العقود الملزمة للجانبين إذا كانت الالتزامات المتقابلة مستحقة الوفاء <ns0:right eId="art_123__right_1">جاز لكل من المتعاقدين أن يمتنع عن تنفيذ التزامه إذا لم يقم المتعاقد الآخر بتنفيذ ما التزم به</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="book_2_chp_1_sec_2bis">
+    <ns0:num>الفصل الثاني مكرر</ns0:num>
+    <ns0:heading>الالتزام بالإرادة المنفردة</ns0:heading>
+    <ns0:article eId="art_123bis">
+      <ns0:num>123 مكرر</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>new</ns0:status>(جديدة) يجوز أن يتم التصرف بالإرادة المنفردة للمتصرف ما لم يلزم الغير.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويسري على التصرف بالإرادة المنفردة ما يسري على العقد من الأحكام باستثناء أحكام القبول.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_123bis_1">
+      <ns0:num>123 مكرر 1</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>new</ns0:status>(جديدة) <ns0:obligation eId="art_123bis_1__obligation_1">من وعد الجمهور بجائزة يعطيها عن عمل معين يلزم بإعطائها لمن قام بالعمل، ولو قام به دون نظر إلى الوعد بالجائزة أو دون علم بها</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا لم يعين الواعد أجلا لإنجاز العمل جاز له الرجوع في وعده بإعلان الجمهور، على ألا يؤثر ذلك في حق من أتم العمل قبل الرجوع في الوعد.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يمارس حق المطالبة بالجائزة تحت طائلة السقوط في أجل ستة (6) أشهر من تاريخ إعلان العدول للجمهور.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="book_2_chp
+
+## Cleaned Response:
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="book_2_chp_1_sec_3_subsec_4">
+    <ns0:num>القسم الرابع</ns0:num>
+    <ns0:heading>انحلال العقد</ns0:heading>
+    <ns0:article eId="art_119">
+      <ns0:num>119</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في العقود الملزمة للجانبين، إذا لم يوف أحد المتعاقدين بالتزامه <ns0:right eId="art_119__right_1">جاز للمتعاقد الآخر بعد اعذاره المدين أن يطالب بتنفيذ العقد أو فسخه، مع التعويض في الحالتين إذا اقتضى الحال ذلك</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجوز للقاضي أن يمنح المدين أجلا حسب الظروف، كما يجوز له أن يرفض الفسخ إذا كان ما لم يوف به المدين قليل الأهمية بالنسبة إلى كامل الالتزامات.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_120">
+      <ns0:num>120</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يجوز الاتفاق على أن يعتبر العقد مفسوخا بحكم القانون عند عدم الوفاء بالالتزامات الناشئة عنه بمجرد تحقيق الشروط المتفق عليها وبدون حاجة إلى حكم قضائي.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وهذا الشرط لا يعفي من الاعذار ، الذي يحدد حسب العرف عند عدم تحديده من طرف المتعاقدين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_121">
+      <ns0:num>121</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>modified</ns0:status>(معدلة) في العقود الملزمة للجانبين إذا انقضى التزام بسبب استحالة تنفيذه انقـضــت معـه الالتزامات المقابلة له وينفسخ العقد بحكم القانون.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_122">
+      <ns0:num>122</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا فسخ العقد أعيد المتعاقدان إلى الحالة التي كانا عليها قبل العقد، فإذا استحال ذلك جاز للمحكمة أن تحكم بالتعويض.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_123">
+      <ns0:num>123</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في العقود الملزمة للجانبين إذا كانت الالتزامات المتقابلة مستحقة الوفاء <ns0:right eId="art_123__right_1">جاز لكل من المتعاقدين أن يمتنع عن تنفيذ التزامه إذا لم يقم المتعاقد الآخر بتنفيذ ما التزم به</ns0:right>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:section eId="book_2_chp_1_sec_2bis">
+    <ns0:num>الفصل الثاني مكرر</ns0:num>
+    <ns0:heading>الالتزام بالإرادة المنفردة</ns0:heading>
+    <ns0:article eId="art_123bis">
+      <ns0:num>123 مكرر</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>new</ns0:status>(جديدة) يجوز أن يتم التصرف بالإرادة المنفردة للمتصرف ما لم يلزم الغير.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويسري على التصرف بالإرادة المنفردة ما يسري على العقد من الأحكام باستثناء أحكام القبول.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_123bis_1">
+      <ns0:num>123 مكرر 1</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:status>new</ns0:status>(جديدة) <ns0:obligation eId="art_123bis_1__obligation_1">من وعد الجمهور بجائزة يعطيها عن عمل معين يلزم بإعطائها لمن قام بالعمل، ولو قام به دون نظر إلى الوعد بالجائزة أو دون علم بها</ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإذا لم يعين الواعد أجلا لإنجاز العمل جاز له الرجوع في وعده بإعلان الجمهور، على ألا يؤثر ذلك في حق من أتم العمل قبل الرجوع في الوعد.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يمارس حق المطالبة بالجائزة تحت طائلة السقوط في أجل ستة (6) أشهر من تاريخ إعلان العدول للجمهور.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="book_2_chp

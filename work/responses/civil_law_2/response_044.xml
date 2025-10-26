@@ -1,0 +1,142 @@
+<ns0:chapter eId="chp_7" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>السابع</ns0:num>
+  <ns0:heading>العقود المتعلقة بالملكية</ns0:heading>
+  <ns0:section eId="chp_7_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>عقد البيع</ns0:heading>
+    <ns0:subsection eId="chp_7_sec_1_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>أحكام عامة</ns0:heading>
+      <ns0:subdivision eId="chp_7_sec_1_subsec_1_subdivision_1">
+        <ns0:num>1-</ns0:num>
+        <ns0:heading>أركان البيع</ns0:heading>
+        <ns0:article eId="art_351">
+          <ns0:num>351</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:def eId="art_351_para_1_def_1">البيع عقد <ns0:obligation eId="art_351_para_1_def_1_obligation_1">يلتزم بمقتضاه البائع أن ينقل للمشتري ملكية شيء أو حقا ماليا آخر في مقابل ثمن نقدي</ns0:obligation>.</ns0:def>
+              </ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_352">
+          <ns0:num>352</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_352_para_1_obligation_1">يجب أن يكون المشتري عالما بالمبيع علما كافيا</ns0:obligation> ويعتبر العلم كافيا إذا اشتمل العقد على بيان المبيع وأوصافه الاساسية بحيث يمكن التعرف عليه.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وإذا ذكر في عقد البيع أن المشتري عالم بالمبيع <ns0:right eId="art_352_para_2_right_1">سقط حق هذا الأخير في طلب إبطال البيع بدعوى عدم العلم به</ns0:right> الا إذا أثبت غش البائع.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_353">
+          <ns0:num>353</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا انعقد البيع بالعينة <ns0:obligation eId="art_353_para_1_obligation_1">يجب أن يكون المبيع مطابقا لها</ns0:obligation> وإذا تلفت العينة أو هلكت في يد أحد المتعاقدين ولو دون خطا <ns0:obligation eId="art_353_para_1_obligation_2">كان على المتعاقد بائعا أو مشتريا، أن يثبت أن الشيء مطابق أو غير مطابق للعينة</ns0:obligation>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_354">
+          <ns0:num>354</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_354_para_1_obligation_1">يتعين على المشتري في البيع بشرط المذاق أن يقبل المبيع كيفما شاء</ns0:obligation> غير انه <ns0:obligation eId="art_354_para_1_obligation_2">يجب عليه أن يعلن بقبوله في الأجل المحدد بعقد الاتفاق أو العرف</ns0:obligation>، ولا ينعقد البيع الا من يوم هذا الاعلان.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_355">
+          <ns0:num>355</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>في البيع على شرط التجربة <ns0:right eId="art_355_para_1_right_1">يجوز للمشتري أن يقبل المبيع أو يرفضه</ns0:right> <ns0:obligation eId="art_355_para_1_obligation_1">وعلى البائع أن يمكنه من التجربة</ns0:obligation> فإذا رفض المشتري المبيع <ns0:obligation eId="art_355_para_1_obligation_2">يجب عليه أن يعلن الرفض في المدة المتفق عليها</ns0:obligation> فإن لم يكن هناك اتفاق على المدة ففي مدة معقولة يعينها البائع ، فإذا انقضت هذه المدة وسكت المشتري مع تمكنه من تجربة المبيع اعتبر سكوته قبولا.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يعتبر البيع على شرط التجربة بيعا موقوفا على شرط القبول الا إذا تبين من الاتفاق أو الظروف أن البيع معلق على شرط فاسخ.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_356">
+          <ns0:num>356</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:right eId="art_356_para_1_right_1">يجوز أن يقتصر تقدير ثمن البيع على بيان الاسس التي يحدد بمقتضاها فيما بعد</ns0:right>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>وإذا وقع الاتفاق على أن الثمن هو سعر السوق وجب عند الشك الرجوع إلى سعر السوق الذي يقع فيه تسليم المبيع للمشتري في الزمان والمكان، فإذا لم يكن في مكان التسليم سوق وجب الرجوع إلى سعر السوق في المكان الذي يقضي العرف أن تكون أسعاره هي السارية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_357">
+          <ns0:num>357</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا لم يحدد المتعاقدان ثمن البيع، فلا يترتب على ذلك بطلان البيع متى تبين من أن المتعاقدين قد نويا الاعتماد على السعر المتداول في التجارة، أو السعر الذي جرى عليه التعامل بينهما.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_358">
+          <ns0:num>358</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا بيع عقار بغبن يزيد عن (1/5) الخمس <ns0:right eId="art_358_para_1_right_1">فللبائع الحق في طلب تكملة الثمن إلى أربعة أخماس(4/5) ثمن المثل</ns0:right>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ويجب لتقدير ما إذا كان الغبن يزيد عن الخمس (1/5) أن يقوم العقار بحسب قيمته وقت البيع.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_359">
+          <ns0:num>359</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>تسقط بالتقادم دعوى تكملة الثمن بسبب الغبن إذا انقضت ثلاث سنوات من يوم وبالنسبة لعديمي الأهلية فمن يوم انقطاع سبب العجز.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ولا تلحق هذه الدعوى ضررا بالغير الحسن النية إذا كسب حقا عينيا على العقار المبيع.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_360">
+          <ns0:num>360</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا يجوز الطعن بالغبن في بيع تم بطريق المزاد العلني بمقتضى القانون.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subdivision>
+      <ns0:subdivision eId="chp_7_sec_1_subsec_1_subdivision_2">
+        <ns0:heading>انعقاد البيع.</ns0:heading>
+      </ns0:subdivision>
+      <ns0:subdivision eId="chp_7_sec_1_subsec_1_subdivision_3">
+        <ns0:num>2-</ns0:num>
+        <ns0:heading>التزامات البائع</ns0:heading>
+        <ns0:article eId="art_361">
+          <ns0:num>361</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_361_para_1_obligation_1">يلتزم البائع أن يقوم بما هو لازم لنقل الحق المبيع إلى المشتري وان يمتنع عن كل عمل من شأنه أن يجعل نقل الحق عسيرا أو مستحيلا</ns0:obligation>.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subdivision>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

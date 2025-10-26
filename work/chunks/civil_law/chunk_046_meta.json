@@ -1,0 +1,23 @@
+{
+  "index": 46,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السابع",
+    "section:الأول",
+    "subsection:الأول"
+  ],
+  "articles": [
+    "371",
+    "372",
+    "373",
+    "374",
+    "375",
+    "376",
+    "377"
+  ],
+  "start_line": 830,
+  "end_line": 844,
+  "size": 2247,
+  "file": "chunk_046.txt"
+}

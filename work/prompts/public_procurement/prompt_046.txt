@@ -1,0 +1,63 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الرابع > subsection:السابع
+- Chunk Type: chapter
+- Chunk Index: 46
+
+**Text to Convert:**
+القسم السابع
+الرهن الحيازي
+المادة 145 : الصفقات العمومية وملاحقـهـا قابلة للرهن الحيازي حسب الشروط المنصوص عليها أدناه
+1 - لا يتم الرهن الحيازي إلا لدى مؤسسة أو مجموعة مؤسسات مصرفية أو صندوق ضمان الصفقات العمومية،
+2 - تسلم المصلحة المتعاقدة المتعامل المتعاقد نسخة من الصفقة تتضمن بيانا خاصا يشير إلى أن هذه الوثيقة تمثل سندا في حالة الرهن الحيازي،
+3 - إذا تعذر تسليم النسخة المذكورة في الفقرة 2 أعلاه للمتعامل المتعاقد حفاظا على السر المطلوب، فإنه يجوز للمعني أن يطلب من السلطة التي تعاقد معها مستخرجا من تلك الصفقة . موقعا عليه من قبلها ومتضمنا البيان المذكور في الفقرة 2 أعلاه، والبيانات الملائمة للسر المطلوب. ويعادل تسليم هذه الوثيقة بالنسبة لإنشاء الرهن الحيازي تسليم النسخة بكاملها،
+4 - يجب على المتنازل له أن يبلغ المحاسب المعين في الصفقة بالرهون الحيازية.
+ويتم زوال حيازة الرهن بتسليم النسخة المذكورة في الفقرة 2 أعلاه إلى المحاسب المكلف بالوفاء الذي يعتبر بمثابة الغير الحائز للرهن إزاء المستفيدين منه،
+5 - يسلم المتنازل له المحاسب الحائز النسخة الخاصة رفع اليد عن الرهن الحيازي بواسطة رسالة موصى عليها مع إشعار بالاستلام،
+6 - تخضع عقود الرهن الحيازي لإجراءات التسجيل المنصوص عليها في التشريع المعمول به،
+7 - يقبض المستفيد من الرهن الحيازي بمفرده إلا إذا نص العقد على خلاف ذلك، مبلغ الدين المخصص لضمان حقوقه، إلا في الحالة التي ينص فيها على إطلاع منشئ الرهون وفقا لقواعد الوكالة.
+ويتم هذا القبض بالرغم من المعارضات والرهون الحيازية التي لم يجر الإشعار بها في أجل أقصاه اليوم الأخير من أيام العمل السابق لليوم الذي يجري فيه الإشعار بالرهن الحيازي المعني بشرط ألا يطالب المدعون بأحد الامتيازات المذكورة في الفقرة 11 أدناه،
+8 - إذا أنشئ الرهن الحيازي لصالح عدة مستفيدين، فإنه يجب على هؤلاء أن يكونوا فيما بينهم تجمعا يعين له رئيس،
+9 - يجوز لصاحب الصفقة العمومية والمستفيدين من الرهن الحيازي أن يطلبوا، أثناء تنفيذ العقد، من المصلحة المتعاقدة إما كشفا موجزا للخدمات المنجزة وإما بيانا تفصيليا للحقوق المثبتة لصالح المتعامل المتعاقد. كما يجوز لهم أن يطلبوا كشفا للدفعات على الحساب قدّمت للدفع. ويعين في الصفقة العمومية الموظف المكلف بتقديم هذه المعلومات،
+10 - إذا طلب الدائن بواسطة رسالة موصى عليها ، بعد أن يثبت صفته، إعلامه بجميع التعديلات المدخلة على عقد الصفقة العمومية التي تمس بالضمان الناتج عن الكفالة، فإنه يجب على الموظف المكلف بتقديم المعلومات المبينة في الفقرة وأعلاه، أن يعلمه بها في نفس الوقت الذي يعلم فيه صاحب الصفقة العمومية،
+11 - لا تقدم على حقوق المستفيدين من الرهن الحيازي إلا الامتيازات الآتية :
+- امتياز المصاريف القضائية،
+- امتياز متعلق بأداء الأجور وتعويض العطل المدفوعة الأجر، في حالة الإفلاس أو التسوية القضائية كما ينص عليه القانون المتعلق بعلاقات العمل،
+- امتياز أجور المقاولين القائمين بالأشغال أو المناولين أو الموصين الثانويين المعتمدين من المصلحة المتعاقدة،
+- امتياز الخزينة،
+- امتياز ملاك الأراضي التي تم شغلها بسبب المنفعة العمومية.
+12 - يجوز للمناولين والموصين الثانويين أن يرهنوا رهنا حيازيا جميع ديونهم أو جزءا منها ، في حدود قيمة الخدمات التي ينفذونها، وذلك ضمن الشروط المبينة في هذه المادة.
+ولهذا الغرض، يجب أن تسلم لكل موص ثانوي أو مناول النسخة المصدقة والمطابقة لأصل الصفقة، وعند الاقتضاء، للملحق.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.
+
+Focus on the hierarchical structure and any introductory provisions.

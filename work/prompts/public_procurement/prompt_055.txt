@@ -1,0 +1,58 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:الفرعي
+- Chunk Type: mixed
+- Chunk Index: 55
+
+**Text to Convert:**
+المادة 177 : يجب أن تعتمد لجنة صفقات المصلحة المتعاقدة النظام الداخلي النموذجي الموافق عليه وفق الشروط المنصوص عليها في المادة 183 أدناه.
+المادة 178 : تتوج الرقابة التي تمارسها لجنة صفقات المصلحة المتعاقدة بمقرر منح التأشيرة أو رفضها خلال أجل أقصاه عشرون (20) يوما، ابتداء من تاريخ إيداع الملف كاملا لدى كتابة هذه اللجنة. ويسير أجل دراسة الطعون بموجب أحكام المادة 82 من هذا المرسوم.
+القسم الفرعي الثاني
+اختصاص اللجنة القطاعية للصفقات العمومية وتشكيلها
+المادة 179 : تحدث لدى كل دائرة وزارية لجنة قطاعية للصفقات تكون مختصة في حدود المستويات المحددة في المادة 184 أدناه.
+المادة 180 : تتمثل صلاحيات اللجنة القطاعية للصفقات فيما يأتي :
+- مراقبة صحة إجراءات إبرام الصفقات العمومية،
+- مساعدة المصالح المتعاقدة التابعة لها في مجال تحضير الصفقات العمومية وإتمام تراتيبها،
+- المساهمة في تحسين ظروف مراقبة صحة إجراءات إبرام الصفقات العمومية.
+المادة 181 : تختص اللجنة القطاعية للصفقات بدراسة الملفات التابعة لقطاع آخر، عندما تتصرف الدائرة الوزارية المعنية، في إطار صلاحياتها، لحساب دائرة وزارية أخرى.
+المادة 182 : تختص اللجنة القطاعية للصفقات في مجال الرقابة بدراسة مشاريع دفاتر الشروط والصفقات والملاحق والطعون المنصوص عليها في المادة 82 من هذا المرسوم المتعلقة بكل المصالح المتعاقدة التابعة للقطاع المعني.
+المادة 183 : تتولى اللجنة القطاعية للصفقات في مجال التنظيم، ما يأتي: 
+- تقترح أي تدبير من شأنه تحسين ظروف مراقبة صحة إبرام الصفقات العمومية،
+- تقترح النظام الداخلي النموذجي الذي يحكم عمل لجان الصفقات المذكور في المادتين 177 و190 من هذا المرسوم.
+المادة 184 : تفصل اللجنة القطاعية للصفقات في مجال الرقابة، في كل مشروع :
+- دفتر شروط أو صفقة أشغال يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مليار دينار (1.000.000.000 دج)، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في المادة 139 من هذا المرسوم،
+- دفتر شروط أو صفقة لوازم يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، ثلاثمائة مليون دينار (300.000.000 دج) وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في المادة 139 من هذا المرسوم،
+- دفتر شروط أو صفقة خدمات يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مائتي مليون دينار (200.000.000 دج) وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبيّن في المادة 139 من هذا المرسوم،
+- دفتر شروط أو صفقة دراسات يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، مائة مليون دينار(100.000.000 دج)، وكذا كل مشروع ملحق بهذه الصفقة، في حدود المستوى المبين في المادة 139 من هذا المرسوم،
+- دفتر شروط أو صفقة أشغال أو لوازم للإدارة المركزية، يفوق مبلغ التقدير الإداري للحاجات أو الصفقة، اثني عشر
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

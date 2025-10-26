@@ -1,0 +1,57 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:الثاني > section:الثالث
+- Chunk Type: mixed
+- Chunk Index: 4
+
+**Text to Convert:**
+الباب الثاني
+مؤسسات الدفاع الاجتماعي
+الفصل الأول
+اللجنة الوزارية المشتركة لتنسيق نشاطات
+إعادة تربية المحبوسين وإعادة إدماجهم الاجتماعي
+المادة 21 : تحدث لجنة وزارية مشتركة لتنسيق نشاطات إعادة تربية المحبوسين، وإعادة إدماجهم الاجتماعي، هدفها مكافحة الجنوح وتنظيم الدفاع الاجتماعي.
+يحدد تنظيم هذه اللجنة ومهامها وسيرها عن طريق التنظيم.
+الفصل الثاني
+قاضي تطبيق العقوبات
+المادة 22 : يعين بموجب قرار من وزير العدل حافظ الأختام، في دائرة اختصاص كل مجلس قضائي، قاض أو أكثر، تسند إليه مهام قاضي تطبيق العقوبات.
+يختار قاضي تطبيق العقوبات من بين القضاة المصنفين في رتب المجلس القضائي، على الأقل، ممن يولون عناية خاصة بمجال السجون.
+المادة 23 : يسهر قاضي تطبيق العقوبات، فضلا عن الصلاحيات المخولة له بمقتضى أحكام هذا القانون، على مراقبة مشروعية تطبيق العقوبات السالبة للحرية، والعقوبات البديلة عند الاقتضاء، وعلى ضمان التطبيق السليم لتدابير تفريد العقوبة.
+‫الفصل الثالث
+لجنة تطبيق العقوبات
+المادة 24 : تنشأ لدى كل مؤسسة وقاية وكل مؤسسة إعادة التربية، وكل مؤسسة إعادة التأهيل، وفي المراكز المخصصة للنساء، لجنة تطبيق العقوبات يرأسها قاضي تطبيق العقوبات.
+تختص لجنة تطبيق العقوبات بما يأتي :
+1- ترتيب وتوزيع المحبوسين، حسب وضعيتهم الجزائية، وخطورة الجريمة المحبوسين من أجلها، وجنسهم وسنهم وشخصيتهم، ودرجة استعدادهم للإصلاح.
+2- متابعة تطبيق العقوبات السالبة للحرية والبديلة عند الاقتضاء.
+3- دراسة طلبات إجازات الخروج وطلبات التوقيف المؤقت لتطبيق العقوبة، وطلبات الإفراج المشروط، أو
+الإفراج المشروط لأسباب صحية.
+4- دراسة طلبات الوضع في الوسط المفتوح، والحرية النصفية، والورشات الخارجية.
+5- متابعة تطبيق برامج إعادة التربية وتفعيل آلياتها.
+تحدد تشكيلة هذه اللجنة، وكيفيات سيرها عن طريق التنظيم.
+
+**Instructions:**
+1. Identify all structural elements (books, chapters, sections, articles, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added)
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- <article> for articles with proper @eId attributes
+- <num> for article numbers
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,130 @@
+# Prompt 37 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T14:40:13.856269
+# Response Time: 52.51 seconds
+# ============================================================
+
+```xml
+<ns0:subsection eId="sec_3_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:article eId="art_313">
+    <ns0:num>313</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يبدأ سريان التقادم في الحقوق المذكورة في <ns0:ref href="#art_309">المادتين 309</ns0:ref> و <ns0:ref href="#art_311">311</ns0:ref> من الوقت الذي يتم فيه الدائنون تقديم خدماتهم ولو استمروا في أداء خدمات أخرى.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وإذا حرر سند بحق من هذه الحقوق فلا يتقادم الحق الا بانقضاء خمسة (15) عشرة سنة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_314">
+    <ns0:num>314</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تحسب مدة التقادم بالايام لا بالساعات، ولا يحسب اليوم الأول وتكمل المدة بانقضاء آخر يوم ‫منها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_315">
+    <ns0:num>315</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يبدأ سريان التقادم فيما لم يرد فيه نص خاص الا من اليوم الذي يصبح فيه الدين مستحق الأداء.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وخصوصا لا يسري التقادم بالنسبة إلى دين معلق على شرط واقف الا من اليوم الذي يتحقق فيه الشرط وبالنسبة إلى ضمان الاستحقاق الا من الوقت الذي يثبت فيه الاستحقاق، وبالنسبة إلى الدين المؤجل الا من الوقت الذي ينقضي فيه الأجل.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وإذا كان تحديد ميعاد الوفاء متوقفا على إرادة الدائن سرى التقادم من الوقت الذي يتمكن فيه الدائن من إعلان إرادته.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_316">
+    <ns0:num>316</ns0:num>
+    <ns0:paragraph eId="art_316_p_1">
+      <ns0:content>
+        <ns0:p>لا يسري التقادم كلما وجد مانع مبررا شرعا يمنع الدائن من المطالبة بحقه كما لا يسري فيما بين الأصيل والنائب.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_316_p_2">
+      <ns0:content>
+        <ns0:p>ولا يسري التقادم الذي تنقضي مدته عن خمس (5) سنوات في حق عديمي الأهلية والغائبين والمحكوم عليهم بعقوبات جنائية إذا لم يكن لهم نائب قانوني.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_316_p_3">
+      <ns0:content>
+        <ns0:p>ولا يسري التقادم الذي تزيد مدته على خمس (5) سنوات في حق الأشخاص المذكورين في <ns0:ref href="#art_316_p_2">الفقرة السابقة</ns0:ref> ولو كان لهم نائب قانوني طيلة مدة عدم أهليتهم.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_317">
+    <ns0:num>317</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ينقطع التقادم بالمطالبة القضائية ولو رفعت الدعوى إلى محكمة غير مختصة بالتنبيه أو بالحجز، وبالطلب الذي يتقدم به الدائن لقبول حقه في تفليسة المدين أو في توزيع أو بأي عمل يقوم به الدائن أثناء مرافعة لاثبات حقه.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_318">
+    <ns0:num>318</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ينقطع التقادم إذا أقر المدين بحق الدائن اقرارا صريحا أو ضمنيا <def eId="art_318_def_1">ويعتبر اقرارا ضمنيا أن يترك المدين تحت يد الدائن مالا له مرهونا رهنا حيازيا تأمينا لوفاء الدين</def>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_319">
+    <ns0:num>319</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا انقطع التقادم بدأ تقادم جديد يسري من وقت انتهاء الاثر المترتب على سبب الانقطاع وتكون مدته هي مدة التقادم الأول.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه إذا حكم بالدين وحاز الحكم قوة الشيء المقضي به أو إذا كان الدين يتقادم بسنة وانقطع تقادمه بإقرار المدين، كانت مدة التقادم الجديد خمسة عشرة (15) سنة الا أن يكون الدين المحكوم به متضمنا لالتزامات دورية متجددة لا تستحق الاداء الا بعد صدور الحكم.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_320">
+    <ns0:num>320</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><def eId="art_320_def_1">يترتب على التقادم انقضاء الالتزام</def>، ولكن يتخلف في ذمة المدين التزام طبيعي وإذا سقط الحق بالتقادم تسقط معه ملحقاته ولو لم تكتمل مدة التقادم الخاصة بهذه الملحقات.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_321">
+    <ns0:num>321</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يجوز للمحكمة أن تقتضي تلقائيا بالتقادم بل يجب أن يكون ذلك بناء على طلب المدين أو من أحد دائنيه، أو أي شخص له مصلحة فيه ولو لم يتمسك المدين به.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويجوز التمسك بالتقادم في أية حالة من حالات الدعوى ولو امام المحكمة الاستئنافية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_322">
+    <ns0:num>322</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يجوز التنازل عن التقادم قبل ثبوت الحق فيه، كما لا يجوز الاتفاق على أن يتم التقادم في مدة تختلف عن المدة التي عينها القانون.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وإنما يجوز لكل شخص يملك التصرف في حقوقه أن يتنازل ولو ضمنا عن التقادم بعد ثبوت الحق فيه غير أن هذا التنازل لا ينفذ في حق الدائنين إذا صدر اضرارا بهم.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>
+```

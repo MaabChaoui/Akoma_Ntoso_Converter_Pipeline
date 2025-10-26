@@ -1,0 +1,89 @@
+<ns0:subsection eId="sec_5__subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>أحكام مشتركة</ns0:heading>
+  <ns0:article eId="art_191">
+    <ns0:num>191</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تجتمع اللجنة القطاعية للصفقات ولجنة صفقات المصلحة المتعاقدة، التي تدعى كل منهما في صلب النص <ns0:def eId="art_191__def_1">"اللجنة"</ns0:def>، بمبادرة من رئيس كل منهما.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يمكن اللجنة أن تستعين، على سبيل الاستشارة، بأي شخص ذي خبرة من شأنه أن يساعدها في أشغالها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا تصح اجتماعات اللجنة إلا بحضور الأغلبية المطلقة لأعضائها. وإذا لم يكتمل هذا النصاب، تجتمع اللجنة من جديد في غضون الثمانية (8) أيام الموالية وتصح مداولتها، حينئذ ، مهما يكن عدد الأعضاء الحاضرين. وتتخذ القرارات دائما بأغلبية الأعضاء الحاضرين. وفي حالة تعادل الأصوات يكون صوت الرئيس مرجحا.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_191__obligation_1">يتعين على أعضاء اللجنة أن يشاركوا شخصيا في اجتماعاتها</ns0:obligation>. وفي حال غيابهم أو حدوث مانع لهم، لا يمكن أن يمثلهم إلا مستخلفوهم.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_192">
+    <ns0:num>192</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تمنح تعويضات لأعضاء لجان الصفقات بصوت تداولي والمقررين والمسؤولين المكلفين بكتابات لجان الصفقات.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تحدد كيفيات تطبيق أحكام <ns0:ref href="#art_192">هذه المادة</ns0:ref> بموجب مرسوم تنفيذي.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_193">
+    <ns0:num>193</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يعين الرئيس أحد أعضاء لجنة صفقات المصلحة المتعاقدة ليقدم للجنة تقريرا تحليليا عن الملف.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويعين الرئيس أحد أعضاء اللجنة القطاعية للصفقات أو ، عند الحاجة، خبيرا، ليقدم للجنة تقريرا تحليليا عن الملف.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ويتولى كل رئيس لجنة تعيين مقرر خصيصا لكل ملف.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_193__obligation_1">يجب أن يرسل الملف كاملا إلى المقرر قبل ثمانية (8) أيام، على الأقل، من انعقاد الاجتماع المخصص لدراسة هذا الملف</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>لا يمكن تعيين رئيس ونائب رئيس لجنة الصفقات بصفة مقرر.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_194">
+    <ns0:num>194</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p><ns0:obligation eId="art_194__obligation_1">يلزم كل شخص يشارك في اجتماعات اللجنة، بأي صفة كانت، بالسر المهني</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_195">
+    <ns0:num>195</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>اللجنة مركز اتخاذ القرار فيما يخص رقابة الصفقات العمومية الداخلة ضمن اختصاصها.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وبهذه الصفة، يمكن اللجنة أن تمنح التأشيرة أو ترفضها. وفي حالة الرفض، <ns0:obligation eId="art_195__obligation_1">يجب أن يكون هذا الرفض معللا</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>

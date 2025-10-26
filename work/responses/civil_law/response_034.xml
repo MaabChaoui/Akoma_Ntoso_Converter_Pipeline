@@ -1,0 +1,158 @@
+<ns0:subsection eId="sec_2_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>القسم الثاني</ns0:num>
+  <ns0:heading>التجديد والانابة</ns0:heading>
+  <ns0:article eId="art_287">
+    <ns0:num>287</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_287__def_1">يتجدد الالتزام</ns0:def> :
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+    <ns0:list>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- بتغيير الدين إذا اتفق الطرفان على استبدال الالتزام الأصلي بالتزام جديد يختلف عنه في محله أو في مصدره</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- بتغيير المدين إذا اتفق الدائن والغير على أن يكون هذا الأخير مدينا مكان المدين الأصلي على أن تبرأ ذمة المدين الأصلي دون حاجة لرضائه، أو إذا حصل المدين على رضا الدائن بشخص أجنبي قبل أن يكون هو المدين الجديد،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- بتغيير الدائن إذا اتفق الدائن والمدين والغير على أن يكون هذا الأخير هو الدائن الجديد.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+    </ns0:list>
+  </ns0:article>
+  <ns0:article eId="art_288">
+    <ns0:num>288</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يتم التجديد الا إذا كان الالتزامان القديم والجديد قد خلا كل منهما من اسباب البطلان.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أما إذا كان الالتزام القديم ناشئا عن عقد قابل للبطلان فلا يكون التجديد صحيحا الا إذا فقد الالتزام الجديد اجازة العقد واحلاله محل الالتزام القديم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_289">
+    <ns0:num>289</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يفترض التجديد بل يجب الاتفاق عليه صراحة، أو استخلاصه بوضوح من الظروف.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وبوجه خاص لا ينتج التجديد من كتابة سند بدين موجود قبل ذلك، ولو مما يحدث في الالتزام من تغييرات لا تتناول الا زمان الوفاء، أو مكانه، أو كيفية الوفاء به، ولا مما يدخل على الالتزام من تعديلات لا تتناول الا التأمينات، ما لم يكن هناك اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_290">
+    <ns0:num>290</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يعد مجرد تقييد الالتزام في حساب جار تجديدا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>وإنما يتجدد الالتزام إذا قطع رصيد الحساب، وتم اقراره على انه إذا كان الدين مكفولا بتأمين خاص فإن هذا التأمين يبقى ما لم يتفق على غير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_291">
+    <ns0:num>291</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يترتب على التجديد انقضاء الالتزام الأصلي بتوابعه، وانشاء التزام جديد مكانه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا تنتقل التأمينات التي تكفل تنفيذ الالتزام الأصلي الا بنص في القانون أو الا إذا تبين من الاتفاق أو من الظروف أن نية المتعاقدين انصرفت إلى غير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_292">
+    <ns0:num>292</ns0:num>
+    <ns0:content>
+      <ns0:intro>
+        <ns0:p>إذا قدم المدين تأمينات حقيقية لكفالة الالتزام القديم فإن الاتفاق على نقل هذه التأمينات إلى الالتزام الجديد تراعى فيه الأحكام الآتية :</ns0:p>
+      </ns0:intro>
+      <ns0:list>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- إذا كان التجديد بتغيير الدين جاز للدائن وللمدين الاتفاق على انتقال التأمينات للالتزام الجديد، في الحدود التي لا تلحق ضررا بالغير،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>- إذا كان التجديد بتغيير المدين جاز للدائن وللمدين الجديد الاتفاق على استبقاء التأمينات العينية دون حاجة إلى رضا المدين القديم،</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+        <ns0:item>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>إذا كان التجديد بتغيير الدائن جاز للاطراف الثلاثة المتعاقدين الاتفاق على استبقاء التأمينات.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:item>
+      </ns0:list>
+      <ns0:wrapUp>
+        <ns0:p>ولا يكون الاتفاق على انتقال التأمينات العينية نافذا في حق الغير، الا إذا تم مع التجديد في وقت واحد، مع مراعاة الأحكام المتعلقة بالتسجيل.</ns0:p>
+      </ns0:wrapUp>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_293">
+    <ns0:num>293</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا تنتقل الكفالة العينية، أو الشخصية، ولا التضامن إلى الالتزام الجديد الا إذا رضي بذلك الكفلاء والمدينون المتضامنون.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_294">
+    <ns0:num>294</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تتم <ns0:def eId="art_294__def_1">الانابة</ns0:def> إذا حصل المدين على رضاء الدائن بشخص أجنبي يلتزم بوفاء الدين مكان المدين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا تقتضي الانابة أن تكون هناك حتما مديونية سابقة بين المدين والغير.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

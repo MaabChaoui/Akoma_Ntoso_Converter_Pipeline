@@ -1,0 +1,39 @@
+# XML Parsing Error - Prompt 2, Attempt 3
+# Error: XML parsing error: XML or text declaration not at start of entity: line 1, column 6
+# Timestamp: 2025-10-25T13:35:01.398365
+# ============================================================
+
+## Raw Response:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:book xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="book_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:heading>أحكام عامة</ns0:heading>
+  <ns0:chapter eId="book_1__chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>آثار القوانين وتطبيقها</ns0:heading>
+    <ns0:article eId="art_1">
+      <ns0:num>الأولى</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يسري القانون على جميع المسائل التي تتناولها نصوصه في لفظها أو في فحواها.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا لم يوجد نص تشريعي، <ns0:obligation eId="art_1__obligation_1">حكم القاضي بمقتضى مبادئ الشريعة الإسلامية</ns0:obligation>، فإذا لم يوجد فبمقتضى العرف.</ns
+
+## Cleaned Response:
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:book xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="book_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:heading>أحكام عامة</ns0:heading>
+  <ns0:chapter eId="book_1__chp_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>آثار القوانين وتطبيقها</ns0:heading>
+    <ns0:article eId="art_1">
+      <ns0:num>الأولى</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يسري القانون على جميع المسائل التي تتناولها نصوصه في لفظها أو في فحواها.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا لم يوجد نص تشريعي، <ns0:obligation eId="art_1__obligation_1">حكم القاضي بمقتضى مبادئ الشريعة الإسلامية</ns0:obligation>، فإذا لم يوجد فبمقتضى العرف.</ns

@@ -1,0 +1,151 @@
+# XML Parsing Error - Prompt 111, Attempt 1
+# Error: XML parsing error: not well-formed (invalid token): line 71, column 31
+# Timestamp: 2025-10-25T16:31:46.250789
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:fragment eId="chunk_111" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_958">
+    <ns0:num>958</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_958__para_1__obligation_1">يتولى الدائن المرتهن إدارة الشيء المرهون</ns0:obligation> و<ns0:obligation eId="art_958__para_1__obligation_2">عليه أن يبذل في ذلك من العناية ما يبذله الرجل المعتاد</ns0:obligation>، وليس له أن يغير من طريقة استغلال الشيء المرهون إلا برضاء الراهن، و<ns0:obligation eId="art_958__para_1__obligation_3">يجب عليه أن يبادر بإخطار الراهن عن كل أمر بمقتضى تدخله</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا أساء الدائن استعمال هذا الحق أو أدار الشيء إدارة سيئة أو ارتكب في ذلك إهمالا جسيما، <ns0:right eId="art_958__para_2__right_1">كان للراهن الحق في أن يطلب وضع الشيء تحت الحراسة أو أن يسترده مقابل دفع ما عليه</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_959">
+    <ns0:num>959</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_959__para_1__obligation_1">يجب على الدائن أن يرد الشيء المرهون إلى الراهن بعد استيفاء كامل حقه وما يتصل بالحق من ملحقات ومصاريف وتعويضات</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_960">
+    <ns0:num>960</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تسري على رهن الحيازة أحكام <ns0:ref href="#art_901">المادة 901</ns0:ref> المتعلقة بمسؤولية الراهن غير المدين وأحكام <ns0:ref href="#art_903">المادة 903</ns0:ref> المتعلقة بشرط التملك عند عدم الوفاء وشرط البيع دون إجراءات.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="chp_3_sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>بالنسبة إلى الغير</ns0:heading>
+    <ns0:article eId="art_961">
+      <ns0:num>961</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_961__para_1__obligation_1">يجب لنفاذ الرهن في حق الغير أن يكون الشيء المرهون في يد الدائن أو الأجنبي الذي ارتضاه المتعاقدان</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويجوز أن يكون الشيء المرهون ضامنا لعدة ديون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_962">
+      <ns0:num>962</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right eId="art_962__para_1__right_1">يخول الرهن الدائن المرتهن الحق في حبس الشيء المرهون على الناس كافة</ns0:right>، دون إخلال بما للغير من حقوق تم حفظها وفقا للقانون.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا خرج الشيء من يد الدائن دون إرادته أو دون علمه <ns0:right eId="art_962__para_2__right_1">كان له الحق في استرداد حيازته من الغير وفقا لأحكام الحيازة</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_963">
+      <ns0:num>963</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يقتصر الرهن الحيازي على ضمان أصل الحق وإنما يضمن أيضا وفي نفس المرتبة ما يلي :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item eId="art_963__list_1__item_1">
+            <ns0:p>‫- المصاريف الضرورية التي أنفقت للمحافظة على الشيء،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_963__list_1__item_2">
+            <ns0:p>- التعويضات عن الاضرار الناشئة عن عيوب الشيء،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_96
+
+## Cleaned Response:
+<ns0:fragment eId="chunk_111" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_958">
+    <ns0:num>958</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_958__para_1__obligation_1">يتولى الدائن المرتهن إدارة الشيء المرهون</ns0:obligation> و<ns0:obligation eId="art_958__para_1__obligation_2">عليه أن يبذل في ذلك من العناية ما يبذله الرجل المعتاد</ns0:obligation>، وليس له أن يغير من طريقة استغلال الشيء المرهون إلا برضاء الراهن، و<ns0:obligation eId="art_958__para_1__obligation_3">يجب عليه أن يبادر بإخطار الراهن عن كل أمر بمقتضى تدخله</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا أساء الدائن استعمال هذا الحق أو أدار الشيء إدارة سيئة أو ارتكب في ذلك إهمالا جسيما، <ns0:right eId="art_958__para_2__right_1">كان للراهن الحق في أن يطلب وضع الشيء تحت الحراسة أو أن يسترده مقابل دفع ما عليه</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_959">
+    <ns0:num>959</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_959__para_1__obligation_1">يجب على الدائن أن يرد الشيء المرهون إلى الراهن بعد استيفاء كامل حقه وما يتصل بالحق من ملحقات ومصاريف وتعويضات</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_960">
+    <ns0:num>960</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تسري على رهن الحيازة أحكام <ns0:ref href="#art_901">المادة 901</ns0:ref> المتعلقة بمسؤولية الراهن غير المدين وأحكام <ns0:ref href="#art_903">المادة 903</ns0:ref> المتعلقة بشرط التملك عند عدم الوفاء وشرط البيع دون إجراءات.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="chp_3_sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>بالنسبة إلى الغير</ns0:heading>
+    <ns0:article eId="art_961">
+      <ns0:num>961</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_961__para_1__obligation_1">يجب لنفاذ الرهن في حق الغير أن يكون الشيء المرهون في يد الدائن أو الأجنبي الذي ارتضاه المتعاقدان</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>ويجوز أن يكون الشيء المرهون ضامنا لعدة ديون.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_962">
+      <ns0:num>962</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right eId="art_962__para_1__right_1">يخول الرهن الدائن المرتهن الحق في حبس الشيء المرهون على الناس كافة</ns0:right>، دون إخلال بما للغير من حقوق تم حفظها وفقا للقانون.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا خرج الشيء من يد الدائن دون إرادته أو دون علمه <ns0:right eId="art_962__para_2__right_1">كان له الحق في استرداد حيازته من الغير وفقا لأحكام الحيازة</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_963">
+      <ns0:num>963</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يقتصر الرهن الحيازي على ضمان أصل الحق وإنما يضمن أيضا وفي نفس المرتبة ما يلي :</ns0:p>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item eId="art_963__list_1__item_1">
+            <ns0:p>‫- المصاريف الضرورية التي أنفقت للمحافظة على الشيء،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_963__list_1__item_2">
+            <ns0:p>- التعويضات عن الاضرار الناشئة عن عيوب الشيء،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="art_96

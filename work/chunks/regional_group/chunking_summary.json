@@ -1,0 +1,292 @@
+{
+  "timestamp": "2025-10-24T14:46:19.176682",
+  "input_file": "/home/maab/Documents/pfe/gemini/laws/regional_group.txt",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/regional_group",
+  "total_lines": 1275,
+  "total_chunks": 47,
+  "max_chunk_size": 3000,
+  "chunks": [
+    {
+      "index": 0,
+      "type": "mixed",
+      "articles_count": 0,
+      "size": 311
+    },
+    {
+      "index": 1,
+      "type": "mixed",
+      "articles_count": 4,
+      "size": 988
+    },
+    {
+      "index": 2,
+      "type": "mixed",
+      "articles_count": 5,
+      "size": 858
+    },
+    {
+      "index": 3,
+      "type": "mixed",
+      "articles_count": 4,
+      "size": 1315
+    },
+    {
+      "index": 4,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2956
+    },
+    {
+      "index": 5,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2713
+    },
+    {
+      "index": 6,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2854
+    },
+    {
+      "index": 7,
+      "type": "mixed",
+      "articles_count": 12,
+      "size": 2796
+    },
+    {
+      "index": 8,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2909
+    },
+    {
+      "index": 9,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2487
+    },
+    {
+      "index": 10,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 2562
+    },
+    {
+      "index": 11,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 2899
+    },
+    {
+      "index": 12,
+      "type": "mixed",
+      "articles_count": 6,
+      "size": 1820
+    },
+    {
+      "index": 13,
+      "type": "mixed",
+      "articles_count": 15,
+      "size": 2859
+    },
+    {
+      "index": 14,
+      "type": "mixed",
+      "articles_count": 6,
+      "size": 2698
+    },
+    {
+      "index": 15,
+      "type": "article",
+      "articles_count": 1,
+      "size": 686
+    },
+    {
+      "index": 16,
+      "type": "mixed",
+      "articles_count": 15,
+      "size": 2970
+    },
+    {
+      "index": 17,
+      "type": "mixed",
+      "articles_count": 6,
+      "size": 2135
+    },
+    {
+      "index": 18,
+      "type": "mixed",
+      "articles_count": 5,
+      "size": 1435
+    },
+    {
+      "index": 19,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2422
+    },
+    {
+      "index": 20,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2575
+    },
+    {
+      "index": 21,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 1804
+    },
+    {
+      "index": 22,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 1564
+    },
+    {
+      "index": 23,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2721
+    },
+    {
+      "index": 24,
+      "type": "mixed",
+      "articles_count": 8,
+      "size": 2961
+    },
+    {
+      "index": 25,
+      "type": "mixed",
+      "articles_count": 12,
+      "size": 2669
+    },
+    {
+      "index": 26,
+      "type": "mixed",
+      "articles_count": 4,
+      "size": 1151
+    },
+    {
+      "index": 27,
+      "type": "mixed",
+      "articles_count": 6,
+      "size": 1397
+    },
+    {
+      "index": 28,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2722
+    },
+    {
+      "index": 29,
+      "type": "mixed",
+      "articles_count": 15,
+      "size": 2926
+    },
+    {
+      "index": 30,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2905
+    },
+    {
+      "index": 31,
+      "type": "mixed",
+      "articles_count": 11,
+      "size": 2669
+    },
+    {
+      "index": 32,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2951
+    },
+    {
+      "index": 33,
+      "type": "mixed",
+      "articles_count": 8,
+      "size": 2292
+    },
+    {
+      "index": 34,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2954
+    },
+    {
+      "index": 35,
+      "type": "mixed",
+      "articles_count": 9,
+      "size": 2911
+    },
+    {
+      "index": 36,
+      "type": "mixed",
+      "articles_count": 13,
+      "size": 2981
+    },
+    {
+      "index": 37,
+      "type": "mixed",
+      "articles_count": 10,
+      "size": 2407
+    },
+    {
+      "index": 38,
+      "type": "mixed",
+      "articles_count": 17,
+      "size": 2972
+    },
+    {
+      "index": 39,
+      "type": "mixed",
+      "articles_count": 8,
+      "size": 982
+    },
+    {
+      "index": 40,
+      "type": "mixed",
+      "articles_count": 14,
+      "size": 2829
+    },
+    {
+      "index": 41,
+      "type": "mixed",
+      "articles_count": 12,
+      "size": 2608
+    },
+    {
+      "index": 42,
+      "type": "mixed",
+      "articles_count": 14,
+      "size": 2936
+    },
+    {
+      "index": 43,
+      "type": "mixed",
+      "articles_count": 7,
+      "size": 2019
+    },
+    {
+      "index": 44,
+      "type": "mixed",
+      "articles_count": 5,
+      "size": 1255
+    },
+    {
+      "index": 45,
+      "type": "mixed",
+      "articles_count": 4,
+      "size": 1191
+    },
+    {
+      "index": 46,
+      "type": "mixed",
+      "articles_count": 2,
+      "size": 330
+    }
+  ]
+}

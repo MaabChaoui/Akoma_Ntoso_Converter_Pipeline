@@ -1,0 +1,80 @@
+{
+  "timestamp": "2025-10-25T01:47:46.489263",
+  "chunks_dir": "/home/maab/Documents/pfe/gemini/work/chunks/civil_law",
+  "output_dir": "/home/maab/Documents/pfe/gemini/work/prompts/civil_law",
+  "total_prompts": 111,
+  "document_metadata": {
+    "doc_type": "قانون",
+    "title": "قانون المدني",
+    "date": "20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975",
+    "number": "75-8"
+  },
+  "prompts": [
+    {
+      "chunk_index": 107,
+      "chunk_type": "mixed",
+      "prompt_length": 2382,
+      "timestamp": "2025-10-25T01:47:46.487752"
+    },
+    {
+      "chunk_index": 108,
+      "chunk_type": "article",
+      "prompt_length": 2560,
+      "timestamp": "2025-10-25T01:47:46.487888"
+    },
+    {
+      "chunk_index": 109,
+      "chunk_type": "mixed",
+      "prompt_length": 2731,
+      "timestamp": "2025-10-25T01:47:46.488022"
+    },
+    {
+      "chunk_index": 110,
+      "chunk_type": "mixed",
+      "prompt_length": 3864,
+      "timestamp": "2025-10-25T01:47:46.488163"
+    },
+    {
+      "chunk_index": 111,
+      "chunk_type": "mixed",
+      "prompt_length": 3700,
+      "timestamp": "2025-10-25T01:47:46.488313"
+    },
+    {
+      "chunk_index": 112,
+      "chunk_type": "mixed",
+      "prompt_length": 4235,
+      "timestamp": "2025-10-25T01:47:46.488495"
+    },
+    {
+      "chunk_index": 113,
+      "chunk_type": "mixed",
+      "prompt_length": 3059,
+      "timestamp": "2025-10-25T01:47:46.488641"
+    },
+    {
+      "chunk_index": 114,
+      "chunk_type": "mixed",
+      "prompt_length": 3880,
+      "timestamp": "2025-10-25T01:47:46.488781"
+    },
+    {
+      "chunk_index": 115,
+      "chunk_type": "mixed",
+      "prompt_length": 3112,
+      "timestamp": "2025-10-25T01:47:46.488915"
+    },
+    {
+      "chunk_index": 116,
+      "chunk_type": "mixed",
+      "prompt_length": 4368,
+      "timestamp": "2025-10-25T01:47:46.489061"
+    },
+    {
+      "chunk_index": 117,
+      "chunk_type": "mixed",
+      "prompt_length": 2829,
+      "timestamp": "2025-10-25T01:47:46.489192"
+    }
+  ]
+}

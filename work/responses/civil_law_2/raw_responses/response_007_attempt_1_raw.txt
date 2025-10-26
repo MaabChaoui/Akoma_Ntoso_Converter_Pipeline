@@ -1,0 +1,59 @@
+# Prompt 7 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T13:45:05.630323
+# Response Time: 71.41 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_42">
+    <ns0:num>42</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_1__def_1">لا يكون أهلا لمباشرة حقوقه المدنية من كان فاقد التمييز لصغر في السن، أو عته، أو جنون.</ns0:def>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:def eId="art_42__para_2__def_1">يعتبر غير مميز من لم يبلغ ثلاث عشرة سنة.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_43">
+    <ns0:num>43</ns0:num>
+    <ns0:heading>
+      <ns0:status>معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:def eId="art_43__para_1__def_1">كل من بلغ سن التمييز ولم يبلغ سن الرشد وكل من بلغ سن الرشد وكان سفيها أو ذا غفلة، يكون ناقص الأهلية <ns0:ref href="">وفقا لما يقرره القانون</ns0:ref>.</ns0:def>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_44">
+    <ns0:num>44</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>يخضع فاقد الأهلية، وناقصوها، بحسب الأحوال لأحكام الولاية، أو الوصاية، أو القوامة، ضمن الشروط و<ns0:ref href="">وفقا للقواعد المقررة في القانون</ns0:ref>.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_45">
+    <ns0:num>45</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>ليس لأحد التنازل عن أهليته ولا لتغيير أحكامها.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_46">
+    <ns0:num>46</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>ليس لأحد التنازل عن حريته الشخصية.</ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_47">
+    <ns0:num>47</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:right eId="art_47__para_1__right_1">لكل من وقع عليه اعتداء غير مشروع في حق من الحقوق الملازمة لشخصيته أن يطلب وقف هذا الاعتداء والتعويض عما يكون قد لحقه من ضرر.</ns0:right>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article

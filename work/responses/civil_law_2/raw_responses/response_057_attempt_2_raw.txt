@@ -1,0 +1,117 @@
+# Prompt 57 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:08:47.394415
+# Response Time: 56.77 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:chapter eId="chp_8">
+      <ns0:section eId="sec_1">
+        <ns0:subsection eId="subsec_1">
+          <ns0:article eId="art_484">
+            <ns0:num>484</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_484__para_1__obligation_1" source="#this">يتعين على المستأجر، إخطار المؤجر بالدعوى المرفوعة من الغير الذي يدعي حقا على العين المؤجرة يتعارض مع حق المستأجر ومطالبته بالضمان</ns0:obligation>. وفي هذه الحالة يمكن المستأجر طلب إخراجه من الخصام.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_484__para_2__right_1" source="#this">إذا ترتب على هذه الدعوى حرمان المستأجر من الانتفاع بالشيء المستأجر كليا أو جزئيا، جاز له طلب فسخ الإيجار أو إنقاص بدل الإيجار دون الإخلال بحقه في التعويض</ns0:right>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_485">
+            <ns0:num>485</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>إذا تعدد المستأجرون لعين واحدة، تكون الأولوية لمن كان عقده سابقا في ثبوت التاريخ على العقود الأخرى.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>وإذا كان للعقود نفس التاريخ تكون الأولوية لمن حاز الأماكن.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_485__para_3__right_1" source="#this">يجوز للمستأجر حسن النية، إذا حرم من هذه الأولوية مطالبة المؤجر بالتعويض</ns0:right>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_486">
+            <ns0:num>486</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_486__para_1__right_1" source="#this">إذا ترتب على عمل قامت به السلطة الادارية بمقتضى القانون نقص كبير في الانتفاع بالعين المؤجرة جاز للمستأجر حسب الظروف أن يطلب فسخ الإيجار أو انقاص ثمنه وله أن يطالب بتعويضه إذا كان عمل السلطة الادارية قد صدر بسبب يكون المؤجر مسؤولا عنه</ns0:right> كل هذا ما لم يوجد اتفاق يقضي بخلاف ذلك.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_487">
+            <ns0:num>487</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>لا يضمن المؤجر للمستأجر التعرض المادي الصادر من الغير الذي لا يدعي حقا على العين المؤجرة، <ns0:right eId="art_487__para_1__right_1" source="#this">وللمستأجر أن يطالب شخصيا المتعرض بالتعويض عن الضرر الذي لحقه، وله أن يمارس ضده كل دعاوى الحيازة</ns0:right>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_488">
+            <ns0:num>488</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_488__para_1__obligation_1" source="#this">يضمن المؤجر للمستأجر ، باستثناء العيوب التي جرى العرف على التسامح فيها، كل ما يوجد بالعين المؤجرة من عيوب تحول دون استعمالها أو تنقص من هذا الاستعمال نقصا محسوسا</ns0:obligation>، ما لم يوجد اتفاق على خلاف ذلك.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_488__para_2__obligation_1" source="#this">ويكون كذلك مسؤولا عن الصفات التي تعهد بها صراحة</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>غير أن المؤجر لا يضمن العيوب التي أعلم بها المستأجر أو كان يعلم بها هذا الأخير وقت التعاقد.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_489">
+            <ns0:num>489</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:right eId="art_489__para_1__right_1" source="#this">إذا وجد بالعين المؤجرة عيب يتحقق معه الضمان يجوز للمستأجر حسب الحالة أن يطلب فسخ الإيجار أو إنقاص بدل الإيجار. وله كذلك أن يطلب إصلاح العيب أو أن يقوم هو بإصلاحه على نفقة المؤجر إذا كان الإصلاح لا يشكل نفقة باهظة على المؤجر</ns0:right>.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_489__para_2__obligation_1" source="#this">فإذا لحق المستأجر ضرر من العيب التزم المؤجر بتعويضه</ns0:obligation> ما لم يثبت أنه كان يجهل وجود العيب.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_490">
+            <ns0:num>490</ns0:num>
+            <ns0:heading> (معدلة) </ns0:heading>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>يبطل كل اتفاق يتضمن الإعفاء أو التحديد من الضمان بسبب التعرض القانوني.</ns0:p>
+              </ns0:paragraph>
+              <ns0:paragraph>
+                <ns0:p>ويبطل كل اتفاق يتضمن الاعفاء أو التخفيف من ضمان العيوب إذا أخفاها المؤجر غشا.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+          <ns0:article eId="art_491">
+            <ns0:num>491</ns0:num>
+            <ns0:content>
+              <ns0:paragraph>
+                <ns0:p>
+                  <ns0:obligation eId="art_491__para_1__obligation_1" source="#this">يلتزم المستأجر بأن يستعمل العين المؤجرة حسبما وقع الاتفاق عليه، فإن لم يكن هناك اتفاق وجب على المستأجر أن يستعمل العين المؤجرة بحسب ما أعدت له</ns0:obligation>.</ns0:p>
+              </ns0:paragraph>
+            </ns0:content>
+          </ns0:article>
+        </ns0:subsection>
+      </ns0:section>
+    </ns0:chapter>
+  </ns0:book>
+</ns0:fragment>
+```

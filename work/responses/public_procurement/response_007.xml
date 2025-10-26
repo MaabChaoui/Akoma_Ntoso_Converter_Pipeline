@@ -1,0 +1,113 @@
+<ns0:article eId="art_27" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>27</ns0:num>
+  <ns0:content>
+    <ns0:paragraph eId="art_27__para_1">
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_27__para_1__obligation_1">تحدد حاجات المصالح المتعاقدة الواجب تلبيتها مسبقا</ns0:obligation>، قبل الشروع في أي إجراء لإبرام صفقة عمومية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_2">
+      <ns0:content>
+        <ns0:p>يحدد مبلغ حاجات المصالح المتعاقدة استنادا إلى تقدير إداري صادق وعقلاني، حسب الشروط المحددة في هذه المادة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_3">
+      <ns0:content>
+        <ns0:p>تخضع حاجات المصالح المتعاقدة، مهما تكن مبالغها، لأحكام هذه المادة، إلا في الحالات الاستثنائية المنصوص عليها في هذا المرسوم.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_4">
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_27__para_4__obligation_1">ويجب إعداد الحاجات من حيث طبيعتها ومداها بدقة، استنادا إلى موا اصفات تقنية مفصلة تعد على أساس مقاييس و/أو نجاعة يتعين بلوغها أو متطلبات وظيفية</ns0:obligation>. <ns0:obligation eId="art_27__para_4__obligation_2">ويجب ألا تكون هذه المواصفات التقنية موجهة نحو منتوج أو متعامل اقتصادي محدد</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_5">
+      <ns0:content>
+        <ns0:p>عندما ترخص المصلحة المتعاقدة، فيما يخص الخدمات المعقدة تقنيا وفق الشروط المحددة والمضبوطة في دفتر الشروط، فإنه يمكن المتعهدين تقديم بديل أو عدة بدائل للمواصفات التقنية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_6">
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_27__para_6__obligation_1">يجب النص على كيفية تقييم وتقديم بدائل المواصفات التقنية في دفتر الشروط</ns0:obligation>، كما <ns0:obligation eId="art_27__para_6__obligation_2">يجب تقييم كل البدائل المقترحة</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_7">
+      <ns0:content>
+        <ns0:p>لا يلزم المتعهدون الذين يقترحون بدائل للمواصفات التقنية بتقديم عرض أصلي استنادا إلى المواصفات التقنية المنصوص عليها في دفتر الشروط.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_8">
+      <ns0:content>
+        <ns0:p>ويمكن المصلحة المتعاقدة كذلك إدراج أسعار اختيارية في دفتر الشروط. غير أنه <ns0:obligation eId="art_27__para_8__obligation_1">يجب عليها تقييم هذه الأسعار واتخاذ قرار بشأن اختيارها قبل منح الصفقة</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_9">
+      <ns0:content>
+        <ns0:p>تضبط المصلحة المتعاقدة، لتحديد حدود اختصاص لجان الصفقات، المبلغ الإجمالي للحاجات مع أخذ ما يأتي وجوبا بعين الاعتبار:</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list eId="art_27__list_1">
+      <ns0:item eId="art_27__list_1__item_1">
+        <ns0:num>-</ns0:num>
+        <ns0:content>
+          <ns0:p>القيمة الإجمالية للحاجات المتعلقة بنفس عملية الأشغال فيما يخص صفقات الأشغال.</ns0:p>
+        </ns0:content>
+        <ns0:paragraph eId="art_27__list_1__item_1__para_1">
+          <ns0:content>
+            <ns0:p>وتتميز <def eId="art_27__list_1__item_1__para_1__def_1">عملية الأشغال التي تخص منشأة واحدة أو عدة منشآت</def> بوحدتها الوظيفية أو التقنية أو الاقتصادية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph eId="art_27__list_1__item_1__para_2">
+          <ns0:content>
+            <ns0:p>وتقابل <def eId="art_27__list_1__item_1__para_2__def_1">عملية الأشغال</def> مجموعة أشغال مرتبطة بموضوعها وتنفذ في إقليم محدد وبنفس الطرق التقنية وتقيد في تمويل يرصد لهذا الغرض، والتي قررت المصلحة المتعاقدة إنجازها في آن واحد أو في تواريخ متقاربة.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item eId="art_27__list_1__item_2">
+        <ns0:num>-</ns0:num>
+        <ns0:content>
+          <ns0:p>
+            <def eId="art_27__list_1__item_2__def_1">تجانس الحاجات</def>، فيما يخص صفقات اللوازم والدراسات والخدمات وتحدد إما بتجانس الحاجات المتعلقة بالدراسات أو الخدمات أو اللوازم لخصوصياتها الذاتية وإما بالرجوع لوحدة وظيفية.</ns0:p>
+        </ns0:content>
+      </ns0:item>
+    </ns0:list>
+    <ns0:paragraph eId="art_27__para_10">
+      <ns0:content>
+        <ns0:p>وفي حالة تخصيص ،الحاجات، فإنه يؤخذ في الحسبان لتحديد حدود اختصاص لجان الصفقات والإجراءات الواجب اتباعها، المبلغ الإجمالي لجميع الحصص المنفصلة، بغض النظر عن إمكان المصلحة المتعاقدة إطلاق إجراء واحد لكل الحصص أو إجراء لكل حصة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_11">
+      <ns0:content>
+        <ns0:p>في حالة حاجات جديدة يمكن المصلحة المتعاقدة إما إبرام ملحق، طبقا لأحكام <ns0:ref href="#">المواد من 135 إلى 139 من هذا المرسوم</ns0:ref> وإما إطلاق إجراء جديد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_12">
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_27__para_12__obligation_1">يمنع تجزئة الحاجات بهدف تفادي الإجراءات الواجب اتباعها وحدود اختصاص لجان الصفقات المنصوص عليها في هذا الباب</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_27__para_13">
+      <ns0:content>
+        <ns0:p>توضح كيفيات تطبيق أحكام هذه المادة، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:content>
+</ns0:article>
+<ns0:subsection eId="sec_2_subsec_2" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>شكل وموضوع الصفقات العمومية</ns0:heading>
+  <ns0:article eId="art_28">
+    <ns0:num>28</ns0:num>
+    <ns0:content>
+      <ns0:paragraph eId="art_28__para_1">
+        <ns0:content>
+          <ns0:p>يمكن المصلحة المتعاقدة أن تبرم صفقة عمومية واحدة أو أكثر بهدف تلبية حاجة معينة خاصة بالتسيير أو الاستثمار.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+</ns0:subsection>

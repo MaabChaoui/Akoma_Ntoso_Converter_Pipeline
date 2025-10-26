@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment eId="chp_1_sec_2_subsec_6_part_1">
+    <ns0:article eId="art_800">
+      <ns0:num>800</ns0:num>
+      <ns0:content>
+        <ns0:intro>
+          <ns0:p>
+            <ns0:obligation eId="art_800__obligation_1">يجب أن يشتمل الانذار المنصوص عليه في <ns0:ref href="#art_799">المادة 799</ns0:ref> على البيانات التالية والا كان باطلا</ns0:obligation> :
+          </ns0:p>
+        </ns0:intro>
+        <ns0:list>
+          <ns0:point eId="art_800__point_1">
+            <ns0:content>
+              <ns0:p>- بيان العقار الجائز أخذه بالشفعة بيانا كافيا،</ns0:p>
+            </ns0:content>
+          </ns0:point>
+          <ns0:point eId="art_800__point_2

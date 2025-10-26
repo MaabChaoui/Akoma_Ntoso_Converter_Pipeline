@@ -1,0 +1,147 @@
+<ns0:fragment eId="chp_48" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subdivision eId="sec_1_subsec_2_subdiv_3">
+    <ns0:num>3 -</ns0:num>
+    <ns0:heading>التزامات المشتري</ns0:heading>
+    <ns0:article eId="art_387">
+      <ns0:num>387</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يدفع ثمن البيع من مكان تسليم المبيع ما لم يوجد اتفاق أو عرف يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا لم يكن ثمن المبيع مستحقا وقت تسلم المبيع وجب الوفاء به في المكان الذي يوجد فيه موطن للمشتري وقت استحقاقه الثمن.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_388">
+      <ns0:num>388</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يكون ثمن المبيع مستحقا في الوقت الذي يقع فيه تسليم المبيع، ما لم يوجد اتفاق أو عرف يقضي بخلاف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا تعرض أحد للمشتري مستندا إلى حق سابق أو آل من البائع، أو إذا خيف على المبيع أن ينزع من يد المشتري جاز له أن لم يمنعه شرط في العقد أن يمسك الثمن إلى أن ينقطع التعرض أو يزول الخطر، ومع ذلك يجوز للبائع أن يطالب باستيفاء الثمن إذا ظهر للمشتري عيب في الشيء المبيع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_389">
+      <ns0:num>389</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يستحق المشتري انتفاع وايراد الشيء المبيع، كما يتحمل تكاليفه من يوم انعقاد البيع، هذا ما لم يوجد اتفاق أو عرف يقضيان بخلاف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_390">
+      <ns0:num>390</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كان تعجيل الثمن كله أو بعضه مستحق الدفع في الحال جاز للبائع أن يمسك المبيع إلى أن يقبض الثمن المستحق ولو قدم له المشتري رهنا أو كفالة هذا ما لم يمنحه البائع أجلا بعد انعقاد البيع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يجوز كذلك للبائع أن يمسك المبيع ولو لم يحل الأجل المتفق عليه لدفع الثمن إذا سقط حق المشتري في الأجل <ns0:ref href="#art_212">طبقا لمقتضيات المادة 212</ns0:ref></ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_391">
+      <ns0:num>391</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا تلف المبلغ في يد البائع وهو ماسك له كان تلفه على المشتري ما لم يكن التلف قد وقع من فعل البائع.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_392">
+      <ns0:num>392</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>في بيع العروض وغيرها من المنقولات إذا عين أجل لدفع الثمن وتسلم المبيع يكون البيع مفسوخا وجوبا في صالح البائع ودون سابق انذار إذا لم يدفع الثمن عند حلول الأجل وهذا ما لم يوجد اتفاق على خلاف ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_393">
+      <ns0:num>393</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أن نفقات التسجيل، والطابع ورسوم الاعلان العقاري، والتوثيق وغيرها تكون على المشتري ما لم تكن هناك نصوص قانونية تقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_394">
+      <ns0:num>394</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا لم يعين الاتفاق أو العرف مكانا أو زمانا لتسلم المبيع وجب على المشتري أن يتسلمه في المكان الذي يوجد فيه المبيع وقت البيع وان يتسلمه دون تأخير باستثناء الوقت الذي تتطلبه عملية التسلم.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_395">
+      <ns0:num>395</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أن نفقات تسلم المبيع تكون على المشتري ما لم يوجد عرف أو اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_396">
+      <ns0:num>396</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يكون البيع باطلا إذا احتفظ البائع يوم البيع بحق استرداد الشيء المبيع في أجل معين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subdivision>
+  <ns0:section eId="chp_7_sec_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>أنواع البيع</ns0:heading>
+    <ns0:subdivision eId="chp_7_sec_2_subdiv_1">
+      <ns0:num>1 -</ns0:num>
+      <ns0:heading>بيع ملك الغير</ns0:heading>
+      <ns0:article eId="art_397">
+        <ns0:num>397</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا باع شخص شيئا معينا بالذات وهو لا يملكه فللمشتري الحق في طلب إبطال البيع ويكون الأمر كذلك ولو وقع البيع على عقار أعلن أو لم يعلن ببيعه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وفي كل حالة لا يكون هذا البيع ناجزا في حق مالك الشيء المبيع ولو أجازه المشتري.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_398">
+        <ns0:num>398</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا أقر المالك البيع سرى مفعوله عليه وصار ناجزا في حق المشتري.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وكذلك يعتبر البيع صحيحا في حق المشتري إذا أكتسب البائع ملكية المبيع بعد انعقاد البيع.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_399">
+        <ns0:num>399</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا أبطل البيع في صالح المشتري بمقتضى حكم وكان المشتري يجهل أن البائع كان لا يملك المبيع فله أن يطالب بالتعويض ولو كان البائع حسن النية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subdivision>
+    <ns0:subdivision eId="chp_7_sec_2_subdiv_2">
+      <ns0:num>2 -</ns0:num>
+      <ns0:heading>بيع الحقوق المتنازع عليها</ns0:heading>
+    </ns0:subdivision>
+  </ns0:section>
+</ns0:fragment>

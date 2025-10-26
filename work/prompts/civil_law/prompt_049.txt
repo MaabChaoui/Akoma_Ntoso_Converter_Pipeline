@@ -1,0 +1,62 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:السابع > section:الأول > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 49
+
+**Text to Convert:**
+المادة 400 : إذا تنازل شخص عن حق متنازع فيه فللمتنازل ضده أن يتخلص من هذا الشخص برد ثمن البيع الحقيقي له والمصاريف الواجبة.
+ويعتبر الحق متنازعا فيه إذا رفعت من أجله دعوى أو كان محل نزاع جوهري.
+المادة 401 : لا تسري أحكام المادة 400 في الأموال الآتية :
+- إذا كان الحق المتنازع فيه داخلا ضمن مجموعة أموال بيعت جزافا بثمن واحد،
+- إذا كان الحق المتنازع فيه مشاعا بين ورثة أو شركاء وباع أحدهم نصيبه للآخر،
+- إذا تنازل المدين لدائنه عن حق متنازع فيه وفاء للدين الثابت في ذمته،
+- إذا كان الحق المتنازع فيه يكون دينا مترتبا على عقار وبيع الحق لحائز العقار.
+المادة 402 : لا يجوز للقضاة، ولا للمدافعين القضائيين، ولا للمحامين ولا للموثقين ولا لكتاب الضبط، أن يشتروا بانفسهم مباشرة ولا بواسطة اسم مستعار الحق المتنازع فيه كله أو بعضه إذا كان النظر في النزاع يدخل في اختصاص المحكمة التي يباشرون أعمالهم في دائرتها والا كان البيع باطلا.
+‫المادة 403 : لا يجوز للمحامين ولا للمدافعين القضائيين أن يتعاملوا مع موكليهم في الحقوق المتنازع فيها سواء كان التعامل بأسمائهم أو بأسماء مستعارة إذا كانوا هم الذين تولوا الدفاع عنها والا كانت المعاملة باطلة.
+3 - بيع التركة
+المادة 404 : من باع تركة دون أن يفصل مشتملاتها، لا يضمن الا صفته كوارث ما لم يقع اتفاق يخالف ذلك.
+المادة 405 : إذا بيعت تركة فلا يسري البيع في حق الغير الا إذا قام المشتري بالاجراءات الواجبة لنقل كل حق اشتملت عليه التركة فإذا نص القانون على اجراءات لنقل الحقوق المذكورة بين المتعاقدين وجب أيضا أن تتم هذه الاجراءات.
+المادة 406 : إذا كان البائع قد استوفي ما للتركة من ديون أو باع شيئا منها وجب أن يرد للمشتري ماقبضه، ما لم يكن قد اشترط صراحة عدم الرد وقت انعقاد البيع.
+المادة 407 : يرد المشتري للبائع وقت انعقاد البيع ما قد وفاه هذا الأخير من ديون التركة ويحسب للبائع كل ما يكون دائنا به للتركة ما لم يوجد اتفاق يقضي بخلاف ذلك.
+4 - البيع في مرض الموت
+المادة 408 : إذا باع المريض مرض الموت لوارث فإن البيع لا يكون ناجزا الا إذا أقره باقي الورثة.
+أما إذا تم البيع للغير في نفس الظروف فإنه يعتبر غير مصادق عليه ومن أجل ذلك يكون قابلا للابطال.
+المادة 409 : لا تسري أحكام المادة 408 على الغير الحسن النية إذا كان الغير قد كسب بعوض حقا عينيا على الشيء المبيع.
+5 - بيع النائب لنفسه
+المادة 410 : لا يجوز لمن ينوب عن غيره بمقتضى اتفاق أو نص قانوني أو أمر من السلطة المختصة أن يشتري باسمه مباشرة أو باسم مستعار ولو بطريق المزاد العلني ما كلف ببيعه بموجب النيابة كل ذلك ما لم تاذن به
+السلطة القضائية مع مراعاة الأحكام الخاصة والواردة في نصوص قانونية أخرى.
+‫المادة 411 : لا يجوز للسماسرة، ولا للخبراء أن يشتروا الأموال المعهودة إليهم ببيعها أو تقدير قيمتها، سواء بانفسهم مباشرة أو باسم مستعار.
+المادة 412 : يصح البيع في الأحوال المشار إليها في المادتين 410 و 411 إذا أجازه من تم البيع لحسابه.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

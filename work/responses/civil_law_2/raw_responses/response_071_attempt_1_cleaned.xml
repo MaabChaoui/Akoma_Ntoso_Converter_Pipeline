@@ -1,0 +1,179 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_624">
+    <ns0:num>624</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>تسقط بالتقادم الدعاوى الناشئة عن عقد التأمين بانقضاء ثلاث سنوات من وقت حدوث الواقعة التي تولدت عنها هذه الدعاوى.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>غير أنه لا تسري تلك المدة :</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list>
+      <ns0:item>
+        <ns0:p>في حالة إخفاء بيانات متعلقة بالخطر المؤمن منه أو تقديم بيانات غير صحيحة أو غير دقيقة عن هذا الخطر الا من اليوم الذي علم فيه المؤمن بذلك،</ns0:p>
+      </ns0:item>
+      <ns0:item>
+        <ns0:p>في حالة وقوع الحادث المؤمن منه الا من اليوم الذي علم فيه ذوو الشأن بوقوعه.</ns0:p>
+      </ns0:item>
+    </ns0:list>
+  </ns0:article>
+  <ns0:article eId="art_625">
+    <ns0:num>625</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يكون باطلا كل اتفاق يخالف النصوص الواردة في <ns0:ref href="#sec_1">هذا الفصل</ns0:ref> الا أن يكون ذلك لمصلحة المؤمن له أو لمصلحة المستفيد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:division eId="book_2__chp_10__sec_1__subsec_2__div_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>أنواع التأمين</ns0:heading>
+    <ns0:article eId="art_626">
+      <ns0:num>626</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_627">
+      <ns0:num>627</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_628">
+      <ns0:num>628</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_629">
+      <ns0:num>629</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_630">
+      <ns0:num>630</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_631">
+      <ns0:num>631</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_632">
+      <ns0:num>632</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_633">
+      <ns0:num>633</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_634">
+      <ns0:num>634</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_635">
+      <ns0:num>635</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_636">
+      <ns0:num>636</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_637">
+      <ns0:num>637</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_638">
+      <ns0:num>638</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_639">
+      <ns0:num>639</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_640">
+      <ns0:num>640</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_641">
+      <ns0:num>641</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_642">
+      <ns0:num>642</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_643">
+      <ns0:num>643</ns0:num>
+      <ns0:content>
+        <ns0:p>
+          <ns0:status refersTo="#repealed">(ملغاة)</ns0:status>
+        </ns0:p>
+      </ns0:content>
+    </ns0:article>
+  </ns0:division>
+</ns0:fragment>

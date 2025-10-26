@@ -1,0 +1,29 @@
+<ns0:preface xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="preface">
+  <ns0:p eId="para_1">الجمهورية الجزائرية الديمقراطية الشعبية</ns0:p>
+  <ns0:p eId="para_2">رئاسة الجمهورية</ns0:p>
+  <ns0:p eId="para_3">الأمانة العامة للحكومة</ns0:p>
+  <ns0:docTitle eId="doc_title_1">القانون المدني</ns0:docTitle>
+  <ns0:docDate date="2007-01-01" eId="doc_date_1">سنة 2007</ns0:docDate>
+</ns0:preface>
+<ns0:preamble xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" eId="preamble">
+  <ns0:longTitle eId="long_title_1">
+    <ns0:p eId="para_4">الأمر رقم 75-8 المؤرخ في 20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975، المتضمن القانون المدني، المعدل والمتمم</ns0:p>
+  </ns0:longTitle>
+  <ns0:formula name="invocation" eId="formula_1">
+    <ns0:p eId="para_5">باسم الشعب</ns0:p>
+  </ns0:formula>
+  <ns0:container name="enactingAuthority" eId="container_1">
+    <ns0:p eId="para_6">إن رئيس الحكومة، رئيس مجلس الوزراء،</ns0:p>
+  </ns0:container>
+  <ns0:citations eId="citations_1">
+    <ns0:citation eId="citation_1">
+      <ns0:p eId="para_7">- بناء على تقرير وزير العدل، حامل الأختام،</ns0:p>
+    </ns0:citation>
+    <ns0:citation eId="citation_2">
+      <ns0:p eId="para_8">- وبعد استطلاع رأي مجلس الوزراء،</ns0:p>
+    </ns0:citation>
+  </ns0:citations>
+  <ns0:formula name="enactingFormula" eId="formula_2">
+    <ns0:p eId="para_9">يأمر بما يلي :</ns0:p>
+  </ns0:formula>
+</ns0:preamble>

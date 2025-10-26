@@ -1,0 +1,57 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:إعلان > chapter:الثالث > section:الخامس
+- Chunk Type: mixed
+- Chunk Index: 112
+
+**Text to Convert:**
+الفصل الرابع
+الرهن العقاري
+المادة 966 : يشترط لنفاذ الرهن العقاري في حق الغير، إلى جانب تسليم الملك للدائن، أن يقيد عقد الرهن العقاري، وتسري على هذا القيد الأحكام الخاصة بقيد الرهن الرسمي.
+المادة 967 : يجوز للدائن المرتهن لعقار أن يؤجر العقار إلى الراهن دون أن يمنع ذلك من نفاذ الرهن في حق الغير. فإذا اتفق على الإيجار في عقد الرهن وجب ذكر ذلك في العقد ذاته. وإذا اتفق عليه بعد الرهن وجب أن يؤشر به في هامش القيد. ولا يكون هذا التأشير ضروريا إذا جدد الإيجار تجديدا ضمنيا.
+المادة 968 : يجب على الدائن المرتهن أن يقوم بصيانة العقار وبالنفقات اللازمة لحفظه، وأن يدفع ما يستحق سنويا على العقار من ضرائب وتكاليف، على أن يستنزل من الثمار التي يحصلها قيمة ما أنفق أو يستوفي هذه القيمة من ثمن العقار في المرتبة التي يخولها له القانون.
+ويجوز للدائن أن يتحلل من هذه الالتزامات إذا هو تخلى عن حق الرهن.
+‫الفصل الخامس
+رهن المنقول
+المادة 969 : يشترط لنفاذ رهن المنقول في حق الغير إلى جانب انتقال الحيازة إلى الدائن، أن يدون العقد في ورقة ثابتة التاريخ يبين فيها المبلغ المضمون بالرهن والعين المرهونة بيانا كافيا، ويحدد هذا التاريخ الثابت مرتبة الدائن المرتهن.
+المادة 970 : تسري على الرهن المنقول، الأحكام المتعلقة بالآثار التي تترتب على حيازة المنقولات المادية والسندات لحاملها.
+وبوجه خاص يكون للمرتهن حسن النية أن يتمسك بحقه في الرهن ولو كان الراهن لا يملك التصرف في الشيء المرهون. كما يجوز من جهة أخرى لكل حائز حسن النية أن يتمسك بالحق الذي كسبه على الشيء المرهون ولو كان ذلك لاحقا لتاريخ الرهن.
+المادة 971 : إذا كان الشيء مهددا بالهلاك أو التلف أو نقص القيمة بحيث يخشى أن يصبح غير كاف لضمان حق الدائن ولم يطلب الراهن رده إليه مقابل شيء آخر يقدم بدله، جاز للدائن أو للراهن أن يطلب من القاضي الترخيص له في بيعه بالمزاد العلني أو بسعره في السوق.
+ويفصل القاضي في أمر إيداع الثمن عند الترخيص في البيع وينتقل حق الدائن في هذه الحالة من الشيء إلى الثمن.
+المادة 972 : يجوز للراهن إذا عرضت فرصة لبيع الشيء المرهون وكان البيع صفقة رابحة، أن يطلب من القاضي الترخيص في بيع هذا الشيء، ولو كان ذلك قبل حلول أجل الدين، ويحدد القاضي عند الترخيص شروط البيع ويفصل في أمر إيداع الثمن.
+المادة 973 : يجوز للدائن المرتهن إذا لم يستوف حقه أن يطلب من القاضي الترخيص له في بيع الشيء المرهون بالمزاد العلني أو بسعره في السوق.
+ويجوز له أيضا أن يطلب من القاضي أن يأمر بتمليكه الشيء وفاء للدين على أن يحسب عليه بقيمته حسب تقدير الخبراء.
+المادة 974 : تسري الأحكام السابقة إذا لم تتعارض مع أحكام القوانين التجارية والأحكام الخاصة بالمنشآت المرخص لها بالتسليف على الرهن وأحكام القوانين واللوائح المتعلقة بأحوال خاصة في رهن المنقول.
+المادة 975 : لا يكون رهن الدين نافذا في حق المدين إلا باعلان هذا الرهن إليه أو بقبوله له وفقا للمادة 241 .
+‫ولا يكون نافذا في حق الغير إلا بتسليم سند الدين المرهون إلى المرتهن، وتحسب للرهن مرتبته من التاريخ الثابت للاعلان أو القبول.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,15 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:fragment>
+    <ns0:article eId="art_139">
+      <ns0:num>المادة 139</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_139__obligation_1">حارس الحيوان، ولو لم يكن مالكا له، مسؤول عما يحدثه الحيوان من ضرر.</ns0:obligation> ولو ضل الحيوان أو تسرب، ما لم يثبت الحارس أن وقوع الحادث كان بسبب لا ينسب إليه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_140">
+      <ns0:num>المادة 140</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p><ns0:obligation eId="art_140__obligation_1">من كان حائزا بأي وجه كان لعقار أو جزء منه، أو منقولات، حدث فيها حريق لا يكون مسؤولا نحو الغير عن الاضرار التي سببها هذا الحريق إلا

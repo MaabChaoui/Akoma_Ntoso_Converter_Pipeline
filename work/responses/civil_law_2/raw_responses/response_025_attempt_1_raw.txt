@@ -1,0 +1,124 @@
+# Prompt 25 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:14:14.037192
+# Response Time: 57.76 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>الأوصاف المعدلة لأثر الالتزام</ns0:heading>
+  <ns0:section eId="chp_3_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>الشرط والاجل</ns0:heading>
+    <ns0:subsection eId="chp_3_sec_1_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>الشرط</ns0:heading>
+      <ns0:article eId="art_203">
+        <ns0:num>203</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:def eId="art_203__def_1">يكون الالتزام معلقا إذا كان وجوده أو زواله مترتبا على أمر مستقبل وممكن وقوعه.</ns0:def>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_204">
+        <ns0:num>204</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يكون الالتزام قائما إذا علق على شرط غير ممكن، أو على شرط مخالف للآداب أو النظام العام، هذا إذا كان الشرط واقفا اما إذا كان الشرط فاسخا فهو نفسه الذي يعتبر غير قائم.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه لا يقوم الالتزام الذي علق على شرط فاسخ مخالف للآداب أو النظام العام، إذا كان هذا الشرط هو السبب الموجب للالتزام.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_205">
+        <ns0:num>205</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يكون الالتزام قائما إذا علق على شرط واقف يجعل وجود الالتزام متوقفا على محض ارادة الملتزم.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_206">
+        <ns0:num>206</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كان الالتزام معلقا على شرط واقف، فلا يكون نافذا الا إذا تحقق الشرط اما قبل تحقق الشرط، فلا يكون الالتزام قابلا للتنفيذ الجبري، ولا للتنفيذ الاختياري، <ns0:right eId="art_206__right_1">على انه يجوز للدائن أن يتخذ من الاجراءات ما يحافظ به على حقه.</ns0:right></ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_207">
+        <ns0:num>207</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يزول الالتزام إذا تحقق الشرط الفاسخ، <ns0:obligation eId="art_207__obligation_1">ويكون الدائن ملزما برد ما أخذه فإذا استحال الرد لسبب هو مسؤول عنه وجب عليه تعويض الضرر.</ns0:obligation></ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أن أعمال الادارة التي تصدر من الدائن تبقى نافذة رغم تحقق الشرط.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_208">
+        <ns0:num>208</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا تحقق الشرط يرجع أثره إلى اليوم الذي نشأ فيه الالتزام، الا إذا تبين من ارادة المتعاقدين أو من طبيعة العقد أن وجود الالتزام، أو زواله، انما يكون في الوقت الذي تحقق فيه الشرط.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه لا يكون للشرط أثر رجعي، إذا أصبح تنفيذ الالتزام قبل تحقق الشرط غير ممكن لسبب لا يد للمدين فيه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+    <ns0:subsection eId="chp_3_sec_1_subsec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>الأجل</ns0:heading>
+      <ns0:article eId="art_209">
+        <ns0:num>209</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:def eId="art_209__def_1">يكون الالتزام لاجل إذا كان نفاذه أو انقضاؤه مترتبا على أمر مستقبل محقق الوقوع.</ns0:def>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ويعتبر الأمر محقق الوقوع متى كان وقوعه محتما، ولو لم يعرف الوقت الذي يقع فيه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_210">
+        <ns0:num>210</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا تبين من الالتزام أن المدين لا يقوم بوفائه الا عند المقدرة أو الميسرة، عين القاضي ميعادا مناسبا لحلول الأجل، مراعيا في ذلك موارد المدين الحالية والمستقبلة مع اشتراط عناية الرجل الحريص على الوفاء بالتزامه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_211">
+        <ns0:num>211</ns0:num>
+        <ns0:list>
+          <ns0:intro>
+            <ns0:p>يسقط حق المدين في الأجل :</ns0:p>
+          </ns0:intro>
+          <ns0:item>
+            <ns0:p>- إذا شهر افلاسه <ns0:ref href="">وفقا لنصوص القانون</ns0:ref>،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- إذا انقص بفعله إلى حد كبير ما أعطى الدائن من تأمين خاص، ولو كان هذا التأمين قد أعطي بعقد لاحق أو بمقتضى القانون، هذا ما لم يفضل الدائن أن يطالب بتكملة التأمين، اما إذا كان انقاص التأمين يرجع إلى سبب لا دخل للمدين فيه فإن الأجل يسقط ما لم يقدم المدين للدائن ضمانا كافيا،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- إذا لم يقدم للدائن ما وعد في العقد بتقديمه من تأمينات.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>
+```

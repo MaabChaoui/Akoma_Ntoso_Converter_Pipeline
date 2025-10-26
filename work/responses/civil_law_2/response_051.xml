@@ -1,0 +1,103 @@
+<ns0:subsection eId="sec_3_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:article eId="art_425">
+    <ns0:num>425</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا لم يبين عقد الشركة نصيب كل واحد من الشركاء في الارباح والخسائر كان نصيب كل واحد منهم بنسبة حصته في رأس المال.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا اقتصر العقد على تعيين نصيب الشركاء في الارباح وجب اعتبار هذا النصيب في الخسارة أيضا، وكذلك الحال إذا اقتصر العقد على تعيين النصيب في الخسارة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وإذا كانت حصة أحد الشركاء مقصورة على عمله وجب أن يقدر نصيبه في الربح والخسارة حسب ما تفيده الشركة من هذا العمل فإذا قدم فوق عمله نقودا أو شيئا آخر كان له نصيب عن العمل وآخر عما قدمه فوقه.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_426">
+    <ns0:num>426</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا وقع الاتفاق على أن أحد الشركاء لا يسهم في أرباح الشركة ولا في خسائرها كان عقد الشركة باطلا.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_426__para_2__right_1">ويجوز الاتفاق على إعفاء الشريك الذي لم يقدم سوى عمله من كل مساهمة في الخسائر على شرط الا يكون قد قررت له أجرة ثمن عمله.</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:division eId="sec_3_subsec_3_div_2">
+    <ns0:num>القسم الثاني</ns0:num>
+    <ns0:heading>إدارة الشركة</ns0:heading>
+    <ns0:article eId="art_427">
+      <ns0:num>427</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:right eId="art_427__para_1__right_1">للشريك المنتدب للادارة بنص خاص في عقد الشركة أن يقوم بالرغم من معارضة الشركاء الآخرين بأعمال الادارة، وبالتصرفات التي تدخل في نطاق نشاط الشركة العادي على شرط أن تكون أعمال الادارة والتصرفات خالية من الغش،</ns0:right> ولا يجوز عزل هذا الشريك من وظيف المتصرف بدون مبرر مادامت الشركة قائمة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا كان انتداب الشريك للادارة قد وقع بعد عقد الشركة جاز الرجوع فيه، كما يجوز في التوكيل العادي.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وأما المتصرفون من غير الشركاء فيمكن عزلهم في كل وقت.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_428">
+      <ns0:num>428</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا تعدد الشركاء المكلفون بالادارة دون أن يعين اختصاص كل منهم، ودون أن ينص على عدم جواز تصرفاتهم بالانفراد <ns0:right eId="art_428__para_1__right_1">يجوز لكل واحد أن ينفرد بعمله في التصرف على أن يكون لكل واحد من باقي الشركاء الحق في الاعتراض على ذلك العمل قبل انجازه</ns0:right> وان يكون الحق لاغلبية الشركاء المنتدبين أن يرفضوا هذا الاعتراض فإذا تساوى الجانبان كان الرفض من حق أغلبية الشركاء جميعا.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>أما إذا وقع الاتفاق على أن تكون قرارات الشركاء المنتدبين بالإجماع، أو بالأغلبية، فلا يجوز الخروج على ذلك الا أن يكون لأمر عاجل يترتب على اغفاله خسارة جسيمة لا تعوض.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_429">
+      <ns0:num>429</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>كلما وجب أن يؤخذ القرار بالاغلبية <ns0:def eId="art_429__para_1__def_1">تعين الاخذ بالاغلبية العددية على حسب الافراد</ns0:def> ما لم يوجد نص يخالف ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_430">
+      <ns0:num>430</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_430__para_1__obligation_1">يمنع الشركاء غير المديرين من الادارة</ns0:obligation> ولكن <ns0:right eId="art_430__para_1__right_1">يجوز لهم أن يطلعوا بانفسهم على دفاتر ووثائق الشركة</ns0:right> ويقع باطلا كل اتفاق يخالف ذلك.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_431">
+      <ns0:num>431</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا لم يوجد نص خاص على طريقة الادارة <ns0:right eId="art_431__para_1__right_1">اعتبر كل شريك مفوضا من طرف الآخرين لادارة الشركة ويسوغ له أن يباشر أعمال الشركة دون الرجوع إلى غيره</ns0:right> على أن يكون للشركاء الحق في رفض هذا الاعتراض على أي عمل قبل انجازه ولا غلبية الشركاء الحق في رفض هذا الاعتراض.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:division>
+  <ns0:division eId="sec_3_subsec_3_div_3">
+    <ns0:num>القسم الثالث</ns0:num>
+    <ns0:heading>آثار الشركة</ns0:heading>
+    <ns0:article eId="art_432">
+      <ns0:num>432</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_432__para_1__obligation_1">على الشريك أن يمتنع من أي نشاط يلحق ضررا بالشركة أو يعاكس الغاية التي انشئت لاجلها.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_432__para_2__obligation_1">وعليه أن يسهر ويحافظ على مصالح الشركة مثلما يفعله في تدبير مصالحه الخاصة،</ns0:obligation> الا إذا كان منتدبا للادارة مقابل أجرة وفي هذه الحالة يجب أن لا يقل حرصه عن عناية الرجل المعتاد.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:division>
+</ns0:subsection>

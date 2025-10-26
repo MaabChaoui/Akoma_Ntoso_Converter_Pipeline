@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <law>
+    <meta>
+      <identification source="#cirsfid">
+        <FRBRWork>
+          <FRBRthis value="/dz/law/2007/!main"/>
+          <FRBRuri value="/dz/law/2007/"/>
+          <FRBRalias value="قانون الجنسية الجزائرية"/>
+          <FRBRdate date="2007-01-01" name="publication"/>
+          <FRBRauthor href="#rjb" as="#author"/>
+          <FRBRcountry value="dz"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/dz/law/2007/ara@/!main"/>
+          <FRBRuri value="/dz/law/2007/ara@/"/>
+          <FRBRdate date="2007-01-01" name="publication"/>
+          <FRBRauthor href="#rjb" as="#author"/>
+          <FRBRlanguage language="ara"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/dz/law/2007/ara@/!main.xml"/>
+          <FRBRuri value="/dz/law/2007/ara@.akn"/>
+          <FRBRdate date="2024-05-23" name="generation"/>
+          <FRBRauthor href="#cirsfid" as="#editor"/>
+        </FRBRManifestation>
+      </identification>
+    </meta>
+    <preface>
+      <p>الجمهورية الجزائرية الديمقراطية الشعبية</p>
+      <p>رئاسة الجمهورية</p>
+      <p>الأمانة العامة للحكومة</p>
+      <docTitle>قانون الجنسية الجزائرية</docTitle>
+      <docTitle>سنة 2007</docTitle>
+    </preface>
+    <preamble>
+      <docTitle>الأمر رقم -8670 المؤرخ في 17 شوال عام 1390 الموافق 15 ديسمبر سنة 1970 ، المتضمن قانون الجنسية الجزائرية المعدل والمتمم</docTitle>
+      <formula name="enactingFormula">
+        <p>باسم الشعب،</p>
+      </formula>
+      <container name="authorizingBody">
+        <p>إن رئيس الحكومة، رئيس مجلس الوزراء،</p>
+      </container>
+      <recitals>
+        <recital eId="recital_1">
+          <p>- بناء على تقرير وزير العدل، حامل الأختام،</p>
+        </recital>
+        <recital eId="recital_2">
+          <p>- وبمقتضى الأمرين رقم 65-182 ورقم 023-53 المؤرخين في 11 ربيع الأول عام 1385 الموافق 10 يوليو سنة 1965 و 18 جمادى الأولى عام 1390 الموافق 21 يوليو سنة 1970 والمتضمنين تأسيس الحكومة،</p>
+        </recital>
+        <recital eId="recital_3">
+          <p>- وبعد استطلاع رأي مجلس الوزراء،</p>
+        </recital>
+      </recitals>
+      <formula name="enactingFormula">
+        <p>يأمر بما يلي :</p>
+      </formula>
+    </preamble>
+    <body>
+      <chapter eId="chp_1">
+        <num>الفصل الأول</num>
+        <heading>أحكام عامة</heading>
+        <article eId="art_1">
+          <num>المادة الأولى</num>
+          <content>
+            <paragraph>
+              <p>تحدد الشروط الضرورية للتمتع بالجنسية الجزائرية بموجب القانون، وعند الاقتضاء بواسطة المعاهدات والاتفاقات الدولية التي يصادق عليها ويتم نشرها.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_2">
+          <num>المادة 2</num>
+          <content>
+            <paragraph>
+              <p>تطبق النصوص المتعلقة بمنح الجنسية الجزائرية كجنسية أصلية على الأشخاص المولودين قبل تاريخ إجراء العمل بهذه الأحكام.</p>
+            </paragraph>
+            <paragraph>
+              <p>غير أن تطبيق هذه النصوص لا يمس بصحة العقود المبرمة من قبل المعنيين بالأمر استنادا على القوانين السابقة ولا بصحة الحقوق المكتسبة من طرف الغير استناد على هذه القوانين نفسها.</p>
+            </paragraph>
+            <paragraph>
+              <p>يسري على شروط اكتساب أو فقدان الجنسية الجزائرية القانون المعمول به في تاريخ حدوث الوقائع أو العقود الناجم عنها الاكتساب أو هذا الفقدان.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_3">
+          <num>المادة 3</num>
+          <heading>(ملغاة)</heading>
+          <content>
+            <p/>
+          </content>
+        </article>
+        <article eId="art_4">
+          <num>المادة 4</num>
+          <heading>(معدلة)</heading>
+          <content>
+            <paragraph>
+              <p><def eId="art_4__def_1">يقصد بسن الرشد في مفهوم هذا القانون، سن الرشد المدني.</def></p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_5">
+          <num>المادة 5</num>
+          <heading>(معدلة)</heading>
+          <content>
+            <paragraph>
+              <p><def eId="art_5__def_1">يقصد بعبارة " بالجزائر" مجموع التراب الجزائري والمياه الإقليمية الجزائرية والسفن والطائرات الجزائرية.</def></p>
+            </paragraph>
+          </content>
+        </article>
+      </chapter>
+      <chapter eId="chp_2">
+        <num>الفصل الثاني</num>
+        <heading>الجنسية الأصلية</heading>
+        <article eId="art_6">
+          <num>المادة 6</num>
+          <heading>(معدلة)</heading>
+          <content>
+            <paragraph>
+              <p>يعتبر جزائريا الولد المولود من أب جزائري أو أم جزائرية.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_7">
+          <num>المادة 7</num>
+          <heading>(معدلة)</heading>
+          <content>
+            <paragraph>
+              <p>يعتبر من الجنسية الجزائرية بالولادة في الجزائر :</p>
+            </paragraph>
+            <list>
+              <item eId="art_7__item_1">
+                <num>1 -</num>
+                <content>
+                  <p>الولد المولود في الجزائر من أبوين مجهولين.</p>
+                  <p>غير أن الولد المولود في الجزائر من أبوين مجهولين يعد كأنه لم يكن جزائريا قط إذا ثبت خلال قصوره، انتسابه إلى أجنبي أو أجنبية وكان ينتمي إلى جنسية هذا الأجنبي أو هذه الأجنبية وفقا لقانون جنسية أحدهما.</p>
+                  <p>إن الولد الحديث الولادة الذي عثر عليه في الجزائر يعد مولودا فيها ما لم يثبت خلاف ذلك.</p>
+                </content>
+              </item>
+              <item eId="art_7__item_2">
+                <num>2 –</num>
+                <content>
+                  <p>الولد المولود في الجزائر من أب مجهول وأم مسماة في شهادة ميلاده دون بيانات أخرى تمكن من إثبات جنسيتها.</p>
+                </content>
+              </item>
+            </list>
+          </content>
+        </article>
+        <article eId="art_8">
+          <num>المادة 8</num>
+          <heading>(معدلة)</heading>
+          <content>
+            <paragraph>
+              <p>إن الولد المكتسب الجنسية الجزائرية بموجب <ref href="#art_7">المادة 7 أعلاه</ref> يعتبر جزائريا منذ ولادته ولو كان توفر الشروط المطلوبة قانونا لم يثبت إلا بعد ولادته.</p>
+            </paragraph>
+            <paragraph>
+              <p>إن إعطاء صفة جزائري الجنسية منذ الولادة وكذا سحب هذه الصفة أو التخلي عنها بموجب أحكام <ref href="#art_7">المادة 7 أعلاه</ref>، لا يمس بصحة العقود المبرمة من قبل المعني بالأمر ولا بصحة الحقوق المكتسبة من قبل الغير استنادا إلى الجنسية المكتسبة سابقا من قبل الولد.</p>
+            </paragraph>
+          </content>
+        </article>
+        <article eId="art_9">
+          <num>المادة 9</num>
+          <heading>(ملغاة)</heading>
+          <content>
+            <p/>
+          </content>
+        </article>
+      </chapter>
+      <chapter eId="chp_3">
+        <num>الفصل الثالث</num>
+        <heading>اكتساب الجنسية الجزائرية</heading>
+        <subsection eId="chp_3__subsec_1">
+          <heading>اكتساب الجنسية بالزواج</heading>
+          <article eId="art_9-bis">
+            <num>المادة 9 مكرر</num>
+            <heading>(مضافة)</heading>
+            <content>
+              <paragraph>
+                <p>يمكن اكتساب الجنسية الجزائرية بالزواج من جزائري أو جزائرية، بموجب مرسوم متى توفرت الشروط الآتية :</p>
+              </paragraph>
+              <list>
+                <item eId="art_9-bis__item_1">
+                  <p>- أن يكون الزواج قانونيا وقائما فعليا منذ ثلاث (3) سنوات على الأقل، عند تقديم طلب التجنس،</p>
+                </item>
+                <item eId="art_9-bis__item_2">
+                  <p>- الإقامة المعتادة والمنتظمة بالجزائر مدة عامين (2) على الأقل،</p>
+                </item>
+                <item eId="art_9-bis__item_3">
+                  <p>- التمتع بحسن السيرة والسلوك،</p>
+                </item>
+                <item eId="art_9-bis__item_4">
+                  <p>- إثبات الوسائل الكافية للمعيشة.</p>
+                </item>
+              </list>
+              <paragraph>
+                <p>يمكن ألا تؤخذ بعين الاعتبار العقوبة الصادرة في الخارج.</p>
+              </paragraph>
+            </content>
+          </article>
+        </subsection>
+      </chapter>
+    </body>
+  </law>
+</akomaNtoso>

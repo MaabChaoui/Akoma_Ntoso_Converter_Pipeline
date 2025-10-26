@@ -1,0 +1,187 @@
+# Prompt 87 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T15:55:46.425645
+# Response Time: 46.94 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_767">
+    <ns0:num>767</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_767__para_1__obligation_1">لا يجوز للجمعية العامة مهما كانت أغلبية الأصوات أن تلزم أحد الشركاء في الملكية بتغيير الأجزاء الخاصة فيما أعدت له أو تغيير كيفية الانتفاع بها كما هو مقرر في نظام الملكية المشتركة.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_768">
+    <ns0:num>768</ns0:num>
+    <ns0:heading>
+      <ns0:status>repealed</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:p />
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_769">
+    <ns0:num>769</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_769__para_1__obligation_1">لا يمكن بناء طوابق أو عمارات بهدف إنشاء محلات جديدة للاستعمال الخاص الا إذا كان قرار الجمعية القاضي بذلك قد اتخذ بإجماع أعضائها الشركاء في الملكية.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_769__para_2__obligation_1">ويقتضي قرار إعطاء حق بناء طابق لنفس الغرض فوق عمارة مبنية بالاضافة إلى إجماع الشركاء في الملكية، موافقة الشركاء الساكنين بالطابق العلوي للعمارة المذكورة.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_770">
+    <ns0:num>770</ns0:num>
+    <ns0:heading>
+      <ns0:status>repealed</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:p />
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_771">
+    <ns0:num>771</ns0:num>
+    <ns0:heading>
+      <ns0:status>repealed</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:p />
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_772">
+    <ns0:num>772</ns0:num>
+    <ns0:heading>
+      <ns0:status>modified</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تتقادم بعشرة (10) أعوام الدعاوى الشخصية التي تنشأ عن تطبيق نظام الملكية المشتركة بين الشاغلين وبين أحد الشاغلين والمتصرف.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_772__para_2__obligation_1">أما الدعاوى التي يكون من شأنها معارضة قرار الجمعية فيجب أن تقدم من طرف الشاغلين المعارضين منهم أو الغائبين في مدة شهرين ابتداءا من يوم إعلانها من طرف المتصرف وإلا سقطت الدعوى.</ns0:obligation>
+        </ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:chapter eId="chp_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>طرق اكتساب الملكية</ns0:heading>
+    <ns0:section eId="chp_2_sec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>الاستيلاء والتركة</ns0:heading>
+      <ns0:article eId="art_773">
+        <ns0:num>773</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:def eId="art_773__para_1__def_1">تعتبر ملكا من أملاك الدولة جميع الاموال الشاغرة التي ليس لها مالك، وكذلك أموال الاشخاص الذين يموتون عن غير وارث أو الذين تهمل تركتهم.</ns0:def>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_774">
+        <ns0:num>774</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>تسري أحكام <ns0:ref href="">قانون الاحوال الشخصية</ns0:ref> على تعيين الورثة وتحديد انصبتهم في الميراث وعلى انتقال أموال التركة.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="chp_2_sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:heading>الوصية</ns0:heading>
+      <ns0:article eId="art_775">
+        <ns0:num>775</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>يسري على الوصية <ns0:ref href="">قانون الاحوال الشخصية</ns0:ref> والنصوص القانونية المتعلقة بها.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_776">
+        <ns0:num>776</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:def eId="art_776__para_1__def_1">كل تصرف قانوني يصدر عن شخص في حال مرض الموت بقصد التبرع يعتبر تبرعا مضافا إلى ما بعد الموت، وتسري عليه أحكام الوصية أيا كانت التسمية التي تعطى إلى هذا التصرف.</ns0:def>
+            </ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_776__para_2__obligation_1">وعلى ورثة المتصرف أن يثبتوا ان التصرف القانوني قد صدر عن مورثهم وهو في مرض الموت ولهم إثبات بجميع الطرق، ولا يحتج على الورثة بتاريخ العقد إذا لم يكن هذا التاريخ ثابتا.</ns0:obligation>
+            </ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>إذا اثبت الورثة ان التصرف صدر عن مورثهم في مرض الموت اعتبر التصرف صادرا على سبيل التبرع ما لم يثبت من صدر له التصرف خلاف ذلك ، كل هذا ما لم توجد أحكام خاصة تخالفه.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_777">
+        <ns0:num>777</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:def eId="art_777__para_1__def_1">يعتبر التصرف وصية وتجري عليه أحكامها إذا تصرف شخص لأحد ورثته واستثنى لنفسه بطريقة ما حيازة الشيء المتصرف فيه والانتفاع به مدة حياته ما لم يكن هناك دليل يخالف ذلك.</ns0:def>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="chp_2_sec_3">
+      <ns0:num>الثالث</ns0:num>
+      <ns0:heading>الالتصاق بالعقار</ns0:heading>
+      <ns0:article eId="art_778">
+        <ns0:num>778</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:right eId="art_778__para_1__right_1">الأرض التي تتكون من طمي يجلبه النهر بطريقة تدريجية غير محسوسة تكون ملكا للمالكين المجاورين.</ns0:right>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_779">
+        <ns0:num>779</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:right eId="art_779__para_1__right_1">تكون ملكا للدولة الأرض التي ينكشف عنها البحر.</ns0:right>
+            </ns0:p>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:p>
+              <ns0:obligation eId="art_779__para_2__obligation_1">لا يجوز التعدي على أرض البحر،</ns0:obligation>
+              <ns0:right eId="art_779__para_2__right_1">والأرض التي تستخلص بكيفية صناعية من مياه البحر تكون ملكا للدولة.</ns0:right>
+            </ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_780">
+        <ns0:num>780</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>أن مالكي الأراضي الملاصقة للمياه الراكدة كمياه البحيرات والبرك لا يملكون الأراضي التي تنكشف عنها هذه المياه لا تزول ملكيتهم عن الاراضي التي طغت عليها المياه.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:fragment>
+```

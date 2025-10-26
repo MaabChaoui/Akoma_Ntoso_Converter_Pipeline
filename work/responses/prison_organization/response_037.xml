@@ -1,0 +1,59 @@
+<subsection eId="subsect_1" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <num>الأول</num>
+  <chapter eId="chp_5">
+    <num>الخامس</num>
+    <section eId="sec_3">
+      <num>الثالث</num>
+      <article eId="art_167">
+        <num>المادة 167</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>إذا لم تضبط ميزانية الولاية نهائيا لسبب ما ، قبل بداية السنة المالية، فإنه يستمر العمل بالنفقات والإيرادات العادية المقيدة في السنة المالية الأخيرة إلى غاية المصادقة على الميزانية الجديدة.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>غير أنه <obligation eId="art_167__obligation_1">لا يجوز الالتزام بالنفقات وصرفها</obligation> إلا في حدود الجزء الثاني عشر (12/1) المؤقت لكل شهر من مبلغ اعتمادات السنة المالية السابقة.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_168">
+        <num>المادة 168</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>عندما لا يصوت على مشروع الميزانية بسبب اختلال داخل المجلس الشعبي الولائي، فإن الوالي <obligation eId="art_168__obligation_1">يقوم استثناء باستدعاء المجلس الشعبي الولائي في دورة غير عادية للمصادقة عليه</obligation>.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>غير أن هذه الدورة لا تعقد إلا إذا تجاوزت الفترة القانونية للمصادقة على مشروع الميزانية وبعد تطبيق أحكام <ref href="#art_167">المادة 167 أعلاه</ref>.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>وفي حالة عدم توصل هذه الدورة إلى المصادقة على مشروع الميزانية، <obligation eId="art_168__obligation_2">يبلغ الوالي الوزير المكلف بالداخلية الذي يتخذ التدابير الملائمة لضبطها</obligation>.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+      <article eId="art_169">
+        <num>المادة 169</num>
+        <content>
+          <paragraph>
+            <content>
+              <p>عندما يظهر تنفيذ ميزانية الولاية عجزا فإنه <obligation eId="art_169__obligation_1">يجب على المجلس الشعبي الولائي اتخاذ جميع التدابير اللازمة لامتصاص هذا العجز وضمان التوازن الصارم للميزانية الإضافية للسنة المالية الموالية</obligation>.</p>
+            </content>
+          </paragraph>
+          <paragraph>
+            <content>
+              <p>إذا لم يتخذ المجلس الشعبي الولائي التدابير التصحيحية الضرورية ، <obligation eId="art_169__obligation_2">يتولى اتخاذها الوزير المكلف بالداخلية والوزير المكلف بالمالية اللذين يمكنهما الإذن بامتصاص العجز على مدى سنتين أو عدة سنوات مالية</obligation>.</p>
+            </content>
+          </paragraph>
+        </content>
+      </article>
+    </section>
+  </chapter>
+</subsection>

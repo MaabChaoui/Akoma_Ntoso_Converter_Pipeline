@@ -1,0 +1,18 @@
+{
+  "index": 69,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:التاسع",
+    "section:الرابع"
+  ],
+  "articles": [
+    "609",
+    "610",
+    "611"
+  ],
+  "start_line": 1318,
+  "end_line": 1321,
+  "size": 515,
+  "file": "chunk_069.txt"
+}

@@ -1,0 +1,137 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+
+  <ns0:article eId="book_3_chp_8_art_174">
+    <ns0:num>174</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا ادعت المرأة الحمل وكذبها الورثة تعرض على أهل المعرفة مع مراعاة أحكام <ns0:ref
+            eId="book_3_chp_8_art_174__ref_1" href="#art_43">المادة 43</ns0:ref> من هذا القانون.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:chapter eId="book_3_chp_9">
+    <ns0:num>التاسع</ns0:num>
+    <ns0:heading>الفصل التاسع</ns0:heading>
+    <ns0:heading>المسائل الخاصة</ns0:heading>
+    <ns0:heading>مسألة الاكدرية والغراء</ns0:heading>
+    <ns0:article eId="book_3_chp_9_art_175">
+      <ns0:num>175</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>لا يفرض للأخت مع الجد في مسألة إلا في الاكدرية وهي : زوج، وأم، وأخت شقيقة أو لأب،
+            وجد فيضم الجد ما حسب له إلى ما حسب لها ويقسمان للذكر مثل حظ الأنثيين، أصلها من ستة،
+            وتعول إلى تسعة، وتصح من سبعة وعشرين للزوج تسعة وللأم ستة، وللأخت أربعة، وللجد ثمانية.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>مسألة مشتركة</ns0:heading>
+    <ns0:article eId="book_3_chp_9_art_176">
+      <ns0:num>176</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يأخذ الذكر من الإخوة كالأنثى في المشتركة ، وهي زوج وأم أو جدة وإخوة لأم، وإخوة
+            أشقاء، فيشتركان في الثلث الإخوة للأم والإخوة الأشقاء الذكور والإناث في ذلك سواء على عدد
+            رؤوسهم لأن جميعهم من أم واحدة.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>مسألة الغراوين</ns0:heading>
+    <ns0:article eId="book_3_chp_9_art_177">
+      <ns0:num>177</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا اجتمعت زوجة، وأبوان، فللزوجة الربع وللأم ثلث ما بقى وهو الربع وللأب ما بقي،
+            فإذا اجتمع زوج وأبوان فللزوج النصف وللأم ثلث ما بقي وهو السدس وما بقي للأب.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>مسألة المباهلة</ns0:heading>
+    <ns0:article eId="book_3_chp_9_art_178">
+      <ns0:num>178</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا اجتمع زوج، وأم، وأخت شقيقة أو لأب كان للزوج النصف، وللأخت النصف وللأم الثلث
+            أصلها من ستة وتعول إلى ثمانية للزوج ثلاثة، وللأخت ثلاثة وللأم اثنان.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:heading>مسألة المنبرية</ns0:heading>
+    <ns0:article eId="book_3_chp_9_art_179">
+      <ns0:num>179</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>إذا اجتمعت زوجة وبنتان وأبوان صحت فريضتهم من أربعة وعشرين وتعول إلى سبعة وعشرين،
+            للبنتين الثلثان - ستة عشر - وللأبوين الثلث - ثمانية - وللزوجة الثمن - ثلاثة - ويصير
+            ثمنها تسعا.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_9_art_180">
+      <ns0:num>180</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يؤخذ من التركة حسب الترتيب الآتي:</ns0:p>
+        </ns0:paragraph>
+        <ns0:list eId="book_3_chp_9_art_180__list_1">
+          <ns0:item eId="book_3_chp_9_art_180__list_1__item_1">
+            <ns0:num>1-</ns0:num>
+            <ns0:p>مصاريف التجهيز، والدفن بالقدر المشروع،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_9_art_180__list_1__item_2">
+            <ns0:num>2-</ns0:num>
+            <ns0:p>الديون الثابتة في ذمة المتوفى،</ns0:p>
+          </ns0:item>
+          <ns0:item eId="book_3_chp_9_art_180__list_1__item_3">
+            <ns0:num>3-</ns0:num>
+            <ns0:p>الوصية.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+  <ns0:chapter eId="book_3_chp_10">
+    <ns0:num>العاشر</ns0:num>
+    <ns0:heading>الفصل العاشر</ns0:heading>
+    <ns0:heading>قسمة التركات</ns0:heading>
+    <ns0:intro>
+      <ns0:paragraph>
+        <ns0:p>فإذا لم يوجد ذوو فروض أو عصبة آلت التركة إلى ذوي الأرحام ، فان لم يوجدوا آلت إلى
+          الخزينة العامة.</ns0:p>
+      </ns0:paragraph>
+    </ns0:intro>
+    <ns0:article eId="book_3_chp_10_art_181">
+      <ns0:num>181</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يراعي في قسمة التركات أحكام المادتين <ns0:ref eId="book_3_chp_10_art_181__ref_1"
+              href="#art_109">109</ns0:ref> و <ns0:ref eId="book_3_chp_10_art_181__ref_2"
+              href="#art_173">173</ns0:ref> من هذا القانون وما ورد في القانون المدني فيما يتعلق
+            بالملكية الشائعة.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وفي حالة وجود قاصر بين الورثة يجب أن تكون القسمة عن طريق القضاء.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_10_art_182">
+      <ns0:num>182</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>في حالة عدم وجود ولي أو وصي يجوز لمن له مصلحة أو للنيابة العامة أن يتقدم إلى
+            المحكمة بطلب تصفية التركة وبتعيين مقدم، ولرئيس المحكمة أن يقرر وضع الأختام، وإيداع
+            النقود والأشياء ذات القيمة، وأن يفصل في الطلب.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="book_3_chp_10_art_183">
+      <ns0:num>183</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يجب أن تتبع الإجراءات المستعجلة في قسمة التركات فيما يتعلق بالمواعيد وسر موضوعها،
+            وطرق الطعن في أحكامها.
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:chapter>
+</ns0:fragment>

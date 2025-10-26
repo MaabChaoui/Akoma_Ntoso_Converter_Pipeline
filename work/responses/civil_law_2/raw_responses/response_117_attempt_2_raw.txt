@@ -1,0 +1,87 @@
+# Prompt 117 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T16:40:22.971458
+# Response Time: 47.39 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:subsection eId="sec_2_subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>حقوق الامتياز الخاصة الواقعة على عقار</ns0:heading>
+    <ns0:article eId="art_999">
+      <ns0:num>999</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right>ما يستحق لبائع العقار من الثمن وملحقاته، يكون له امتياز على العقار المبيع.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation>ويجب أن يقيد الامتياز ولو كان البيع مسجلا ، وتكون مرتبته من تاريخ البيع إذا وقع التقييد في ظرف شهرين من تاريخ البيع.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>فإذا انقضى هذا الأجل أصبح الامتياز رهنا رسميا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1000">
+      <ns0:num>1000</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right>المبالغ المستحقة للمقاولين والمهندسين المعماريين الذين عهد إليهم بتشييد أبنية أو منشآت أخرى في إعادة تشييدها أو في ترميمها أو في صيانتها، يكون لها امتياز على هذه المنشآت، ولكن بقدر ما يكون زائدا بسبب هذه الأعمال في قيمة العقار وقت بيعه.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation>ويجب أن يقيد الامتياز، وتكون مرتبته من وقت القيد.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1001">
+      <ns0:num>1001</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>أن للشركاء الذين اقتسموا عقارا، <ns0:right>حق امتياز عليه تأمينا لما تخوله القسمة من حق في رجوع كل منهم على الآخرين، بما في ذلك حق المطالبة بمعدل القسمة</ns0:right>، <ns0:obligation>ويجب أن يقيد هذا الامتياز وتكون مرتبته مماثلة لشروط امتياز البائع المشار إليه في <ns0:ref href="#art_999">المادة 999</ns0:ref></ns0:obligation>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_1002">
+      <ns0:num>1002</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا تطبق مدة التقادم المحددة في هذا القانون إلا على الوقائع التي ترد بعد نشر هذا الأمر.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:conclusions>
+    <ns0:article eId="art_1003">
+      <ns0:num>1003</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يسري مفعول هذا الأمر ابتداء من تاريخ 25 جمادى الثانية عام 1395 الموافق 5 يوليو 1975</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>وينشر في الجريدة الرسمية للجمهورية الجزائرية الديمقراطية الشعبية.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:signature>
+      <ns0:p>وحرر بالجزائر في 20 رمضان عام 1395 الموافق 26 سبتمبر سنة 1975.</ns0:p>
+      <ns0:person>هواري بومدين</ns0:person>
+    </ns0:signature>
+  </ns0:conclusions>
+</ns0:fragment>
+```

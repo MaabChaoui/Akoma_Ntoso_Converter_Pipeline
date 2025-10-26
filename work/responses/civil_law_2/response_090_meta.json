@@ -1,0 +1,34 @@
+{
+  "prompt_index": 90,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 4849,
+  "timestamp": "2025-10-25T16:02:17.058727",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T15:58:44.609161",
+      "status": "xml_parse_error",
+      "api_response_time": 57.178303,
+      "error": "XML parsing error: mismatched tag: line 118, column 91",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T15:59:42.791071",
+      "status": "xml_parse_error",
+      "api_response_time": 77.566251,
+      "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T16:01:02.361071",
+      "status": "xml_parse_error",
+      "api_response_time": 74.69477,
+      "error": "XML parsing error: mismatched tag: line 108, column 38",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: mismatched tag: line 108, column 38"
+}

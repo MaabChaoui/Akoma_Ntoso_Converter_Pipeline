@@ -1,0 +1,78 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثامن > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 60
+
+**Text to Convert:**
+المادة 517 : (ملغاة)
+القسم الثاني
+الحق في البقاء وفي استرجاع الأمكنة
+‫المادة 518 : (ملغاة) 
+المادة 519 : (ملغاة) 
+المادة 520 : (ملغاة) 
+المادة 521 : (ملغاة) 
+المادة 522 : (ملغاة)
+‫المادة 523 : (ملغاة) 
+المادة 524 : (ملغاة) 
+المادة 525 : (ملغاة) 
+المادة 526 : (ملغاة) 
+المادة 527 : (ملغاة)
+‫المادة 532 : (ملغاة) 
+المادة 533 : (ملغاة) 
+المادة 534 : (ملغاة) 
+المادة 535 : (ملغاة) 
+المادة 536 : (ملغاة) 
+المادة 537 : (ملغاة) 
+‫الفصل الثاني
+العارية
+المادة 538 : العارية عقد يلتزم بمقتضاه المعير أن يسلم المستعير شيئا غير قابل للاستهلاك ليستعمله بلا عوض لمدة معينة أو في غرض معين على أن يرده بعد الاستعمال.
+القسم الأول
+التزامات المعير
+المادة 539 : يلتزم المعير أن يسلم المستعير الشيء المعار بالحالة التي يكون عليها وقت انعقاد العارية وأن يتركه للمستعير طول مدة العارية.
+المادة 540 : إذا اضطر المستعير إلى الانفاق للمحافظة على الشيء أثناء العارية فالمعير ملزم برد ما أنفقه المستعير من مصاريف.
+أما المصاريف النافعة فتجري عليها الأحكام الخاصة بالمصاريف التي ينفقها حائز الشيء وهو سيئ النية.
+المادة 541 : لا ضمان على المعير في استحقاق الشيء المعار إلا أن يكون هناك اتفاق على الضمان أو يكون المعير قد تعمد إخفاء سبب نزع اليد.
+ولا ضمان عليه كذلك في العيوب الخفية، غير أنه إذا تعمد إخفاء العيب أو إذا ضمن سلامة الشيء منه، لزمه تعويض المستعير عن كل ضرر يسببه ذلك.
+القسم الثاني
+التزامات المستعير
+المادة 542 : ليس للمستعير أن يستعمل الشيء المعار إلا على الوجه المعين وبالقدر المحدد، وذلك طبقا لما يبينه العقد أو تقتضيه طبيعة الشيء أو يجري به العرف ولا يجوز له دون إذن المعير أن يتنازل عن الاستعمال للغير ولو تبرعا.
+ولا يكون مسؤولا عما يلحق الشيء من تغيير أو تلف يسببه الاستعمال الذي تبيحه العارية.
+المادة 543 : لا يجوز للمستعير أن يسترد المصروفات التي أنفقها لاستعمال الشيء المعار. وهو مكلف بالنفقة اللازمة لصيانة الشيء صيانة معتادة.
+وله أن ينزع من الشيء المعار كل ما يكون قد أضافه إليه على أن يعيد الشيء إلى حالته الأصلية.
+المادة 544 : على المستعير أن يبذل في المحافظة على الشيء العناية التي يبذلها في المحافظة على ماله بشرط أن لا يكون اهتمامه به أدنى من عناية الرجل المعتاد.
+‫وفي كل حال يكون ضامنا لهلاك الشيء إذا نشأ الهلاك عن حادث مفاجئ أو قوة قاهرة أو كان في وسعه أن يتحاشاه باستعمال شيء من ملكه الخاص، أو كان بين أن ينقذ شيئا مملوكا له أو الشيء المعار فاختار أن ينقذ ما يملكه.
+المادة 545 : متى انتهت العارية وجب على المستعير أن يرد الشيء الذي تسلمه بالحالة التي يكون عليها وذلك
+دون إخلال بمسؤوليته عن الهلاك أو التلف ويجب رد الشيء في المكان الذي يكون المستعير قد تسلمه فيه ما لم يوجد اتفاق يقضي بغير ذلك.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

@@ -1,0 +1,48 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > chapter:الأول > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 104
+
+**Text to Convert:**
+المادة 916 : إذا أراد الحائز تطهير العقار وجب عليه أن يوجه إلى الدائنين المقيدة حقوقهم في مواطنهم المختارة المذكورة في القيد إعلانات تشتمل على البيانات الآتية :
+- خلاصة من سند ملكية الحائز تقتصر على بيان نوع التصرف وتاريخه واسم المالك السابق للعقار مع تعيين هذا المالك تعيينا دقيقا ومحل العقار مع تعيينه وتحديده بالدقة، وإذا كان التصرف بيعا يذكر أيضا الثمن وما عسى أن يوجد من تكاليف تعتبر جزءا من هذا الثمن،
+- تاريخ تسجيل ملكية الحائز ورقم التسجيل، المبلغ الذي يقدره الحائز قيمة للعقار ولو كان التصرف بيعا ويجب ألا يقل هذا المبلغ عن السعر الذي يتخذ أساسا لتقدير الثمن في حالة نزع الملكية، ولا أن يقل في أي حال عن الباقي في ذمة الحائز من ثمن العقار إذا كان التصرف بيعا، وإذا كانت أجزاء العقار مثقلة برهون مختلفة و وجب تقدير قيمة كل جزء على حدة،
+- قائمة بالحقوق التي تم قيدها على العقار قبل تسجيل سند الحائز تشتمل على بيان تاريخ هذه القيود ومقدار هذه الحقوق وأسماء الدائنين.
+المادة 917 : يجب على الحائز أن يذكر في نفس الاعلان أنه مستعد أو يوفي الديون المقيدة إلى القدر الذي قوم به العقار. وليس عليه أن يصحب العرض بالمبلغ نقدا بل ينحصر العرض في إظهار استعداده للوفاء بمبلغ واجب الدفع في الحال أيا كان أجل استحقاق الديون المقيدة.
+‫المادة 918 : يجوز لكل دائن قيد حقه ولكل كفيل لحق مقيد أن يطلب بيع العقار المطلوب تطهيره، ويكون ذلك في مدى ثلاثين (30) يوما من آخر إعلان رسمي يضاف إليها أجال المسافة ما بين الموطن الأصلي للدائن وموطنه المختار، على ألا تزيد آجال المسافة على ثلاثين (30) يوما أخرى.
+المادة 919 : يكون الطلب بإعلان يوجه إلى الحائز والى المالك السابق ويوقعه الطالب أو من أسند إليه في ذلك توكيل خاص، ويجب أن يودع الطالب الخزينة العامة مبلغا كافيا لتغطية مصاريف البيع بالمزاد، وليس له حق في استرداد ما استغرق منه في المصاريف إذا لم يرس المزاد بثمن أعلى من المبلغ الذي عرضه الحائز ويؤدي عدم استيفاء شرط من هذه الشروط إلى بطلان الطلب.
+لا يجوز للطالب أن يتنحى عن طلبه إلا بموافقة . جميع الدائنين المقيدين وجميع الكفلاء.
+المادة 920 : إذا طلب بيع العقار وجب اتباع الاجراءات المقررة في البيوع الجبرية، ويتم البيع بناء على طلب صاحب المصلحة في التعجيل من طالب أو حائز ، وعلى من يباشر الاجراءات أن يذكر في إعلانات البيع المبلغ الذي قوم به العقار.
+ويلتزم الراسي عليه المزاد أن يرد إلى الحائز الذي نزعت ملكيته المصاريف التي انفقها في سند ملكيته، وفي تسجيل هذا السند وفيما قام به من الاعلانات، وذلك إلى جانب التزاماته بالثمن الذي رسا به المزاد وبالمصاريف التي اقتضتها إجراءات التطهير.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

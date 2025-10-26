@@ -1,0 +1,149 @@
+# Prompt 16 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:00:02.701338
+# Response Time: 66.93 seconds
+# ============================================================
+
+```xml
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_127">
+    <ns0:num>127</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا أثبت الشخص أن الضرر قد نشأ عن سبب لا يد له فيه كحادث مفاجئ، أو قوة قاهرة، أو خطأ صدر من المضرور أو خطأ من الغير <ns0:right eId="art_127__right_1">كان غير ملزم بتعويض هذا الضرر</ns0:right>، ما لم يوجد نص قانوني أو اتفاق يخالف ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_128">
+    <ns0:num>128</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>من أحدث ضررا وهو في حالة دفاع شرعي عن نفسه، أو عن ماله، أو عن نفس الغير، أو عن ماله، <ns0:right eId="art_128__right_1">كان غير مسؤول</ns0:right>، على أن لا يجاوز في دفاعه القدر الضروري، وعند الاقتضاء <ns0:obligation eId="art_128__obligation_1">يلزم بتعويض يحدده القاضي</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_129">
+    <ns0:num>129</ns0:num>
+    <ns0:heading>
+      <ns0:status eId="art_129__status_1">معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p><ns0:right eId="art_129__right_1">لا يكون الموظفون والأعوان العموميون مسؤولين شخصيا عن أفعالهم التي أضرت بالغير إذا قاموا بها تنفيذا لأوامر صدرت إليهم من رئيس متى كانت إطاعة هذه الأوامر واجبة عليهم</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_130">
+    <ns0:num>130</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>من سبب ضررا للغير ليتفادى ضررا أكبر ، محدقا به أو بغيره، <ns0:obligation eId="art_130__obligation_1">لا يكون ملزما إلا بالتعويض الذي يراه القاضي مناسبا</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_131">
+    <ns0:num>131</ns0:num>
+    <ns0:heading>
+      <ns0:status eId="art_131__status_1">معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يقدر القاضي مدى التعويض عن الضرر الذي لحق المصاب طبقا لأحكام <ns0:ref href="#art_182">المادتين 182</ns0:ref> و <ns0:ref href="#art_182-bis">182 مكرر</ns0:ref> مع مراعاة الظروف الملابسة، فإن لم يتيسر له وقت الحكم أن يقدر مدى التعويض بصفة نهائية، <ns0:right eId="art_131__right_1">فله أن يحتفظ للمضرور بالحق في أن يطالب خلال مدة معينة بالنظر من جديد في التقدير</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_132">
+    <ns0:num>132</ns0:num>
+    <ns0:heading>
+      <ns0:status eId="art_132__status_1">معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>يعين القاضي طريقة التعويض تبعا للظروف، ويصح أن يكون التعويض مقسطا، كما يصح أن يكون إيرادا مرتبا، ويجوز في هاتين الحالتين <ns0:obligation eId="art_132__obligation_1">إلزام المدين بأن يقدر تأمينا</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>ويقدر التعويض بالنقد، على أنه يجوز للقاضي، تبعا للظروف وبناء على طلب المضرور، أن يأمر بإعادة الحالة إلى ما كانت عليه، أو أن يحكم وذلك على سبيل التعويض، بأداء بعض الإعانات تتصل بالفعل غيـر المشروع.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_133">
+    <ns0:num>133</ns0:num>
+    <ns0:heading>
+      <ns0:status eId="art_133__status_1">معدلة</ns0:status>
+    </ns0:heading>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>تسقط دعوى التعويض بانقضاء خمس عشرة (15) سنة من يوم وقوع الفعل الضار.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:subsection eId="sec_3__subsec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>المسؤولية عن فعل الغير</ns0:heading>
+    <ns0:article eId="art_134">
+      <ns0:num>134</ns0:num>
+      <ns0:heading>
+        <ns0:status eId="art_134__status_1">معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:def eId="art_134__def_1">كل من يجب عليه قانونا أو اتفاقا رقابة شخص في حاجة إلى الرقابة بسبب قصره أو بسبب حالته العقلية أو الجسمية</ns0:def>، <ns0:obligation eId="art_134__obligation_1">يكون ملزما بتعويض الضرر الذي يحدثه ذلك الشخص للغير بفعله الضار</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_134__right_1">ويستطيع المكلف بالرقابة أن يتخلص من المسؤولية إذا أثبت أنه قام بواجب الرقابة أو أثبت أن الضرر كان لابد من حدوثه ولو قام بهذا الواجب بما ينبغي من العناية</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_135">
+      <ns0:num>135</ns0:num>
+      <ns0:heading>
+        <ns0:status eId="art_135__status_1">ملغاة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>(ملغاة)</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_136">
+      <ns0:num>136</ns0:num>
+      <ns0:heading>
+        <ns0:status eId="art_136__status_1">معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:obligation eId="art_136__obligation_1">يكون المتبوع مسؤولا عن الضرر الذي يحدثه تابعه بفعله الضار متى كان واقعا منه في حالة تأدية وظيفته أو بسببها أو بمناسبتها</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p><ns0:def eId="art_136__def_1">وتتحقق علاقة التبعية ولو لم يكن المتبوع حرا في اختيار تابعه متى كان هذا الأخير يعمل لحساب المتبوع</ns0:def>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_137">
+      <ns0:num>137</ns0:num>
+      <ns0:heading>
+        <ns0:status eId="art_137__status_1">معدلة</ns0:status>
+      </ns0:heading>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_137__right_1">للمتبوع حق الرجوع على تابعه في حالة ارتكابه خطأ جسيما</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+  <ns0:subsection eId="sec_3__subsec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>المسؤولية الناشئة عن الأشياء</ns0:heading>
+    <ns0:article eId="art_138">
+      <ns0:num>138</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p><ns0:def eId="art_138__def_1">كل من تولى حراسة شيء وكانت له قدرة الاستعمال والتسيير، والرقابة</ns0:def>، <ns0:obligation eId="art_138__obligation_1">يعتبر مسؤولا عن الضرر الذي يحدثه ذلك الشيء</ns0:obligation>.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p><ns0:right eId="art_138__right_1">ويعفي من هذه المسؤولية الحارس للشيء إذا أثبت أن ذلك الضرر حدث بسبب لم يكن يتوقعه مثل عمل الضحية، أو عمل الغير ، أو الحالة الطارئة، أو القوة القاهرة</ns0:right>.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:subsection>
+</ns0:fragment>
+```

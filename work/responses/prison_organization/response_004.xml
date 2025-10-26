@@ -1,0 +1,102 @@
+<chapter eId="chapter_2" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <num>الباب الثاني</num>
+  <heading>مؤسسات الدفاع الاجتماعي</heading>
+  <section eId="chapter_2__section_1">
+    <num>الفصل الأول</num>
+    <heading>اللجنة الوزارية المشتركة لتنسيق نشاطات
+إعادة تربية المحبوسين وإعادة إدماجهم الاجتماعي</heading>
+    <article eId="article_21">
+      <num>المادة 21</num>
+      <paragraph eId="article_21__para_1">
+        <content>
+          <p>تحدث لجنة وزارية مشتركة لتنسيق نشاطات إعادة تربية المحبوسين، وإعادة إدماجهم الاجتماعي، <def eId="article_21__para_1__def_1">هدفها مكافحة الجنوح وتنظيم الدفاع الاجتماعي</def>.</p>
+        </content>
+      </paragraph>
+      <paragraph eId="article_21__para_2">
+        <content>
+          <p>يحدد تنظيم هذه اللجنة ومهامها وسيرها عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+  </section>
+  <section eId="chapter_2__section_2">
+    <num>الفصل الثاني</num>
+    <heading>قاضي تطبيق العقوبات</heading>
+    <article eId="article_22">
+      <num>المادة 22</num>
+      <paragraph eId="article_22__para_1">
+        <content>
+          <p>يعين بموجب قرار من وزير العدل حافظ الأختام، في دائرة اختصاص كل مجلس قضائي، قاض أو أكثر، تسند إليه مهام قاضي تطبيق العقوبات.</p>
+        </content>
+      </paragraph>
+      <paragraph eId="article_22__para_2">
+        <content>
+          <p>يختار قاضي تطبيق العقوبات من بين القضاة المصنفين في رتب المجلس القضائي، على الأقل، ممن يولون عناية خاصة بمجال السجون.</p>
+        </content>
+      </paragraph>
+    </article>
+    <article eId="article_23">
+      <num>المادة 23</num>
+      <paragraph eId="article_23__para_1">
+        <content>
+          <p>
+            <obligation eId="article_23__para_1__obligation_1">يسهر قاضي تطبيق العقوبات، فضلا عن الصلاحيات المخولة له <ref href="#">بمقتضى أحكام هذا القانون</ref>، على مراقبة مشروعية تطبيق العقوبات السالبة للحرية، والعقوبات البديلة عند الاقتضاء، وعلى ضمان التطبيق السليم لتدابير تفريد العقوبة</obligation>.</p>
+        </content>
+      </paragraph>
+    </article>
+  </section>
+  <section eId="chapter_2__section_3">
+    <num>الفصل الثالث</num>
+    <heading>لجنة تطبيق العقوبات</heading>
+    <article eId="article_24">
+      <num>المادة 24</num>
+      <paragraph eId="article_24__para_1">
+        <content>
+          <p>تنشأ لدى كل مؤسسة وقاية وكل مؤسسة إعادة التربية، وكل مؤسسة إعادة التأهيل، وفي المراكز المخصصة للنساء، لجنة تطبيق العقوبات يرأسها قاضي تطبيق العقوبات.</p>
+        </content>
+      </paragraph>
+      <paragraph eId="article_24__para_2">
+        <content>
+          <p>تختص لجنة تطبيق العقوبات بما يأتي :</p>
+        </content>
+      </paragraph>
+      <list eId="article_24__list_1">
+        <point eId="article_24__list_1__point_1">
+          <num>1-</num>
+          <content>
+            <p>ترتيب وتوزيع المحبوسين، حسب وضعيتهم الجزائية، وخطورة الجريمة المحبوسين من أجلها، وجنسهم وسنهم وشخصيتهم، ودرجة استعدادهم للإصلاح.</p>
+          </content>
+        </point>
+        <point eId="article_24__list_1__point_2">
+          <num>2-</num>
+          <content>
+            <p>متابعة تطبيق العقوبات السالبة للحرية والبديلة عند الاقتضاء.</p>
+          </content>
+        </point>
+        <point eId="article_24__list_1__point_3">
+          <num>3-</num>
+          <content>
+            <p>دراسة طلبات إجازات الخروج وطلبات التوقيف المؤقت لتطبيق العقوبة، وطلبات الإفراج المشروط، أو الإفراج المشروط لأسباب صحية.</p>
+          </content>
+        </point>
+        <point eId="article_24__list_1__point_4">
+          <num>4-</num>
+          <content>
+            <p>دراسة طلبات الوضع في الوسط المفتوح، والحرية النصفية، والورشات الخارجية.</p>
+          </content>
+        </point>
+        <point eId="article_24__list_1__point_5">
+          <num>5-</num>
+          <content>
+            <p>متابعة تطبيق برامج إعادة التربية وتفعيل آلياتها.</p>
+          </content>
+        </point>
+      </list>
+      <paragraph eId="article_24__para_3">
+        <content>
+          <p>تحدد تشكيلة هذه اللجنة، وكيفيات سيرها عن طريق التنظيم.</p>
+        </content>
+      </paragraph>
+    </article>
+  </section>
+</chapter>

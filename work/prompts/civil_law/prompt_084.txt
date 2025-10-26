@@ -1,0 +1,60 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الأول > subsection:الخامس
+- Chunk Type: mixed
+- Chunk Index: 84
+
+**Text to Convert:**
+المادة 745: تعتبر أجزاء مشتركة أجزاء العقارات المبنية وغير المبنية التي يملكها على الشيوع كافة الملاكين المشتركين بالنسبة لنصيب كل واحد منهم في كل حصة لاستعمال أو منفعة جميع الملاكين المشتركين أو لأكبر عدد منهم.
+وتعد أجزاء مشتركة ما يلي :
+- الأرض والأفنية، والبساتين، والجنائن، والمداخل،
+- الجدران الأساسية في البناء، وأدوات التجهيز المشتركة بما فيها أجزاء الأنابيب التابعة لها والتي تمر على المحلات الخاصة
+- الخزائن وغلاف ورؤوس المداخل المعدة للاستعمال المشترك،
+- الرواق الخارجي، والدرابيز والأسطح ولو خصصت كلها أو بعضها للاستعمال الخاص من طرف شريك واحد،
+- المحلات المستعملة للمصالح المشتركة،
+- القاعات الكبرى وممرات الدخول والدرج والمصاعد. 
+وتعد حقوق بالتبعية للأجزاء المشتركة ما يلي :
+- حق تعلية العمارة المعدة للاستعمال المشترك، أو المحتوية على عدة محلات تكون أجزاء خاصة مختلفة،
+- الحق في بناء عمارات جديدة بالأفنية، والبساتين، أو الجنائن التي تكون أجزاء مشتركة.
+‫المادة 746 : (معدلة) تتناسب الحصة في الأجزاء المشتركة الخاصة لكل قسمة مع المساحة النافعة بالنسبة للمساحة الاجمالية النافعة لمجموع القسمات التي تشكل الوحدة العقارية.
+المادة 747 : لا يجوز أن تكون الأجزاء المشتركة، أو الحقوق التابعة لها محلا لدعوى التقسيم، أو بيعا بالمزايدة بمعزل عن الأجزاء الخاصة.
+المادة 748 : (معدلة) يحدد نظام الملكية المشتركة مصير الأجزاء المشتركة والأجزاء الخاصة وكيفيات الانتفاع بها وكذا القواعد المتعلقة بإدارة هذه الأجزاء وتسييرها.
+المادة 749 : لكل شريك في الملكية الحق في أن يتمتع بالأجزاء الخاصة التابعة لحصته له أن يستعمل وينتفع بحرية بالأجزاء الخاصة والمشتركة، بشرط أن لا يمس بحقوق الشركاء الآخرين في الملكية أو يلحق ضررا بما أعد له العقار.
+المادة 750 : (معدلة) تنقسم التكاليف المشتركة إلى نوعين :
+1 - تكاليف من النوع الأول وهي تتعلق بالتسيير العادي للأجزاء المشتركة والترميمات الصغيرة الخاصة بها. يتولى هذه التكاليف مجموع الشاغلين فعليين كانوا أم لا. وتتوزع هذه التكاليف حسب حصص متساوية بين كل واحد من الشاغلين الذين يجب أن يوفوا بها لدى المتصرف، وذلك وفقا للكيفيات التي حددتها الجمعية العامة.
+2- تكاليف من النوع الثاني وهي تتعلق بالترميمات الكبرى للعقار وصيانته وكذا أمن الشركاء في الملكية والشاغلين لها.
+ويتكفل الشركاء في ملكية العقار بهذه التكاليف.
+ويتم توزيع هذه التكاليف على أساس حصة كل جزء مشترك من الأجزاء المتعلقة بكل قسمة.
+المادة 750 مكرر : (جديدة) يجب على المجموعات والمصالح والهيئات العمومية أن تدرج في ميزانيتها الاعتمادات الضرورية لدفع التكاليف الملزمة بدفعها بصفتها شريكة في الملكية أو شاغلة لها.
+‫2 - حقوق وواجبات الشركاء في الملكية / أو الشاغلين لها
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

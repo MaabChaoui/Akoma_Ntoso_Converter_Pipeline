@@ -1,0 +1,216 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:chapter eId="book_1__chp_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>الأشخاص الطبيعية والاعتبارية</ns0:heading>
+    <ns0:section eId="book_1__chp_2__sec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>الأشخاص الطبيعية</ns0:heading>
+      <ns0:article eId="art_25">
+        <ns0:num>25</ns0:num>
+        <ns0:heading>
+          <ns0:status>معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_25__para_1__def_1">تبدأ شخصية الإنسان بتمام ولادته حيا وتنتهي بموته.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>على أن الجنين يتمتع بالحقوق التي يحددها القانون بشرط أن يولد حيا.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_26">
+        <ns0:num>26</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>تثبت الولادة والوفاة بالسجلات المعدة لذلك.</p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>وإذا لم يوجد هذا الدليل، أو تبين عدم صحة ما أدرج بالسجلات، يجوز الاثبات بأية طريقة حسب الاجراءات التي ينص عليها <ns0:ref href="">قانون الحالة المدنية</ns0:ref>.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_27">
+        <ns0:num>27</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>مسك دفاتر المواليد والوفيات، والتبليغات المتعلقة بها ينظمها <ns0:ref href="">القانون الخاص بالحالة المدنية</ns0:ref>.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_28">
+        <ns0:num>28</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يجب أن يكون لكل شخص لقب واسم فأكثر ولقب الشخص يلحق أولاده.</p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يجب أن تكون الأسماء جزائرية وقد يكون خلاف ذلك بالنسبة للاطفال المولودين من أبوين غير مسلمين.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_29">
+        <ns0:num>29</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يسري على اكتساب الألقاب وتبديلها <ns0:ref href="">القانون المتعلق بالحالة المدنية</ns0:ref>.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_30">
+        <ns0:num>30</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>ينظم الجنسية الجزائرية <ns0:ref href="">قانون الجنسية الخاص بها</ns0:ref>.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_31">
+        <ns0:num>31</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>تجري على المفقود والغائب الأحكام المقررة في <ns0:ref href="">التشريع العائلي</ns0:ref>.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_32">
+        <ns0:num>32</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_32__para_1__def_1">تتكون أسرة الشخص من ذوي قرباه ويعتبر من ذوي القربى كل من يجمعهم أصل واحد.</ns0:def>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_33">
+        <ns0:num>33</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_33__para_1__def_1">القرابة المباشرة هي الصلة ما بين الأصول والفروع.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:def eId="art_33__para_2__def_1">وقرابة الحواشي هي الرابطة ما بين أشخاص يجمعهم أصل واحد دون أن يكون أحدهم فرعا للآخر.</ns0:def>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_34">
+        <ns0:num>34</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يراعى في ترتيب درجة القرابة المباشرة، اعتبار كل فرع درجة عند الصعود للأصل ما عدا هذا الأصل، وعند ترتيب درجة الحواشي تعد الدرجات صعودا من الفرع للأصل المشترك، ثم نزولا منه إلى الفرع الآخر، وكل فرع فيما عدا الأصل المشترك يعتبر درجة.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_35">
+        <ns0:num>35</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يعتبر أقارب أحد الزوجين في نفس القرابة والدرجة بالنسبة إلى الزوج الآخر.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_36">
+        <ns0:num>36</ns0:num>
+        <ns0:heading>
+          <ns0:status>معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_36__para_1__def_1">موطن كل جزائري هو المحل الذي يوجد فيه سكناه الرئيسي، وعند عدم وجود سكنى يقوم محل الإقامة العادي مقام المواطن.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>ولا يجوز أن يكون للشخص أكثر من موطن واحد في نفس الوقت.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_37">
+        <ns0:num>37</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_37__para_1__def_1">يعتبر المكان الذي يمارس فيه الشخص تجارة أو حرفة موطنا صا بالنسبة إلى المعاملات المتعلقة بهذه التجارة أو المهنة.</ns0:def>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_38">
+        <ns0:num>38</ns0:num>
+        <ns0:heading>
+          <ns0:status>معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_38__para_1__def_1">موطن القاصر والمحجور عليه والمفقود والغائب هو موطن من ينوب عن هؤلاء قانونا.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>غير أنه يكون للقاصر المرشد موطن خاص بالنسبة للتصرفات التي يعتبره القانون أهلا لمباشرتها.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_39">
+        <ns0:num>39</ns0:num>
+        <ns0:heading>
+          <ns0:status>معدلة</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يجوز اختيار موطن خاص لتنفيذ تصرف قانوني معين.</p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>يجب اثبات اختيار الموطن كتابة.</p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <p>الموطن المختار لتنفيذ تصرف قانوني يعد موطنا بالنسبة إلى كل ما يتعلق بهذا التصرف بما في ذلك اجراءات التنفيذ الجبري ما لم يشترط صراحة هذا الموطن على تصرفات معينة.</p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_40">
+        <ns0:num>40</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:def eId="art_40__para_1__def_1">كل شخص بلغ سن الرشد متمتعا بقواه العقلية، ولم يحجر عليه، يكون كامل الأهلية لمباشرة حقوقه المدنية.</ns0:def>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:def eId="art_40__para_2__def_1">وسن الرشد تسعة عشر (19) سنة كاملة.</ns0:def>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_41">
+        <ns0:num>41</ns0:num>
+        <ns0:heading>
+          <ns0:status>ملغاة</ns0:status>
+        </ns0:heading>
+        <ns0:content/>
+      </ns0:article>
+    </ns0:section>
+  </ns0:chapter>
+</ns0:fragment>

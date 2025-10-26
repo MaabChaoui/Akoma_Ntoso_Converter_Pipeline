@@ -1,0 +1,52 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الرابع > chapter:الأول > section:الثاني > subsection:الثالث
+- Chunk Type: mixed
+- Chunk Index: 105
+
+**Text to Convert:**
+المادة 921 : إذا لم يطلب بيع العقار في الأجل وبالأوضاع المقررة استقرت ملكية العقار نهائيا للحائز خالصة من كل حق مقيد، إذا هو دفع المبلغ الذي قوم له العقار بزيادة العشر للدائنين الذين تسمح مرتبتهم باستيفاء حقوقهم منه، أو هو أودع هذا المبلغ الخزينة العامة.
+المادة 922 : تكون تخلية العقار المرهون بتقرير يقدمه الحائز إلى قلم كتاب المحكمة المختصة، ويجب عليه أن
+يطلب التأشير بذلك في هامش تسجيل التنبيه بنزع الملكية، وأن يعلن الدائن المباشر للإجراءات بهذه التخلية في خلال خمسة (5) أيام من وقت التقرير بها.
+ويجوز لمن له مصلحة في التعجيل أن يطلب إلى قاضي الأمور المستعجلة تعيين حارس تتخذ في مواجهته إجراءات نزع الملكية. ويعين الطالب حارسا إذا طلب ذلك.
+المادة 923 : إذا لم يختر الحائز أن يقضي الديون المقيدة أو يطهر العقار من الرهن أو يتخلى عن هذا العقار، فلا يجوز للدائن المرتهن أن يتخذ في مواجهته نزع الملكية وفقا لأحكام قانون الاجراءات المدنية إلا بعد انذاره بدفع الدين المستحق أو تخلية العقار، ويكون الانذار بعد التنبيه على المدين بنزع الملكية أو مع هذا التنبيه في وقت واحد.
+‫المادة 924 : يجوز للحائز الذي سجل سند ملكيته ولم يكن طرفا في الدعوى التي حكم فيها على المدين بالدين، أن يتمسك بأوجه الدفع التي كان للمدين أن يتمسك بها، إذا كان الحكم بالدين لاحقا لتسجيل سند الحائز.
+ويجوز له كذلك، في جميع الأحوال، أن يتمسك بالدفوع التي لا يزال للمدين بعد الحكم بالدين حق التمسك بها.
+المادة 925 : يحق للحائز أن يدخل في المزاد على شرط ألا يعرض فيه ثمنا أقل من الباقي في ذمته من ثمن العقار الجاري بيعه.
+المادة 926 : إذا نزعت ملكية العقار المرهون ولو كان ذلك بعد اتخاذ اجراءات التطهير أو التخلية ورسا المزاد على الحائز نفسه، أعتبر هذا مالكا للعقار بمقتضى سند ملكيته الأصلي. ويتطهر العقار من كل حق مقيد إذا دفع الحائز الثمن الذي رسا به المزاد أو أودعه.
+المادة 927 : إذا رسا المزاد في الأحوال المتقدمة على شخص آخر غير الحائز ، فإن هذا الشخص الآخر يتلقى حقه من الحائز بمقتضى حكم مرسي المزاد.
+المادة 928 : إذا زاد الثمن الذي رسا به المزاد على ما هو مستحق للدائنين المقيدة حقوقهم، كانت الزيادة للحائز وكان للدائنين المرتهنين من الحائز أن يستوفوا حقوقهم من هذه الزيادة.
+المادة 929 : يعود للحائز ما كان له قبل انتقال ملكية العقار إليه من حقوق ارفاق وحقوق عينية أخرى.
+المادة 930 : ينبغي على الحائز أن يرد ثمار العقار من وقت انذاره بالدفع أو التخلية.
+فإذا تركت الاجراءات مدة ثلاث (3) سنوات، فلا يرد الثمار إلا من وقت أن يوجه إليه انذار جديد.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

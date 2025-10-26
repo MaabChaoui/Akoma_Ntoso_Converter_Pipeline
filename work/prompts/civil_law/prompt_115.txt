@@ -1,0 +1,48 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:إعلان > chapter:الرابع > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 115
+
+**Text to Convert:**
+المادة 991 : المبالغ المستحقة للخزينة العامة من ضرائب ورسوم وحقوق أخرى من أي نوع كان، لها امتياز ضمن الشروط المقررة في القوانين والمراسيم الواردة في هذا الشأن. وتستوفى هذه المبالغ من ثمن الأموال المثقلة بهذا الامتياز في أي يد كانت وقبل أي حق آخر ، ولو كان ممتازا أو مضمونا برهن رسمي، ما عدا المصاريف القضائية.
+المادة 992 : المبالغ التي صرفت في حفظ المنقول وفيما يلزم له من ترميم يكون لها امتياز عليه كله.
+وتستوفى هذه المبالغ من ثمن هذا المنقول المثقل بحق الامتياز بعد المصاريف القضائية والمبالغ المستحقة للخزينة العامة مباشرة. أما فيما بينها فيقدم بعضها على بعض بحسب الترتيب العكسي لتواريخ صرفها.
+المادة 993 : يكون للديون التالية امتياز على جميع أموال المدين من منقول وعقار:
+- المبالغ المستحقة للخدم والكتبة، والعمال وكل أجير آخر ، من أجرهم ورواتبهم من أي نوع كان عن الاثني عشر (12) شهرا الاخيرة،
+- المبالغ المستحقة عما تم توريده للمدين ولمن يعوله من مأكل وملبس في الستة (6) الأشهر الأخيرة، النفقة المستحقة في ذمة المدين لأقاربه عن الاشهر (6) الستة الاخيرة.
+‫وتستوفى هذه المبالغ مباشرة بعد المصاريف القضائية والمبالغ المستحقة للخزينة العامة ومصاريف الحفظ والترميم، أما فيما بينها فتستوفى بنسبة كل منها.
+المادة 994 : المبالغ المترتبة على البذر والسماد وغيره من مواد التخصيب والمواد المقاومة للحشرات، والمبالغ المترتبة على أعمال الزراعة والحصاد، يكون لها امتياز على المحصول الذي صرفت في انتاجه وتكون لها جميعا مرتبة واحدة.
+وتستوفى هذه المبالغ من ثمن المحصول مباشرة بعد الحقوق المتقدمة الذكر.
+وكذلك يكون للمبالغ المستحقة في مقابل آلات الزراعة حق امتياز في نفس المرتبة على هذه الآلات.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

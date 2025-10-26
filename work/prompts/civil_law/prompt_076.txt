@@ -1,0 +1,66 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثالث > chapter:الأول > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 76
+
+**Text to Convert:**
+الكتاب الثالث
+الحقوق العينية الاصلية
+الباب الأول
+حق الملكية
+الفصل الأول
+حق الملكية بوجه عام
+القسم الأول
+نطاقه ووسائل حمايته
+المادة 674 : الملكية هي حق المتمتع والتصرف في الأشياء بشرط أن لا يستعمل استعمالا تحرمه القوانين والأنظمة.
+المادة 675 : مالك الشيء يملك كل ما يعد من عناصره الجوهرية بحيث لا يمكن فصله عنه دون أن يفسد أو يتلف أو يتغير.
+وتشمل ملكية الأرض ما فوقها وما تحتها إلى الحد المفيد في التمتع بها علوا وعمقا.
+ويجوز بمقتضى القانون أو الاتفاق أن تكون ملكية سطح الأرض منفصلة عن ملكية ما فوقها أو ما تحتها.
+المادة 676 : لمالك الشيء الحق في كل ثماره ومنتجاته وملحقاته ما لم يوجد نص أو اتفاق يخالف ذلك.
+المادة 677 : لا يجوز حرمان أي أحد من ملكيته الا في الأحوال والشروط المنصوص عليها في القانون. غير أن للإدارة الحق في نزع جميع الملكية العقارية أو بعضها ، أو نزع الحقوق العينية العقارية للمنفعة العامة مقابل تعويض منصف وعادل.
+وإذا وقع خلاف في مبلغ التعويض وجب أن يحدد هذا المبلغ بحكم قضائي الا أن تحديد مبلغ التعويض يجب أن لا يشكل بأي حال مانعا لحيازة الأملاك المنتزعة.
+‫المادة 678 : لا يجوز إصدار حكم التأميم الا بنص قانوني على أن الشروط وإجراءات نقل الملكية والكيفية التي يتم بها التعويض يحددها القانون.
+المادة 679 : (معدلة) يتم الحصول على الأموال والخدمات لضمان سير المرافق العمومية باتفاق رضائي وفق الحالات والشروط المنصوص عليها في القانون.
+إلا أنه يمكن في الحالات الاستثنائية والاستعجالية وضمانا لاستمرارية المرفق العمومي، الحصول على الأموال والخدمات عن طريق الاستيلاء.
+ولا يجوز الاستيلاء بأي حال على المحلات المخصصة فعلا للسكن.
+المادة 680 : (معدلة) يتم الاستيلاء بصفة فردية أو جماعية ويكون كتابيا.
+يوقع الأمر من طرف الوالي أو كل سلطة مؤهلة قانونا ويوضح فيه إذا كان الاستيلاء بقصد الحصول على الأموال أو الخدمات، ويبين طبيعة وصفة و/أو مدة الخدمة وعند الاقتضاء مبلغ وطرق دفع التعويض و/أو الأجر.
+المادة 681 : (معدلة ) ينفذ الاستيلاء مباشرة أو من قبل رئيس المجلس الشعبي البلدي.
+ويمكن في الحالات التي تقتضي ذلك، تنفيذه بالقوة بطريقة إدارية دون الاخلال بالعقوبات المدنية والجزائية التي أقرها التشريع المعمول به. 
+‫المادة 681 مكرر 1 : (جديدة) في حالة وجود حيازة من طرف المستفيد من الاستيلاء، يكون هذا الاستيلاء مسبوقا بجرد.
+وبنفس الطريقة يترتب عن استعادة الحيازة من طرف المستفيد إعداد جرد.
+المادة 681 مكرر 2 : (جديدة) يحدد تعويض الاستيلاء باتفاق بين الأطراف.
+وفي حالة عدم الاتفاق يحدد مبلغ التعويض عن طريق القضاء مع مراعاة ظروف وغرض الاستيلاء دون أن يتضرر المستفيد.
+كما يمكن منح التعويض في حالة تسبب المستفيد من الاستيلاء في نقص القيمة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

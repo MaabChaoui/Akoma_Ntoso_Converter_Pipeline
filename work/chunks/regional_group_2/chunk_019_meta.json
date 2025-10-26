@@ -1,0 +1,23 @@
+{
+  "index": 19,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثاني",
+    "section:الأول",
+    "subsection:عن"
+  ],
+  "articles": [
+    "176",
+    "177",
+    "178",
+    "179",
+    "180",
+    "181",
+    "182"
+  ],
+  "start_line": 553,
+  "end_line": 576,
+  "size": 1564,
+  "file": "chunk_019.txt"
+}

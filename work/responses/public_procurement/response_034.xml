@@ -1,0 +1,127 @@
+<ns0:subsection eId="sec_الرابع_subsec_الثاني" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:fragment eId="sec_الرابع_subsec_الثاني__frag_34">
+    <ns0:paragraph eId="sec_الرابع_subsec_الثاني__frag_34__para_1">
+      <ns0:content>
+        <ns0:p>لا يمكن أن تكون محل تحيين ومراجعة أسعار الصفقات العمومية التي تقل مبالغها عن الحدود المنصوص عليها في الفقرة الأولى من <ns0:ref href="#art_13">المادة 13 من هذا المرسوم</ns0:ref> وتلك التي يقل أجلها عن ثلاثة (3) أشهر.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:fragment>
+  <ns0:article eId="art_98">
+    <ns0:num>98</ns0:num>
+    <ns0:paragraph eId="art_98__para_1">
+      <ns0:content>
+        <ns0:p>يمكن قبول تحيين الأسعار التي يحدد مبلغها طبقا ل<ns0:ref href="#art_100">لمادة 100 من هذا المرسوم</ns0:ref> ، إذا كان يفصل بين التاريخ المحدد لإيداع العروض وتاريخ الأمر بالشروع في تنفيذ الخدمة، أجل يفوق مدة تحضير العرض زائد ثلاثة (3) أشهر، وكذلك إذا تطلبت الظروف الاقتصادية ذلك.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_98__para_2">
+      <ns0:content>
+        <ns0:p>الصفقات العمومية المبرمة عن طريق التراضي البسيط غير قابلة للتحيين.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_99">
+    <ns0:num>99</ns0:num>
+    <ns0:paragraph eId="art_99__para_1">
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_99__para_1__obligation_1">يجب على المصلحة المتعاقدة تبليغ الصفقة للمتعهد المقبول قبل انقضاء آجال صلاحية العروض.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_99__para_2">
+      <ns0:content>
+        <ns0:p>يمكن المصلحة المتعاقدة في حالة ما إذا لم يكن في استطاعتها منح الصفقة وتبليغها قبل انقضاء آجال صلاحية العروض، تمديدها بعد موافقة المتعهدين المعنيين.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_99__para_3">
+      <ns0:content>
+        <ns0:p>وفي حالة المؤسسة الحائزة صفقة عمومية، تمدد أجال صلاحية العروض تلقائيا بشهر إضافي.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_99__para_4">
+      <ns0:content>
+        <ns0:p>ومهما يكن من أمر، فإن تجاوز مدة صلاحية العروض <ns0:right eId="art_99__para_4__right_1">يعطي للمتعهد المعني الحق في تحيين الأسعار حسب الشروط المنصوص عليها في <ns0:ref href="#art_100">المادة 100 أدناه</ns0:ref>.</ns0:right>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_100">
+    <ns0:num>100</ns0:num>
+    <ns0:paragraph eId="art_100__para_1">
+      <ns0:content>
+        <ns0:p>إذا ورد في الصفقة بند ينص على تحيين الأسعار، فإن تطبيق هذا البند يتوقف على الشروط الآتية :</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list eId="art_100__list_1">
+      <ns0:item eId="art_100__list_1__item_1">
+        <ns0:paragraph eId="art_100__list_1__item_1__para_1">
+          <ns0:content>
+            <ns0:p>- يحدد مبلغ التحيين بتطبيق صيغة مراجعة الأسعار دون الجزء الثابت التي ينبغي أن تستعمل كمرجع، باستثناء الحالات المبررة كما ينبغي، حتى وإن كانت الأسعار غير قابلة للمراجعة،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item eId="art_100__list_1__item_2">
+        <ns0:paragraph eId="art_100__list_1__item_2__para_1">
+          <ns0:content>
+            <ns0:p>- لا يمكن تطبيق تحيين الأسعار إلا على الفترة التي تتراوح بين تاريخ آخر أجل لصلاحية العرض وتاريخ تبليغ الأمر بالشروع في الخدمات التعاقدية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+    </ns0:list>
+    <ns0:paragraph eId="art_100__para_2">
+      <ns0:content>
+        <ns0:p>
+          <ns0:def eId="art_100__para_2__def_1">الأرقام الاستدلالية القاعدية (I) التي يجب مراعاتها هي أرقام شهر نهاية صلاحية العرض.</ns0:def>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_100__para_3">
+      <ns0:content>
+        <ns0:p>غير أنه، يمكن السماح بتحيين الأسعار في حالة التأخر في بداية تنفيذ الصفقة إذا لم يتسبب في ذلك المتعامل المتعاقد.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph eId="art_100__para_4">
+      <ns0:content>
+        <ns0:p>وتطبق هذه الأحكام كذلك على الصفقات المبرمة بأسعار ثابتة وغير قابلة للمراجعة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_101">
+    <ns0:num>101</ns0:num>
+    <ns0:paragraph eId="art_101__para_1">
+      <ns0:content>
+        <ns0:p>عندما يكون السعر قابلا للمراجعة، فإنه لا يمكن العمل ببند مراجعة الأسعار، في الحالات الآتية :</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list eId="art_101__list_1">
+      <ns0:item eId="art_101__list_1__item_1">
+        <ns0:paragraph eId="art_101__list_1__item_1__para_1">
+          <ns0:content>
+            <ns0:p>- في الفترة التي تغطيها صلاحية العرض،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item eId="art_101__list_1__item_2">
+        <ns0:paragraph eId="art_101__list_1__item_2__para_1">
+          <ns0:content>
+            <ns0:p>- في الفترة التي يغطيها بند تحيين الأسعار، عند الاقتضاء،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item eId="art_101__list_1__item_3">
+        <ns0:paragraph eId="art_101__list_1__item_3__para_1">
+          <ns0:content>
+            <ns0:p>- أكثر من مرة واحدة كل ثلاثة (3) أشهر.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+    </ns0:list>
+    <ns0:paragraph eId="art_101__para_2">
+      <ns0:content>
+        <ns0:p>لا يمكن العمل ببند مراجعة الأسعار إلا بعنوان الخدمات المنفذة فعلا دون سواها حسب شروط الصفقة. <ns0:def eId="art_101__para_2__def_1">والصفقات التي لا يمكن أن تتضمن صيغا لمراجعة الأسعار هي الصفقات المبرمة بأسعار ثابتة وغير قابلة للمراجعة.</ns0:def>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>

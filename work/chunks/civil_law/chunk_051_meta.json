@@ -1,0 +1,24 @@
+{
+  "index": 51,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثاني",
+    "chapter:السابع",
+    "section:الثالث",
+    "subsection:الثالث"
+  ],
+  "articles": [
+    "425",
+    "426",
+    "427",
+    "428",
+    "429",
+    "430",
+    "431",
+    "432"
+  ],
+  "start_line": 928,
+  "end_line": 946,
+  "size": 2488,
+  "file": "chunk_051.txt"
+}

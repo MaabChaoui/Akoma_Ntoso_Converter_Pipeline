@@ -1,0 +1,19 @@
+{
+  "index": 94,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثالث",
+    "chapter:الأول",
+    "section:الثاني",
+    "subsection:السادس"
+  ],
+  "articles": [
+    "841",
+    "842",
+    "843"
+  ],
+  "start_line": 1793,
+  "end_line": 1797,
+  "size": 737,
+  "file": "chunk_094.txt"
+}

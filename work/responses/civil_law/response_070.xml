@@ -1,0 +1,173 @@
+<ns0:chapter eId="chp_10" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>العاشر</ns0:num>
+  <ns0:heading>عقود الغرر</ns0:heading>
+  <ns0:section eId="chp_10_sec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>القمار والرهان</ns0:heading>
+    <ns0:article eId="art_612">
+      <ns0:num>612</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_612__para_1__obligation_1">يحظر القمار والرهان.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>غير أن الأحكام الواردة في الفقرة السابقة لا تطبق على الرهان الخاص بالمسابقة والرهان الرياضي الجزائري.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_10_sec_2">
+    <ns0:num>الثاني</ns0:num>
+    <ns0:heading>المرتب مدى الحياة</ns0:heading>
+    <ns0:article eId="art_613">
+      <ns0:num>613</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_613__para_1__right_1">يجوز للشخص أن يلتزم بأن يؤدي إلى شخص آخر مرتبا دوريا مدى الحياة بعوض أو بغير عوض.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويكون هذا الالتزام بعقد أو بوصية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_614">
+      <ns0:num>614</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_614__para_1__right_1">يجوز أن يكون المرتب مقررا مدى حياة الملتزم له أو مدى حياة شخص آخر.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويعتبر المرتب مقررا مدى حياة الملتزم له إذا لم يوجد اتفاق يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_615">
+      <ns0:num>615</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_615__para_1__obligation_1">العقد الذي يقرر المرتب لا يكون صحيحا الا إذا كان مكتوبا وهذا دون إخلال بما يتطلبه القانون من شكل خاص لعقود التبرع.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_616">
+      <ns0:num>616</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:obligation eId="art_616__para_1__obligation_1">لا يصح أن يشترط عدم جواز الحجز على المرتب الا إذا كان قد قرر على سبيل التبرع.</ns0:obligation>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_617">
+      <ns0:num>617</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_617__para_1__right_1">لا يكون للمستحق حق في المرتب الا عن الأيام التي عاشها منذ قرر المرتب مدى حياته.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>على أنه اشترط الدفع مقدما كان للمستحق حق في القسط الذي حل أجله.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_618">
+      <ns0:num>618</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:right eId="art_618__para_1__right_1">إذا لم يقم المدين بتنفيذ التزامه كان للمستحق أن يطلب تنفيذ العقد. فإن كان العقد بعوض جاز له أيضا أن يطلب فسخه مع إصلاح الضرر إن كان له محل.</ns0:right>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="chp_10_sec_3">
+    <ns0:num>الثالث</ns0:num>
+    <ns0:heading>عقد التأمين</ns0:heading>
+    <ns0:subsection eId="chp_10_sec_3_subsec_1">
+      <ns0:num>الأول</ns0:num>
+      <ns0:heading>أحكام عامة</ns0:heading>
+      <ns0:article eId="art_619">
+        <ns0:num>619</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_619__para_1__def_1">التأمين عقد يلتزم المؤمن بمقتضاه أن يؤدي إلى المؤمن له أو إلى المستفيد الذي اشترط التأمين لصالحه مبلغا من المال أو ايرادا أو أي عوض مالي آخر في حالة وقوع الحادث أو تحقق الخطر المبين بالعقد وذلك مقابل قسط أو أية دفعة مالية أخرى يؤديها المؤمن له للمؤمن.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_620">
+        <ns0:num>620</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تنظم القوانين الخاصة عقد التأمين بالاضافة إلى الأحكام التي يتضمنها <ns0:ref href="#">هذا القانون</ns0:ref>.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_621">
+        <ns0:num>621</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:def eId="art_621__para_1__def_1">تكون محلا للتأمين كل مصلحة اقتصادية مشروعة تعود على الشخص من دون وقوع خطر معين.</ns0:def>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_622">
+        <ns0:num>622</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يكون باطلا ما يرد في وثيقة التأمين من الشروط الآتية :</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:list>
+          <ns0:item>
+            <ns0:p>- الشرط الذي يقضي بسقوط الحق في التعويض بسبب خرق القوانين أو النظم الا إذا كان ذلك الخرق جناية أو جنحة عمدية،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- الشرط الذي يقضي بسقوط حق المؤمن له بسبب تأخره في إعلان الحادث المؤمن منه إلى السلطات أو تقديم المستند إذا تبين من الظروف أن التأخر كان لعذر مقبول،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- كل شرط مطبوع لم يبرز بشكل ظاهر وكان متعلقا بحالة من الأحوال التي تؤدي إلى البطلان أو السقوط،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- شرط التحكيم إذا ورد في الوثيقة بين شروطها العامة المطبوعة لا في صورة اتفاق خاص منفصل عن الشروط العامة،</ns0:p>
+          </ns0:item>
+          <ns0:item>
+            <ns0:p>- كل شرط تعسفي آخر يتبين أنه لم يكن لمخالفته أثر في وقوع الحادث المؤمن منه.</ns0:p>
+          </ns0:item>
+        </ns0:list>
+      </ns0:article>
+      <ns0:article eId="art_623">
+        <ns0:num>623</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>
+              <ns0:obligation eId="art_623__para_1__obligation_1">لا يلتزم المؤمن في تعويض المؤمن له الا عن الضرر الناتج من وقوع الخطر المؤمن منه بشرط الا يجاوز ذلك قيمة التأمين.</ns0:obligation>
+            </ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:chapter>

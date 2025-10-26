@@ -1,0 +1,94 @@
+<ns0:fragment eId="chp_33__" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_279">
+    <ns0:num>279</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا تعددت الديون في ذمة المدين، وكانت لدائن واحد ومن جنس واحد وكان ما أداه لا يفي بهذه الديون جميعا، <ns0:right eId="art_279__right_1">جاز للمدين عند الوفاء تعيين الدين الذي يريد الوفاء به</ns0:right> ما لم يوجد مانع قانوني، أو تعاقدي يحول دون هذا التعيين.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_280">
+    <ns0:num>280</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا لم يعين الدين على الوجه المبين في <ns0:ref href="#art_279">المادة 279</ns0:ref> ، كان الخصم من حساب الدين الذي حل أجله، أو من الدين الاشد كلفة، وذلك إذا حل أجل ديون متعددة.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_281">
+    <ns0:num>281</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_281__obligation_1">يجب أن يتم الوفاء فور ترتيب الالتزام نهائيا في ذمة المدين</ns0:obligation> ما لم يوجد اتفاق أو نص يقضي بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>غير أنه <ns0:right eId="art_281__right_1">يجوز للقضاء نظرا لمركز المدين، ومراعاة للحالة الاقتصادية أن يمنحوا آجالا ملائمة للظروف دون أن تتجاوز هذه مدة سنة وان يوقفوا التنفيذ مع إبقاء جميع الأمور على حالها</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة الاستعجال يكون منح الاجال من اختصاص قاضي الأمور المستعجلة.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>وفي حالة ايقاف التنفيذ فإن الاجال المنصوص عليها في قانون الاجراءات المدنية، بصحة إجراءات التنفيذ تبقى موقوفة إلى انقضاء الأجل الذي منحه القاضي.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_282">
+    <ns0:num>282</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>إذا كان محل الالتزام شيئا معينا بالذات، <ns0:obligation eId="art_282__obligation_1">وجب تسليمه في المكان الذي كان موجودا فيه وقت نشوء الالتزام</ns0:obligation> ما لم يوجد اتفاق أو نص يقضي بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>أما في الالتزامات الأخرى <ns0:obligation eId="art_282__obligation_2">فيكون الوفاء في المكان الذي يوجد فيه موطن المدين وقت الوفاء، أو في المكان الذي يوجد فيه مركز مؤسسته إذا كان الالتزام متعلقا بهذه المؤسسة</ns0:obligation>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_283">
+    <ns0:num>283</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:obligation eId="art_283__obligation_1">تكون نفقات الوفاء على المدين</ns0:obligation>، ما لم يوجد اتفاق أو نص يقضي بغير ذلك.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:article eId="art_284">
+    <ns0:num>284</ns0:num>
+    <ns0:content>
+      <ns0:paragraph>
+        <ns0:p>
+          <ns0:right eId="art_284__right_1">يكون لمن قام بالوفاء بجزء من الدين الحق في مطالبة مخالصة بما وفاه مع التأشير على سند الدين بحصول هذا الوفاء</ns0:right>
+          <ns0:right eId="art_284__right_2">وله أيضا الحق في مطالبة رد السند أو إلغائه إذا وفي بكل الدين</ns0:right> وإذا ضاع السند <ns0:right eId="art_284__right_3">كان له أن يطلب من الدائن اشهادا على ضياع هذا السند</ns0:right>
+        </ns0:p>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:p>فإذا رفض الدائن القيام بما فرضته عليه الفقرة السابقة <ns0:right eId="art_284__right_4">جاز للمدين إيداع الشيء المستحق</ns0:right>.</ns0:p>
+      </ns0:paragraph>
+    </ns0:content>
+  </ns0:article>
+  <ns0:section eId="book_2__chp_5__sec_2">
+    <ns0:num>الفصل الثاني</ns0:num>
+    <ns0:heading>انقضاء الالتزام بما يعادل الوفاء</ns0:heading>
+    <ns0:subsection eId="book_2__chp_5__sec_2__subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>الوفاء بمقابل</ns0:heading>
+      <ns0:article eId="art_285">
+        <ns0:num>285</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>إذا قبل الدائن في استيفاء حقه مقابلا استعاض به عن الشيء المستحق <ns0:def eId="art_285__def_1">قام هذا مقام الوفاء</ns0:def>.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_286">
+        <ns0:num>286</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>
+            <ns0:p>تسري أحكام البيع وخصوصا ما يتعلق منها بأهلية الطرفين، وبضمان الاستحقاق، وبضمان العيوب الخفية على الوفاء بمقابل فيما إذا كان ينقل ملكية شيء أعطى في مقابلة الدين ويسري عليه من حيث انه يقضى الدين احكام الوفاء وبالاخص ما تعلق منها بتعيين جهة الدفع وانقضاء التأمينات.</ns0:p>
+          </ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:fragment>

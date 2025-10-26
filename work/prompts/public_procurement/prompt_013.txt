@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 13
+
+**Text to Convert:**
+المادة 46 : في حالة طلب العروض المحدود على مرحلتين تتم دعوة المرشحين الذين جرى انتقاؤهم الأولي طبقا لأحكام المادة 45 أعلاه، في مرحلة أولى، برسالة استشارة، إلى تقديم عرض تقني أولي دون عرض مالي.
+ويمكن لجنة فتح الأظرفة وتقييم العروض، فيما يخص العروض التي تراها مطابقة لدفتر الشروط، أن تطلب كتابيا، بواسطة المصلحة المتعاقدة من المرشحين تقديم توضيحات أو تفصيلات بشأن عروضهم.
+ويمكن تنظيم اجتماعات لتوضيح الجوانب التقنية لعروض المرشحين، عند الضرورة، من طرف المصلحة المتعاقدة، بحضور أعضاء لجنة تقييم العروض الموسعة، عند الاقتضاء، إلى خبراء يتم تعيينهم خصيصا لهذا الغرض. ويجب أن تحرر محاضر لهذه الاجتماعات يوقعها جميع الأعضاء الحاضرين.
+يجب أن لا تؤدي طلبات تقديم التوضيحات والتفصيلات إلى تعديل العروض بصفة أساسية.
+تكون الأجوبة المكتوبة للمرشحين على طلبات التوضيحات أو التفصيلات ومحتوى محاضر الاجتماعات جزءا لا يتجزأ من عروضهم.
+ولا يجوز الكشف عن أي معلومة تتعلق بمحتوى عرض مرشح من المرشحين.
+وتقترح لجنة فتح الأظرفة وتقييم العروض على إثر هذه المرحلة على المصلحة المتعاقدة إقصاء عروض المرشحين الذين لا يستوفون متطلبات البرنامج الوظيفي و / أو المواصفات التقنية المنصوص عليها في دفتر الشروط.
+لا يدعى إلا المرشحون الذين جرى إعلان مطابقة عروضهم التقنية الأولية، للقيام في مرحلة ثانية، بتقديم عرض تقني نهائي وعرض مالي على أساس دفتر شروط معدل عند الضرورة ، ومؤشر عليه من قبل لجنة الصفقات المختصة، على إثر تقديم التوضيحات المطلوبة أثناء المرحلة الأولى.
+ويمكن أن تدفع المصلحة المتعاقدة أتعابا للمرشحين تمثل أجر مهمة التصميم، حسب نسب وكيفيات تحدد بموجب قرار مشترك بين مسؤول الهيئة العمومية أو الوزير المعني والوزير المكلف بالمالية.
+يجب ألا ترد أي معلومة تتعلق بمبلغ العرض المالي في أظرفة العروض التقنية، تحت طائلة رفض هذه العروض.
+المادة 47 : المسابقة هي إجراء يضع رجال الفن في منافسة لاختيار، بعد رأي لجنة التحكيم المذكورة في المادة 48 أدناه ، مخطط أو مشروع مصمم استجابة لبرنامج أعده صاحب المشروع، قصد إنجاز عملية تشتمل على جوانب تقنية أو اقتصادية أو جمالية أو فنية خاصة، قبل منح الصفقة لأحد الفائزين بالمسابقة.
+وتمنح الصفقة، بعد المفاوضات للفائز بالمسابقة الذي قدم أحسن عرض من الناحية الاقتصادية.
+تلجأ المصلحة المتعاقدة إلى إجراء المسابقة، لا سيما في مجال تهيئة الإقليم والتعمير والهندسة المعمارية والهندسة، أو معالجة المعلومات.
+ولا تبرم صفقة الإشراف على إنجاز أشغال وجوبا عن طريق المسابقة، إذا:
+- لم يتجاوز مبلغها الحد المنصوص عليه في الفقرة الأولى من المادة 13 من هذا المرسوم،
+- يتعلق موضوعها بالتدخل في مبنى قائم أو منشأة بنية تحتية أو التي لا تحتوي على مهام تصميم.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

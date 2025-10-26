@@ -1,0 +1,129 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ../schemas/akomantoso30.xsd">
+  <ns0:act name="law">
+    <ns0:body>
+      <ns0:book eId="book_3">
+        <ns0:chapter eId="chp_1">
+          <ns0:section eId="sec_2">
+            <ns0:subsection eId="subsec_6">
+              <ns0:article eId="art_809">
+                <ns0:num>809</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p><ns0:right eId="art_809__para_1__p_1__right_1">يجوز لغير المميز أن يكسب الحيازة عن طريق من ينوب عنه نيابة قانونية.</ns0:right></ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_810">
+                <ns0:num>810</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تصح الحيازة بالوساطة متى كان الوسيط يباشرها باسم الحائز وكان متصلا به اتصالا يلزمه الائتمار بأوامره فيما يتعلق بهذه الحيازة وذلك كله مع مراعاة <ns0:ref href="/akn/dz/act/xxxx-xx-xx/!main">أحكام الأمر الصادر في شأن الثورة الزراعية</ns0:ref>.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>وعند الشك يفترض أن مباشر الحيازة إنما يحوز لنفسه فإن كانت الحيازة استمرارا الحيازة سابقة افترض أن هذا الاستمرار هو لحساب البادئ بها.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_811">
+                <ns0:num>811</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تنتقل الحيازة من الحائز إلى غيره إذا اتفقا على ذلك وكان في استطاعة من انتقلت إليه الحيازة أن يسيطر على الحق ولو دون تسلم مادي للشيء موضوع هذا الحق.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_812">
+                <ns0:num>812</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p><ns0:right eId="art_812__para_1__p_1__right_1">يجوز نقل الحيازة دون تسليم مادي إذا استمر الحائز واضعا يده لحساب من يخلفه في الحيازة أو استمر الخلف واضعا يده ولكن لحساب نفسه.</ns0:right></ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_813">
+                <ns0:num>813</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تسليم السندات المعطاة عن البضائع المعهود بها إلى أمين النقل أو المودعة في المخازن يقوم مقام تسليم البضائع ذاتها.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>غير أنه إذا تسلم شخص السندات وتسلم آخر البضائع ذاتها وكان كلاهما حسن النية فإن الأفضلية تكون لمن تسلم البضائع.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_814">
+                <ns0:num>814</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تنتقل الحيازة إلى الخلف العام بجميع صفاتها غير أنه إذا كان السلف سيئ النية وأثبت الخلف أنه كان في حيازته حسن النية <ns0:right eId="art_814__para_1__p_1__right_1">جاز له أن يتمسك بحسن نيته</ns0:right>، <ns0:right eId="art_814__para_1__p_1__right_2">ويجوز للخلف الخاص أن يضم إلى حيازته حيازة سلفه ليبلغ التقادم</ns0:right>.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_815">
+                <ns0:num>815</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>تزول الحيازة إذا تخلى الحائز عن سيطرته الفعلية على الحق أي إذا فقد هذه السيطرة بأية طريقة أخرى.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:article eId="art_816">
+                <ns0:num>816</ns0:num>
+                <ns0:content>
+                  <ns0:paragraph>
+                    <ns0:p>لا تزول الحيازة إذا حال مانع وقتي دون مباشرة الحائز للسيطرة الفعلية على الحق.</ns0:p>
+                  </ns0:paragraph>
+                  <ns0:paragraph>
+                    <ns0:p>غير أن الحيازة تزول إذا استمر المانع سنة كاملة وكان ناشئا عن حيازة جديدة وقعت رغم إرادة الحائز أو دون علمه وتحسب السنة من الوقت الذي بدأت فيه الحيازة الجديدة إذا بدأت علنا أو من يوم علم الحائز الأول بها إذا بدأت خفية.</ns0:p>
+                  </ns0:paragraph>
+                </ns0:content>
+              </ns0:article>
+              <ns0:division eId="subsec_6__div_2">
+                <ns0:num>2</ns0:num>
+                <ns0:heading>حماية الحيازة</ns0:heading>
+                <ns0:article eId="art_817">
+                  <ns0:num>817</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p><ns0:right eId="art_817__para_1__p_1__right_1">يجوز لحائز العقار إذا فقد حيازته أن يطلب خلال السنة التالية لفقدها، ردها إليه</ns0:right> فإذا كان فقد الحيازة خفية بدأ سريان السنة من وقت انكشاف ذلك.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph>
+                      <ns0:p><ns0:right eId="art_817__para_2__p_1__right_1">ويجوز أيضا أن يسترد الحيازة من كان حائزا بالنيابة من غيره.</ns0:right></ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_818">
+                  <ns0:num>818</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>إذا لم يكن من فقد الحيازة قد مضت على حيازته سنة على فقدها فلا يجوز له أن يسترد الحيازة الا ممن لا يستند إلى حيازة أحق بالتفضيل و<ns0:def eId="art_818__para_1__p_1__def_1">الحيازة الأحق بالتفضيل هي الحيازة القائمة على سند قانوني</ns0:def>. فإذا لم يكن لدى أي من الحائزين سند أو تعادلت سنداتهما كانت الحيازة الأحق هي الأسبق في التاريخ.</ns0:p>
+                    </ns0:paragraph>
+                    <ns0:paragraph>
+                      <ns0:p><ns0:right eId="art_818__para_2__p_1__right_1">للحائز في جميع الأحوال إذا فقد حيازته بالقوة أن يستردها خلال السنة التالية لفقدها.</ns0:right></ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_819">
+                  <ns0:num>819</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p><ns0:right eId="art_819__para_1__p_1__right_1">للحائز أن يرفع في الميعاد القانوني دعوى استرداد الحيازة على من انتقلت إليه حيازة الشيء المغتصب منه ولو كان هذا الأخير حسن النية.</ns0:right></ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+                <ns0:article eId="art_820">
+                  <ns0:num>820</ns0:num>
+                  <ns0:content>
+                    <ns0:paragraph>
+                      <ns0:p>من حاز عقارا واستمر حائزا له مدة سنة كاملة ثم وقع له تعرض في حيازته <ns0:right eId="art_820__para_1__p_1__right_1">جاز له أن يرفع خلال السنة دعوى بمنع التعرض.</ns0:right></ns0:p>
+                    </ns0:paragraph>
+                  </ns0:content>
+                </ns0:article>
+              </ns0:division>
+            </ns0:subsection>
+          </ns0:section>
+        </ns0:chapter>
+      </ns0:book>
+    </ns0:body>
+  </ns0:act>
+</ns0:akomaNtoso>

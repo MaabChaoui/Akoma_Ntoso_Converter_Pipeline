@@ -1,0 +1,163 @@
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="sec_3">
+    <ns0:num>الفصل الثالث</ns0:num>
+    <ns0:heading>القرائن</ns0:heading>
+    <ns0:article eId="art_337">
+      <ns0:num>337</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>القرينة القانونية تغني من تقررت لمصلحته عن أية طريقة أخرى من طرف الاثبات، على انه يجوز نقض هذه القرينة بالدليل العكسي ما لم يوجد نص يقضي بغير ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_338">
+      <ns0:num>338</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>الأحكام التي حازت قوة الشيء المقضي به تكون حجة بما فصلت فيه من الحقوق، ولا يجوز قبول أي دليل ينقض هذه القرينة ولكن لا تكون لتلك الأحكام هذه الحجية الا في نزاع قام بين الخصوم انفسهم، دون أن تتغير صفاتهم وتتعلق بحقوق لها نفس المحل والسبب.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا يجوز للمحكمة أن تأخذ بهذه القرينة تلقائيا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_339">
+      <ns0:num>339</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يرتبط القاضي المدني بالحكم الجنائي الا في الوقائع التي فصل فيها هذا الحكم وكان فصله فيها ضروريا.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_340">
+      <ns0:num>340</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يترك لتقدير القاضي استنباط كل قرينة لم يقررها القانون ولا يجوز الاثبات بهذه القرائن الا في الأحوال التي يجيز فيها القانون الاثبات بالبينة.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_4">
+    <ns0:num>الفصل الرابع</ns0:num>
+    <ns0:heading>الاقرار</ns0:heading>
+    <ns0:article eId="art_341">
+      <ns0:num>341</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_341__para_1__def_1">الاقرار هو اعتراف الخصم أمام القضاء بواقعة قانونية مدعى بها عليه ذلك أثناء السير في الدعوى المتعلقة بها الواقعة.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_342">
+      <ns0:num>342</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>الاقرار حجة قاطعة على المقر.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولا يتجزأ الاقرار على صاحبه الا إذا قام على وقائع متعددة وكان وجود واقعة منها لا يستلزم حتما وجود الوقائع الأخرى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_5">
+    <ns0:num>الفصل الخامس</ns0:num>
+    <ns0:heading>اليمين</ns0:heading>
+    <ns0:article eId="art_343">
+      <ns0:num>343</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>يجوز لكل من الخصمين أن يوجه اليمين الحاسمة إلى الخصم الآخر على انه يجوز للقاضي منع توجيه هذه اليمين إذا كان الخصم متعسفا في ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ولمن وجهت إليه اليمين أن يردها على خصمه غير انه لا يجوز ردها إذا قامت اليمين على واقعة لا يشترك فيها الخصمان بل يستقل بها شخص من وجهت إليه اليمين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_344">
+      <ns0:num>344</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز توجيه اليمين الحاسمة في واقعة مخالفة للنظام العام.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجب أن تكون الواقعة التي تقوم عليها اليمين متعلقة بشخص وجهت إليه اليمين فإن كانت غير شخصية له قامت اليمين على مجرد علمه بها.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويجوز أن توجه اليمين الحاسمة في أية حالة كانت عليها الدعوى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_345">
+      <ns0:num>345</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز لمن وجه اليمين أو ردها أن يرجع في ذلك متى قبل خصمه حلف تلك اليمين.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_346">
+      <ns0:num>346</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز للخصم اثبات كذب اليمين بعد تأديتها من الخصم الذي وجهت إليه أو ردت عليه على انه إذا اثبت كذب اليمين بحكم جنائي فإن للخصم الذي أصابه ضرر منها أن يطالب بالتعويض دون إخلال بما قد يكون له من حق في الطعن على الحكم الذي صدر ضده.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_347">
+      <ns0:num>347</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>كل من وجهت إليه اليمين فنكل عنها دون ردها على خصمه وكل من ردت عليه اليمين فنكل عنها، خسر دعواه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_348">
+      <ns0:num>348</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>للقاضي أن يوجه اليمين تلقائيا إلى أي من الخصمين ليبني على ذلك حكمه في موضوع الدعوى أو في ما يحكم به.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويشترط في توجيه هذه اليمين الا يكون في الدعوى دليل كامل، والا تكون الدعوى خالية من أي دليل.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_349">
+      <ns0:num>349</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز للخصم الذي وجه إليه القاضي اليمين المتممة أن يردها على خصمه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_350">
+      <ns0:num>350</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>لا يجوز للقاضي أن يوجه إلى المدعي اليمين المتممة لتحديد قيمة المدعى به الا إذا استحال تحديد هذه القيمة بطريقة أخرى.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>ويحدد القاضي حتى في هذه الحالة حدا أقصى للقيمة التي يصدق فيه المدعي بيمينه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+</fragment>

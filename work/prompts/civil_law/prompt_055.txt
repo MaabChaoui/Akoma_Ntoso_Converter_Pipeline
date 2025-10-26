@@ -1,0 +1,71 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: book:الثاني > chapter:الثامن > section:الأول > subsection:الأول
+- Chunk Type: mixed
+- Chunk Index: 55
+
+**Text to Convert:**
+‫الباب الثامن
+العقود المتعلقة بالانتفاع بالشيء
+الفصل الأول
+الإيجار
+القسم الأول
+الإيجار بصفة عامة
+1 - أركان الإيجار
+المادة 467 : (معدلة) الإيجار عقد يمكن المؤجر بمقتضاه المستأجر من الانتفاع بشيء لمدة محددة مقابل بدل إيجار معلوم.
+يجوز أن يحدد بدل الإيجار نقدا أو بتقديم أي عمل آخر.
+المادة 467 مكرر : (جديدة) ينعقد الإيجار كتابة ويكون له تاريخ ثابت وإلا كان باطلا.
+المادة 468 : (معدلة) لا يجوز لمن لا يملك الا حق القيام بأعمال الإدارة أن يعقد ايجارا تزيد مدته على ثلاث (3) سنوات ما لم يوجد نص يقضي بخلاف ذلك.
+إذا عقد الإيجار لمدة أطول من ذلك تخفض المدة إلى ثلاث (3) سنوات.
+‫المادة 469 : (معدلة) ينتهي بقوة القانون الإيجار الصادر من المنتفع بانقضاء الانتفاع.
+المادة 469 مكرر : (جديدة) لا يجوز لصاحب حق الاستعمال وحق السكن أن يعقد إيجارا ما لم ينص العقد المنشئ لحقه صراحة على ذلك.
+ينتهي الإيجار بقوة القانون بانقضاء حق الاستعمال وحق السكن.
+المادة 469 مكرر 1 : (جديدة) ينتهي الإيجار بانقضاء المدة المتفق عليها دون حاجة إلى تنبيه بالإخلاء.
+غير أنه يجوز للمستأجر إنهاء عقد الإيجار قبل ذلك لسبب عائلي أو مهني. ويجب عليه إخطار المؤجر بموجب محرر غیر قضائي يتضمن إشعارا لمدة شهرين.
+المادة 469 مكرر 2 : (جديدة) لا ينتقل الإيجار إلى الورثة.
+غير أنه في حالة وفاة المستأجر، ما لم يوجد اتفاق على خلاف ذلك، يستمر العقد إلى انتهاء مدته، وفي هذه الحالة، يجوز للورثة الذين كانوا يعيشون عادة معه منذ ستة (6) أشهر إنهاء العقد إذا أصبحت تكاليفه باهظة بالنسبة إلى مواردهم أو أصبح الإيجار يزيد عن حاجتهم.
+تجب ممارسة حق إنهاء الإيجار خلال ستة (6) أشهر من يوم وفاة المستأجر.
+ويجب إخطار المؤجر بموجب محرر غير قضائي يتضمن إشعارا لمدة شهرين.
+المادة 469 مكرر 3 : (جديدة) إذا انتقلت ملكية العين المؤجرة إراديا أو جبرا يكون الإيجار نافذا في حق من انتقلت إليه الملكية.
+المادة 469 مكرر 4 : (جديدة) لا يجوز للمستأجر أن يحتج على من انتقلت إليه الملكية بما دفعه مقدما من بدل
+الإيجار إذا أثبت هذا الأخير أن المستأجر كان يعلم وقت الدفع بانتقال الملكية أو كان من المفروض حتما أن يعلم ذلك. وفي حالة عدم إثبات ذلك فلا يكون لمن انتقلت إليه الملكية إلا الرجوع على المؤجر السابق.
+‫المادة 470 : ( ملغاة) 
+المادة 471 : ( ملغاة) 
+المادة 472 : ( ملغاة) 
+المادة 473 : ( ملغاة) 
+المادة 474 : ( ملغاة) 
+المادة 475 : ( ملغاة) 
+‫المادة 476 : (معدلة) يلتزم المؤجر بتسليم العين المؤجرة للمستأجر في حالة تصلح للاستعمال المعد لها تبعا لاتفاق الطرفين.
+تتم معاينة الأماكن وجاهيا بموجب محضر أو بيان وصفي يلحق بعقد الإيجار.
+غير أنه إذا تم تسليم العين المؤجرة دون محضر أو بيان وصفي، يفترض في المستأجر أنه تسلمها في حالة حسنة ما لم يثبت العكس.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

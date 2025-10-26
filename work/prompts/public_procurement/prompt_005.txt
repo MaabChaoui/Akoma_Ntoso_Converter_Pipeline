@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني
+- Chunk Type: mixed
+- Chunk Index: 5
+
+**Text to Convert:**
+المادة 22 : تحسب المبالغ المذكورة في المادتين 13 و 21 أعلاه باحتساب كل الرسوم، ويمكن تحيينها، بصفة دورية، بموجب قرار من الوزير المكلف بالمالية وفق معدل التضخم المسجل رسميا.
+‫القسم الفرعي الثالث
+الإجراءات الخاصة بالصفقات العمومية التي تتطلب السرعة في اتخاذ القرار
+المادة 23 : تعفى من أحكام هذا الباب، لا سيما ما يتعلق منها بطريقة الإبرام الصفقات العمومية لاستيراد المنتجات والخدمات التي تتطلب من المصلحة المتعاقدة المعنية السرعة في اتخاذ القرار بحكم طبيعتها والتقلبات السريعة في أسعارها ومدى توفرها، وكذا الممارسات التجارية المطبقة عليها والتي لا تكون مكيّفة مع هذه الصفقات.
+يقوم الوزير المعني، بمناسبة كل عملية استيراد من العمليات المذكورة أعلاه، بتأسيس لجنة وزارية مشتركة خاصة، تتشكل من أعضاء مؤهلين في الميدان المعني، برئاسة ممثل المصلحة المتعاقدة، وتكلف بإجراء المفاوضات واختيار الشريك المتعاقد.
+تحدد قائمة المنتجات والخدمات المذكورة أعلاه بموجب قرار مشترك بين الوزير المكلف بالمالية والوزير المكلف بالتجارة والوزير المعني.
+ومهما يكن من أمر، تحرر صفقة تسوية خلال أجل ثلاثة (3) أشهر، ابتداء من الشروع في تنفيذ الخدمات، وتعرض على الهيئة المختصة بالرقابة الخارجية.
+القسم الفرعي الرابع
+الإجراءات المتعلقة بتقديم الخدمات الخاصة
+المادة 24 : يمكن المصلحة المتعاقدة اللجوء إلى الإجراءات المكيّفة عندما يتعلق الأمر بالخدمات المتعلقة بالنقل والفندقة والإطعام والخدمات القانونية، مهما كانت مبالغها.
+إذا تجاوز مبلغ الطلب مبلغ تقديم الخدمات المذكورة في الفقرة الأولى من المادة 13 أعلاه، تقدم الصفقة لرقابة لجنة الصفقات المختصة التي تدرس قبل ذلك الطعون التي قد يقدمها لها المتعاملون الاقتصاديون الذين تمت استشارتهم، عند الاقتضاء.
+القسم الفرعي الخامس
+الإجراءات المتعلقة بتكاليف الماء والغاز والكهرباء والهاتف والأنترنت
+المادة 25 : تبرم الصفقات العمومية المتعلقة بتكاليف الماء والغاز والكهرباء والهاتف والأنترنت طبقا لأحكام المادة 34 من هذا المرسوم.
+ويمكن أن تكون الطلبات المتعلقة بالصفقات العمومية المذكورة أعلاه، محل تسوية استثنائيا، فور تبليغ الاعتمادات بغض النظر عن الأحكام المخالفة للمادة 27 أدناه.
+
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

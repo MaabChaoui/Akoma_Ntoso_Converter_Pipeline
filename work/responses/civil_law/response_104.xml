@@ -1,0 +1,84 @@
+<ns0:subsection eId="sec_2_subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:article eId="art_916">
+    <ns0:num>916</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_916__obligation_1">إذا أراد الحائز تطهير العقار وجب عليه أن يوجه إلى الدائنين المقيدة حقوقهم في مواطنهم المختارة المذكورة في القيد إعلانات تشتمل على البيانات الآتية :</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:list>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- خلاصة من سند ملكية الحائز تقتصر على بيان نوع التصرف وتاريخه واسم المالك السابق للعقار مع تعيين هذا المالك تعيينا دقيقا ومحل العقار مع تعيينه وتحديده بالدقة، وإذا كان التصرف بيعا يذكر أيضا الثمن وما عسى أن يوجد من تكاليف تعتبر جزءا من هذا الثمن،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- تاريخ تسجيل ملكية الحائز ورقم التسجيل، المبلغ الذي يقدره الحائز قيمة للعقار ولو كان التصرف بيعا و<ns0:obligation eId="art_916__obligation_2">يجب ألا يقل هذا المبلغ عن السعر الذي يتخذ أساسا لتقدير الثمن في حالة نزع الملكية، ولا أن يقل في أي حال عن الباقي في ذمة الحائز من ثمن العقار إذا كان التصرف بيعا</ns0:obligation>، وإذا كانت أجزاء العقار مثقلة برهون مختلفة و<ns0:obligation eId="art_916__obligation_3">وجب تقدير قيمة كل جزء على حدة</ns0:obligation>،</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+      <ns0:item>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>- قائمة بالحقوق التي تم قيدها على العقار قبل تسجيل سند الحائز تشتمل على بيان تاريخ هذه القيود ومقدار هذه الحقوق وأسماء الدائنين.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:item>
+    </ns0:list>
+  </ns0:article>
+  <ns0:article eId="art_917">
+    <ns0:num>917</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_917__obligation_1">يجب على الحائز أن يذكر في نفس الاعلان أنه مستعد أو يوفي الديون المقيدة إلى القدر الذي قوم به العقار</ns0:obligation>. وليس عليه أن يصحب العرض بالمبلغ نقدا بل ينحصر العرض في إظهار استعداده للوفاء بمبلغ واجب الدفع في الحال أيا كان أجل استحقاق الديون المقيدة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_918">
+    <ns0:num>918</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:permission eId="art_918__permission_1">يجوز لكل دائن قيد حقه ولكل كفيل لحق مقيد أن يطلب بيع العقار المطلوب تطهيره</ns0:permission>، ويكون ذلك في مدى ثلاثين (30) يوما من آخر إعلان رسمي يضاف إليها أجال المسافة ما بين الموطن الأصلي للدائن وموطنه المختار، على ألا تزيد آجال المسافة على ثلاثين (30) يوما أخرى.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_919">
+    <ns0:num>919</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يكون الطلب بإعلان يوجه إلى الحائز والى المالك السابق ويوقعه الطالب أو من أسند إليه في ذلك توكيل خاص، و<ns0:obligation eId="art_919__obligation_1">يجب أن يودع الطالب الخزينة العامة مبلغا كافيا لتغطية مصاريف البيع بالمزاد</ns0:obligation>، وليس له حق في استرداد ما استغرق منه في المصاريف إذا لم يرس المزاد بثمن أعلى من المبلغ الذي عرضه الحائز ويؤدي عدم استيفاء شرط من هذه الشروط إلى بطلان الطلب.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_919__obligation_2">لا يجوز للطالب أن يتنحى عن طلبه إلا بموافقة . جميع الدائنين المقيدين وجميع الكفلاء.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_920">
+    <ns0:num>920</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا طلب بيع العقار <ns0:obligation eId="art_920__obligation_1">وجب اتباع الاجراءات المقررة في البيوع الجبرية</ns0:obligation>، ويتم البيع بناء على طلب صاحب المصلحة في التعجيل من طالب أو حائز ، و<ns0:obligation eId="art_920__obligation_2">على من يباشر الاجراءات أن يذكر في إعلانات البيع المبلغ الذي قوم به العقار</ns0:obligation>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_920__obligation_3">ويلتزم الراسي عليه المزاد أن يرد إلى الحائز الذي نزعت ملكيته المصاريف التي انفقها في سند ملكيته، وفي تسجيل هذا السند وفيما قام به من الاعلانات، وذلك إلى جانب التزاماته بالثمن الذي رسا به المزاد وبالمصاريف التي اقتضتها إجراءات التطهير.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>

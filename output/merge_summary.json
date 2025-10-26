@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-10-25T17:23:39.299763",
+  "responses_dir": "/home/maab/Documents/pfe/gemini/work/responses/civil_law_2",
+  "output_file": "/home/maab/Documents/pfe/gemini/output/civil_law_2.xml",
+  "total_responses": 111,
+  "merged_successfully": 92,
+  "merge_errors": 19,
+  "missing_responses": 0,
+  "document_metadata": {
+    "doc_type": "قانون",
+    "title": "Legal Document"
+  }
+}

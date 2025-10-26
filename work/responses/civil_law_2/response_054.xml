@@ -1,0 +1,191 @@
+<ns0:akomaNtoso xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <ns0:body>
+    <ns0:section eId="sec_4">
+      <ns0:num>الفصل الرابع</ns0:num>
+      <ns0:heading>القرض الاستهلاكي</ns0:heading>
+      <ns0:article eId="art_450">
+        <ns0:num>450</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:def eId="art_450__def_1">قرض الاستهلاك هو عقد يلتزم به المقرض أن ينقل إلى المقترض ملكية مبلغ من النقود أو أي شيء مثلي آخر، على أن يرد إليه المقترض عند نهاية القرض نظيره في النوع، والقدر، والصفة.</ns0:def>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_451">
+        <ns0:num>451</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجب على المقرض أن يسلم إلى المقترض الشيء الذي يشتمل عليه العقد ولا يجوز له أن يطالبه برد نظيره الا عند انتهاء القرض.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>وإذا تلف الشيء قبل تسليمه إلى المقترض كان الاتلاف على المقرض.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_452">
+        <ns0:num>452</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا استحق الشيء فإن أحكام <ns0:ref href="#art_538">المادة 538 وما بعدها</ns0:ref> والخاصة بالعارية هي التي تطبق.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_453">
+        <ns0:num>453</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا ظهر في الشيء عيب خفي واختار المقترض استيفاء الشيء فلا يلزمه أن يرد الا قيمة الشيء المعيب.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>أما إذا كان المقرض قد تعمد اخفاء العيب، فللمقترض أن يطلب إما اصلاح العيب واما استبدال الشيء المعيب بشيء خال من العيوب.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_454">
+        <ns0:num>454</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>القرض بين الافراد يكون دائما بدون أجر ويقع باطلا كل نص يخالف ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_455">
+        <ns0:num>455</ns0:num>
+        <ns0:heading>
+          <ns0:status>modified</ns0:status>
+        </ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجوز لمؤسسات القرض في حالة إيداع أموال لديها أن تمنح فائدة يحدد قدرها بموجب قرار من الوزير المكلف بالمالية لتشجيع الادخار.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_456">
+        <ns0:num>456</ns0:num>
+        <ns0:heading>
+          <ns0:status>modified</ns0:status>
+        </ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجوز لمؤسسات القرض التي تمنح قروضا قصد تشجيع النشاط الاقتصادي الوطني أن تأخذ فائدة يحدد قدرها بموجب قرار من الوزير المكلف بالمالية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_457">
+        <ns0:num>457</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ينتهي قرض الاستهلاك بانتهاء الأجل المتفق عليه.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_458">
+        <ns0:num>458</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجوز للمدين إذا انقضت ستة (6) أشهر على القرض أن يعلن رغبته في إلغاء العقد، ورد ما اقترضه على أن يتم ذلك في أجل لا يجاوز ستة (6) أشهر من تاريخ الاعلان.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>أما حق المقترض في الرد فإنه لا يجوز اسقاطه أو تحديده بمقتضى الاتفاق.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="sec_5">
+      <ns0:num>الفصل الخامس</ns0:num>
+      <ns0:heading>الصلح</ns0:heading>
+      <ns0:subsection eId="sec_5_subsec_1">
+        <ns0:num>القسم الأول</ns0:num>
+        <ns0:heading>أركان الصلح</ns0:heading>
+        <ns0:article eId="art_459">
+          <ns0:num>459</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:def eId="art_459__def_1">الصلح عقد ينهي به الطرفان نزاعا قائما أو يتوقيان به نزاعا محتملا، وذلك بأن يتنازل كل منهما على وجه التبادل عن حقه.</ns0:def>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_460">
+          <ns0:num>460</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يشترط فيمن يصالح أن يكون أهلا للتصرف بعوض في الحقوق التي يشملها عقد الصلح.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_461">
+          <ns0:num>461</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا يجوز الصلح في المسائل المتعلقة بالحالة الشخصية أو بالنظام العام ولكن يجوز الصلح على المصالح المالية الناجمة عن الحالة الشخصية.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_462">
+          <ns0:num>462</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>ينهي الصلح النزاعات التي يتناولها.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subsection>
+      <ns0:subsection eId="sec_5_subsec_2">
+        <ns0:num>القسم الثاني</ns0:num>
+        <ns0:heading>آثار الصلح</ns0:heading>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>ويترتب عليه إسقاط الحقوق والادعاءات التي تنازل عنها أحد الطرفين بصفة نهائية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:article eId="art_463">
+          <ns0:num>463</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>للصلح أثر كاشف بالنسبة لما اشتمل عليه من الحقوق ويقتصر هذا الاثر على الحقوق المتنازع فيها دون غيرها.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_464">
+          <ns0:num>464</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>يجب أن تفسر عبارات التنازل التي يتضمنها الصلح تفسيرا ضيقا أيا كانت تلك العبارات فإن التنازل لا يشمل الا الحقوق التي كانت بصفة جلية محلا للنزاع الذي حسمه الصلح.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subsection>
+      <ns0:subsection eId="sec_5_subsec_3">
+        <ns0:num>القسم الثالث</ns0:num>
+        <ns0:heading>بطلان الصلح</ns0:heading>
+        <ns0:article eId="art_465">
+          <ns0:num>465</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>لا يجوز الطعن في الصلح بسبب غلط في القانون.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+        <ns0:article eId="art_466">
+          <ns0:num>466</ns0:num>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>الصلح لا يتجزأ فبطلان جزء منه يقتضي بطلان العقد كله.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>على أن هذا الحكم لا يسري إذا تبين من عبارات العقد أو من قرائن الأحوال أن المتعاقدين قد اتفقا على أن أجزاء العقد مستقلة بعضها عن بعض.</ns0:p>
+            </ns0:content>
+          </ns0:paragraph>
+        </ns0:article>
+      </ns0:subsection>
+    </ns0:section>
+  </ns0:body>
+</ns0:akomaNtoso>

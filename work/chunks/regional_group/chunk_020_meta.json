@@ -1,0 +1,25 @@
+{
+  "index": 20,
+  "type": "mixed",
+  "hierarchy": [
+    "subsection:الأول",
+    "chapter:الثالث",
+    "section:الخامس",
+    "subsection:الرابع"
+  ],
+  "articles": [
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "168"
+  ],
+  "start_line": 498,
+  "end_line": 523,
+  "size": 2575,
+  "file": "chunk_020.txt"
+}

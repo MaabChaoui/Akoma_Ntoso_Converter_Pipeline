@@ -1,0 +1,63 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: Root Level
+- Chunk Type: unknown
+- Chunk Index: 44
+
+**Text to Convert:**
+‫1- أركان البيع (headline)
+الباب السابع
+العقود المتعلقة بالملكية
+الفصل الأول
+عقد البيع
+القسم الأول
+أحكام عامة
+المادة 351 : البيع عقد يلتزم بمقتضاه البائع أن ينقل للمشتري ملكية شيء أو حقا ماليا آخر في مقابل ثمن نقدي.
+المادة 352 : يجب أن يكون المشتري عالما بالمبيع علما كافيا ويعتبر العلم كافيا إذا اشتمل العقد على بيان المبيع وأوصافه الاساسية بحيث يمكن التعرف عليه.
+وإذا ذكر في عقد البيع أن المشتري عالم بالمبيع سقط حق هذا الأخير في طلب إبطال البيع بدعوى عدم العلم به الا إذا أثبت غش البائع.
+المادة 353 : إذا انعقد البيع بالعينة يجب أن يكون المبيع مطابقا لها وإذا تلفت العينة أو هلكت في يد أحد المتعاقدين ولو دون خطا كان على المتعاقد بائعا أو مشتريا، أن يثبت أن الشيء مطابق أو غير مطابق للعينة.
+المادة 354 : يتعين على المشتري في البيع بشرط المذاق أن يقبل المبيع كيفما شاء غير انه يجب عليه أن يعلن بقبوله في الأجل المحدد بعقد الاتفاق أو العرف، ولا ينعقد البيع الا من يوم هذا الاعلان.
+المادة 355 : في البيع على شرط التجربة يجوز للمشتري أن يقبل المبيع أو يرفضه وعلى البائع أن يمكنه من التجربة فإذا رفض المشتري المبيع يجب عليه أن يعلن الرفض في المدة المتفق عليها فإن لم يكن هناك اتفاق على المدة ففي مدة معقولة يعينها البائع ، فإذا انقضت هذه المدة وسكت المشتري مع تمكنه من تجربة المبيع اعتبر سكوته قبولا.
+يعتبر البيع على شرط التجربة بيعا موقوفا على شرط القبول الا إذا تبين من الاتفاق أو الظروف أن البيع معلق على شرط فاسخ.
+المادة 356 : يجوز أن يقتصر تقدير ثمن البيع على بيان الاسس التي يحدد بمقتضاها فيما بعد.
+وإذا وقع الاتفاق على أن الثمن هو سعر السوق وجب عند الشك الرجوع إلى سعر السوق الذي يقع فيه تسليم المبيع للمشتري في الزمان والمكان، فإذا لم يكن في مكان التسليم سوق وجب الرجوع إلى سعر السوق في المكان الذي يقضي العرف أن تكون أسعاره هي السارية.
+‫المادة 357 : إذا لم يحدد المتعاقدان ثمن البيع، فلا يترتب على ذلك بطلان البيع متى تبين من أن المتعاقدين قد نويا الاعتماد على السعر المتداول في التجارة، أو السعر الذي جرى عليه التعامل بينهما.
+المادة 358 : إذا بيع عقار بغبن يزيد عن (1/5) الخمس فللبائع الحق في طلب تكملة الثمن إلى أربعة أخماس(4/5) ثمن المثل.
+ويجب لتقدير ما إذا كان الغبن يزيد عن الخمس (1/5) أن يقوم العقار بحسب قيمته وقت البيع.
+المادة 359 : تسقط بالتقادم دعوى تكملة الثمن بسبب الغبن إذا انقضت ثلاث سنوات من يوم وبالنسبة لعديمي الأهلية فمن يوم انقطاع سبب العجز.
+ولا تلحق هذه الدعوى ضررا بالغير الحسن النية إذا كسب حقا عينيا على العقار المبيع.
+المادة 360 : لا يجوز الطعن بالغبن في بيع تم بطريق المزاد العلني بمقتضى القانون.
+انعقاد البيع.
+2- التزامات البائع (headline)
+المادة 361 : يلتزم البائع أن يقوم بما هو لازم لنقل الحق المبيع إلى المشتري وان يمتنع عن كل عمل من شأنه أن يجعل نقل الحق عسيرا أو مستحيلا.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

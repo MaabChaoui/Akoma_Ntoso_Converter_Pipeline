@@ -1,0 +1,24 @@
+# Prompt 21 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:00:32.555288
+# Response Time: 73.88 seconds
+# ============================================================
+
+```xml
+<ns0:chapter xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="chp_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:chapter eId="chp_1_chp_2">
+    <ns0:num>إلا</ns0:num>
+    <ns0:section eId="chp_1_chp_2_sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:subsection eId="chp_1_chp_2_sec_2_subsec_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:article eId="art_67">
+          <ns0:num>67</ns0:num>
+          <ns0:heading>المادة 67</ns0:heading>
+          <ns0:paragraph>
+            <ns0:content>
+              <ns0:p>
+                <ns0:obligation eId="art_67__para_1__obligation_1">يجب أن تشتمل العروض على ملف الترشح وعرض تقني وعرض مالي.</ns0:obligation>
+              </ns0:p>
+            </ns0:content>
+          </ns0

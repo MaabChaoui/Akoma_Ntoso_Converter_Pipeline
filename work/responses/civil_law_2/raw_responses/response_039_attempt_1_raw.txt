@@ -1,0 +1,168 @@
+# Prompt 39 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T14:40:59.859513
+# Response Time: 45.99 seconds
+# ============================================================
+
+```xml
+<ns0:chapter eId="chp_6" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الباب السادس</ns0:num>
+  <ns0:heading>إثبات الالتزام</ns0:heading>
+  <ns0:section eId="chp_6_sec_1">
+    <ns0:num>الفصل الأول</ns0:num>
+    <ns0:heading>الاثبات بالكتابة</ns0:heading>
+    <ns0:article eId="art_323">
+      <ns0:num>323</ns0:num>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_323__obligation_1">على الدائن اثبات الالتزام وعلى المدين اثبات التخلص منه.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_323bis">
+      <ns0:num>323 مكرر</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_323bis__def_1">ينتج الإثبات بالكتابة من تسلسل حروف أو أوصاف أو أرقام أو أية علامات أو رموز ذات معنی مفهوم، مهما كانت الوسيلة التي تتضمنها ، وكذا طرق إرسالها.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_323bis1">
+      <ns0:num>323 مكرر 1</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_323bis1__def_1">يعتبر الإثبات بالكتابة في الشكل الإلكتروني كالإثبات بالكتابة على الورق،</ns0:def> بشرط إمكانية التأكد من هوية الشخص الذي أصدرها وأن تكون معدة ومحفوظة في ظروف تضمن سلامتها.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324">
+      <ns0:num>324</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#modified">معدلة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:def eId="art_324__def_1">العقد الرسمي عقد يثبت فيه موظف أو ضابط عمومي أو شخص مكلف بخدمة عامة، ما تم لديه أو ما تلقاه من ذوي الشأن وذلك طبقا للاشكال القانونية وفي حدود سلطته واختصاصه.</ns0:def>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis1">
+      <ns0:num>324 مكرر 1</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_324bis1__para_1__obligation_1">زيادة عن العقود التي يأمر القانون باخضاعها إلى شكل رسمي يجب، تحت طائلة البطلان، تحرير العقود التي تتضمن نقل ملكية عقار أو حقوق عقارية أو محلات تجارية أو صناعية أو كل عنصر من عناصرها، أو التنازل عن أسهم من شركة أو حصص فيها، أو عقود إيجار زراعية أو تجارية أو عقود تسيير محلات تجارية أو مؤسسات صناعية في شكل رسمي، ويجب دفع الثمن لدى الضابط العمومي الذي حرر العقد.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_324bis1__para_2__obligation_1">كما يجب، تحت طائلة البطلان، اثبات العقود المؤسسة أو المعدلة للشركة بعقد رسمي.</ns0:obligation>
+            <ns0:obligation eId="art_324bis1__para_2__obligation_2">وتودع الأموال الناتجة عن هذه العمليات لدى الضابط العمومي المحرر للعقد.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis2">
+      <ns0:num>324 مكرر 2</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>توقع العقود الرسمية من قبل الاطراف والشهود عند الاقتضاء، ويؤشر الضابط العمومي على ذلك في آخر العقد.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وإذا كان بين الاطراف أو الشهود من لا يعرف أو لا يستطيع التوقيع يبين الضابط العمومي في آخر العقد تصريحاتهم في هذا الشأن ويضعون بصماتهم ما لم يكن هناك مانع قاهر.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>وفضلا عن ذلك، إذا كان الضابط العمومي يجهل الاسم والحالة والسكن والاهلية المدنية الاطراف، يشهد على ذلك شاهدان بالغان تحت مسئوليتهما.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis3">
+      <ns0:num>324 مكرر 3</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#modified">معدلة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_324bis3__obligation_1">يتلقى الضابط العمومي، تحت طائلة البطلان العقود الاحتفائية، بحضور شاهدين.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis4">
+      <ns0:num>324 مكرر 4</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>
+            <ns0:obligation eId="art_324bis4__obligation_1">يبين الضابط العمومي في العقود الناقلة أو المعلنة عن ملكية عقارية، طبيعة وحالات ومضمون، وحدود العقارات وأسماء المالكين السابقين، وعند الامكان صفة وتاريخ التحويلات المتتالية.</ns0:obligation>
+          </ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis5">
+      <ns0:num>324 مكرر 5</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يعتبر ما ورد في العقد الرسمي حجة حتى يثبت تزويره ويعتبر نافذا في كامل التراب الوطني.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+    <ns0:article eId="art_324bis6">
+      <ns0:num>324 مكرر 6</ns0:num>
+      <ns0:intro>
+        <ns0:p>
+          <ns0:status refersTo="#added">جديدة</ns0:status>
+        </ns0:p>
+      </ns0:intro>
+      <ns0:content>
+        <ns0:paragraph>
+          <ns0:p>يعتبر العقد الرسمي حجة لمحتوى الاتفاق المبرم بين الاطراف المتعاقدة وورثتهم وذوي الشأن.</ns0:p>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:p>غير أنه في حالة شكوى بسبب تزوير في الأصل، يوقف تنفيذ العقد محل الاحتجاج بتوجيه الاتهام، وعند رفع دعوى فرعية بالتزوير، يمكن للمحاكم، حسب الظروف، ايقاف تنفيذ العقد مؤقتا.</ns0:p>
+        </ns0:paragraph>
+      </ns0:content>
+    </ns0:article>
+  </ns0:section>
+</ns0:chapter>
+```

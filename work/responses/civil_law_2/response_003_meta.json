@@ -1,0 +1,34 @@
+{
+  "prompt_index": 3,
+  "status": "partial_success",
+  "xml_valid": false,
+  "response_length": 6668,
+  "timestamp": "2025-10-25T13:38:11.959837",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T13:35:01.399372",
+      "status": "xml_parse_error",
+      "api_response_time": 66.211186,
+      "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T13:36:08.613254",
+      "status": "xml_parse_error",
+      "api_response_time": 68.436982,
+      "error": "XML parsing error: not well-formed (invalid token): line 81, column 45",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T13:37:19.055198",
+      "status": "xml_parse_error",
+      "api_response_time": 52.901079,
+      "error": "XML parsing error: mismatched tag: line 151, column 98",
+      "xml_valid": false
+    }
+  ],
+  "error": "XML parsing error: mismatched tag: line 151, column 98"
+}

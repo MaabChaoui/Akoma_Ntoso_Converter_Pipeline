@@ -1,0 +1,178 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:book eId="book_2">
+    <ns0:num>الكتاب الثاني</ns0:num>
+    <ns0:heading>النيابة الشرعية</ns0:heading>
+    <ns0:section eId="book_2__sec_1">
+      <ns0:num>الفصل الأول</ns0:num>
+      <ns0:heading>أحكام عامة</ns0:heading>
+      <ns0:article eId="art_81">
+        <ns0:num>81</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>من كان فاقد الأهلية أو ناقصها لصغر السن، أو جنون، أو عته، أو سفه، ينوب عنه قانونا ولي أو وصي أو مقدم طبقا لأحكام هذا القانون.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_82">
+        <ns0:num>82</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>من لم يبلغ سن التمييز لصغر سنه طبقا <ns0:ref href="#art_42">للمادة (42) من القانون المدني</ns0:ref> تعتبر جميع تصرفاته باطلة.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_83">
+        <ns0:num>83</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>من بلغ سن التمييز ولم يبلغ سن الرشد طبقا <ns0:ref href="#art_43">للمادة (43) من القانون المدني</ns0:ref> تكون تصرفاته نافذة إذا كانت نافعة له، وباطلة إذا كانت ضارة به وتتوقف على إجازة الولي أو الوصي فيما إذا كانت مترددة بين النفع والضرر، وفي حالة النزاع يرفع الأمر للقضاء.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_84">
+        <ns0:num>84</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>للقاضي أن يأذن لمن يبلغ سن التمييز في التصرف جزئيا أو كليا في أمواله، بناء على طلب من له مصلحة، وله الرجوع في الإذن إذا ثبت لديه ما يبرر ذلك.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_85">
+        <ns0:num>85</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>تعتبر تصرفات المجنون والمعتوه والسفيه غير نافذة إذا صدرت في حالة الجنون، أو العته، أو السفه.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_86">
+        <ns0:num>86</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>من بلغ سن الرشد ولم يحجر عليه يعتبر كامل الأهلية وفقا <ns0:ref href="#art_40">لأحكام المادة 40 من القانون المدني</ns0:ref>.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="book_2__sec_2">
+      <ns0:num>الفصل الثاني</ns0:num>
+      <ns0:heading>الولاية</ns0:heading>
+      <ns0:article eId="art_87">
+        <ns0:num>87</ns0:num>
+        <ns0:heading>
+          <ns0:status refersTo="#modified">(معدلة)</ns0:status>
+        </ns0:heading>
+        <ns0:content>
+          <ns0:paragraph>يكون الأب وليا على أولاده القصر، وبعد وفاته تحل الأم محله قانونا.</ns0:paragraph>
+          <ns0:paragraph>وفي حالة غياب الأب أو حصول مانع له، تحل الأم محله في القيام بالأمور المستعجلة المتعلقة بالأولاد.</ns0:paragraph>
+          <ns0:paragraph>وفي حالة الطلاق، يمنح القاضي الولاية لمن أسندت له حضانة الأولاد.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_88">
+        <ns0:num>88</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>على الولي أن يتصرف في أموال القاصر تصرف الرجل الحريص ويكون مسؤولا طبقا لمقتضيات القانون العام.</ns0:paragraph>
+          <ns0:paragraph>وعليه أن يستأذن القاضي في التصرفات التالية:</ns0:paragraph>
+          <ns0:list>
+            <ns0:item eId="art_88__item_1">
+              <ns0:num>1 -</ns0:num>
+              <ns0:p>بيع العقار، وقسمته، ورهنه، وإجراء المصالحة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_88__item_2">
+              <ns0:num>2 -</ns0:num>
+              <ns0:p>بيع المنقولات ذات الأهمية الخاصة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_88__item_3">
+              <ns0:num>3 -</ns0:num>
+              <ns0:p>استثمار أموال القاصر بالإقراض، أو الاقتراض أو المساهمة في شركة،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_88__item_4">
+              <ns0:num>4 -</ns0:num>
+              <ns0:p>إيجار عقار القاصر لمدة تزيد على ثلاث سنوات أو تمتد لأكثر من سنة بعد بلوغه سن الرشد.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_89">
+        <ns0:num>89</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>على القاضي أن يراعي في الإذن : حالة الضرورة والمصلحة، وأن يتم بيع العقار بالمزاد العلني.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_90">
+        <ns0:num>90</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>إذا تعارضت مصالح الولي ومصالح القاصر يعين القاضي متصرفا خاصا تلقائيا أو بناء على طلب من له مصلحة.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_91">
+        <ns0:num>91</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>تنتهي وظيفة الولي :</ns0:paragraph>
+          <ns0:list>
+            <ns0:item eId="art_91__item_1">
+              <ns0:num>1 -</ns0:num>
+              <ns0:p>بعجزه،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_91__item_2">
+              <ns0:num>2 -</ns0:num>
+              <ns0:p>بموته،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_91__item_3">
+              <ns0:num>3 -</ns0:num>
+              <ns0:p>بالحجر عليه،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_91__item_4">
+              <ns0:num>4 -</ns0:num>
+              <ns0:p>بإسقاط الولاية عنه.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+    <ns0:section eId="book_2__sec_3">
+      <ns0:num>الفصل الثالث</ns0:num>
+      <ns0:heading>الوصاية</ns0:heading>
+      <ns0:article eId="art_92">
+        <ns0:num>92</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>يجوز للأب أو الجد تعيين وصي للولد القاصر إذا لم تكن له أم تتولى أموره أو تثبت عدم أهليتها لذلك بالطرق القانونية وإذا تعدد الأوصياء فللقاضي اختيار الأصلح منهم مع مراعاة أحكام <ns0:ref href="#art_86">المادة (86) من هذا القانون</ns0:ref>.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_93">
+        <ns0:num>93</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>يشترط في الوصي أن يكون مسلما عاقلا بالغا قادرا أمينا حسن التصرف وللقاضي عزله إذا لم تتوفر فيه الشروط المذكورة.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_94">
+        <ns0:num>94</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>يجب عرض الوصاية على القاضي بمجرد وفاة الأب لتثبيتها أو رفضها.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_95">
+        <ns0:num>95</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>للوصي نفس سلطة الولي في التصرف وفقا لأحكام <ns0:ref href="#art_88">المواد 88</ns0:ref> و <ns0:ref href="#art_89">89</ns0:ref> و <ns0:ref href="#art_90">90 من هذا القانون</ns0:ref>.</ns0:paragraph>
+        </ns0:content>
+      </ns0:article>
+      <ns0:article eId="art_96">
+        <ns0:num>96</ns0:num>
+        <ns0:content>
+          <ns0:paragraph>تنتهي مهمة الوصي:</ns0:paragraph>
+          <ns0:list>
+            <ns0:item eId="art_96__item_1">
+              <ns0:num>1 -</ns0:num>
+              <ns0:p>بموت القاصر، أو زوال أهلية الوصي أو موته،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_96__item_2">
+              <ns0:num>2 -</ns0:num>
+              <ns0:p>ببلوغ القاصر سن الرشد ما لم يصدر حكم من القضاء بالحجر عليه،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_96__item_3">
+              <ns0:num>3 -</ns0:num>
+              <ns0:p>بانتهاء المهام التي أقيم الوصي من أجلها،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_96__item_4">
+              <ns0:num>4 -</ns0:num>
+              <ns0:p>بقبول عذره في التخلي عن مهمته،</ns0:p>
+            </ns0:item>
+            <ns0:item eId="art_96__item_5">
+              <ns0:num>5 -</ns0:num>
+              <ns0:p>بعزله بناء على طلب من له مصلحة إذا ثبت من تصرفات الوصي ما يهدد مصلحة القاصر.</ns0:p>
+            </ns0:item>
+          </ns0:list>
+        </ns0:content>
+      </ns0:article>
+    </ns0:section>
+  </ns0:book>
+</ns0:fragment>

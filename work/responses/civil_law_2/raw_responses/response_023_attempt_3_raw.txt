@@ -1,0 +1,22 @@
+# Prompt 23 - Attempt 3 - Raw Response
+# Timestamp: 2025-10-25T14:13:16.271656
+# Response Time: 69.68 seconds
+# ============================================================
+
+```xml
+<fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:article eId="art_192">
+    <ns0:num>192</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>إذا كان تصرف المدين بعوض، فإنه لا يكون حجة على الدائن إذا كان هناك غش صدر من المدين، وإذا كان الطرف الآخر قد علم بذلك الغش يكفي لاعتبار التصرف منطويا على الغش أن يكون قد صدر من المدين وهو عالم بعسره.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>كما <ns0:def eId="art_192_para_2_def_1">يعتبر من صدر له التصرف عالما بغش المدين إذا كان قد علم أن هذا المدين في حالة عسر</ns0:def>.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>أما إذا كان التصرف الذي قام به المدين تبرعا فإنه لا يحتج به على الدائن، ولو كان المت

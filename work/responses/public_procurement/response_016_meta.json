@@ -1,0 +1,33 @@
+{
+  "prompt_index": 16,
+  "status": "success",
+  "xml_valid": true,
+  "response_length": 4890,
+  "timestamp": "2025-10-25T14:54:27.455096",
+  "attempts": [
+    {
+      "attempt": 1,
+      "timestamp": "2025-10-25T14:51:19.394694",
+      "status": "xml_parse_error",
+      "api_response_time": 67.902283,
+      "error": "XML parsing error: XML or text declaration not at start of entity: line 1, column 6",
+      "xml_valid": false
+    },
+    {
+      "attempt": 2,
+      "timestamp": "2025-10-25T14:52:28.299084",
+      "status": "xml_parse_error",
+      "api_response_time": 75.051366,
+      "error": "XML parsing error: not well-formed (invalid token): line 49, column 125",
+      "xml_valid": false
+    },
+    {
+      "attempt": 3,
+      "timestamp": "2025-10-25T14:53:45.355080",
+      "status": "success",
+      "api_response_time": 42.096933,
+      "xml_valid": true
+    }
+  ],
+  "error": null
+}

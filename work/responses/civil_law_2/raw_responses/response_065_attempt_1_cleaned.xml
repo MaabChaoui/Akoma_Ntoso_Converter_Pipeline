@@ -1,0 +1,97 @@
+<ns0:article eId="art_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>3</ns0:num>
+  <ns0:paragraph>
+    <ns0:content>
+      <ns0:p>تضع المؤسسة العمومية الاقتصادية أو الشركة المختلطة الاقتصاد تحت تصرف المسير الوسائل اللازمة لأداء مهمته، وتعقد جميع التأمينات التي تحفظ وتصون الملك المسير.</ns0:p>
+    </ns0:content>
+  </ns0:paragraph>
+</ns0:article>
+<ns0:subsection eId="book_2__chp_9__sec_2__subsec_3" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثالث</ns0:num>
+  <ns0:heading>التزامات المسير</ns0:heading>
+  <ns0:article eId="art_4">
+    <ns0:num>4</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_4__obligation_1">يلتزم المسير بتحسين المردودية الاقتصادية والمالية للملك واقتحام الأسواق الخارجية لا سيما عن طريق رفع شأن المنتوجات والخدمات المقدمة.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_5">
+    <ns0:num>5</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_5__obligation_1">يجب على المسير أن يسير الملك طبقا للمستوى المطلوب، كما يجب عليه أن يستخدم الوسائل اللازمة ويتوخى جميع الأنشطة التي تترتب عادة على نوع الاستغلال محل العقد.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_6">
+    <ns0:num>6</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_6__obligation_1">يجب على المسير أن يكتتب جميع التأمينات التي تضمنه من التبعات المالية الناجمة عن المسؤولية المدنية المهنية التي قد يتحملها بسبب الاضرار البدنية والمادية والمعنوية التي قد تصيب الزبن ومقدمي الخدمات أو الغير من جراء استغلال الملك المسير.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_7">
+    <ns0:num>7</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:obligation eId="art_7__obligation_1">يجب على المسير أن يقدم للمالك جميع المعلومات الخاصة بتنفيذ العقد وأن يقدم له تقريرا دوريا عن تسييره.</ns0:obligation>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_8">
+    <ns0:num>8</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>يحدد أجر المسير في العقد، ويجب أن يكون مطابقا للأعراف المكرسة في هذا المجال.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>
+<ns0:subsection eId="book_2__chp_9__sec_2__subsec_4" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الرابع</ns0:num>
+  <ns0:heading>انقضاء عقد التسيير</ns0:heading>
+  <ns0:article eId="art_9">
+    <ns0:num>9</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>ينتهي عقد التسيير بانقضاء المدة التي أبرم من أجلها ، ويمكن فسخه لعدم احترام الالتزامات المتبادلة.</ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_10">
+    <ns0:num>10</ns0:num>
+    <ns0:paragraph>
+      <ns0:content>
+        <ns0:p>
+          <ns0:right eId="art_10__right_1">يمكن أحد الطرفين أن يفسخ العقد في أي وقت شريطة أن يعوض المتعامل معه الضرر الناجم عن هذا الفسخ.</ns0:right>
+        </ns0:p>
+      </ns0:content>
+    </ns0:paragraph>
+  </ns0:article>
+</ns0:subsection>
+<ns0:section eId="sec_2_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:heading>الوكالة</ns0:heading>
+  <ns0:subsection eId="sec_2_1__subsec_1">
+    <ns0:num>الأول</ns0:num>
+    <ns0:heading>عناصر الوكالة</ns0:heading>
+    <ns0:article eId="art_571">
+      <ns0:num>571</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def eId="art_571__def_1">الوكالة أو الانابة هو عقد بمقتضاه يفوض شخص شخصا آخر للقيام بعمل شيء لحساب الموكل وباسمه.</ns0:def>
+          </ns0:p>
+        </ns0:content>
+      </ns0:paragraph>

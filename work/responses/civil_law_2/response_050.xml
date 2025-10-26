@@ -1,0 +1,130 @@
+<ns0:fragment xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:section eId="sec_2">
+    <ns0:num>الفصل الثاني</ns0:num>
+    <ns0:heading>عقد المقايضة</ns0:heading>
+    <ns0:article eId="art_413">
+      <ns0:num>المادة 413</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def refersTo="#barter">المقايضة عقد يلتزم به كل من المتعاقدين أن ينقل إلى الآخر على سبيل التبادل ملكية مال غير النقود</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_414">
+      <ns0:num>المادة 414</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>إذا كانت الأشياء المتقايض فيها مختلفة القيم في تقدير المتعاقدين جاز تعويض الفرق بمبلغ من النقود.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_415">
+      <ns0:num>المادة 415</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تسري على المقايضة <ns0:ref href="#">أحكام البيع</ns0:ref> بالقدر الذي تسمح به طبيعة المقايضة، ويعتبر كل من المتقايضين بائعا للشيء ومشتريا للشيء الذي قايض عليه.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+  </ns0:section>
+  <ns0:section eId="sec_3">
+    <ns0:num>الفصل الثالث</ns0:num>
+    <ns0:heading>عقد الشركة</ns0:heading>
+    <ns0:article eId="art_416">
+      <ns0:num>المادة 416</ns0:num>
+      <ns0:heading>
+        <ns0:status>modified</ns0:status>
+      </ns0:heading>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>
+            <ns0:def refersTo="#company">الشركة عقد بمقضاه يلتزم شخصان طبيعيان أو اعتباريان أو أكثر على المساهمة في نشاط مشترك بتقديم حصة من عمل أو مال أو نقد، بهدف اقتسام الربح الذي قد ينتج أو تحقيق اقتصاد أو بلوغ هدف اقتصادي ذي منفعة مشتركة</ns0:def>.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>كما يتحملون الخسائر التي قد تنجر عن ذلك.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:article eId="art_417">
+      <ns0:num>المادة 417</ns0:num>
+      <ns0:paragraph>
+        <ns0:content>
+          <ns0:p>تعتبر الشركة بمجرد تكوينها شخصا معنويا غير أن هذه الشخصية لا تكون حجة على الغير الا بعد استيفاء اجراءات الشهر التي ينص عليها القانون ومع ذلك إذا لم تقم الشركة بالاجراءات المنصوص عليها في القانون فإنه يجوز للغير بأن يتمسك بتلك الشخصية.</ns0:p>
+        </ns0:content>
+      </ns0:paragraph>
+    </ns0:article>
+    <ns0:subsection eId="sec_3_subsec_1">
+      <ns0:num>القسم الأول</ns0:num>
+      <ns0:heading>أركان الشركة</ns0:heading>
+      <ns0:article eId="art_418">
+        <ns0:num>المادة 418</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>يجب أن يكون عقد الشركة مكتوبا والا كان باطلا، وكذلك يكون باطلا كل ما يدخل على العقد من تعديلات إذا لم يكن له نفس الشكل الذي يكتسبه ذلك العقد.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه لا يجوز أن يحتج الشركاء بهذا البطلان قبل الغير ولا يكون له أثر فيما بينهم الا من اليوم الذي يقوم فيه أحدهم بطلب البطلان.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_419">
+        <ns0:num>المادة 419</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>تعتبر حصص الشركاء متساوية القيمة وانها تخص ملكية المال لا مجرد الانتفاع به، ما لم يوجد اتفاق أو عرف يخالف ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_420">
+        <ns0:num>المادة 420</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>لا يجوز أن تقتصر حصة الشريك على ما يكون له من نفوذ، أو على ما يتمتع به من ثقة مالية.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_421">
+        <ns0:num>المادة 421</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كانت حصة الشريك مبلغا من النقود يقدمها للشركة ولم يقدم هذا المبلغ ففي هذه الحالة يلزمه التعويض.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_422">
+        <ns0:num>المادة 422</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كانت حصة الشريك حق ملكية أو حق منفعة أو أي حق عيني آخر فإن <ns0:ref href="#">أحكام البيع</ns0:ref> هي التي تسري فيما يخص ضمان الحصة إذا هلكت أو استحقت أو ظهر فيها عيب أو نقص اما إذا كانت الحصة مجرد انتفاع بالمال فإن <ns0:ref href="#">أحكام الإيجار</ns0:ref> هي التي تسري في ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_423">
+        <ns0:num>المادة 423</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كانت حصة الشريك عملا يقدمه للشركة وجب عليه أن يقوم بالخدمات التي تعهد بها وان يقدم حسابا عما يكون قد كسبه من وقت قيام الشركة بمزاولته العمل الذي قدم كحصة لها.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>غير أنه لا يكون ملزما بأن يقدم للشركة ما يكون قد حصل عليه من حق اختراع الا إذا وجد اتفاق يقضي بخلاف ذلك.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+      <ns0:article eId="art_424">
+        <ns0:num>المادة 424</ns0:num>
+        <ns0:paragraph>
+          <ns0:content>
+            <ns0:p>إذا كانت الحصة التي قدمها الشريك هي ديون له في ذمة الغير فلا ينقض التزامه للشركة الا إذا استوفيت هذه الديون ومع ذلك يبقى الشريك مسؤولا عن تعويض الضرر إذا لم توف الديون عند حلول أجلها.</ns0:p>
+          </ns0:content>
+        </ns0:paragraph>
+      </ns0:article>
+    </ns0:subsection>
+  </ns0:section>
+</ns0:fragment>

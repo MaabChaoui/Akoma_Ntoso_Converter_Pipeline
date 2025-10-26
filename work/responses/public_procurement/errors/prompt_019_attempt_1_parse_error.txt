@@ -1,0 +1,149 @@
+# XML Parsing Error - Prompt 19, Attempt 1
+# Error: XML parsing error: mismatched tag: line 70, column 289
+# Timestamp: 2025-10-25T14:57:23.713582
+# ============================================================
+
+## Raw Response:
+```xml
+<ns0:chapter eId="chp_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:chapter eId="chp_2">
+    <ns0:num>إلا</ns0:num>
+    <ns0:section eId="sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:subsection eId="subsec_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:article eId="art_63">
+          <ns0:num>63</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_63__para_1__obligation_1">تضع المصلحة المتعاقدة تحت تصرف المؤسسات دفتر الشروط والوثائق المنصوص عليها في <ns0:ref href="#art_64">المادة 64 أدناه</ns0:ref>.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_63__para_2__obligation_1">ويجب أن يسحب دفتر الشروط من طرف المرشح أو المتعهد أو من طرف ممثليهما المعينين لذلك.</ns0:obligation> <ns0:obligation eId="art_63__para_2__obligation_2">ويجب أن يسحب دفتر الشروط، في إطار تجمع مؤقت لمؤسسات، من طرف الوكيل أو من طرف ممثله المعين لذلك، إلا إذا تم الاتفاق على خلاف ذلك في اتفاقية التجمع.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:right eId="art_63__para_3__right_1">ويمكن أن ترسل هذه الوثائق إلى المترشح الذي يطلبها.</ns0:right>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_64">
+          <ns0:num>64</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يحتوي ملف استشارة المؤسسات الذي يوضع تحت تصرف المتعهدين على جميع المعلومات الضرورية التي تمكنهم من تقديم عروض مقبولة، لا سيما ما يأتي</ns0:p>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item>
+                <ns0:p>الوصف الدقيق لموضوع الخدمات المطلوبة أو كل المتطلبات بما في ذلك المواصفات التقنية وإثبات المطابقة، والمقاييس التي يجب أن تتوفر في المنتجات أو الخدمات، وكذلك التصاميم والرسوم والتعليمات الضرورية، إن اقتضى الأمر ذلك،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>الشروط ذات الطابع الاقتصادي والتقني، والضمانات المالية، حسب الحالة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>المعلومات أو الوثائق التكميلية المطلوبة من المتعهدين،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>اللغة أو اللغات الواجب استعمالها في تقديم التعهدات والوثائق التي تصاحبها،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>كيفيات التسديد وعملة العرض، إذا اقتضى الأمر،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>كل الكيفيات الأخرى والشروط التي تحددها المصلحة المتعاقدة والتي يجب أن تخضع لها الصفقة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>الأجل الممنوح لتحضير العروض،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>أجل صلاحية العروض أو الأسعار،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>تاريخ وآخر ساعة لإيداع العروض والشكلية الحجية المعتمدة فيه،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>تاريخ وساعة فتح الأظرفة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>العنوان الدقيق حيث يجب أن تودع التعهدات.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_65">
+          <ns0:num>65</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_65__para_1__obligation_1">يحرر إعلان طلب العروض باللغة العربية وبلغة أجنبية واحدة، على الأقل.</ns0:obligation> <ns0:obligation eId="art_65__para_1__obligation_2">كما ينشر، إجباريا، في النشرة الرسمية لصفقات المتعامل العمومي(ن.ر.ص.م.ع) وعلى الأقل، في
+
+## Cleaned Response:
+<ns0:chapter eId="chp_1" xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <ns0:num>الأول</ns0:num>
+  <ns0:chapter eId="chp_2">
+    <ns0:num>إلا</ns0:num>
+    <ns0:section eId="sec_2">
+      <ns0:num>الثاني</ns0:num>
+      <ns0:subsection eId="subsec_3">
+        <ns0:num>الثالث</ns0:num>
+        <ns0:article eId="art_63">
+          <ns0:num>63</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_63__para_1__obligation_1">تضع المصلحة المتعاقدة تحت تصرف المؤسسات دفتر الشروط والوثائق المنصوص عليها في <ns0:ref href="#art_64">المادة 64 أدناه</ns0:ref>.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_63__para_2__obligation_1">ويجب أن يسحب دفتر الشروط من طرف المرشح أو المتعهد أو من طرف ممثليهما المعينين لذلك.</ns0:obligation> <ns0:obligation eId="art_63__para_2__obligation_2">ويجب أن يسحب دفتر الشروط، في إطار تجمع مؤقت لمؤسسات، من طرف الوكيل أو من طرف ممثله المعين لذلك، إلا إذا تم الاتفاق على خلاف ذلك في اتفاقية التجمع.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <ns0:right eId="art_63__para_3__right_1">ويمكن أن ترسل هذه الوثائق إلى المترشح الذي يطلبها.</ns0:right>
+            </ns0:paragraph>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_64">
+          <ns0:num>64</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:p>يحتوي ملف استشارة المؤسسات الذي يوضع تحت تصرف المتعهدين على جميع المعلومات الضرورية التي تمكنهم من تقديم عروض مقبولة، لا سيما ما يأتي</ns0:p>
+            </ns0:paragraph>
+            <ns0:list>
+              <ns0:item>
+                <ns0:p>الوصف الدقيق لموضوع الخدمات المطلوبة أو كل المتطلبات بما في ذلك المواصفات التقنية وإثبات المطابقة، والمقاييس التي يجب أن تتوفر في المنتجات أو الخدمات، وكذلك التصاميم والرسوم والتعليمات الضرورية، إن اقتضى الأمر ذلك،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>الشروط ذات الطابع الاقتصادي والتقني، والضمانات المالية، حسب الحالة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>المعلومات أو الوثائق التكميلية المطلوبة من المتعهدين،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>اللغة أو اللغات الواجب استعمالها في تقديم التعهدات والوثائق التي تصاحبها،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>كيفيات التسديد وعملة العرض، إذا اقتضى الأمر،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>كل الكيفيات الأخرى والشروط التي تحددها المصلحة المتعاقدة والتي يجب أن تخضع لها الصفقة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>الأجل الممنوح لتحضير العروض،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>أجل صلاحية العروض أو الأسعار،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>تاريخ وآخر ساعة لإيداع العروض والشكلية الحجية المعتمدة فيه،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>تاريخ وساعة فتح الأظرفة،</ns0:p>
+              </ns0:item>
+              <ns0:item>
+                <ns0:p>العنوان الدقيق حيث يجب أن تودع التعهدات.</ns0:p>
+              </ns0:item>
+            </ns0:list>
+          </ns0:content>
+        </ns0:article>
+        <ns0:article eId="art_65">
+          <ns0:num>65</ns0:num>
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_65__para_1__obligation_1">يحرر إعلان طلب العروض باللغة العربية وبلغة أجنبية واحدة، على الأقل.</ns0:obligation> <ns0:obligation eId="art_65__para_1__obligation_2">كما ينشر، إجباريا، في النشرة الرسمية لصفقات المتعامل العمومي(ن.ر.ص.م.ع) وعلى الأقل، في

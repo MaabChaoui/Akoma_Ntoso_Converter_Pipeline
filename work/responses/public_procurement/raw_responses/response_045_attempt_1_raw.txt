@@ -1,0 +1,21 @@
+# Prompt 45 - Attempt 1 - Raw Response
+# Timestamp: 2025-10-25T15:43:39.963091
+# Response Time: 69.48 seconds
+# ============================================================
+
+```xml
+<ns0:chapter xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="chp_1">
+  <ns0:num>الأول</ns0:num>
+  <ns0:chapter eId="chp_ila">
+    <ns0:num>إلا</ns0:num>
+    <ns0:section eId="sec_4">
+      <ns0:num>الرابع</ns0:num>
+      <ns0:subsection eId="subsec_7">
+        <ns0:num>السابع</ns0:num>
+        <ns0:article eId="art_143">
+          <ns0:content>
+            <ns0:paragraph>
+              <ns0:obligation eId="art_143__para_1__obligation_1">ينبغي أن يحظى اختيار المناول وشروطه المتعلقة بالدفع من طرف المتعامل المتعاقد، وجوبا، بموافقة المصلحة المتعاقدة مقدما وكتابيا، مع مراعاة أحكام <ns0:ref href="#">المادة 75 من هذا المرسوم</ns0:ref>، وذلك بعد التأكد من قدراته المهنية والتقنية والمالية.</ns0:obligation>
+            </ns0:paragraph>
+            <ns0:paragraph>
+              <

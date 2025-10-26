@@ -1,0 +1,55 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > subsection:الثاني > subsection:الفرعي،
+- Chunk Type: mixed
+- Chunk Index: 3
+
+**Text to Convert:**
+القسم الثاني
+الإجراءات الخاصة
+القسم الفرعي الأول
+إجراءات في حالة الاستعجال الملح
+المادة 12 : في حالة الاستعجال الملح المعلل بخطر داهم يتعرض له ملك أو استثمار قد تجسد في الميدان أو وجود خطر يهدد استثمارا أو ملكا للمصلحة المتعاقدة، أو الأمن العمومي ولا يسعه التكيف مع أجال إجراءات إبرام الصفقات العمومية، بشرط أنه لم يكن في وسع المصلحة المتعاقدة توقع الظروف المسببة لحالات الاستعجال، وأن لا تكون نتيجة مناورات للمماطلة من طرفها، يمكن مسؤول الهيئة العمومية أو الوزير أو الوالي أو رئيس المجلس الشعبي البلدي المعني أن يرخص بموجب مقرر معلل، بالشروع في بداية تنفيذ الخدمات قبل إبرام الصفقة العمومية. ويجب أن تقتصر هذه الخدمات على ما هو ضروري فقط لمواجهة الظروف المذكورة أعلاه.
+وترسل نسخة من المقرر المذكور في الفقرة السابقة المعد حسب الشروط المنصوص عليها في التشريع والتنظيم المعمول بهما، إلى مجلس المحاسبة وإلى الوزير المكلف بالمالية (سلطة ضبط الصفقات العمومية وتفويضات المرفق العام والمفتشية العامة للمالية).
+عندما لا يسمح الاستعجال الملح بإعداد الصفقة قبل الشروع في بداية تنفيذ الخدمات، يثبت اتفاق الطرفين عن طريق تبادل الرسائل.
+ومهما يكن من أمر، فلا بد من إبرام صفقة عمومية على سبيل التسوية، خلافا لأحكام المادة 3 أعلاه، خلال ستة (6) أشهر، ابتداء من تاريخ التوقيع على المقرر المذكور أعلاه، إذا كانت العملية تفوق المبالغ المذكورة في الفقرة الأولى من المادة 13 أدناه، وعرضها على الهيئة المختصة بالرقابة الخارجية للصفقات العمومية.
+القسم الفرعي الثاني
+الإجراءات المكيفة
+المادة 13 : كل صفقة عمومية يساوي فيها المبلغ التقديري لحاجات المصلحة المتعاقدة اثني عشر مليون دينار 12.000.000 دج أو يقل عنه للأشغال أو اللوازم، وستة ملايين دينار 6.000.000 دج  للدراسات أو الخدمات، لا تقتضي وجوبا إبرام صفقة عمومية وفق الإجراءات الشكلية المنصوص عليها في هذا الباب.
+وبهذه الصفة، تعد المصلحة المتعاقدة إجراءات داخلية لإبرام هذه الطلبات. وعندما تختار المصلحة المتعاقدة أحد الإجراءات الشكلية، المنصوص عليها في هذا المرسوم، فإنه يجب عليها مواصلة إبرام الطلب بنفس هذا الإجراء.
+تحدد كيفيات تطبيق أحكام هذا القسم الفرعي، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+المادة 14 : يجب أن تكون الحاجات المذكورة أعلاه محل إشهار ملائم واستشارة متعاملين اقتصاديين مؤهلين، كتابيا، لانتقاء أحسن عرض من حيث المزايا الاقتصادية.
+وتنظم المصلحة المتعاقدة إجراء الاستشارة حسب طبيعة الحاجات الواجب تلبيتها مع الأخذ بعين الاعتبار عدد المتعاملين الاقتصاديين الذين بإمكانهم الاستجابة لها، مع مراعاة أحكام المادة 5 من هذا المرسوم.
+يعلن عن عدم جدوى الاستشارة حسب الشروط المنصوص عليها في الفقرة 7 من المادة 52 من هذا المرسوم.
+المادة 15 : تعفى الصفقات العمومية المبرمة حسب الشروط المنصوص عليها في المادة 49 من هذا المرسوم، من الاستشارة.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

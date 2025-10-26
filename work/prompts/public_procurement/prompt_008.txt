@@ -1,0 +1,60 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الثاني > subsection:الثاني
+- Chunk Type: mixed
+- Chunk Index: 8
+
+**Text to Convert:**
+المادة 29 : تشمل الصفقات العمومية إحدى العمليات الآتية أو أكثر
+- إنجاز الأشغال،
+- اقتناء اللوازم،
+- إنجاز الدراسات،
+- تقديم الخدمات.
+عندما تشمل الصفقة العمومية عدة عمليات من تلك المذكورة أعلاه، تبرم المصلحة المتعاقدة صفقة إجمالية طبقا لأحكام المادة 35 أدناه.
+تهدف الصفقة العمومية للأشغال إلى إنجاز منشأة أو أشغال بناء أو هندسة مدنية من طرف مقاول، في ظل احترام الحاجات التي تحددها المصلحة المتعاقدة صاحبة المشروع. وتعتبر المنشأة مجموعة من أشغال البناء أو الهندسة المدنية التي تستوفي نتيجتها وظيفة اقتصادية أو تقنية.
+تشمل الصفقة العمومية للأشغال بناء أو تجديد أو صيانة أو تأهيل أو تهيئة أو ترميم أو إصلاح أو تدعيم أو هدم منشأة أو جزء منها، بما في ذلك التجهيزات المرتبطة بها الضرورية لاستغلالها.
+إذا تم النص في صفقة عمومية على تقديم خدمات وكان الموضوع الأساسي للصفقة يتعلق بإنجاز أشغال، فإن الصفقة تكون صفقة أشغال.
+تهدف الصفقة العمومية للوازم إلى اقتناء أو إيجار أو بيع بالإيجار، بخيار أو بدون خيار الشراء، من طرف المصلحة المتعاقدة ، لعتاد أو مواد، مهما كان شكلها، موجهة لتلبية الحاجات المتصلة بنشاطها لدى مورد . وإذا أرفق الإيجار بتقديم خدمة، فإن الصفقة العمومية تكون صفقة خدمات.
+إذا كانت أشغال وضع وتنصيب اللوازم مدرجة ضمن الصفقة العمومية ولا تتجاوز مبالغها قيمة هذه اللوازم، فإن الصفقة العمومية تكون صفقة لوازم.
+إذا كان موضوع الصفقة العمومية خدمات ولوازم وكانت قيمة اللوازم تفوق قيمة الخدمات، فإن الصفقة العمومية تكون صفقة لوازم.
+يمكن أن تشمل الصفقة العمومية للوازم مواد تجهيز منشآت إنتاجية كاملة غير جديدة والتي تكون مدة عملها مضمونة أو مجددة بضمان. وتوضح كيفيات تطبيق أحكام هذه الفقرة ، عند الحاجة، بموجب قرار من الوزير المكلف بالمالية.
+تهدف الصفقة العمومية للدراسات إلى إنجاز خدمات فكرية.
+تشمل الصفقة العمومية للدراسات عند إبرام صفقة أشغال، لا سيما مهمات المراقبة التقنية أو الجيوتقنية والإشراف على إنجاز الأشغال ومساعدة صاحب المشروع.
+تحتوي الصفقة العمومية للإشراف على الإنجاز، في إطار إنجاز منشأة أو مشروع حضري أو مناظر طبيعية، تنفيذ المهام الآتية على الخصوص :
+- دراسات أولية أو التشخيص أو الرسم المبدئي،
+- دراسات مشاريع تمهيدية موجزة ومفصلة،
+- دراسات المشروع،
+- دراسات التنفيذ أو عندما يقوم بها المقاول، تأشيرتها،
+- مساعدة صاحب المشروع في إبرام وإدارة تنفيذ صفقة الأشغال، وتنظيم وتنسيق وتوجيه الورشة، واستلام الأشغال.
+تهدف الصفقة العمومية للخدمات المبرمة مع متعهد خدمات إلى إنجاز تقديم خدمات وهي صفقة عمومية تختلف عن صفقات الأشغال أو اللوازم أو الدراسات.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

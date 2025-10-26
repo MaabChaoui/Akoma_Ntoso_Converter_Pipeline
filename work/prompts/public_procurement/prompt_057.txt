@@ -1,0 +1,54 @@
+You are an expert in converting Arabic legal texts to Akoma Ntoso XML format.
+
+Given the following Arabic legal text chunk, extract and structure it according to the Akoma Ntoso standard.
+
+**Context:**
+- Document Type: قانون
+- Hierarchy Path: chapter:الأول > chapter:إلا > section:الخامس > subsection:الفرعي
+- Chunk Type: mixed
+- Chunk Index: 57
+
+**Text to Convert:**
+القسم الفرعي الثالث
+أحكام مشتركة
+المادة 191 : تجتمع اللجنة القطاعية للصفقات ولجنة صفقات المصلحة المتعاقدة، التي تدعى كل منهما في صلب النص "اللجنة"، بمبادرة من رئيس كل منهما.
+يمكن اللجنة أن تستعين، على سبيل الاستشارة، بأي شخص ذي خبرة من شأنه أن يساعدها في أشغالها.
+لا تصح اجتماعات اللجنة إلا بحضور الأغلبية المطلقة لأعضائها. وإذا لم يكتمل هذا النصاب، تجتمع اللجنة من جديد في غضون الثمانية (8) أيام الموالية وتصح مداولتها، حينئذ ، مهما يكن عدد الأعضاء الحاضرين. وتتخذ القرارات دائما بأغلبية الأعضاء الحاضرين. وفي حالة تعادل الأصوات يكون صوت الرئيس مرجحا.
+يتعين على أعضاء اللجنة أن يشاركوا شخصيا في اجتماعاتها. وفي حال غيابهم أو حدوث مانع لهم، لا يمكن أن يمثلهم إلا مستخلفوهم.
+المادة 192 : تمنح تعويضات لأعضاء لجان الصفقات بصوت تداولي والمقررين والمسؤولين المكلفين بكتابات لجان الصفقات.
+تحدد كيفيات تطبيق أحكام هذه المادة بموجب مرسوم تنفيذي.
+المادة 193 : يعين الرئيس أحد أعضاء لجنة صفقات المصلحة المتعاقدة ليقدم للجنة تقريرا تحليليا عن الملف.
+ويعين الرئيس أحد أعضاء اللجنة القطاعية للصفقات أو ، عند الحاجة، خبيرا، ليقدم للجنة تقريرا تحليليا عن الملف.
+ويتولى كل رئيس لجنة تعيين مقرر خصيصا لكل ملف.
+يجب أن يرسل الملف كاملا إلى المقرر قبل ثمانية (8) أيام، على الأقل، من انعقاد الاجتماع المخصص لدراسة هذا الملف.
+لا يمكن تعيين رئيس ونائب رئيس لجنة الصفقات بصفة مقرر.
+المادة 194 : يلزم كل شخص يشارك في اجتماعات اللجنة، بأي صفة كانت، بالسر المهني.
+المادة 195 : اللجنة مركز اتخاذ القرار فيما يخص رقابة الصفقات العمومية الداخلة ضمن اختصاصها.
+وبهذه الصفة، يمكن اللجنة أن تمنح التأشيرة أو ترفضها. وفي حالة الرفض، يجب أن يكون هذا الرفض معللا.
+
+**Instructions:**
+1. Identify all structural elements (books: الكتاب, chapters: الباب, sections: الفصل, subsections: القسم, subsubsections: القسم الفرعي articles: المادة, etc.)
+2. Extract metadata for each article including:
+   - Article number (including مكرر variants)
+   - Status (معدلة/modified, جديدة/new, ملغاة/repealed, مضافة/added): use <status>
+   - Content with proper paragraph and list structure
+3. Preserve the exact hierarchical structure
+4. Handle cross-references properly
+5. Identify and mark definitions, obligations, and rights
+
+**Output Format:**
+Provide valid Akoma Ntoso XML for this chunk. Include proper namespacing and structure.
+Use these AKN elements appropriately:
+- <book>, <chapter>, <section>, <subsection> for hierarchy
+- book_x, chp_x, sec_x, chp_x_sec_x, sec_x_subsec_x, art_x for the eId's, use cleverly, articles' eId's should only start with art_x
+- <article> for articles with proper @eId attributes
+- <num> for article numbers (no letters)
+- <heading> for headings
+- <paragraph> and <list> for content structure
+- <ref> for cross-references
+- <def> for definitions
+- some articles have a title before them, include it in a <heading>
+- use ns0 prefixes
+- use <fragment> but only when necessary
+
+Return ONLY the XML without any additional explanation or markdown formatting.

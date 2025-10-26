@@ -1,0 +1,21 @@
+# Prompt 9 - Attempt 2 - Raw Response
+# Timestamp: 2025-10-25T14:41:26.818646
+# Response Time: 69.08 seconds
+# ============================================================
+
+```xml
+<ns0:subsection xmlns:ns0="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" eId="sec_2_subsec_2">
+  <ns0:num>الثاني</ns0:num>
+  <ns0:article eId="art_30">
+    <ns0:num>30</ns0:num>
+    <ns0:paragraph>
+      <p><ns0:right>يمكن أن تلجأ المصلحة المتعاقدة إلى صفقات تشتمل على قسط ثابت وقسط أو أكثر اشتراطي، عندما تبرر شروط اقتصادية و / أو مالية ذلك</ns0:right>. <ns0:obligation>ويجب أن يكون القسط الثابت وكل قسط اشتراطي مشروعا وظيفيا</ns0:obligation>.</p>
+    </ns0:paragraph>
+    <ns0:paragraph>
+      <p><ns0:obligation>يخضع تنفيذ كل قسط اشتراطي إلى قرار من المصلحة المتعاقدة يبلغ إلى المتعامل المتعاقد حسب الشروط المحددة في دفتر الشروط</ns0:obligation>.</p>
+    </ns0:paragraph>
+  </ns0:article>
+  <ns0:article eId="art_31">
+    <ns0:num>31</ns0:num>
+    <ns0:paragraph>
+      <p

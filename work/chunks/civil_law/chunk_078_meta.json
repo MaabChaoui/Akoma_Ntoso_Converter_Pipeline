@@ -1,0 +1,27 @@
+{
+  "index": 78,
+  "type": "mixed",
+  "hierarchy": [
+    "book:الثالث",
+    "chapter:الأول",
+    "section:الأول",
+    "subsection:الثالث"
+  ],
+  "articles": [
+    "693",
+    "694",
+    "695",
+    "696",
+    "697",
+    "698",
+    "699",
+    "700",
+    "701",
+    "702",
+    "703"
+  ],
+  "start_line": 1480,
+  "end_line": 1494,
+  "size": 2487,
+  "file": "chunk_078.txt"
+}
